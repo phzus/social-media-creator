@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Araruama Tintas. Topo = mais recente. Entrada p
 
 ---
 
+## 2026-11-24 — Roteiro da Black: versão final de PH guardada
+
+PH finalizou o roteiro ([PDF](referencias/2026-11-24-roteiro-black-friday-versao-ph.pdf)). Vale esse, e não o de 17/11. Virou referência de roteiro de venda.
+
 ## 2026-11-23 — Black: estáticos de seg 23 e sex 27/11
 
 - [Seg 23/11](conteudo/posts/2026-11-23-black-resina-sol-e-chuva.md): abre a lista com a Resina Sol e Chuva Coral 18L (de R$ 525,00 por R$ 439,90), com imagem que a loja já tem.

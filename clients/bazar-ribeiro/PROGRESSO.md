@@ -4,6 +4,10 @@ Log datado do trabalho feito pro Bazar Ribeiro. Topo = mais recente. Entrada por
 
 ---
 
+## 2026-11-24 — Roteiro de vídeo: Black Friday, fios (v1.1)
+
+[Roteiro](conteudo/roteiros/2026-11-24-roteiro-black-friday-fios.md) e [PDF](apresentacoes/2026-11-24-roteiro-black-friday.pdf), com legenda e briefing pro plugin de PH. Uma gravação por loja. Preços publicados pela loja, sem falar em desconto (OQ #25). Do validador: entrega virou "consulta a entrega", WhatsApp por loja na tela. Mantidos disjuntor, tomada, interruptor e lâmpada, que estão na curva ABC.
+
 ## 2026-11-23 (2) — Calor: ventilador (qua 25) e encarte (seg 30)
 
 [Ventilador de parede, R$ 339,90](conteudo/posts/2026-11-25-ninguem-fica-na-varanda-com-esse-calor.md) no layout WD-40 e [encarte do calor](conteudo/posts/2026-11-30-lista-do-calor-encarte.md). Preços de outubro, Junior confirma por loja.

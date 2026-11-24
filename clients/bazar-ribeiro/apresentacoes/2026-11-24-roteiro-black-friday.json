@@ -1,0 +1,21 @@
+{
+ "cliente": "BAZAR RIBEIRO",
+ "rodape": "BAZAR RIBEIRO · BLACK FRIDAY",
+ "rotulo_acao": "Imagem",
+ "capa": {"linha1": "Black Friday", "linha2": "Bazar Ribeiro", "lede": "Ofertas de fio para obra e reforma, com apresentador em loja. Uma gravação para Maricá e outra para Saquarema."},
+ "roteiros": [{
+  "eyebrow": "ROTEIRO 01",
+  "titulo": "Black Friday — fios para obra e reforma",
+  "meta": [["Cenas", "07"], ["Duração", "~40s"], ["Formato", "Reels · Meta Ads"], ["CTA", "WhatsApp / loja"]],
+  "cenas": [
+   {"titulo": "GANCHO · IDENTIFICAÇÃO", "acao": "Apresentador na loja, ao lado dos rolos de fio, olhando direto pra câmera.", "fala": "Tá construindo ou reformando em Maricá e ainda falta comprar o fio da elétrica? Então olha os preços que o Bazar Ribeiro preparou pra Black Friday!"},
+   {"titulo": "FIO 1,5 · PRIMEIRA OFERTA", "acao": "Apresentador pega um rolo do fio 1,5 e mostra a embalagem.", "fala": "Pra começar, olha o fio cabinho 1,5, pra parte da iluminação! O rolo de 100 metros tá a partir de R$ 184,90!"},
+   {"titulo": "FIO 2,5 · TOMADAS", "acao": "Apresentador mostra o rolo do fio 2,5.", "fala": "Vai fazer as tomadas também? O fio 2,5, com 100 metros, tá saindo a partir de R$ 254,90!"},
+   {"titulo": "FIO 4 · MAIS UMA OFERTA", "acao": "Apresentador mostra o rolo do fio 4.", "fala": "E se o eletricista pediu o fio 4, aqui também tem! O rolo de 100 metros tá a partir de R$ 449,90!"},
+   {"titulo": "VARIEDADE · LISTA COMPLETA", "acao": "Apresentador caminha pelo corredor de elétrica, mostrando as prateleiras.", "fala": "E não é só fio, não! Tem disjuntor, tomada, interruptor e lâmpada pra você levar a lista do eletricista no mesmo lugar!"},
+   {"titulo": "FACILIDADE · ENTREGA", "acao": "Apresentador no balcão, com o celular na mão.", "fala": "Tá sem tempo de sair da obra? Faz o pedido pelo WhatsApp e consulta a entrega!"},
+   {"titulo": "CTA · CONVERSÃO", "acao": "Apresentador na entrada da loja, olhando direto pra câmera.", "fala": "Chama agora no WhatsApp e pede seu orçamento, ou vem pra nossa loja na Rua Pereira Neves, no Centro de Maricá!"}
+  ],
+  "notas": [{"titulo": "Na edição e versão Saquarema", "paragrafos": ["WhatsApp na tela na cena 7: Maricá (21) 2637-2498 · Saquarema (22) 98831-6090.", "Saquarema: na cena 1: troca “Maricá” por “Saquarema”. Na cena 7: “…ou vem pra nossa loja na Rua Professor Francisco Fonseca, em Bacaxá!”"]}]
+ }]
+}

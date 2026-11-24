@@ -43,7 +43,7 @@
 | CIIL | Vacinação do recém-nascido à infância | 🔒 | Lista de vacinas, pedida há mais de um mês |
 | CIIL | Vacinação a domicílio | ⬜ | 1 estático, sem trava |
 | CIIL | Vídeos com os médicos | parcial | Saber se gravaram; `ciil perguntas.mp4` sem identificação |
-| Bazar | 1 peça WD-40 + 2 encartes por semana, vídeo em Maricá | parcial | WD-40 desta semana = [ventilador](../clients/bazar-ribeiro/conteudo/posts/2026-11-25-ninguem-fica-na-varanda-com-esse-calor.md). Falta vídeo |
+| Bazar | 1 peça WD-40 + 2 encartes por semana, vídeo em Maricá | parcial | WD-40 desta semana = [ventilador](../clients/bazar-ribeiro/conteudo/posts/2026-11-25-ninguem-fica-na-varanda-com-esse-calor.md). Vídeo: [roteiro da Black](../clients/bazar-ribeiro/conteudo/roteiros/2026-11-24-roteiro-black-friday-fios.md) pronto, falta gravar |
 | Contele | "Postagens mecânicas, falta autenticidade"; limpeza, elétrica e wallbox | parcial | Peça de serviço. 🔒 fotos reais |
 | Veneza | Combo base baú + colchão 5% | 🔒 | Regra do 5% com Pix |
 | Celmapel | Vídeo "Fecha Mês" com locução | 🔒 | Produtos e locutor |
