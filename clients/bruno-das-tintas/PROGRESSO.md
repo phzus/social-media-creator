@@ -1,5 +1,9 @@
 # Progresso — Bruno das Tintas
 
+## 2026-11-30 (3) — Direção de dezembro: campanha "Natal de Casa Nova"
+
+Reunião não aconteceu; dona confirmou as condições de sempre. [Direção](estrategia/2026-12-natal-de-casa-nova.md) com nome, selo e 13 datas com produtos do site. Aguarda PH (portão 1).
+
 ## 2026-11-30 (2) — Avaliação visual e pauta de Natal (pedido de PH)
 
 [Avaliação](referencias/2026-11-30-analise-visual.md) (artes da Downloads; perfil não abriu na coleta) e [PAUTA](reuniao-mensal/PAUTA.md) refeita. 🔴 Número de Iguaba diverge entre artes.

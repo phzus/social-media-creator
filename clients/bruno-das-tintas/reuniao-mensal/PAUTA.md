@@ -3,7 +3,7 @@
 > Documento vivo e **curado** — é o que PH abre minutos antes da reunião de alinhamento.
 > O log completo e técnico de pendências continua em [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md); aqui entra só o que vale ocupar o tempo da reunião.
 
-**Última atualização:** 2026-11-30 (condições de dezembro e Natal) · **Próxima reunião:** ❓ a marcar · **Última reunião:** — (nenhuma registrada)
+**Última atualização:** 2026-11-30 · ⚠️ reunião de 30/11 **não aconteceu**. Em conversa rápida a dona disse: sem promoção nova, condições de sempre (10% à vista, até 12x). Perguntas 1 e 3 respondidas por PH ([direção "Natal de Casa Nova"](../estrategia/2026-12-natal-de-casa-nova.md)); o resto segue · **Próxima reunião:** ❓ a marcar · **Última reunião:** — (nenhuma registrada)
 
 ---
 

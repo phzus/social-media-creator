@@ -4,8 +4,8 @@ Pendências a resolver com PH / com o cliente. Resolver as **bloqueantes** antes
 
 ## 2026-11-30
 
-- 🔴 Iguaba: (22) 99227-2479 ou 99927-2479? (artes de 28 e 29/10 divergem)
-- 🔴 Condições de dezembro, período, lojas e campanha de Natal ([PAUTA](reuniao-mensal/PAUTA.md)).
+- ✅ Iguaba é (22) 99227-2479 (site). O 99927 do cartaz de feriado de 29/10 é erro.
+- ✅ Condições de dezembro: as de sempre (10% à vista, até 12x), dona em 30/11. Reunião não aconteceu; pauta segue.
 - 🟡 @brunotintas apareceu como indisponível na coleta de 30/11: conferir.
 
 ## 🆕 Aberto em 2026-11-11 — Black Friday (condições recebidas)

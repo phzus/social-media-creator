@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-11-30 (8) — Bruno das Tintas: campanha "Natal de Casa Nova"
+
+[Direção de dezembro](../clients/bruno-das-tintas/estrategia/2026-12-natal-de-casa-nova.md) com as condições de sempre vestidas de Natal, sem promessa de condição exclusiva.
+
 ## 2026-11-30 (7) — Mestre da Obra: capa corrigida, roteiro do andaime em PDF, sexta 04/12
 
 Vídeo de 02/12 deve atrasar; roteiro pronto pra enviar.

@@ -69,6 +69,12 @@ A Lone atende **duas lojas de tinta em Araruama** — **Bruno das Tintas** e **A
 | **Qualyvinil Emborrachada 6 em 1** | 18L → **80 m²**, 3-4 demãos | 6 funções do fabricante: cobre fissuras, impermeabiliza, elimina infiltrações, combate fungos/mofo, **resiste à maresia**, alta refletância UV |
 | **Maza Superflex Parede** | 18kg → **até 175 m²/demão** | Veda fissuras até 0,3mm · **proteção contra maresia** · cores: Branco, Inox, Elefante, Gelo, Nanquim |
 
+## 11. Condições de sempre + campanha de dezembro (dona e site, 30/11/2026)
+
+- **Condição permanente:** 10% à vista (PIX, dinheiro, débito) e crédito em até 12x sem juros. Está no site o ano todo.
+- **Dezembro:** a dona não tem promoção nova. As condições de sempre viram a campanha **"Natal de Casa Nova"** ([direção](estrategia/2026-12-natal-de-casa-nova.md)), sem "especial", "exclusiva", "só no Natal" ou "por tempo limitado".
+- WhatsApp do site: Araruama (22) 99822-4630 · Iguaba (22) 99227-2479.
+
 ## 10. Condições comerciais — Black Friday 2026 (cliente, 11/11) · ⚠️ período a confirmar
 
 Registro literal: [referencias/2026-11-11-black-friday-condicoes-cliente.md](referencias/2026-11-11-black-friday-condicoes-cliente.md).
@@ -116,7 +122,7 @@ Registro literal: [referencias/2026-11-11-black-friday-condicoes-cliente.md](ref
 | Loja Araruama | Rodovia Amaral Peixoto (RJ-106), 89.920, Lojas 01-02, Vila Capri, CEP 28981-630 | Confirmado |
 | Loja Iguaba | R. Capitão Jorge Soares, 102, Loja A, Estação | Confirmado (endereço); **CNPJ da unidade não localizado** |
 | Tempo de mercado | 11 anos (aberta 23/01/2015) | Confirmado |
-| WhatsApp oficial | — | ⚠️ **Não confirmado** — 4 números circulam, ver [OPEN-QUESTIONS #1](OPEN-QUESTIONS.md) |
+| WhatsApp oficial | Araruama (22) 99822-4630 · Iguaba (22) 99227-2479 | 🟡 site brunodastintas.com (Lone), 30/11. "99927" no cartaz de 29/10 é erro |
 | Parcelamento | Até 12x sem juros | ✅ "Sem juros" confirmado pelo cliente por escrito em 11/11/2026 (mensagem da Black) |
 | Tintometria | — | ⚠️ **Não confirmado** se a loja faz/quantas cores/cobra |
 | Horário | Seg-sex 7h30-18h · sáb 8h-14h | Fonte: diretório, **não confirmado com a loja** |
