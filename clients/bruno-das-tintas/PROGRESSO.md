@@ -1,5 +1,9 @@
 # Progresso — Bruno das Tintas
 
+## 2026-11-30 (5) — V3.1: menos venda direta, 4 pares dor → solução (PH)
+
+Calendário refeito na [referência da V3](referencias/2026-11-30-briefing-natal-de-casa-nova-v3-ph.md#v31--menos-venda-direta-pares-dor--solução-ph-3011).
+
 ## 2026-11-30 (4) — Briefing V3 de PH registrado
 
 [V3](referencias/2026-11-30-briefing-natal-de-casa-nova-v3-ph.md) vira a fonte da campanha. Revisão da Lone entregue no chat (fonte, rodapé com WhatsApp, 4 headlines a afinar).

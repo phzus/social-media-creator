@@ -29,3 +29,27 @@
 | 25/12 | estático | Que sua casa esteja cheia daquilo que realmente importa. | institucional |
 | 28/12 | estático | ANO NOVO. PINTURA NOVA! | Fosco Completo 18 L R$ 441,00, sem selo |
 | 30/12 | stories | HORÁRIO DE FUNCIONAMENTO — RÉVEILLON | — |
+
+## V3.1 — menos venda direta, pares dor → solução (PH, 30/11)
+
+PH: "tá muita venda direta; um informativo falando da dor e no post seguinte a solução sendo o nosso produto". Venda direta cai de 6 pra 3 (04, 18 e o fecho do par da ferrugem). Quatro pares dor → solução. A dor sai sozinha (arte fecha a ideia e chama no WhatsApp); a solução vem no post seguinte, com produto e preço.
+
+| Data | Formato | Papel | Ideia | Produto |
+|---|---|---|---|---|
+| qua 02/12 | vídeo | abertura | Sua casa não precisa de obra. Precisa de uma pintura nova. | — |
+| sex 04/12 | estático | venda | Vitrine Natal de Casa Nova | Cor Econômico · Decora Matte · Rende Muito |
+| seg 07/12 | estático | **dor 1** | Marca de mão perto do interruptor e no corredor, e a parede que não aguenta pano | — |
+| qua 09/12 | vídeo | **solução 1** | Fosco Completo: cor feita na máquina e parede que aceita pano (alta lavabilidade, ficha oficial) | Qualyvinil Fosco Completo 3,6 L · R$ 117,00 |
+| sex 11/12 | estático | **dor 2** | A ferrugem do portão não para sozinha: vai esfarelando o metal | — |
+| seg 14/12 | estático | **solução 2** (venda) | Maza Direto na Ferrugem, com preço | Maza 900 ml · R$ 58,50 |
+| qua 16/12 | vídeo | desejo | A mesma casa. Outra primeira impressão. | Coral Rende Muito 18 L |
+| sex 18/12 | estático | venda | Vai pintar neste fim de semana? Confira nossas ofertas! | Cor Econômico 3,6 L · Rende Muito 18 L |
+| seg 21/12 | estático | **dor 3** | Porta da entrada desbotada e descascando: é a primeira coisa que a visita vê | — |
+| qua 23/12 | vídeo | **solução 3** | Porta com pintura nova + pedido pelo site e retirada (15 min, a confirmar) | Lukscolor Base Água 900 ml · R$ 44,91 |
+| sex 25/12 | estático | institucional | Que sua casa esteja cheia daquilo que realmente importa. | — |
+| seg 28/12 | estático | **dor 4** (sem selo) | Tirou os enfeites e ficaram os furos de prego na parede | — |
+| qua 30/12 | vídeo ou estático | **solução 4** (sem selo) | Massa corrida pro retoque antes do Ano Novo | Qualyvinil Massa Corrida 900 ml · R$ 15,03 |
+
+- Horário de Natal e Réveillon vai pros stories (23 e 30/12).
+- Post de dor: dor dita direto, sem metáfora; sem "amanhã" (data relativa); CTA "chama no WhatsApp que a gente indica o produto".
+- Ângulo saturado (impermeabilizar, §3) fica fora. Sem trocadilho de cor.
