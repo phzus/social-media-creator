@@ -1,5 +1,9 @@
 # Progresso — Mestre da Obra Araruama
 
+## 2026-11-30 (3) — Peça do dia trocada: gerador
+
+[Gerador](conteudo/posts/2026-11-30-gerador-obra-sem-luz.md) no lugar da bomba (PH), que fica de reserva.
+
 ## 2026-11-30 (2) — Capa do andaime corrigida, roteiro em PDF e sexta adiantada
 
 PH: a capa estava rosa (parede da foto de estoque 2); trocada pela foto 1 e o planejamento regerado. [Roteiro em PDF](apresentacoes/2026-12-02-roteiro-andaime.pdf) e [sexta 04/12](conteudo/posts/2026-12-04-locacao-fim-de-semana.md).

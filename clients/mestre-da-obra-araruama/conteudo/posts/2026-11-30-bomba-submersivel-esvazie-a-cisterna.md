@@ -1,7 +1,7 @@
 # Post: bomba submersível pra esvaziar cisterna e caixa d'água
 
 **Cliente:** mestre-da-obra-araruama · **Data:** segunda 30/11/2026 · **Formato:** arte única clara 4:5 (com recorte 9:16 pra anúncio) · **Objetivo:** descoberta com pedido de orçamento · **Funil:** MOFU
-**Status:** v1.1 · validada (validador-copy, 30/11) · 🔴 loja confirma a bomba (disponível e serve pra cisterna) antes de ir pro designer
+**Status:** ⏸️ reserva (PH trocou pelo [gerador](2026-11-30-gerador-obra-sem-luz.md) em 30/11) · v1.1 · validada (validador-copy, 30/11) · 🔴 loja confirma a bomba (disponível e serve pra cisterna) antes de ir pro designer
 
 ## Por que essa peça
 
