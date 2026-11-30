@@ -1,5 +1,9 @@
 # Progresso — Casa das Telhas Campos
 
+## 2026-11-30 (2) — Estático de produto: Telhão Casalit (pedido de PH, com referência)
+
+[Peça](conteudo/posts/2026-12-04-telhao-casalit-custo-beneficio.md), sugerida pra sex 04/12, sem preço (dezembro não confirmado) e com versão com preço pronta.
+
 ## 2026-11-30 — Post de segunda: onde entra sol no telhado, pode entrar chuva (v1.1)
 
 - [Peça](conteudo/posts/2026-11-30-onde-entra-sol-no-telhado.md): teste caseiro antes das chuvas de verão, sem preço e sem selo da Black.

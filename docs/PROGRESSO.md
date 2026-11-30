@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-11-30 (4) — Casa das Telhas: estático do Telhão Casalit
+
+[Peça](../clients/casa-das-telhas-campos/conteudo/posts/2026-12-04-telhao-casalit-custo-beneficio.md) a partir de referência de PH.
+
 ## 2026-11-30 (3) — Contele: reunião aprovou dezembro
 
 [Resumo](../clients/contele-solar/reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md) registrado e propagado. Ampliação na legenda de 04/12. Pendente: motion de 02/12, comissão, híbrido × off-grid, limpeza e bateria (decisão de PH).
