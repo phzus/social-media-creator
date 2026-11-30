@@ -12,7 +12,7 @@
 
 ## Copy da arte
 
-> **FALTOU LUZ,**
+> **SE FALTOU LUZ,**
 > **A OBRA NÃO PRECISA PARAR:**
 > **ALUGUE UM GERADOR**
 

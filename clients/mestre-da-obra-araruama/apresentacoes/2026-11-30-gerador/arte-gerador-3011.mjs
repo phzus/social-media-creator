@@ -9,8 +9,8 @@ const fachada=b64('loja/fachada.jpg','image/jpeg'), patio=b64('loja/fotos-16-11/
 const fontes=fs.readFileSync(path.join(ID,'fontes/barlow.css'),'utf8');
 // m: [arquivo, left, top, width, rotacao, z]   hex: [cx, cy, raio]
 export const PECAS=[
- {n:'cutout',tipo:'arte',tema:'claro',tag:'Gerador',h:['FALTOU LUZ, A OBRA','NÃO PRECISA PARAR:'],a:'ALUGUE UM GERADOR',ap:'Pra ligar as ferramentas no canteiro quando a rede não ajuda.',apw:900,cta:'Peça seu orçamento no WhatsApp',nota:'Rod. Amaral Peixoto, 156, próximo à Fiat, Araruama/RJ',hex:[590,930,235],m:[['gerador',215,712,660,0,3]],sz:112},
- {n:'foto',tipo:'video',tema:'video',tag:'Gerador',h:['FALTOU LUZ, A OBRA','NÃO PRECISA PARAR:'],a:'ALUGUE UM GERADOR',ap:'Pra ligar as ferramentas no canteiro quando a rede não ajuda.',apw:900,foto:'geradores',fy:250,fs:'1080px auto',m:[],sz:112},
+ {n:'cutout',tipo:'arte',tema:'claro',tag:'',h:['SE FALTOU LUZ, A OBRA','NÃO PRECISA PARAR:'],a:'ALUGUE UM GERADOR',ap:'Pra ligar as ferramentas no canteiro quando a rede não ajuda.',apw:900,cta:'Peça seu orçamento no WhatsApp',nota:'Rod. Amaral Peixoto, 156, próximo à Fiat, Araruama/RJ',hex:[590,930,235],m:[['gerador',215,712,660,0,3]],sz:112},
+ {n:'foto',tipo:'video',tema:'video',tag:'',h:['SE FALTOU LUZ, A OBRA','NÃO PRECISA PARAR:'],a:'ALUGUE UM GERADOR',ap:'Pra ligar as ferramentas no canteiro quando a rede não ajuda.',apw:900,foto:'geradores',fy:250,fs:'1080px auto',m:[],sz:112},
 ];
 const hexPts=(cx,cy,r)=>[...Array(6)].map((_,i)=>{const t=Math.PI/3*i;return `${(cx+r*Math.cos(t)).toFixed(1)},${(cy+r*Math.sin(t)).toFixed(1)}`}).join(' ');
 const CSS=`${fontes}
