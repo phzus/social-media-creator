@@ -1,5 +1,9 @@
 # Progresso — Casa das Telhas Campos
 
+## 2026-11-30 (3) — Telhão trocado pela Wave 2 faces branca
+
+PH achou o Telhão batido. [Peça de hoje](conteudo/posts/2026-11-30-telha-wave-2-faces-branca.md), sem preço.
+
 ## 2026-11-30 (2) — Estático de produto: Telhão Casalit (pedido de PH, com referência)
 
 [Peça](conteudo/posts/2026-12-04-telhao-casalit-custo-beneficio.md), sugerida pra sex 04/12, sem preço (dezembro não confirmado) e com versão com preço pronta.

@@ -31,6 +31,8 @@ Telhão a R$ 54,90 em setembro, outubro e novembro; 21x e 20% à vista rodaram e
 - **Casalit e Brasilit:** podem aparecer juntas, sem comparar uma com a outra.
 - Preço não entra em peça que fica muito tempo no ar, como fixado.
 
+- **Telhão fora da pauta de produto por ora** (PH, 30/11: já saiu demais). Variar o produto herói.
+
 ## 4. Entrega e estoque
 
 - **Frete grátis:** em torno de 60 km, sem pedágio, incluindo São Francisco de Itabapoana, São Fidélis e praias vizinhas. Lista definitiva e possível valor mínimo a confirmar: comunicar com "consulte a sua cidade", sem citar km.

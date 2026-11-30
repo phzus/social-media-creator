@@ -3,7 +3,7 @@
 **Cliente:** casa-das-telhas-campos · **Data sugerida:** sex 04/12/2026 (slot de venda; PH decide) · **Formato:** 4:5
 **Objetivo:** venda no WhatsApp. BOFU.
 **Referência (PH, 30/11):** [arte de produto da Debaita Shop](../../referencias/2026-11-30-referencia-arte-produto-debaita.png) — aproveitar a estrutura (headline, produto grande, zoom da espessura, 4 destaques, botão). Cores, marca e textos não.
-**Status:** v1.0, sem validador
+**Status:** ❌ não usar agora: PH (30/11) achou o produto batido. Substituída pela [Wave 2 faces](2026-11-30-telha-wave-2-faces-branca.md)
 
 ## Por que essa peça
 
