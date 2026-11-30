@@ -23,6 +23,10 @@ status: 🟢 Direção de marca **aprovada** pelo cliente/PH (documento de hando
 
 ---
 
+> 🆕 **Reunião de 30/11/2026:** a cliente quer abrir frente em **sistema com bateria** ("off-grid", a confirmar se é híbrido): "só energia solar não tá dando". A dúvida nº 1 no WhatsApp é ficar sem luz quando a rede cai. Comércio entra como público das estações (cartão e wi-fi param sem luz).
+
+---
+
 ## Target Audience
 
 **Quem contrata (do próprio briefing aprovado):**

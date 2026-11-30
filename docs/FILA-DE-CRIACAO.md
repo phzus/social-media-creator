@@ -35,7 +35,9 @@
 | Celmapel | Encarte por semana | [plano](../clients/celmapel-festas/estrategia/2026-11-a-12-bimestral.md), reunião 02/10 | ✍️ | Só a de 27/11 tem copy. 🔒 preços do Max até qua 25, 12h |
 | Celmapel | Reels de qua 25 (Taísa) | plano | ⬜ | **Não tem roteiro.** 🔒 produto e preço |
 | Contele | Reels de qua 25 (estação, "a luz cai") | [plano](../clients/contele-solar/estrategia/2026-11-black-friday.md) | ⬜ | **Não tem roteiro.** 🔒 material do Vinicius, ou motion |
-| Contele | Planejamento de dezembro com prévia (PH, 25-26/11) | [documento](../clients/contele-solar/apresentacoes/2026-11-26-planejamento-dezembro.pdf) · [lote](../clients/contele-solar/conteudo/posts/2026-12-02-lote-dezembro-12-pecas.md) | ✍️ v1 com a copy de PH. 26/11: 04, 16 e 18/12 viraram venda do verão (18/12 com a copy do plugin corrigida, [registro](../clients/contele-solar/conteudo/posts/2026-11-26-prompt-plugin-copy-18-12-verao-ar-ligado.md)) | PH revisa (portão 3), decide o sistema visual e as sugestões do validador. Depois cliente. 1ª peça: Reels Indique e Ganhe (qua 02/12) ou motion |
+| Contele | Planejamento de dezembro com prévia (PH, 25-26/11) | [documento](../clients/contele-solar/apresentacoes/2026-11-26-planejamento-dezembro.pdf) · [lote](../clients/contele-solar/conteudo/posts/2026-12-02-lote-dezembro-12-pecas.md) | ✍️ v1 com a copy de PH. 26/11: 04, 16 e 18/12 viraram venda do verão (18/12 com a copy do plugin corrigida, [registro](../clients/contele-solar/conteudo/posts/2026-11-26-prompt-plugin-copy-18-12-verao-ar-ligado.md)) | ✅ **Cliente aprovou em 30/11** ([resumo](../clients/contele-solar/reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md)). 🔴 Motion do Indique e Ganhe pro designer hoje (qua 02/12). Material de vídeo até 04/12 e 16/12 |
+
+| Contele | Peça de sistema com bateria (gravação + anúncio), reunião 30/11 | ⬜ dezembro sem garantia, foco em janeiro | PH decide; confirmar híbrido × off-grid |
 
 ### Sem data dura
 

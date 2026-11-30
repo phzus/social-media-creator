@@ -80,6 +80,8 @@
 > 
 > Mande sua conta de luz no WhatsApp e diga quantos aparelhos de ar você tem, contando o novo. A equipe da Contele calcula o sistema pro consumo da sua casa no verão.
 > 
+> Já tem energia solar? Avise que o ar chegou: dependendo do inversor, dá pra ampliar o sistema.
+> 
 > WhatsApp (22) 98806-0342 · Araruama/RJ
 >
 > #ConteleSolar #EnergiaSolar #Araruama #CaboFrio #SãoPedroDaAldeia #Búzios #RegiãoDosLagos

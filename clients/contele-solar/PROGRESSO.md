@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 
 ---
 
+## 2026-11-30 — Reunião: dezembro aprovado pela cliente
+
+[Resumo](reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md). Aprovado conteúdo e visual. Ampliação entrou na legenda da 04/12. Fatos novos no PADROES §8 (prazo de ~40 dias, limpeza, orçamento em 24 h, bateria). 🔴 02/12 sem gravação prevista e comissão do Indique e Ganhe não foi tratada.
+
 ## 2026-11-30 — Post de segunda: a placa gera com luz, não com calor
 
 PH pediu as peças de 30/11, com ressaca da Black onde fizer sentido. Na Contele não faz: ela não teve Black. [Estático](conteudo/posts/2026-11-30-placa-gera-com-luz-nao-com-calor.md) v1.1, validada, layout R: "O que faz a placa gerar é a luz. O calor forte tira só um pouco do rendimento." O tema é novo e não antecipa nada do lote de dezembro. Nenhum número de perda entra, porque o modelo do kit não está confirmado. A equipe técnica confere a frase.

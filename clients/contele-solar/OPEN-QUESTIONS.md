@@ -4,6 +4,18 @@ Pendências a resolver com PH / com o cliente. Diferente dos outros onboardings,
 
 > ⚠️ **Escalado em 2026-08-10, confirmado em 2026-08-12:** contando o post de sexta 14/08 (produzido), são 4 peças seguidas (03/08, 07/08, 12/08, 14/08) rodando fora do Pilar 2 e do Pilar 3 pelos itens 1 e 1b abaixo. O grid não tem variação de fundo Ink (Pilar 2) nem foto real (Pilar 3) ainda. Vale priorizar a resposta desses dois itens com o cliente antes do feed ficar repetitivo.
 
+## 🔴 2026-11-30 — Depois da reunião ([resumo](reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md))
+
+✅ Respondidas: prazo até gerar (~40 dias) · ampliação (fazem) · preço e escopo da limpeza · pergunta nº 1 do WhatsApp · tempo de orçamento.
+
+1. 🔴 Comissão do Indique e Ganhe: valor, quando paga, quem atende (peça de 02/12).
+2. 🔴 "Off-grid" é híbrido (ligado à rede, com bateria) ou isolado?
+3. 🟡 Pisão: autorização, drone, painéis e economia. Nome do depósito da Praça da Bandeira. Autorização da cliente do vídeo da estação.
+4. 🟡 Sistemas instalados em 2026 por cidade (confere com o "+700").
+5. 🟡 Limpeza atende quem não é cliente?
+6. 🟡 Pra PH: entra peça de bateria em dezembro? Limpeza volta ou fica em janeiro?
+7. 🟡 Bio "Simule grátis em 2min" × orçamento em até 24 h: ajustar a bio.
+
 ## 🔴 2026-11-26 — Dezembro com mais venda: verão com o ar ligado (pedido de PH)
 
 1. 🔴 **Pro cliente: fechando o projeto em dezembro, quando o sistema começa a gerar** (instalação + homologação na Enel)? Sem essa resposta, a copy não usa "ainda dá tempo de pegar o verão". Com ela, a 18/12 pode dizer o mês.

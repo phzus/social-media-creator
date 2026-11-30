@@ -3,7 +3,7 @@
 > Documento vivo e **curado** — é o que PH abre minutos antes da reunião de alinhamento.
 > O log completo e técnico de pendências continua em [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md); aqui entra só o que vale ocupar o tempo da reunião.
 
-**Última atualização:** 2026-11-25 · **Próxima reunião:** ❓ a marcar (vale fazer antes de 01/12, por causa de dezembro) · **Última reunião:** 2026-11-04 (call rápida, transcrição parcial)
+**Última atualização:** 2026-11-30 · **Próxima reunião:** ❓ a marcar · **Última reunião:** 2026-11-30 (dezembro aprovado)
 
 **Tema principal: dezembro.** A [auditoria do Instagram e dos anúncios](../referencias/2026-11-25-auditoria-instagram-e-anuncios.md) e a [direção de dezembro](../estrategia/2026-12.md) (v1.1, em debate com PH) saíram em 25/11. O plano de novembro segue em [estrategia/2026-11-black-friday.md](../estrategia/2026-11-black-friday.md); a Black não teve oferta e ficou fora.
 
@@ -19,47 +19,16 @@
 
 ---
 
-## 1. 🔴 Perguntas pra fazer pro cliente
+## 1. 🔴 Perguntas pra fazer pro cliente (atualizado depois de 30/11)
 
-### A · Trava dezembro
+**1. "Quanto é a comissão do Indique e Ganhe, quando vocês pagam e quem atende a indicação?"** *Aviso:* é a peça de 02/12.
+**2. "Esse sistema com bateria continua ligado na rede da Enel ou funciona totalmente separado?"** *Aviso:* define se a peça fala "híbrido" ou "off-grid".
+**3. "Consegue mandar as fotos, os vídeos e o número de instalações de 2026 por cidade?"** *Aviso:* retrospectiva de 28/12.
+**4. "O Pisão autoriza aparecer? Qual o nome do depósito da Praça da Bandeira? A cliente do vídeo da estação autoriza?"**
+**5. "A limpeza atende quem não é cliente de vocês?"**
+**6. "O (21) 96931-7776 do comunicado de 05/11 é de quem?"**
 
-**0. "Se alguém fecha o projeto em dezembro, o sistema começa a gerar quando? E vocês fazem ampliação pra quem já tem placa e comprou ar novo?"**
-> *Aviso:* a venda de dezembro gira em torno do verão com o ar ligado (PH, 26/11). Sem o prazo real, a peça não pode dizer "ainda dá tempo de pegar o verão".
-
-**1. "Quem consegue gravar em dezembro, e quantos vídeos dá pra fazer? A gente precisa de um por semana: uma instalação, um cliente contando, a estação de energia segurando a casa quando a luz cai."**
-> *Aviso:* em 08/09 combinaram regravar as placas no estoque (Cris) e o unboxing com demonstração da estação (Vinicius). Nada chegou. Se não gravarem, a quarta sai em motion flyer, mas aí a gente precisa de fotos reais de obra e das estações. Vídeo com gente segue sendo o melhor.
-
-**2. "Vocês podem mandar os vídeos brutos dos anúncios: Ocean Park, Casa do Dragão, São Pedro da Aldeia e Búzios?"**
-> *Aviso:* esses vídeos existem, mas a Lone não tem. Antes de pedir, conferir o Drive da Lone.
-
-**3. "Os números desses casos estão certos? Casa do Dragão com 21 painéis e mais de R$ 1.500 por mês, Ocean Park com 8 painéis e uns R$ 800. Os clientes topam aparecer?"**
-> *Aviso:* perguntar também se o valor é economia que já aconteceu ou estimativa, e o bairro. Top Fitness e a pizzaria são empresas: o público principal é casa.
-
-**4. "Quanto é a comissão do Indique e Ganhe, quando vocês pagam, e quem atende a indicação no WhatsApp?"**
-> *Aviso:* a arte de 16/11 diz "comissão em dinheiro por projeto fechado". O Reels de 02/12 depende disso.
-
-**5. "A limpeza dos painéis: quanto custa, de quanto em quanto tempo e quem agenda? E a parte elétrica e o wallbox, vocês atendem toda a região?"**
-> *Aviso:* a limpeza é a peça de 04/12. Elétrica e wallbox saíram de dezembro por falta de foto e escopo: a resposta já prepara janeiro. O Vinicius ficou de mandar fotos de wallbox em 08/09.
-
-### B · O que vai estar na tela
-
-**6. "Quantos sistemas vocês instalaram em 2026, e em quais cidades?"**
-> *Aviso:* vira a peça de 28/12 e troca o "+700", que já foi usado demais. Um Reels de 01/04 fala em "+ de 720 clientes": confirmar qual número vale.
-
-**7. "Quais são as perguntas que mais chegam no WhatsApp?"**
-> *Aviso:* vira o carrossel de 14/12. Pode ser uma lista rápida por áudio.
-
-**8. "Esse número (21) 96931-7776 do comunicado de 05/11 é de quem? Teve alguém oferecendo projeto em nome de vocês?"**
-> *Aviso:* não acusar ninguém. Se houver golpe, o CTA de toda peça passa a reforçar o número oficial.
-
-### C · Se der tempo
-
-- Horário de Natal e Réveillon.
-- Os anúncios que estão rodando são feitos por vocês ou por outra pessoa? (ver §3)
-- A simulação é grátis mesmo, e quanto tempo leva? A bio aprovada diz "Simule grátis em 2min".
-- O aumento do kit: de quanto foi e se atingiu as estações. Combo continua parado?
-- Garantia do sistema fotovoltaico (pendente desde agosto).
-- "Mais de 5 anos no mercado", do anúncio de 24/08: confere?
+---
 
 ## 2. 💡 Insights e oportunidades que a Lone observou
 
@@ -92,6 +61,7 @@ Sem Insights nem dado de anúncio. O que temos é público: 4.586 seguidores (er
 
 | Data | Resumo |
 |---|---|
+| 2026-11-30 | [Dezembro aprovado e off-grid](resumos/2026-11-30-resumo-reuniao.md) |
 | 2026-11-04 | [Call Carlos × Cristiane: Black, combos e verão](resumos/2026-11-04-resumo-reuniao.md) |
 | 2026-09-08 | [Reunião Lone × Contele](resumos/2026-09-08-resumo-reuniao.md) |
 

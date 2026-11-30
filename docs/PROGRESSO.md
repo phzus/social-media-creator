@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-11-30 (3) — Contele: reunião aprovou dezembro
+
+[Resumo](../clients/contele-solar/reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md) registrado e propagado. Ampliação na legenda de 04/12. Pendente: motion de 02/12, comissão, híbrido × off-grid, limpeza e bateria (decisão de PH).
+
 ## 2026-11-30 (2) — Atlas: Black Week refeita com as condições vigentes
 
 A partir do print da arte publicada pela Atlas: Auto (venceu 29/11) saiu, Residencial até 50% até dom 06/12 virou destaque, Viagem 60% e Empresarial até 15% ficaram. 🔴 A arte no ar traz Empresarial "até 50%" (a Tokio mandou 15%). [Peça](../clients/atlas-corretora/conteudo/posts/2026-11-30-black-week-condicoes-vigentes.md). Também registrada a referência do carrossel de suspense pra BodySkin e CIIL em 18/12 ([fila](FILA-DE-CRIACAO.md)).

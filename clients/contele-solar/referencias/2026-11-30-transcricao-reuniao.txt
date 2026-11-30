@@ -1,0 +1,191 @@
+# Meeting Transcription
+
+  Meeting started: 30 de nov. de 2026, 11:31
+  Duration: 32 minutes
+  Participants: Carlos Augusto, VM Engenharia Soluções
+
+  [View original transcript](https://app.tactiq.io/api/2/u/m/r/Abrcz1AFVjFxg4XWxxGM?o=txt)
+
+    
+
+  
+
+  
+
+  ## Transcript
+
+  00:00 Carlos Augusto: E aí tudo bem? Bom dia o Vinícius vai conseguir entrar ou vai ser só.
+00:02 VM Engenharia Soluções: Tudo bem. Deixa eu falar com ele aqui para ver se ele vai entrar. Você consegue entrar aí na reunião da mídia ou tá muito enrolado? Tá bom que você queria alguma coisa? Você não queria fazer a mídia lá do off Grid? Ah sim também tem isso a verdade.
+01:14 VM Engenharia Soluções: Oi voltei.
+01:17 Carlos Augusto: Não não tem problema.
+01:18 VM Engenharia Soluções: Não ele não vai entrar ele tá enrolado, ele tá agarrado. mais ou menos o que ele precisa aqui aí a gente consegue tá?
+01:24 Carlos Augusto: Não sem problema então já adiantando a gente fez um processo novo agora aqui na empresa, tá? E aí o que acontece eu tomei a liberdade de poder criar já
+01:33 Carlos Augusto: Olá, estou transcrevendo esta chamada com minha extensão Tactiq AI. https://tactiq.io/r/transcribing
+01:37 Carlos Augusto: com que a gente fez com as outras reuniões é um planejamento desse mês de dezembro já. E aí eu queria mostrar para você você aprovando né? Já com alguns post que a gente tem em mente você aprovando a gente vai começa já produzir as artes. Mas se você tiver alguma coisa para acrescentar querer mudar, entendeu? Aí a gente vai adaptando também. E aí eu vou mostrando depois para você, tá? Eu vou compartilhar aqui a tela.
+02:01 Carlos Augusto: Do planejamento que eu fiz para você? Você tá conseguindo ver tá aparecendo aí?
+02:07 VM Engenharia Soluções: Assim tá parecendo.
+02:09 Carlos Augusto: Tá então vou botar ele aqui. Que é basicamente como que vai funcionar esse mês tá a gente vai começar no dia dois, né? E aí porque o dia primeiro não vai ser na segunda, né numa quarta né, mano? Vai ser vai ser num dia não exato aí na quarta-feira, eu tava planejando a
+02:27 VM Engenharia Soluções: A gente estava passando por um problema interno, né? Até grave e tal e também
+02:32 Carlos Augusto: gente começar já com vídeo que eu mandei para você, já entendi que ganhe né? E aí essa questão dos vídeos no planejamento a gente tá querendo que toda quarta-feira a gente tem vídeo para poder postar e aí eu Pretendo de você, como que vocês é tão em questão de disponibilidade para conseguir gravar alguns vídeos que eu vou estar falando com você aqui, a gente tem alguns de instalação, né alguns de vocês mandarem.
+03:02 Carlos Augusto: de cases que você já fizeram né? Que você já mostraram no perfil, eu entender essa disponibilidade de vocês de gravar conteúdo e de mandar material para gente.
+03:18 VM Engenharia Soluções: de estrutura, né? Porque a nossa loja encheu toda não sei se chegou a acompanhar deu mais de 70 cm de água. E aí a gente perdeu. O escritório
+03:24 Carlos Augusto: sim
+03:27 VM Engenharia Soluções: perdeu o computador perdeu tudo, né? Então assim essa semana que a gente conseguiu, né dar uma respirada e foi até que vocês mandaram o lance do
+03:35 Carlos Augusto: Reestruturar tudo né?
+03:38 VM Engenharia Soluções: script do vídeo, mas não tinha como fazer não tinha tava um caos né? Você sabe que obra é complicado e agora que a gente conseguiu ajeitar então acredito que para semana que vem eu acredito que esteja. Mais tranquila também, entendeu? Até em relação ao outro trabalho que eu tenho e aí eu vou conseguir focar mais aqui, entendeu? Eu acho que a gente consegue gravar assim, é só marcar marcando o dia dá para gravar entendeu? Ou você prefere que a gente grave né? O único porém nosso aqui não tem um microfone não tem quem tem que comprar uma vez. Compra um mercado livre. Quem chega rapidinho, entendeu? Porque aí a gente consegue gravar melhor, né? Fica melhor.
+04:18 Carlos Augusto: Então a questão de gravar que estão logisticamente é melhor vocês gravando, entendeu? Porque aí a gente já como a gente também tá com planejamento. Você já sabem mais ou menos certinho o prazo que vocês têm para mandar para a gente, entendeu? Aí vocês podem mandar o conteúdo bruto para gente e aí a gente edita aqui, entendeu? Já para a gente já poder postar vocês aprovando a gente já posta direto, tá bom? Aí vou mostrar mais ou menos para você, como
+04:43 VM Engenharia Soluções: Sim entendi
+04:46 Carlos Augusto: é que vai ficar o feed, tá que a gente também fez uma reestrutura uma reestruturação na questão visual, tá? Aí ficaria mais ou menos assim esses essas aqui são as peças que a gente tem no mês. Eu queria saber se esteticamente para você ficar melhor a gente queria manter uma identidade, né
+05:01 VM Engenharia Soluções: Eu acho importante também ter essa prova material aí.
+05:03 Carlos Augusto: para poder deixar as cores de vocês. Exatamente foi um feedback que vocês passaram para a gente, né? E aí nesse mês a gente tentou colocar um pouco mais tá aqui nesse caso aqui seria um vídeo tá? Aí a gente deixaria só a capa a capa ficaria assim tá aí que seriam vídeos e aí a gente colocaria alguns Carrossel, tá outra coisa que eu queria falar para você algumas peças.
+05:31 Carlos Augusto: Como essa daqui que vai ser uma das últimas que a gente vai colocar no dia 28 é uma retrospectiva das obras que vocês fizeram.
+05:40 VM Engenharia Soluções: Ah legal
+05:41 Carlos Augusto: Entendeu então, aí eu queria também alguns algumas obras que vocês fizeram, né? Eu lembro da Top Fitness, né? Se fizeram na casa do Dragão também não foi então aí eu o que acontece eu tive um problema no meu celular. E aí eu
+05:52 VM Engenharia Soluções: foi
+05:57 Carlos Augusto: tive que desinstalar e instalar o WhatsApp Business e perdi todo o histórico.
+06:00 VM Engenharia Soluções: Sim a gente aconteceu isso com a gente.
+06:03 Carlos Augusto: Então aí o que acontece vídeo que vocês mandaram foto que você já me mandaram eu perdi tudo, entendeu? Eu tenho alguns aqui que eu salvei no computador, mas são alguns que eu coloquei para fazer arte alguma coisa assim, eu salvei meio que avulso.
+06:15 VM Engenharia Soluções: Você tá com um pouco material?
+06:17 Carlos Augusto: Tô com um pouco material. E aí eu queria também que vocês mandassem alguns vídeos de das instalações. Eu lembro que você mandou há pouco tempo atrás alguns, né do escritório do pessoal levando placa essas coisas, pois isso é muito legal e tá até aqui na prévia que a gente mandou, entendeu? Na prévia do feed tem ali o pessoal levando as placas. E aí é uma ideia de vídeo que a gente teve de mostrar um pouco dos bastidores de instalação. E aí o nome da peça seria você sabe quem vai subir no telhado da sua casa, entendeu? E aí
+06:48 VM Engenharia Soluções: Hum legal
+06:49 Carlos Augusto: seria Exatamente isso a gente mostrou basicamente bastidor de como funciona a equipe da pontelli, né?
+06:55 VM Engenharia Soluções: O Vinícius ele queria fazer um vídeo aí no escritório de vocês até para demonstrar para os clientes que eu acho que aí tem mais espaço, até que aqui sabe é desligando disjuntor, né? E aí ligando a bullet aí Dizendo que vocês não vão ficar sem energia por causa da Blue. Ed entendeu? Seria uma boa
+07:15 Carlos Augusto: Exatamente a ideia da peça que a gente fez exatamente.
+07:16 VM Engenharia Soluções: também.
+07:21 Carlos Augusto: ó, calma, aí, deixa eu ver se eu consigo mostrar para você uma das peças aqui.
+07:24 VM Engenharia Soluções: Só que aí para isso ele precisa ir porque é ele que faz essa esse lance aí.
+07:31 Carlos Augusto: Sim, sim. Ó aqui ó estações de energia funcionando demonstração em casa até 30 segundos a luz faz a estação. Eco fluxo. Entendeu aí o nome da peça seria o que acontece com a sua casa quando falta luz, entendeu? A gente pensou justamente isso ela tá prevista.
+07:49 VM Engenharia Soluções: show Até tem um vídeo do rapaz que fez né do Vinícius também fez um e tem um vídeo da menina também fez quando acabou a luz na casa dela, ela fez o vídeo e tal, mas aí não mostra efetivamente assim o espaço nem nada disso não mostra mais que está funcionando dá para a gente aproveitar também, entendeu?
+08:09 Carlos Augusto: É às vezes a gente não conseguiu gravar aí a gente pode utilizar isso para a gente manter o cronograma, entendeu? Mas ele tá planejado para dia 23.
+08:23 VM Engenharia Soluções: de dezembro
+08:23 Carlos Augusto: De dezembro dia 23 de dezembro então acredito que dê tempo sim de tempo hábito da gente conseguir planejar isso tá? Então assim essa esse novo processo, a gente está fazendo justamente para a gente ter um planejamento melhor. E aí alguns materiais vocês já saberem o prazo determinado. E aí é
+08:40 VM Engenharia Soluções: para tentar
+08:41 Carlos Augusto: exatamente para a gente conseguir o cronograma de uma forma certinha, entendeu? Então aqui.
+08:46 VM Engenharia Soluções: Até para vocês, né? Se organizarem melhor.
+08:48 Carlos Augusto: Exatamente aí a gente já vai adiantando tudo e já já posta tudo de uma vez, entendeu? Por exemplo essa questão da retrospectiva das obras, já já a gente já pegar esses conteúdos. Você já mandando as fotos para gente alguns vídeos, né? Porque a gente teve uma ideia também de depoimento dos clientes. tá
+09:07 VM Engenharia Soluções: Eu tenho uma uma cliente boa para fazer é Carla lá do da academia. Ela é personal. Então ela tá acostumada a falar assim, entendeu? Acho que ela seria boa para a gente fazer dá até para gravar lá na academia mesmo lá na academia, tem um espaçozinho um sofazinho e tal, entendeu? Acho que dava até para gravar lá um horáriozinho tranquilo, entendeu?
+09:30 Carlos Augusto: Então seria legal, vocês fazerem um vídeo de prova social, eu acho que esse mês a gente focou bastante em prova social, tá? Então a gente tem a retrospectiva mostrando os cases era até umas post que vocês faziam até antes de mim de instalações que vocês fizeram nos clientes, né? E aí a gente tá querendo fazer justamente. Isso a gente pensou na retrospectiva por conta disso, né que a gente viu que é uma coisa que que
+10:00 VM Engenharia Soluções: uhum
+10:00 Carlos Augusto: exemplo, eu acho que dá muito certo sim, essa questão de prova social, tá? Aí a gente tem alguns posts educativos, né sobre viabilidade de telhado, será que seu telhado serve para energia solar isso são alguns educativos e a gente também não quer fazer só venda. Então a gente também quer criar consciência no cliente, então a gente fez alguns aqui de viabilidade do
+10:19 VM Engenharia Soluções: tá
+10:22 Carlos Augusto: telhado e aí com feedback de vocês. A gente colocou algumas imagens essas imagens. Só não tenho mais tá? Eu fiz antes. Aí eu perdi então, eu vou precisar dessas imagens também de vocês se vocês ainda tiverem também, né? Vocês falaram para focar no verão e aí questão do ar condicionado. Isso a gente já tá fazendo mas aí a gente pensou também porque muita gente na black friday comprou ar condicionado ou fez alguma coisa desse tipo. E aí logo no começo a gente no dia quatro logo no dia 4/12, a gente fez um comprou ar condicionado na black friday, ele vai aparecer na conta em Janeiro.
+10:58 Carlos Augusto: E aí a gente queria saber também uma dúvida que eu tenho como eu não tenho muita consciência técnica se a pessoa ela fecha o projeto em dezembro ela ela já começa a ter a economia logo em dezembro, você já conseguem fazer o sistema gerar em dezembro.
+11:14 VM Engenharia Soluções: Então a gente até conseguiria se a enel liberasse com mais facilidade, mas o que que é enel faz ela dá 30 dias para provar o projeto, entendeu? Então
+11:25 Carlos Augusto: sim
+11:25 VM Engenharia Soluções: dentro desses 30 dias a gente organiza para já instalar o equipamento. Depois desses 30 dias a enel pede mais sete dias para poder trocar o relógio e só e depois dessa troca que o cliente começa a gerar energia, entendeu? Então pela enel. Aí a gente bota assim 40 dias mais ou menos, entendeu? Se não fosse isso a gente entregaria antes, mas é um empecilho mesmo deles, entendeu? Às vezes dá uma loucura lá que eles aprovam um projeto muito rápido assim sete dias oito dias, mas isso é raro entendeu? Normalmente eles esperam até o finalzinho do prazo para poder aprovar esse projeto. E aí contra a partir da gente tá esperando que chegar tal organizando as entregas, entendeu? Para quando chega para quando aprovar né? Já tá instalado, entendeu? A gente corre por conta disso, mas o prazo deles é grande, então a gente normalmente de um mês para o outro até dar mas só vai vir na conta no mês seguinte no caso, né?
+12:24 Carlos Augusto: No mês seguinte só em janeiro então, né? Ah tá, não é porque aí seria uma questão realmente da gente fazer alguma coisa mais focada na venda desse mês, mas como realmente a gente vai ter 40 dias 30 dias aí eu acho que não é tão bom a gente focar. Tipo ainda dá tempo de você garantir economia, entendeu? Porque às vezes pode passar uma falsa promessa para o cliente,
+12:46 VM Engenharia Soluções: Você pode botar para garantir para o verão que o verão ainda vai durar, né?
+12:46 Carlos Augusto: entendeu? Sim, é o verão vai durar não tem jeito ainda dá tempo de você aproveitar a economia para o verão alguma coisa desse tipo.
+12:55 VM Engenharia Soluções: Isso aí não espere para o verão do ano que vem alguma coisa assim, entendeu?
+12:58 Carlos Augusto: Sim, sim, é aí uma coisa que eu também queria entender de vocês a gente fez uma peça sobre limpeza de painéis, porque é um serviço que vocês oferecem, né? Eu vejo que a gente exatamente tem que fazer e eu não vejo muito no
+13:10 VM Engenharia Soluções: Normalmente a gente oferece para os nossos clientes mesmo nos nossos próprios
+13:15 Carlos Augusto: perfil. E aí eu queria fazer pelo menos uma peçazinha sobre limpeza de painel. Eu queria saber quanto custa, né? Se vocês fazem isso na região dos lagos inteira toda região ou é só aqui em Araruama.
+13:33 VM Engenharia Soluções: clientes é se eu não me engano entre 300 e 350 dependendo da quantidade de painéis, só que aí não é só a limpeza também é verificação para ver se tá algum disjuntor queimado algum DPS alguma coisa assim, entendeu? O equipamento de segurança também, então é quem faz a limpeza são os meninos que instalam também, então eles já verificam também parafusos tá frouxo, você não tá entendeu? Então seria uma Man.
+13:58 VM Engenharia Soluções: Né a ele cobra tipo 300 e 350 mais ou menos por aí assim, entendeu? Parcela no
+13:58 Carlos Augusto: tá
+14:04 VM Engenharia Soluções: cartão e tal pode pagar à vista. Mas normalmente são nossos próprios clientes, a gente já fez para Estação Fitness, mas foi uma parceria só assim só uma vez também que o Eric precisou e a gente foi fazer entendeu? Mas normalmente são os nossos próprios clientes mesmo porque Vinícius para fazer muito. Entendeu? Então acaba marcando para o final do dia que é uma coisa mais rápida.
+14:32 Carlos Augusto: Sim, não não entendi tá certo. Então, eu queria saber um pouco. Assim Quais são as perguntas que mais vocês estão recebendo no WhatsApp. Assim de eu soube que estavam perguntando muito sobre o painel avulso.
+14:52 VM Engenharia Soluções: Então eles a maior curiosidade das pessoas é sobre a Blue Hatch, né? Porque
+14:52 Carlos Augusto: Entendi.
+14:58 VM Engenharia Soluções: acabou a luz eu vou ficar sem luz, então assim essa é a maior questionamento do cliente é se quando acaba a luz ele vai ficar sem luz sim, ele vai. luz. Se tiver só energia solar ele vai ficar sem luz, entendeu? A não ser que seja o equipamento off Grid que é o que a gente vai estar lá agora a semana que vem e é isso que Vinícius queria fazer uma mídia bem em cima disso, sabe porque o mercado tá tá mudando né? Ao invés de ser só a geração de energia. E agora tem um sistema de bateria também não só a WS não, tá? Porque ela funciona independente, mas junto com os painéis Solares, entendeu? Então a gente vai fazer duas instalações para semana que vem se o máximo
+15:37 Carlos Augusto: sim
+15:39 VM Engenharia Soluções: dependendo da chuva, né? Na outra semana desse of Grid. Aí a gente quer focar bem mesmo, porque se uma instalação mais ou menos né de uma casa uma residência. Daqui 15 mil reais, esse dá 30 então para a gente o lucro é muito maior e o tempo de instalação, o projeto é tudo igual entendeu? Só o que vai mudar vai ser o equipamento então para a gente é muito mais vontade entendeu? Focar nessa venda aí de off Grid. Vai ser vai dar até um levante no na média, né dos kits.
+16:12 Carlos Augusto: Sim, eu lembro que que eu tinha perguntado a vocês antes. Se vocês ofereciam isso e vocês ainda não tinham oferecido, né? Então é exatamente então aí não deu para eu fazer eu não sabia dessa informação não consegui fazer. planejamento acredito que talvez eu consiga fazer para esse mês ainda, mas eu não vou te garantir. Talvez seja em janeiro, tá? Aí a gente já foca bastante Nisso, porque além de estar resolvendo uma do cliente porque até eu mesmo quando eu tinha essa dúvida. Poxa eu tenho painel solar se acabar a luz fornecida o painel solar vai segurar não segura, mas se ele for off Grid sim então, às vezes é uma dor que a pessoa tem muitas vezes, ela não sabe disso e ela tem o dinheiro para poder pagar isso. Ela quer exatamente essa
+16:54 VM Engenharia Soluções: O que que acontece a gente não trabalhava porque a garantia do equipamento era
+16:58 Carlos Augusto: solucionada.
+17:00 VM Engenharia Soluções: muito pequeno hoje, eles dão garantia de cinco anos para geração, né para bateria para bateria cinco anos que é pouco não é não é? dá para você ter uma margem ali, pelo menos o cara vai estar cinco anos Reis guardado, entendeu? Então a gente não costumava trabalhar por conta disso porque a garantia era muito pequena e porque o equipamento era muito inviável, cara. Agora que eles conseguiram reduzir a China, né? Vem da China e começa a reduzir começa a gente começa.
+17:29 Carlos Augusto: Tudo fica mais barato com a China não tem jeito.
+17:34 VM Engenharia Soluções: Mas a gente já vai começar agora esse mês já com focar bastante nisso aí, tá?
+17:39 Carlos Augusto: Não tá então essa questão que vocês estão falando dessa mídia. querem fazer vocês estão falando em questão de gravação de vocês. um vídeo ou da gente estar divulgando mesmo.
+17:50 VM Engenharia Soluções: Os dois, né? Eu acho que tem que ser os dois. Acho que vai. pra Patrocínio também para ver se tá porque até para poder diferenciar do pessoal que trabalha aqui na região, entendeu? Que muita gente só trabalha com o Grid ainda então assim acho que vai dar um um levante legal, entendeu? Na empresa a gente precisa procurar outros meios que só a energia solar não tá
+18:08 Carlos Augusto: sim Não tá dando né É exatamente então a questão da gravação. Vocês
+18:12 VM Engenharia Soluções: indo.
+18:17 Carlos Augusto: conseguem gravar? A gente estava.
+18:20 VM Engenharia Soluções: Eu acredito que Vinícius vai acompanhar essas instalação acredito não ele vai ter que acompanhar porque os meninos não estão acostumados a fazer então não vai ter que ele acompanhando ele consegue fazer vários takezinhos, entendeu? E depois a gente faz um vídeo geralzão, eu acho que vai ficar bom, tipo. Ele filma a instalação os meninos chegando colocando lá tudo para funcionar, entendeu? Depois no final ele pode fazer um explicando também.
+18:44 Carlos Augusto: Sim, é então, ele vai gravar alguns Takes, né da instalação e tudo mais e aí a gente faz isso como banco de dados a gente guarda isso. e depois. Você gravam falando né meio que narrando. E aí manda uns outros Takes, a
+18:58 VM Engenharia Soluções: isso
+19:00 Carlos Augusto: gente edita tudo e faz um como se fosse um Case.
+19:02 VM Engenharia Soluções: Eu não sei qual a dificuldade que ele tem porque ele vai acompanha ele leva o material a Toda obra que ele vai eu não sei qual a dificuldade. Ele tá com celular na mão assim, tipo é só filmar sabe eu falo para ele, mas ah já desistir não tem.
+19:17 Carlos Augusto: Lá na correria, às vezes ele esquece, né? Não tem jeito. Vamos tentar a gente como a gente tá com prazo, né entre aspas que a gente né? a gente nem começou o mês. A gente já tá falando sobre os prazos dos vídeos. Vamos tentar ajuizar não deu pô, vamos tentar numa outra instalação, a gente vai tem que gravar porque para os meninos eles têm até dia quatro tem até dia 16, entendeu? Então a gente até para a gente.
+19:39 VM Engenharia Soluções: uhum
+19:42 Carlos Augusto: um pouco mais isso. Se não der não deu de jeito nenhum Carlos, vocês vão avisam pra gente pelo menos com você já sabem o prazo pelo menos uns dois dias de antecedência. Que aí a gente tenta fazer um motion Flyer algo do tipo a gente pega alguns vídeos só dos Takes que vocês estão gravando e aí a gente faz um vídeo em cima. Coloca uma rede linezinha bonitinha para poder ter vídeo também que eu acho que é importante a gente começar a ter mais vídeo, entendeu? Até para a gente jogar também no entendeu. Então assim é só
+20:07 VM Engenharia Soluções: tá
+20:13 Carlos Augusto: chegou Carlos. Eu não consigo gravar nada não tem problema. tá a gente vai a gente pega o banco de dados que a gente já tem dos que vocês mandaram a gente faz uma Redline. Joga para joga no anúncio. Joga também no feed para a gente conseguir ter também uma noção do que que tá funcionando mais tá? E aí essa questão do off Grid. Pode pode ficar tranquila que eu já já. Tô anotando a nossa reunião. Ela é transcrita. Vou anotar
+20:36 VM Engenharia Soluções: tá
+20:38 Carlos Augusto: isso. Vou colocar ou no planejamento de Janeiro, eu vou colocar pelo menos uma peça desse planejamento aí pode ser que alguma coisa mude uma peça mude ou outra, mas isso daí pode ficar tranquilo que eu vou tentar adaptar sim, tá? Mas alguma mais alguma pergunta que eu tenho também é se vocês fazem ampliação para quem já tem placa. Ah, eu já tenho uma placa vocês fazem a
+20:57 VM Engenharia Soluções: Sim, fazemos muito até na verdade a gente faz bastante. Que que acontece quando
+20:57 Carlos Augusto: impressão. muito Ah Ótimo então.
+21:03 VM Engenharia Soluções: a gente vende o sistema por exemplo, o que manda é o inversor que é o equipamento principal, né? Que é ele que vai gerar energia, ele pode gerar até quantos kwpl. E permitir a garantia, né? Então o que que a gente faz Às vezes o cliente tem não quer botar 10 placas ele tem capacidade para 10, mas eles só bota oito porque naquele momento vai atender ele ou ele tá sem dinheiro. Aí depois ele pode pedir mais duas entendeu? Então a gente já vende com essa ideia de que ah no futuro você pode botar até mais duas placas. Até mais quatro placas aí depende do que o cliente quer entendeu? A minha intenção instalar um ar condicionado na sala, então coloca um com a potência um pouquinho maior e depois você vai poder colocar mais quatro placas, entendeu?
+21:45 Carlos Augusto: Ah entendi
+21:46 VM Engenharia Soluções: E se tudo der errado esse inversor não couber não der que que a gente vai fazer a gente vai fazer com um micro inversor que é separado vai gerar Ali vai gerar do outro lado no mesmo sistema, entendeu? Esse micro inversor ele fica debaixo da placa, ele não fica instalado na parede. Então ele tem uma geração própria ali, entendeu? Pode gerar para uma duas três placas contas.
+22:09 Carlos Augusto: Esse serviço vocês fazem mais para quem já é cliente de vocês, né?
+22:12 VM Engenharia Soluções: É normalmente assim, mas às vezes tem cliente que ficaram frustrado com outras empresas, né? Que aí procuram a gente para poder ampliar também, entendeu?
+22:21 Carlos Augusto: Sim Ah então uma pergunta uma dúvida que eu tive agora essas perguntas de placa russa não seriam de ampliação.
+22:29 VM Engenharia Soluções: Não na verdade o cliente queria essa placa russa só para alimentar a bateria tipo bluewait, entendeu? Então ele não queria depender de recarregar a bateria
+22:36 Carlos Augusto: Ah entendi
+22:39 VM Engenharia Soluções: dele na enel ele que recarregar um painel, entendeu? Aí era mais por conta
+22:42 Carlos Augusto: Ele queria recarregar pelo entendi. Ah, tá.
+22:47 VM Engenharia Soluções: disso, mas quando é para ampliação a gente sempre vende Vinício fez uma
+22:48 Carlos Augusto: Sim, sim.
+22:53 VM Engenharia Soluções: ampliação bem grande, não sei se ele já terminou para o pisão pisão é um Materiais de Construção pisão é daqui de Araruama mesmo do Márcio. Aí ele
+23:05 Carlos Augusto: Não conheço vou pesquisar aqui.
+23:06 VM Engenharia Soluções: fez ele fez uma ampliação bem grande aí foi mais de 50 painéis, só que a gente não divulgou nada. Eu acho que ele não queria que divulgasse o Vinícius não perguntou alguma coisa assim, entendeu? Mas eu vou falar com ele eu vou perguntar se tem como a gente fazer. Um vídeo uma foto alguma coisa com Drone, entendeu? Porque lá Foi bastante já tinha né? Um sistema que foi até a ng3 que instalou, mas aí ele resolveu fechar esse com a gente a ampliação não fechou com eles não, entendeu?
+23:37 Carlos Augusto: É seria interessante a gente fazer é seria legal até para colocar um pouco na
+23:38 VM Engenharia Soluções: É ampliação ampliação também, a gente fez jrf a transportadora e o Nossa
+23:41 Carlos Augusto: retrospectiva também, né? Quantos painéis foram acho que é maneiro quanto de Economia geralmente ele ele teve e vocês têm esses dados.
+23:59 VM Engenharia Soluções: esqueceu o depósito ali do da Praça da Bandeira do Igor, esqueci o nome do depósito. Ah mas eu vou lembrar aqui também foi ampliação tem uma academia em cima um depósito em baixo de bebida na Praça da Bandeira em frente ao Alvorada.
+24:13 Carlos Augusto: Aonde tem Forma Fitness, não é?
+24:17 VM Engenharia Soluções: É alguma coisa assim, é aí a gente fez ampliação ali também. Foi uma ampliação boa também não foi pequena não.
+24:21 Carlos Augusto: isso
+24:25 VM Engenharia Soluções: A gente sempre faz cara, porque o cliente ele vai precisar de Principalmente quando é comercial, né? Aí a gente acaba fazendo entendeu? Para casa é difícil é difícil.
+24:38 Carlos Augusto: Sim, é então o quanto sistemas instalaram esse mês e assim vocês têm esses
+24:44 VM Engenharia Soluções: Ai Olha esse mês foi ruim porque não tem sol como que a gente vai estar lá,
+24:44 Carlos Augusto: dados.
+24:49 VM Engenharia Soluções: eu acho que foi uns três ou quatro no máximo assim sabe? Tipo o Vinícius tá muito porque não tem como instalar chovendo de novo. É hoje não tem
+24:57 Carlos Augusto: Chovendo muito.
+24:58 VM Engenharia Soluções: instalação porque a gente tem que esperar pelo menos um dia para o telhado secar se o telhado tiver molhado os meninos subirem não é nem por conta da segurança é também mas quebra muito a telha, entendeu? Então a telha precisa estar seca para não quebrar. Aí a gente tem que esperar, entendeu? Mas esse
+25:13 Carlos Augusto: sim Ah entendi
+25:16 VM Engenharia Soluções: mês foi fraco porque só chove tem dois meses aí, né?
+25:21 Carlos Augusto: É com esse é o ninho assim, eu acho que a gente tá numa questão muito complicada, né? É porque assim é bom por um momento porque o euninho também ele tem muito calor. Aí vem um verão forte um sol calor aí chove para
+25:36 VM Engenharia Soluções: Que que aconteceu também a gente ia fazer a instalação no feriado que tava
+25:36 Carlos Augusto: caramba. Aí chove porque aí tem muito calor muito calor, a gente tá numa região que é úmida, né? E aí quando a gente vê chove.
+25:47 VM Engenharia Soluções: com sol, foi Acho que o único final de semana que teve sol foi do feriado de sexta-feira, se eu não me engano aí os meninos já tinham marcado para viajar
+25:52 Carlos Augusto: isso
+25:57 VM Engenharia Soluções: e tal e acabou não trabalhando no feriado, entendeu? Aí ficou mais atrasado ainda.
+26:02 Carlos Augusto: Então assim eu queria saber não só do mês também é? Quantos sistemas vocês instalaram esse ano e em quais cidades para a gente então para a gente
+26:12 VM Engenharia Soluções: Nisso eu tenho.
+26:14 Carlos Augusto: poder também a gente colocar um pouco mais de autoridade, né de Quantos sistemas a gente instalou essa retrospectiva ela vai servir basicamente para isso para a gente mostrar para a gente instalou em tantas cidades da região dos lagos, a gente instalou na cidade na região dos lagos inteiros foram mais de tantos sistemas e aqui são alguns dos maiores casos que a gente teve e a gente
+26:33 VM Engenharia Soluções: Eu tenho porque eu tenho uma pastinha só de 2026 dos clientes. E aí vem por
+26:34 Carlos Augusto: pega assim.
+26:38 VM Engenharia Soluções: número sabe? Então isso eu tenho aqui no meu computador mesmo até no ENEM do Vinícius não você deixasse por ele também não ia dar né, mas eu vejo para você direitinho e te falo.
+26:48 Carlos Augusto: Não tá ótimo. Então aí depois você se mandam para gente e aí a gente faz se comunicando melhor também uma outra a última pergunta que eu faço para você até para a gente não tomar muito do seu tempo é quanto tempo dura uma simulação com vocês assim um orçamento assim.
+27:04 VM Engenharia Soluções: Simulação de um orçamento se não for financiamento Vinícius costuma responder no mesmo dia pelo menos é isso que a gente tenta pelo menos naquele mesmo dia, entendeu? O que demora mais é quando é financiamento. A gente tem que ver se vai aprovar ou não aí no outro dia a gente já manda se foi aprovado, você não foi aprovado enquanto às vezes, entendeu? Mas quando é financiamento no mesmo dia não te respondo na mesma hora porque às vezes ele não tá no escritório agora a gente já tá treinando o menino para fazer isso lá, né com ele o vendedor novo e acredito que agora as respostas vão ser mais
+27:37 Carlos Augusto: sim
+27:41 VM Engenharia Soluções: rápidas também, entendeu? Ele estando lá só fazendo isso vai ficar mais fácil, mas pelo menos 24 horas para poder. Tocar esse orçamento aí, entendeu? Nunca nunca menos do que isso quer dizer, nunca mais do que isso, né, tá?
+27:57 Carlos Augusto: Tá Tá bom é só para fazer uma peça então assim as peças tem alguma que você Você tá em dúvida você quer saber mais de alguma?
+28:09 VM Engenharia Soluções: Ótimo, eu gostei ficou.
+28:10 Carlos Augusto: Sem basicamente só para recapitular rapidinho seria o vídeo do indique ganhe no começo, depois seria dos ar condicionados que foram comprados na black friday, a gente pode até adicionar alguma coisa falando um pouco sobre ampliação, porque se a pessoa comprou um ar condicionado na black friday, ela pode fazer uma criação, né? Então aí a gente também pode melhorar isso. Talvez na legenda para não ficar também uma poluição visual tão grande na arte aí aqui a gente vai colocar já.
+28:34 VM Engenharia Soluções: muita informação
+28:37 Carlos Augusto: Um pouquinho mais de autoridade para algo social a gente fala dos projetos de instalação que a gente teve. Aí tem os bastidores que é o que eu tô falando que os takezinho já já tá bom, né? A gente perguntando um pouco quem mostrando um pouco da equipe da comtere tá falando sobre a homologação algo mais educativo aqui também a gente falando sobre viabilidade de telhado se o telhado aguenta se ele tá preparado para receber tudo isso aqui a gente já vai falar mais de vendas sobre o verão. Aí eu tô falando agora a gente perguntou não dá para a gente colocar então ainda dá tempo de você conseguir garantir sua economia, mas a gente vai falar sobre o verão no geral, então era para poder a gente entender como a gente ia fazer esse roteiro também é que o orçamento para verão, né? Porque às vezes muita gente fez o orçamento para o não respondeu e aí a
+29:28 VM Engenharia Soluções: isso
+29:28 Carlos Augusto: gente pode falar para ele que ainda dá para aproveitar para utilizar a energia solar no verão, garantia essa economia uma arte sobre o Né É exatamente quando a luz cai o que que não pode parar de funcionar na sua
+29:38 VM Engenharia Soluções: É Vinícius.
+29:44 Carlos Augusto: casa? E aí a gente depois bota as estações funcionando dia 23 mostrando um pouco das energia isso aqui também é vídeo aí é o que você falou que às vezes pode mandar desse pisão, não sei se pode né do pisão alguma estação funcionando para a gente poder mostrar falando da instalação.
+30:04 VM Engenharia Soluções: Eu vou te mandar aí agora no grupo. Como que agora a gente está mandando orçamento porque antes a gente fazia um PDF aí o cliente tinha que abrir esse PDF para ler o que tava no pdf para poder ver a proposta assim, a gente conseguiu focar melhor tá nesse scriptzinho que eu vou te mandar aí é focar melhor então pode ser que ele também. Com algumas informações, por isso que tá ficando mais rápido o orçamento também, entendeu? Aí ele ele tem mandado assim agora entendeu? Foi Até eu que montei esses scriptzinho, né? E aí ele falou que fica muito mais rápido também para ele responder o cliente do que fazer um PDF um cliente de baixar o pdf, entendeu? A gente
+30:43 Carlos Augusto: É documento geralmente a pessoa não olha muito, né?
+30:45 VM Engenharia Soluções: Não é aí ela não quer ela quer saber o valor e quer. entendeu? Ela quer uma coisa mais prática e assim ficou melhor a gente tem trabalhado assim desde semana passada. Acho que ficou bem melhor assim também.
+30:56 Carlos Augusto: Tá ok É isso aí uma peça de Natal no dia 25 e a retrospectiva que eu falei no dia 28.
+31:03 VM Engenharia Soluções: É isso aí eu vou ter que buscar os vídeos e instalações.
+31:07 Carlos Augusto: é mas a gente tá com a gente está com
+31:11 VM Engenharia Soluções: Ficou ficou bom ficou bom gostei eu.
+31:12 Carlos Augusto: não aprovado, né? A questão das peças questões de conteúdo questão estética, você achou que ficou melhor, você gosta um pouco mais. Tá a gente tentou deixar um pouco mais harmônico para não ficar também um
+31:25 VM Engenharia Soluções: isso
+31:26 Carlos Augusto: layout de um jeito de outro do outro, né? Para a gente conseguir manter um pouco mais da mais homogêneo, né? Na verdade isso então então seria basicamente isso tá? Estamos alinhados então qualquer coisa vocês podem
+31:38 VM Engenharia Soluções: Vamos lá?
+31:40 Carlos Augusto: perguntar para a gente é e vamos marcar isso sim da do Blue. ET da ecoflow tá?
+31:40 VM Engenharia Soluções: Para cima, né?
+31:45 Carlos Augusto: A gente ficou até a gente até ficou um dia fora do escritório porque teve
+31:46 VM Engenharia Soluções: Dá para manter cara dá para manter.
+31:52 Carlos Augusto: aqui uma coisa uma atualização da Hélio. Teve que fazer alguma coisa aqui no prédio. A gente teve que ir embora para casa para a gente trabalhar de casa, às vezes com ecoflon. Às vezes a gente conseguiria fazer isso, entendeu?
+32:08 VM Engenharia Soluções: quer manter, né? Quanto maior aburente mais equipamentos você consegue mas assim o que a gente quer focar bem por exemplo o bazar do gigante aqui, ele falou cara, quando acaba a luz eu não consigo passar o cartão porque o meu sistema CAI o wi-fi cai então isso já é uma boa.
+  

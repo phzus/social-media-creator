@@ -15,6 +15,8 @@ O ar-condicionado pesa bastante na conta de luz, e no verão ele passa horas lig
 
 Mande sua conta de luz no WhatsApp e diga quantos aparelhos de ar você tem, contando o novo. A equipe da Contele calcula o sistema pro consumo da sua casa no verão.
 
+Já tem energia solar? Avise que o ar chegou: dependendo do inversor, dá pra ampliar o sistema.
+
 ${ZAP}`},
  '03':{sem:2,dia:'seg',papel:'Prova',eq:'Projetos reais da região',obj:'Quem pensa em instalar vê casas da região que já têm o sistema.',foto:'Fotos das obras escolhidas, com cidade',
   leg:`Não existe uma casa exatamente igual à outra.\n\nPor isso, cada projeto de energia solar precisa considerar o imóvel, o consumo e as necessidades de quem vive nele.\n\nConheça alguns dos trabalhos realizados pela Contele na Região dos Lagos.\n\nO próximo projeto pode ser na sua casa.\n\nEnvie sua conta de luz para a nossa equipe.\n\n${ZAP}`},
