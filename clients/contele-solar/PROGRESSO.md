@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 
 ---
 
+## 2026-11-30 — Post de segunda: a placa gera com luz, não com calor
+
+PH pediu as peças de 30/11, com ressaca da Black onde fizer sentido. Na Contele não faz: ela não teve Black. [Estático](conteudo/posts/2026-11-30-placa-gera-com-luz-nao-com-calor.md) v1.1, validada, layout R: "O que faz a placa gerar é a luz. O calor forte tira só um pouco do rendimento." O tema é novo e não antecipa nada do lote de dezembro. Nenhum número de perda entra, porque o modelo do kit não está confirmado. A equipe técnica confere a frase.
+
 ## 2026-11-26 (4) — Dezembro com mais venda: verão com o ar ligado
 
 PH gostou do conteúdo de dezembro, mas achou pouca venda. Pela reunião com o cliente, o foco do fim de ano é não gastar tanto com luz e ligar o ar sem medo.

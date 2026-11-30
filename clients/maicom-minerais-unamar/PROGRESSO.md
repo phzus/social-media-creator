@@ -4,6 +4,12 @@ Log datado do trabalho feito pra Maicom. Topo = mais recente. Entrada por bloco 
 
 ---
 
+## 2026-11-30 — Post de segunda: "O feirão foi sábado" (ressaca do Super Feirão, v1.1)
+
+- [Peça](conteudo/posts/2026-11-30-nao-deu-pra-vir-no-feirao.md) v1.1, validada: ângulo de ressaca pedido por PH, adaptado ao feirão de sáb 28/11 (um dia só, palavra do cliente). Versão principal sem número: "O FEIRÃO FOI SÁBADO. / O PISO PRA REFORMAR TÁ AQUI: MAIS DE 1.000 MODELOS NA MAICOM!".
+- A versão com "a partir de R$ 19,99" só sai se PH confirmar a vigência (tabela de setembro, OQ de 13/10).
+- Pendência: mosaico de pisos reais da loja.
+
 ## 2026-11-23 — Semana do Super Feirão: seg 23 e sex 27 escritas (v1)
 
 - **Seg 23:** [Anota a sua medida antes do feirão](conteudo/posts/2026-11-23-anota-a-medida-antes-do-feirao.md), leve e sem preço. Se o anúncio do feirão não foi pro feed na sexta 20, ele sobe hoje no lugar.

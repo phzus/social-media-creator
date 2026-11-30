@@ -1,5 +1,9 @@
 # Progresso — Mestre da Obra Araruama
 
+## 2026-11-30 — Post de segunda: bomba submersível
+
+PH pediu as peças de 30/11. Sem Black e sem preço liberado, então nada de ressaca. [Arte clara](conteudo/posts/2026-11-30-bomba-submersivel-esvazie-a-cisterna.md) v1.1, validada: "ESVAZIE A CISTERNA / SEM FICAR NO BALDE: / ALUGUE A BOMBA SUBMERSÍVEL" (com variante "caixa d'água" se a bomba for só pra água limpa). É descoberta pela dor (§9), com uma máquina do catálogo que nunca saiu e não está no lote de dezembro. 🔴 A loja confirma a disponibilidade e se a bomba serve pra cisterna. O "Aruaruama" dos fixados segue sem correção.
+
 ## 2026-11-27 — Roteiro do andaime (qua 02/12), primeira peça de dezembro
 
 PH pediu uma peça pro Mestre da Obra baseada no planejamento. Escolhi a primeira do plano: vídeo do andaime de 02/12, que ainda não tinha roteiro. [Roteiro](conteudo/roteiros/2026-12-02-andaime-fachada-pronta-pras-festas.md) v1.0: 5 cenas, gancho em afirmação (Ingrid, 06/11), sem preço, sem escada × andaime, com box "Como gravar". Legenda e capa seguem as aprovadas no lote. Validador-copy pendente. Datas pesquisadas: **Dia do Pedreiro é 13/12 (domingo), não 02/12** (fonte única, sem lei localizada). Se a Ingrid não gravar até 01/12, a arte de sex 04/12 vira a primeira.

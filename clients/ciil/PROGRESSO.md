@@ -4,6 +4,10 @@ Log datado do trabalho feito pra CIIL. Topo = mais recente. Entrada por bloco de
 
 ---
 
+## 2026-11-30 — Seg 30/11: vacinação a domicílio, arte única (v1.1)
+
+[Post](conteudo/posts/2026-11-30-vacinacao-a-domicilio-sem-sair-de-casa.md) do lote de 30/11, item da fila desde 15/10 ("vacinação a domicílio, 1 estático, sem trava"). "A CIIL leva a vacina até a sua casa!" no molde de anúncio da casa (a pergunta e resposta da v1.0 saiu no validador), com cobertura do BRIEFING §1 e os WhatsApps das 2 unidades. Sem RT (não tem claim clínico). Ficaram de fora o horário flexível e o convênio, que não têm fonte. A série Isso Tem Nome segue presa na PAUTA #4. Validada em 30/11.
+
 ## 2026-11-23 — Seg 23: convênio da Marinha · sex 27: próxima dose antes das festas
 
 - **[Seg 23](conteudo/posts/2026-11-23-novo-convenio-marinha-do-brasil.md):** anúncio direto no molde do OMINT. A imagem de convênios de 17/11 tem a Marinha como única novidade em relação à de 20/10. Feed + 9:16, sem gate do RT.

@@ -4,6 +4,12 @@ Log datado do trabalho feito pra Casas Rio Bahia. Topo = mais recente. Entrada p
 
 ---
 
+## 2026-11-30 — Post de segunda: 1 m³ de brita enche umas 55 latas (série 06, v1.1)
+
+- [Peça](conteudo/posts/2026-11-30-um-metro-de-brita-enche-55-latas.md): abre a semana da brita, que a sexta 04/12 fecha com a arte de PH (brita 1 a R$ 179,99 o m³, Downloads 23/11). Conversão m³ → latas, com o traço de referência de 26/10 na legenda.
+- **Ressaca da Black (pedido de PH pro dia) descartada:** a CRB não teve Black.
+- Validada em 30/11. 🔴 PH confirma a numeração (se a 05 de 23/11 não saiu, esta vira 05). Conferir se a arte da brita já foi postada antes de usá-la na sexta.
+
 ## 2026-11-23 — Semana do bloco: seg 23/11 (125 blocos) e sex 27/11 (quanto custa) · v1, aguarda validador
 
 - **Seg 23/11:** ["Uma parede de 10 m² leva 125 blocos. / E a quebra ainda não entrou na conta."](conteudo/posts/2026-11-23-parede-de-10-metros-125-blocos.md), série 05, sem captação.

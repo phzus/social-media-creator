@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Araruama Tintas. Topo = mais recente. Entrada p
 
 ---
 
+## 2026-11-30 — Ressaca da Black: preço normal com cara de Black
+
+Pedido de PH pra segunda 30/11. [Peça](conteudo/posts/2026-11-30-ressaca-da-black-preco-com-cara-de-black.md) v1.1, validada: "A BLACK FRIDAY ACABOU. / ESSE PREÇO TEM CARA DE BLACK!" (o validador tirou o "AINDA", que dizia que o preço normal é igual ao da Black), com Bri-Lux 16L (R$ 159,90) e Selador F-E 14L (R$ 59,90) da tabela de novembro. Só entram produtos que não estavam na Black. A Massa F-E ficou de fora, porque o preço normal dela (R$ 35,00) faria o "de R$ 38,90" da Black parecer inflado. Tem headline alternativa sem citar a Black. Wanderson confere.
+
 ## 2026-11-24 — Roteiro da Black: versão final de PH guardada
 
 PH finalizou o roteiro ([PDF](referencias/2026-11-24-roteiro-black-friday-versao-ph.pdf)). Vale esse, e não o de 17/11. Virou referência de roteiro de venda.

@@ -4,6 +4,13 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-11-30 — Posts de segunda: ressaca da Black + plano (20 clientes)
+
+PH pediu as peças do dia, com a Araruama Tintas na "ressaca da Black" (acabou, mas o preço normal tem cara de Black) e o ângulo levado pra outros clientes onde se sustenta. [Quadro do dia](POSTS-2026-11-30.md).
+- **Ressaca em 3 clientes:** Araruama (Bri-Lux e selador, só produto fora da lista da Black), Maicom (feirão de sábado, sem número) e Max (separe o imposto). Ficou fora onde a Black não tem fim confirmado, não existiu ou é da outra loja de tinta.
+- **14 peças novas + 6 reaproveitadas**, todas no validador. O lado a lado pegou 8 colisões; a VR trocou o osso (reserva 21/12) pelo carrapato, por colidir com o enjoo da WT.
+- **Travadas:** Max, Veneza, VR, Dijana, CRB, Mestre, ROP e BodySkin (ver quadro).
+
 ## 2026-11-27 (4) — Max Contabilidade: caso Sonho de Valsa na direção de dezembro
 
 PH pediu casos de empresas que pagaram menos imposto pela classificação fiscal.

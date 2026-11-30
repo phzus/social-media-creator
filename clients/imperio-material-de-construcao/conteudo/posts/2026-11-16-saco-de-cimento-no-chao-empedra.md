@@ -1,5 +1,7 @@
 # Post de feed — "Saco de cimento encostado no chão puxa umidade e pode empedrar."
 
+> 📅 **Reprogramada pra segunda 30/11/2026** (lote do dia, pedido de PH). Não saiu em 16/11 (conferência do feed de 23/11). A copy não tem data, então segue igual.
+
 **Cliente:** imperio-material-de-construcao
 **Data planejada:** 2026-11-16 (segunda, post estratégico simples)
 **Plataforma(s):** Instagram (@imperio_materialdeconstrucao)

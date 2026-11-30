@@ -7,7 +7,7 @@
 3. Peça de calendário
 
 **Status:** ⬜ falta copy · ✍️ copy pronta, falta arte · 🎨 arte pronta · ✅ no ar · 🔒 travado (por quem)
-**Atualizado:** 2026-11-23 (varredura de todos os clientes). "No ar" só quando PH confirma ou a conferência do feed mostra.
+**Atualizado:** 2026-11-30 (lote de segunda; varredura completa em 23/11). "No ar" só quando PH confirma ou a conferência do feed mostra.
 
 ---
 
@@ -43,7 +43,7 @@
 |---|---|---|---|
 | WT | Post de remédio de enjoo (Luziane) | ✍️ | Arte, seg 30/11 |
 | CIIL | Vacinação do recém-nascido à infância | 🔒 | Lista de vacinas, pedida há mais de um mês |
-| CIIL | Vacinação a domicílio | ⬜ | 1 estático, sem trava |
+| CIIL | Vacinação a domicílio | ✍️ | [seg 30/11](../clients/ciil/conteudo/posts/2026-11-30-vacinacao-a-domicilio-sem-sair-de-casa.md), falta arte |
 | CIIL | Vídeos com os médicos | parcial | Saber se gravaram; `ciil perguntas.mp4` sem identificação |
 | Bazar | 1 peça WD-40 + 2 encartes por semana, vídeo em Maricá | parcial | WD-40 desta semana = [ventilador](../clients/bazar-ribeiro/conteudo/posts/2026-11-25-ninguem-fica-na-varanda-com-esse-calor.md). Vídeo: [roteiro da Black](../clients/bazar-ribeiro/conteudo/roteiros/2026-11-24-roteiro-black-friday-fios.md) pronto, falta gravar |
 | Contele | "Postagens mecânicas, falta autenticidade"; limpeza, elétrica e wallbox | parcial | Peça de serviço. 🔒 fotos reais. A limpeza saiu de 04/12 e vai pra janeiro (PH, 26/11) |
@@ -118,5 +118,6 @@
 
 ## 3. Histórico
 
+- **2026-11-30:** lote de segunda ([quadro](POSTS-2026-11-30.md)). As ofertas da Black da Araruama (até 28/11) venceram; o feed dela ficou com a ressaca e os preços de novembro. A vacinação a domicílio da CIIL e o enjoo da WT entraram no dia.
 - **2026-11-23 (2):** pedido da dona da BodySkin entrou no topo. Artes da CRB (brita) e da MR (tico-tico) achadas na Downloads.
 - **2026-11-23:** fila criada a pedido de PH.

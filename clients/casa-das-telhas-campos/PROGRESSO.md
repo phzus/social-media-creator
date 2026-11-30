@@ -1,5 +1,12 @@
 # Progresso — Casa das Telhas Campos
 
+## 2026-11-30 — Post de segunda: onde entra sol no telhado, pode entrar chuva (v1.1)
+
+- [Peça](conteudo/posts/2026-11-30-onde-entra-sol-no-telhado.md): teste caseiro antes das chuvas de verão, sem preço e sem selo da Black.
+- **Ressaca da Black (pedido de PH pro dia) descartada:** a capa da Black do Apocalipse diz até 30/11 (OQ #30). Se hoje for o último dia, o lembrete vai pros stories.
+- Dia do Evangélico descartado (PADROES §8, só datas do segmento).
+- Validada em 30/11. Pendência: Rebeca confirmar o 99858-4910.
+
 ## 2026-11-23 — A Black começou hoje (Black Friday do Apocalipse) + seg 23 e sex 27 (v1, aguarda validador)
 
 - **Achado no feed:** a loja abriu a Black hoje, com nome próprio, preços e condições ([registro](referencias/2026-11-23-black-friday-do-apocalipse-publicada.md)). Isso muda o combinado de 05/11 (27 e 28/11, preço só na véspera). Os 3 fixados estão no ar desde 11/11.

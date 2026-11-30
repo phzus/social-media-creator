@@ -1,5 +1,9 @@
 # Progresso — Bruno das Tintas
 
+## 2026-11-30 — Seg 30/11: proteção contra maresia em 5 cores (v1.1)
+
+[Post](conteudo/posts/2026-11-30-tinta-contra-maresia-nao-precisa-ser-branca.md) do lote de 30/11 pedido por PH, post regular sem Black. Pilar "beira de lagoa" cruzado com cor: as 5 cores da Maza Superflex Parede da ficha oficial (Branco, Gelo, Inox, Elefante e Nanquim), em formato de cartela. Sem preço e sem nada de fim ou continuação da Black, já que o período nunca foi confirmado. Isolado da outra loja de tinta da carteira (headline trocada pelo validador, que via a primeira, "não precisa ser branca", colada num território de cor de lá). 🟡 PH confirma que a loja tem as 5 cores. CTA no balcão, porque o WhatsApp segue sem confirmação (OQ #1). Validada em 30/11.
+
 ## 2026-11-23 — Conferência das 3 peças da Black (23, 25 e 27/11)
 
 - **23/11:** ganhou uma [versão sem data](conteudo/posts/2026-11-23-black-friday-abertura.md), porque o período não foi confirmado até o dia. v1, aguarda validador.

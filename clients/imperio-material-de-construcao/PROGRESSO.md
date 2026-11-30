@@ -4,6 +4,12 @@ Log datado do trabalho feito pro Império. Topo = mais recente. Entrada por bloc
 
 ---
 
+## 2026-11-30 — Post de segunda: reserva do cimento sobe hoje
+
+- Reaproveitada a [peça do saco de cimento](conteudo/posts/2026-11-16-saco-de-cimento-no-chao-empedra.md) (v1.1 validada, sem data na copy, não saiu em 16/11 pela conferência de 23/11).
+- **Ressaca da Black (pedido de PH pro dia) descartada:** a Black da Império não tem período nem preço (OQ #30).
+- Pendências: foto do palete (plano B tipográfico), WhatsApp oficial (OQ #1).
+
 ## 2026-11-23 — Semana da Black: plugue 20 A (seg), legenda do Reels de tinta (qua) e Black (sex) · v1, aguarda validador
 
 - **Seg 23/11:** ["O aparelho novo veio com plugue de 20 A. / Na tomada de 10 A, ele não entra."](conteudo/posts/2026-11-23-plugue-de-20-na-tomada-de-10.md), educativo de elétrica (o mix pedia não oferta).

@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Celmapel. Topo = mais recente. Entrada por bloc
 
 ---
 
+## 2026-11-30 — Seg 30/11: O Natal chegou na Celmapel Festas! (v1.1)
+
+[Post](conteudo/posts/2026-11-30-o-natal-chegou-na-celmapel.md) do plano bimestral, sem troca: anúncio direto que abre o Natal no feed, com 4 frentes (mesa, confeitaria, embalagem, balões e artigos de festa), sem preço e sem horário. Se a BF foi até hoje, o último dia vai só em story, e só com a palavra do Max. 🟡 Max confirma se a loja tem decoração de Natal e se há foto real da gôndola. A legenda anuncia o Reels de qua 02/12 e o encarte de sex 04/12. Validada em 30/11.
+
 ## 2026-11-24 — Orientação de PH registrada, sem peça criada
 
 PH definiu sazonalidade forte no planejamento futuro (PADROES §16). Nada a produzir agora: o cliente entra no processo padrão mais pra frente.

@@ -4,6 +4,12 @@ Log datado do trabalho feito pra MR Distribuidora. Topo = mais recente. Entrada 
 
 ---
 
+## 2026-11-30 — Post de segunda: chapa calculada pela metragem (Do projeto para a lista, v1.1)
+
+- [Peça](conteudo/posts/2026-11-30-chapa-calculada-pela-metragem.md): plano de corte antes da lista, sem afirmação técnica (fora do gate §1) e sem depender da MR.
+- **Ressaca da Black (pedido de PH pro dia) descartada:** a MR não teve Black.
+- Validada em 30/11 (headline: "A lista de chapas saiu pela metragem do móvel. / No último módulo, faltou chapa."). "Vale investir? · 01" segue travado; arte do tico-tico (23/11) fica pra uma sexta.
+
 ## 2026-11-23 — Semana de 23 a 27/11: puxador (seg) e venda de MDF (sex) · v1, aguarda validador
 
 - **Seg 23/11:** ["O cliente trocou o puxador depois que a porta já estava furada. / O furo antigo continua lá."](conteudo/posts/2026-11-23-puxador-depois-da-porta-furada.md), série "Do projeto para a lista", sem gate técnico e sem depender da MR.

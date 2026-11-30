@@ -4,6 +4,12 @@ Log datado do trabalho feito pra Dijana. Topo = mais recente. Entrada por bloco 
 
 ---
 
+## 2026-11-30 — Post de segunda: "O tijolo seco puxa a água da massa" (v1.1)
+
+- [Peça](conteudo/posts/2026-11-30-nesse-calor-molha-o-tijolo-antes-de-assentar.md), validada: educativo do calor, sem preço, com a ressalva de que argamassa colante segue a embalagem. 🔴 Igor confirma a orientação técnica (PADROES §5).
+- **Ressaca da Black (pedido de PH pro dia) descartada:** a Black Dijana não tem data de fim (OQ #2), e o único preço registrado é o da própria Black.
+- Pendências: foto real da obra (plano B: banco real), a loja confirmar que vende tijolo cerâmico (não trava).
+
 ## 2026-11-23 — Black Dijana: 2 estáticos da semana + preços registrados
 
 - [Seg 23/11](conteudo/posts/2026-11-23-black-dijana-telha-2-44-x-0-50.md), telha 2,44 × 0,50 a R$ 24,90, e [sex 27/11](conteudo/posts/2026-11-27-black-dijana-coluna-a-partir-de-45.md), coluna 1/4 a R$ 45,00. Um produto por peça, na identidade dos cartazes de PH. v1, aguardam validador.

@@ -4,6 +4,10 @@ Log datado, mais recente no topo.
 
 ---
 
+## 2026-11-30 — Post de segunda: troque o para-brisa antes da viagem
+
+PH pediu as peças de 30/11. [Estático](conteudo/posts/2026-11-30-troque-o-para-brisa-antes-da-viagem.md) v1.1 (validada), B2C, com foto real de troca: "TROQUE O PARA-BRISA ANTES DA VIAGEM". Viagem é data com ponte (§9), e a peça não afirma nada de segurança nem de prazo. 🔴 Pela ordem do onboarding, o fixado 1 vai antes (falta o WhatsApp de Campos, OQ #2, e confirmar os de Rio das Ostras e Macaé). PH decide se os dois sobem juntos.
+
 ## 2026-11-23 — Conferência dos fixados e do feed
 
 - **No perfil:** os 3 fixados seguem os antigos (fachadas). Nenhum dos novos subiu. Um Reels da Lone saiu em 18/11 ("Precisa trocar o para-brisa em Rio das Ostras?").
