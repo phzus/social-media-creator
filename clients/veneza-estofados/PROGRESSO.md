@@ -5,6 +5,10 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 ---
 
 
+## 2026-11-30 (2) — Thaisa trocado pelo Athenas 2,70 m
+
+PH não reconheceu o Thaisa (só no briefing de agosto, sem post localizado). A [peça do dia](conteudo/posts/2026-11-30-familia-reunida-ninguem-no-braco-do-sofa.md) usa o Athenas 2,70 m. Confirmar medida e foto.
+
 ## 2026-11-30 — Seg 30/11: identidade padrão de volta, vitrine do Thaisa 2,90 m (v1.1)
 
 [Post](conteudo/posts/2026-11-30-familia-reunida-ninguem-no-braco-do-sofa.md) do lote de 30/11: "A família toda reunida e ninguém sentado no braço do sofá." Vitrine sem preço (§13) de um modelo que ficou fora da Black (já teve ficha com preço, esta é a primeira vitrine sem preço). Volta a identidade verde/creme, sem citar a Black (nem fim, nem prorrogação). 🔒 Foto do Thaisa recortado (sem ela, troca por outro modelo fora da Black). 🔒 Versão de Nova Iguaçu depende do WhatsApp (OQ #23). Validada em 30/11; falta confirmar se o Thaisa está na loja de NI.

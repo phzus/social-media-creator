@@ -100,7 +100,7 @@ Rotacionar entre: "Chama no WhatsApp (22) 98811-4216" · "Vem sentir na loja" ·
 | WhatsApp em uso nas artes | (22) 98811-4216 | Documento-fonte |
 | Razão social | A.F Aguiar Fabricação de Móveis | Documento-fonte |
 | CNPJ | 31.343.573/0001-41 | Documento-fonte |
-| Linhas de sofá | Ipanema, Athenas, Grécia, Thaisa | Documento-fonte (catálogo do site) |
+| Linhas de sofá | Ipanema, Athenas, Grécia, Thaisa ⚠️ Thaisa fora de peça (PH, 30/11: não reconhece; só consta no briefing de agosto) | Documento-fonte (catálogo do site) |
 | Medidas | 1,50m a 2,90m | Documento-fonte |
 | Tecidos | Suede e veludo, 10 cores | Documento-fonte |
 | Ficha técnica (sofás) | Espuma D28, fibra siliconada, molas bonnel, pillow 18cm, estrutura eucalipto reflorestado | Documento-fonte |
