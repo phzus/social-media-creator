@@ -1,6 +1,6 @@
 # Dezembro/2026 — Campanha "Natal de Casa Nova" · Bruno das Tintas
 
-**Status:** v1 · direção pra PH aprovar (portão 1) · copy final depois
+**Status:** v1 da Lone · ⚠️ **substituída pela [V3 de PH](../referencias/2026-11-30-briefing-natal-de-casa-nova-v3-ph.md) (30/11)**, que vale daqui pra frente
 **Base:** [conversa com a dona, 30/11](../referencias/2026-11-30-conversa-dona-condicoes-dezembro.md) · produtos e preços do site (30/11) · [PADROES](../PADROES.md)
 
 ## A campanha

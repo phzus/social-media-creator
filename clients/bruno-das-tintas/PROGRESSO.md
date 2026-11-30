@@ -1,5 +1,9 @@
 # Progresso — Bruno das Tintas
 
+## 2026-11-30 (4) — Briefing V3 de PH registrado
+
+[V3](referencias/2026-11-30-briefing-natal-de-casa-nova-v3-ph.md) vira a fonte da campanha. Revisão da Lone entregue no chat (fonte, rodapé com WhatsApp, 4 headlines a afinar).
+
 ## 2026-11-30 (3) — Direção de dezembro: campanha "Natal de Casa Nova"
 
 Reunião não aconteceu; dona confirmou as condições de sempre. [Direção](estrategia/2026-12-natal-de-casa-nova.md) com nome, selo e 13 datas com produtos do site. Aguarda PH (portão 1).
