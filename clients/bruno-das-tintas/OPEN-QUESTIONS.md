@@ -2,6 +2,12 @@
 
 Pendências a resolver com PH / com o cliente. Resolver as **bloqueantes** antes de fechar a 1ª estratégia mensal formal (o calendário de 12 semanas do [BRIEFING.md](BRIEFING.md) é proposta, ainda não validada com o cliente).
 
+## 2026-11-30
+
+- 🔴 Iguaba: (22) 99227-2479 ou 99927-2479? (artes de 28 e 29/10 divergem)
+- 🔴 Condições de dezembro, período, lojas e campanha de Natal ([PAUTA](reuniao-mensal/PAUTA.md)).
+- 🟡 @brunotintas apareceu como indisponível na coleta de 30/11: conferir.
+
 ## 🆕 Aberto em 2026-11-11 — Black Friday (condições recebidas)
 
 [Registro](referencias/2026-11-11-black-friday-condicoes-cliente.md) · [aquecimento de 13/11](conteudo/posts/2026-11-13-aquecimento-black-friday.md) · [PADROES §10](PADROES.md)

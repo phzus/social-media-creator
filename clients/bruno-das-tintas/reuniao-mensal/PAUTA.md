@@ -3,28 +3,33 @@
 > Documento vivo e **curado** — é o que PH abre minutos antes da reunião de alinhamento.
 > O log completo e técnico de pendências continua em [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md); aqui entra só o que vale ocupar o tempo da reunião.
 
-**Última atualização:** 2026-09-18 · **Próxima reunião:** ❓ a marcar · **Última reunião:** — (nenhuma registrada)
+**Última atualização:** 2026-11-30 (condições de dezembro e Natal) · **Próxima reunião:** ❓ a marcar · **Última reunião:** — (nenhuma registrada)
 
 ---
 
-## 1. 🔴 Perguntar nesta reunião
+## 1. 🔴 Perguntar nesta reunião (objetivo: condições de dezembro como campanha de Natal)
 
-| # | Pergunta | Por que importa (o que destrava) |
+| # | Pergunta | O que destrava |
 |---|---|---|
-| 1 | **Qual é o WhatsApp oficial?** Circulam 4 números. | (22) 99822-4630 na maioria das artes, (22) 99227-2479 em outras, mais dois fixos. Rodapé errado manda cliente pro lugar errado. |
-| 2 | **A unidade de Iguaba opera sob qual CNPJ?** | Não há filial registrada sob o CNPJ da matriz. Afeta o que pode ser afirmado sobre as duas lojas. |
-| 3 | **A loja faz tintometria?** Quantas cores, de quais marcas, cobra pelo serviço? | Muda metade do calendário proposto — o pilar "Cor resolvida" e a série "Cor da semana" dependem disso. |
-| 4 | **O parcelamento em 12x é sem juros? Tem desconto no PIX?** | Condição comercial não pode ser inferida; sem confirmação, a peça não cita. |
-| 5 | **Raio e prazo real de entrega** de Araruama e de Iguaba. | Prazo é afirmação sensível — só entra confirmado. |
-| 6 | **Mix completo** fora do que já apareceu no feed (texturas, esmaltes, vernizes, massas, EPI, escadas). | Define o que existe pra pautar além de tinta. |
+| 1 | **Quais condições vocês vão oferecer em dezembro?** À vista, até 6x e 12x sem juros. A da Black (15% / 10%) continua? | Selo e toda peça de venda |
+| 2 | **De que dia até que dia vale? Vale nas duas lojas e pra loja toda, ou tem marca/produto de fora?** | Data na peça e abrangência |
+| 3 | **Podemos tratar essas condições como campanha de Natal?** Opções de nome: "Natal de Casa Pintada" · "Pinte antes da ceia" · "Casa Nova pro Natal" | Nome, selo e identidade do mês |
+| 4 | **Quais produtos e cores querem puxar? Tem preço fechado de algum?** | Produto de cada peça |
+| 5 | **Fazem tintometria? Entregam? Até que dia dá pra comprar e receber antes do Natal?** | Argumento de prazo |
+| 6 | **Qual o WhatsApp certo de cada loja?** Araruama 99822-4630? Iguaba **99227**-2479 ou **99927**-2479? | CTA e rodapé |
+| 7 | **Horário de Natal e Ano Novo nas duas lojas?** | Aviso e fixado |
+| 8 | **Dá pra gravar na loja ou numa obra? Tem cliente com antes e depois que autoriza?** | Vídeo da campanha |
+
+---
 
 ## 2. 💡 Insights e oportunidades que a Lone observou
 
-- Com o leque de cor confirmado, a peça vira a série **"Cor da semana"** (nome + código + ambiente + combinações) — é o que faz o cliente entrar na loja pedindo cor pelo nome em vez de pedir desconto.
-- Cliente já ativo desde abril/2026, com produção feita **fora deste repositório**. Vale catalogar o que já rodou antes de propor ângulo novo — risco real de repetir peça que o público já viu.
+- Condição sozinha é desconto; com nome e data vira campanha: "deixar a casa pronta pras festas".
+- [Avaliação visual de 30/11](../referencias/2026-11-30-analise-visual.md): padronizar rodapé e colocar a cor na frente.
 
 ## 3. ⚠️ Riscos e alertas
 
+- ⚠️ Não prometer entrega nem pintura pronta até o Natal sem a resposta 5.
 - 🔴 **Corredor saturado:** rede de 7 e rede de 17 lojas na mesma avenida, mais Araruama Tintas na carteira da própria Lone. Isolamento de ângulo entre as duas contas de tinta é obrigatório.
 - O briefing de reset traz ângulos e frases já queimadas — conferir antes de reusar.
 

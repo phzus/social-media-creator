@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-11-30 (6) — Bruno das Tintas: avaliação visual e pauta de Natal
+
+[Pauta](../clients/bruno-das-tintas/reuniao-mensal/PAUTA.md) com condições de dezembro e campanha de Natal. Número de Iguaba diverge entre artes.
+
 ## 2026-11-30 (5) — MR: avaliação visual e pauta
 
 [Avaliação](../clients/mr-distribuidora-mdf/referencias/2026-11-30-analise-perfil-instagram.md) e pauta prontas; planejamento de dezembro aguarda a reunião.
