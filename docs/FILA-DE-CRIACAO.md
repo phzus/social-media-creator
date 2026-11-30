@@ -54,6 +54,13 @@
 | BodySkin | Campanha 50+ | 🔒 | RT, aberto desde julho |
 | CRB | Slogan com 3 ou 4 opções | ⬜ | Escrever |
 
+### Agendado por PH (não produzir antes)
+
+| Cliente | Ideia | Data | Status | Cuidado |
+|---|---|---|---|---|
+| BodySkin | Carrossel de suspense ([referência](../shared/referencias-pinterest/INDEX.md#-carrossel-suspense--carrossel-de-3-slides-com-revelação-no-fim-ph-2026-11-30)) sobre as **sessões de laser** | sex 18/12 ou mais perto do Natal | ⬜ (PH, 30/11) | Revelação sem número de sessões nem prazo (PADROES §2). Remarketing de quem parou o pacote ou avaliação gratuita |
+| CIIL | Mesmo carrossel: "tá na hora de marcar a consulta com seu [especialidade]" ou "da sua próxima aplicação" | sex 18/12 ou mais perto do Natal | ⬜ (PH, 30/11) | Só Dermatologia, Reumatologia ou Pediatria; 🚫 imunologista/alergista. Aplicação depende de prescrição: falar com quem já trata. RT confere |
+
 ---
 
 ## 2. Artes de oferta
@@ -118,6 +125,7 @@
 
 ## 3. Histórico
 
+- **2026-11-30 (2):** PH mandou a referência do carrossel de suspense (@ladybugkids, Natal) pra BodySkin e CIIL, agendado pra 18/12 ou mais perto. Não produzir antes.
 - **2026-11-30:** lote de segunda ([quadro](POSTS-2026-11-30.md)). As ofertas da Black da Araruama (até 28/11) venceram; o feed dela ficou com a ressaca e os preços de novembro. A vacinação a domicílio da CIIL e o enjoo da WT entraram no dia.
 - **2026-11-23 (2):** pedido da dona da BodySkin entrou no topo. Artes da CRB (brita) e da MR (tico-tico) achadas na Downloads.
 - **2026-11-23:** fila criada a pedido de PH.

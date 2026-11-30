@@ -87,6 +87,19 @@ Banco curado por PH com 21 referências iniciais (2026-05-07). Organizado por ca
 
 ---
 
+## 📁 carrossel-suspense/ — Carrossel de 3 slides com revelação no fim (PH, 2026-11-30)
+> Use em carrossel de venda ou remarketing em que a curiosidade puxa o arrasta. Origem: @ladybugkids (Natal, em espanhol), mandado por PH em 30/11. Ficha completa e regras de adaptação: memória `formato-carrossel-suspense-revelacao`.
+
+| Arquivo | Slide | O que faz |
+|---|---|---|
+| [01-ladybugkids-slide1-me-da-pena.png](carrossel-suspense/01-ladybugkids-slide1-me-da-pena.png) | 1. "Me da pena decirte esto" | Anuncia que tem uma notícia sem contar qual. O personagem tapa a boca |
+| [02-ladybugkids-slide2-segun-mis-calculos.png](carrossel-suspense/02-ladybugkids-slide2-segun-mis-calculos.png) | 2. "Pero según mis cálculos" | Segura o suspense mais um slide e introduz "a conta" |
+| [03-ladybugkids-slide3-calculadora-revelacao.png](carrossel-suspense/03-ladybugkids-slide3-calculadora-revelacao.png) | 3. Visor da calculadora: "Ya deberías ir pensando en mi regalo de Navidad" | A revelação aparece dentro de um objeto (o visor), não como título |
+
+**O que se aproveita:** a estrutura (anúncio → conta → revelação no visor), o fundo creme liso com tipografia serif em duas cores e o objeto vermelho como herói do slide 3. 🚫 **O personagem não se aproveita:** o elfo é o *Elf on the Shelf*, personagem registrado. Em peça de cliente ele vira um elemento real da marca (mão da equipe, aparelho, carteira de vacinação) ou some.
+
+---
+
 ## Princípios extraídos do banco (consolidação)
 
 Olhando as 20 referências boas (excluindo o anti-padrão):
