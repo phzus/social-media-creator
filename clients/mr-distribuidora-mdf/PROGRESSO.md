@@ -4,6 +4,10 @@ Log datado do trabalho feito pra MR Distribuidora. Topo = mais recente. Entrada 
 
 ---
 
+## 2026-11-30 (2) — Avaliação visual e pauta de dezembro (pedido de PH)
+
+[Avaliação](referencias/2026-11-30-analise-perfil-instagram.md) e [PAUTA](reuniao-mensal/PAUTA.md) refeita. Planejamento de dezembro **depois da reunião**.
+
 ## 2026-11-30 — Post de segunda: chapa calculada pela metragem (Do projeto para a lista, v1.1)
 
 - [Peça](conteudo/posts/2026-11-30-chapa-calculada-pela-metragem.md): plano de corte antes da lista, sem afirmação técnica (fora do gate §1) e sem depender da MR.

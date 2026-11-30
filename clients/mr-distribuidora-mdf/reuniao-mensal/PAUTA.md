@@ -3,32 +3,38 @@
 > Documento vivo e **curado** — é o que PH abre minutos antes da reunião de alinhamento.
 > O log completo e técnico de pendências continua em [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md); aqui entra só o que vale ocupar o tempo da reunião.
 
-**Última atualização:** 2026-10-29 (venda de 06/11 depende do corte e fitagem) · **Próxima reunião:** ❓ a marcar · **Última reunião:** — (nenhuma registrada)
+**Última atualização:** 2026-11-30 (avaliação visual + pauta de dezembro) · **Próxima reunião:** ❓ a marcar · **Última reunião:** — (nenhuma registrada)
 
 ---
 
-## 1. 🔴 Perguntar nesta reunião
+## 1. 🔴 Perguntar nesta reunião (objetivo: fechar dezembro)
 
-| # | Pergunta | Por que importa (o que destrava) |
+| # | Pergunta | O que destrava |
 |---|---|---|
-| 1 | **A MR atende só Araruama ou toda a Região dos Lagos?** | Trava o uso de "Região dos Lagos" no posicionamento e na bio. |
-| 2 | **Existe entrega?** Raio, prazo, custo e pedido mínimo. | Marceneiro compra chapa pesada — entrega é critério de escolha, não detalhe. |
-| 3 | **A MR faz plano de corte, corte de chapa, fita de borda, usinagem/furação?** | É o que define se o posicionamento é "distribuidora" ou "parceira operacional do marceneiro" — muda o eixo inteiro do conteúdo. **Pista (22/10):** post da própria MR de 18/06/2025 anuncia "Corte e fitagem sob medida". Perguntar se segue ativo e se tem plano de corte/usinagem. **29/10:** a fachada da arte da MR de 06/07/2026 também tem a placa "CORTE / FITAGEM", e a venda de sexta 06/11 foi escrita em cima do serviço (confirmação pedida por WhatsApp, sem esperar a reunião). |
-| 4 | **Dias e horários de funcionamento.** | Falta pra qualquer peça de atendimento. |
-| 5 | **Quais dias e horários concentram o movimento de marceneiro?** | Define horário de publicação — o público dessa conta trabalha em horário comercial e olha o celular em horário específico. |
-| 6 | **A MR trabalha componentes de ajuste/nivelamento de móvel (pé regulável, sapata, calço)?** E o balcão concorda que móvel apoiado em piso fora de nível desalinha porta e gaveta? | A série "Detalhe que gera indicação" #03 (05/10) usa esse enquadramento sem nomear produto justamente porque o portfólio não está confirmado. Com a confirmação, o mesmo tema rende peça de oferta com item nomeado. |
-| 7 | **Tabela de preço atual (MDF, ferragem e as ferramentas Sigma do encarte de agosto).** | A oferta de 16/10 usou preço de agosto, com vigência em aberto; sem preço de chapa/ferragem a sexta de oferta fica presa em ferramenta. (A oferta do pinador de 23/10 saiu: já tinha sido postado.) |
-| 8 | **Quanto de folga por lado pedem as corrediças telescópicas que a MR vende (12,5, 12,7 ou 13 mm)?** | O educativo de sexta 23/10 traz a conta na arte (vão de 500 → caixa de 475); número técnico errado queima a autoridade com o marceneiro. |
+| 1 | **O que vocês querem vender mais em dezembro?** MDF, ferragem, ferramenta ou serviço? Tem produto parado ou lançamento? | Linha de cada semana e as sextas de venda |
+| 2 | **Corte e fitagem seguem ativos?** Fazem plano de corte, furação ou usinagem? Pra quem, e o que o marceneiro precisa mandar? E o que é "Terceirização" no destaque? | Eixo do mês; destrava a peça parada de corte e fitagem |
+| 3 | **Até que dia pegam pedido de corte pra entregar antes do Natal? Como fica o horário e o recesso de fim de ano?** | Peça de prazo, aviso de recesso e fixado de horário |
+| 4 | **Tem preço ou condição de dezembro?** Chapa, ferragem e ferramenta, à vista e no cartão | Ofertas com preço, inclusive de MDF |
+| 5 | **Fazem entrega?** Onde, em quanto tempo, custo e mínimo? Atendem a Região dos Lagos toda? | Bio, fixado e uso de "Região dos Lagos" |
+| 6 | **Quem grava e quem aparece?** Dá pra filmar um corte e as chapas toda semana? | Reels de quarta e fim das fotos genéricas |
+| 7 | **Quais perguntas e reclamações mais chegam no balcão?** E têm marceneiro que autoriza mostrar um móvel pronto? | Série educativa e prova social |
+| 8 | **Qual WhatsApp divulgar: 97405-9854 ou 99909-1993?** Quem responde e em quanto tempo? | CTA de toda peça |
+
+**Se der tempo:** quais marcas destacar (Guararapes, Duratex, Rede Pró) · vendem dobradiça com amortecimento e fita de LED (peças paradas) · folga da corrediça.
+
+---
 
 ## 2. 💡 Insights e oportunidades que a Lone observou
 
-- **O posicionamento de "parceira operacional do marceneiro" é mais forte que "distribuidora"** — se os serviços de corte/usinagem existirem, o conteúdo deixa de vender chapa e passa a vender tempo de oficina economizado.
-- Público B2B especializado: marceneiro reconhece na hora quem entende do assunto e quem está repetindo folheto. Precisão técnica aqui é conversão, não firula.
+- [Avaliação visual de 30/11](../referencias/2026-11-30-analise-perfil-instagram.md): identidade boa, mas fixados de 2025, sem vídeo, pouca loja real e pouco MDF.
+- **Levar na tela:** o erro "uma uma" no fixado, o destaque "Guarapes" e a bio genérica.
+- "Parceira operacional do marceneiro" é mais forte que "distribuidora", se o corte e a usinagem existirem.
 
 ## 3. ⚠️ Riscos e alertas
 
-- ⚠️ **Gate de afirmação técnica:** especificação de MDF, ferragem e máquina não se inventa. Errar medida ou aplicação queima credibilidade com público que sabe mais que a gente.
-- ⚠️ **A série está em três estáticos seguidos** (21/09, 28/09, 05/10) porque segunda é post simples no playbook — mas a distribuição-alvo da conta é 45% Reels e 30% carrossel. Se a #04 não mudar de slot/formato, a conta fica refém do estático.
+- ⚠️ **Gate técnico:** medida, aplicação e especificação só com confirmação da MR.
+- ⚠️ Não prometer alcance nem resultado: não temos Insights.
+- ⚠️ Não falar em prazo de Natal antes da resposta 3.
 
 ## 4. 📋 Falta fazer do nosso lado
 

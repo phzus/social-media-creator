@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-11-30 (5) — MR: avaliação visual e pauta
+
+[Avaliação](../clients/mr-distribuidora-mdf/referencias/2026-11-30-analise-perfil-instagram.md) e pauta prontas; planejamento de dezembro aguarda a reunião.
+
 ## 2026-11-30 (4) — Casa das Telhas: estático do Telhão Casalit
 
 [Peça](../clients/casa-das-telhas-campos/conteudo/posts/2026-12-04-telhao-casalit-custo-beneficio.md) a partir de referência de PH.
