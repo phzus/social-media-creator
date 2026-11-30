@@ -32,6 +32,12 @@
 >
 > 📍 Rod. Amaral Peixoto, 156, próximo à Fiat, Araruama/RJ
 
+## Arte (30/11)
+
+- [Versão clara, recorte](../../apresentacoes/2026-11-30-gerador/gerador-cutout.jpg) (recomendada; recorte é **B4T-8000E**)
+- [Versão com a foto da loja](../../apresentacoes/2026-11-30-gerador/gerador-foto.jpg) (**B4T-9000E**)
+- 4:5, 1080×1350. Sem 9:16.
+
 ## Brief de design
 
 - Arte clara, sistema da conta (como o lote de dezembro): fundo claro, azul e laranja.
@@ -40,5 +46,7 @@
 - Atenção à grafia: "Araruama".
 
 ## Pendências
+
+- 🔴 Modelo: o recorte da pasta é B4T-8000E e a foto de 16/11 é B4T-9000E. Confirmar antes de usar o recorte.
 
 - 🟡 Loja confirma o gerador disponível e que indica o modelo pela lista de equipamentos.
