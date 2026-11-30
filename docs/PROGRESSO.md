@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-11-30 (9) — Casa das Telhas: pauta e campanha de Natal
+
+[Direção](../clients/casa-das-telhas-campos/estrategia/2026-12-campanha-natal.md) com dois conceitos e calendário-base.
+
 ## 2026-11-30 (8) — Bruno das Tintas: campanha "Natal de Casa Nova"
 
 [Direção de dezembro](../clients/bruno-das-tintas/estrategia/2026-12-natal-de-casa-nova.md) com as condições de sempre vestidas de Natal, sem promessa de condição exclusiva.

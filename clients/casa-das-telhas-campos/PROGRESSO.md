@@ -1,5 +1,9 @@
 # Progresso — Casa das Telhas Campos
 
+## 2026-11-30 (4) — Pauta de dezembro e campanha de Natal
+
+[Direção](estrategia/2026-12-campanha-natal.md): "Natal do Trenó" (Getúlio Noel, recomendado) ou "Natal debaixo do mesmo teto" (plano B pela fé). [PAUTA](reuniao-mensal/PAUTA.md) refeita.
+
 ## 2026-11-30 (3) — Telhão trocado pela Wave 2 faces branca
 
 PH achou o Telhão batido. [Peça de hoje](conteudo/posts/2026-11-30-telha-wave-2-faces-branca.md), sem preço.

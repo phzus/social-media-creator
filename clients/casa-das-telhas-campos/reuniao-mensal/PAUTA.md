@@ -2,7 +2,7 @@
 
 > Documento vivo e **curado**: é o que PH abre na reunião. O log completo está no [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md). A análise está na [leitura do briefing e do perfil](../referencias/2026-11-05-leitura-briefing-e-perfil.md).
 
-**Última atualização:** 2026-11-06 · **Próxima reunião:** ❓ a marcar · **Última reunião:** [05/11, onboarding](resumos/2026-11-05-resumo-reuniao.md)
+**Última atualização:** 2026-11-30 (dezembro e Natal) · **Próxima reunião:** ❓ a marcar · **Última reunião:** [05/11, onboarding](resumos/2026-11-05-resumo-reuniao.md)
 
 ---
 
@@ -11,18 +11,18 @@
 - **Volume vendido segue sem confirmação:** o documento propõe 4 posts/semana + stories diários + live mensal, e a grade padrão é seg/qua/sex.
 - **A Black tem pressa:** 27 e 28/11, com conteúdo 100% no ar em 27/11. A lista de preços da Black é de Getúlio e costuma atrasar, segundo Rebeca.
 
-## 1. 🔴 Perguntar na próxima conversa
+## 1. 🔴 Perguntar na próxima conversa (foco: dezembro e Natal)
 
-| # | Pergunta | Por que importa (o que destrava) |
+| # | Pergunta | O que destrava |
 |---|---|---|
-| 1 | **Já tem a lista de produtos e preços da Black?** Vai prorrogar até segunda 30? Qual a meta de venda? | É o que falta pro calendário, as artes e a virada de verba na quinta à noite. |
-| 2 | **Pode mandar as cidades com frete grátis?** Tem valor mínimo de nota? | Rebeca quer usar a entrega grátis no tráfego, e sem a lista a peça só pode dizer "consulte a sua cidade". |
-| 3 | **A entrega de vocês é rápida em quantos dias, na prática?** | Só dá pra anunciar "entrega rápida" com um prazo real. Na reunião, Rebeca disse que o concorrente também oferece. |
-| 4 | **O horário é igual nas 3 lojas? Muda em dezembro? E em 20/11, abrem?** | O fixado de horário depende disso. |
-| 5 | **Os 3 endereços do site seguem certos?** E o WhatsApp 99858-4910 é esse mesmo pra todas as artes? | Vão pro fixado de localização, que fica meses no ar. O site ainda diz "6 anos no mercado". |
-| 6 | **Até que horas alguém responde o WhatsApp?** Topam perguntar "como você nos achou?" no atendimento? | A verba vai toda pra esse número, e 308 mil views não dizem quantos compraram. |
-| 7 | **Alguém já rodou anúncio pra vocês antes?** Dá acesso à conta e ao histórico? Qual a verba pra novembro? | Vídeos com 105 mil e 42 mil views e poucas curtidas sugerem anúncio anterior, e esse histórico evita repetir teste. |
-| 8 | **O Telhão 3,66 é de 6 ou 7 mm? Telha e ripa são vendidas por unidade ou metro? O preço vale nas 3 lojas e até quando?** | Muda a arte unitária. |
+| 1 | **A Black do Apocalipse acabou (28 ou 30/11)? Como foi a venda?** | Fecha a campanha e mede |
+| 2 | **Quais condições e preços em dezembro?** 21x, à vista, frete. Tem produto pra puxar ou estoque parado? | Selo e peças de venda |
+| 3 | **Campanha de Natal: Papai Noel pode? Getúlio topa virar Noel na caricatura?** Se não, vamos de "Natal debaixo do mesmo teto" | Escolhe o conceito ([direção](../estrategia/2026-12-campanha-natal.md)) |
+| 4 | **Até que dia dá pra comprar e receber antes do Natal? Quais cidades têm frete grátis?** | Peça de entrega |
+| 5 | **Horário de Natal e Réveillon nas 3 lojas?** | Avisos |
+| 6 | **Quem grava em dezembro?** Getúlio e vendedores topam 4 vídeos? | Vídeos de quarta |
+| 7 | **Telha Wave 2 faces é esmaltada nos dois lados e Cejatel?** E o Telhão 3,66 é 6 ou 7 mm? | Peças de produto |
+| 8 | **O WhatsApp de divulgação é mesmo o 99858-4910?** | CTA de tudo |
 
 ### 1.1 Checklist de onboarding
 
