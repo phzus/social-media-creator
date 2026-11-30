@@ -1,0 +1,24 @@
+{
+ "cliente": "MESTRE DA OBRA",
+ "rodape": "MESTRE DA OBRA · ANDAIME",
+ "capa": {"linha1": "Fachada pronta", "linha2": "pras festas", "lede": "Roteiro de Reels com a Ingrid sobre a locação de andaime."},
+ "como_gravar": [
+  "Gravem na frente da loja, com o andaime montado atrás, mostrando painel, piso e guarda-corpo.",
+  "Celular na vertical e firme. A Ingrid olha pra lente e encosta a mão nas peças que citar.",
+  "Façam 3 tomadas de cada cena, com 1 ou 2 segundos de silêncio antes e depois da fala.",
+  "Gravem também, sem fala, de 3 a 5 segundos cada: o piso visto de cima, a escada, o guarda-corpo de perto e o andaime inteiro com a loja ao fundo.",
+  "Prefiram manhã ou fim de tarde, longe do barulho da rodovia. Mandem o vídeo bruto, sem edição."
+ ],
+ "roteiros": [{
+  "eyebrow": "ROTEIRO · ANDAIME · COM A INGRID",
+  "titulo": "Fachada pra pintar antes das festas",
+  "meta": [["Cenas","05"],["Duração","~30s"],["Formato","Reels"],["CTA","Orçamento no WhatsApp"]],
+  "cenas": [
+   {"titulo":"GANCHO","acao":"Ingrid ao lado do andaime, olhando pra câmera. Texto na tela: FACHADA PRA PINTAR ANTES DAS FESTAS.","fala":"Fachada pra pintar antes das festas pede andaime."},
+   {"titulo":"SOLUÇÃO","acao":"Ela anda ao lado do andaime e encosta nas peças que cita.","fala":"Aqui na Mestre da Obra você aluga o andaime com painel, piso, escada e guarda-corpo."},
+   {"titulo":"BENEFÍCIOS","acao":"Cortes do piso, da escada e do guarda-corpo.","fala":"Com ele, a equipe tem espaço pra trabalhar, deixa o material por perto e alcança a parte mais alta da parede."},
+   {"titulo":"VANTAGEM","acao":"Andaime inteiro com a loja ao fundo.","fala":"Você aluga, usa o tempo da obra e não precisa comprar a estrutura."},
+   {"titulo":"CHAMADA","acao":"Ingrid de frente. Na tela: WhatsApp (22) 99768-8956 · Rod. Amaral Peixoto, 156, perto da Fiat.","fala":"Mande no WhatsApp o que você vai pintar e peça o orçamento do andaime."}
+  ]
+ }]
+}

@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-11-30 (7) — Mestre da Obra: capa corrigida, roteiro do andaime em PDF, sexta 04/12
+
+Vídeo de 02/12 deve atrasar; roteiro pronto pra enviar.
+
 ## 2026-11-30 (6) — Bruno das Tintas: avaliação visual e pauta de Natal
 
 [Pauta](../clients/bruno-das-tintas/reuniao-mensal/PAUTA.md) com condições de dezembro e campanha de Natal. Número de Iguaba diverge entre artes.

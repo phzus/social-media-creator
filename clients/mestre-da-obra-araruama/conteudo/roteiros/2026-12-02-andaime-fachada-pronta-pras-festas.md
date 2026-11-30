@@ -3,7 +3,7 @@
 **Cliente:** mestre-da-obra-araruama · **Data:** quarta 02/12/2026 · **Formato:** vídeo 9:16, ~30s, 5 cenas, na frente da loja com o andaime montado · **Quem fala:** Ingrid, gravada pelo marido
 **Peça do planejamento:** [lote de dezembro, 02/12](../posts/2026-12-02-lote-dezembro-12-pecas.md) · semana "Fachada pronta pras festas" · capa e legenda já aprovadas por PH
 **Objetivo:** pintor e empreiteiro com fachada pra pintar pedem o orçamento do andaime no WhatsApp. Conversão, pode ir pra anúncio ([PADROES §9](../../PADROES.md)).
-**Status:** v1.0, aguarda PH · validador-copy ainda não rodou · **quarta sem vídeo não tem post:** se a Ingrid não gravar até terça 01/12, a peça cai (PH, 24/11) e a arte de sex 04/12 vira a primeira do mês
+**Status:** v1.0 · [PDF pra Ingrid](../../apresentacoes/2026-12-02-roteiro-andaime.pdf) (30/11) · validador-copy não rodou · **atualização PH 30/11:** o vídeo deve atrasar; mandar o roteiro já assim mesmo. A sex 04/12 foi adiantada e pode abrir o mês
 
 ## O que este vídeo não faz
 

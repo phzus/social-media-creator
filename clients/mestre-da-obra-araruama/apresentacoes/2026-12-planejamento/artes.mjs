@@ -9,7 +9,7 @@ const fachada=b64('loja/fachada.jpg','image/jpeg'), patio=b64('loja/fotos-16-11/
 const fontes=fs.readFileSync(path.join(ID,'fontes/barlow.css'),'utf8');
 // m: [arquivo, left, top, width, rotacao, z]   hex: [cx, cy, raio]
 export const PECAS=[
- {n:'01',d:'02/12',tipo:'video',tema:'video',tag:'Andaime',h:['PINTE A FACHADA','COM MAIS ESPAÇO'],a:'E SEGURANÇA',ap:'Alugue andaimes com painel, piso, escada e guarda-corpo.',apw:940,foto:'andaimes-estoque-2',fy:320,m:[],sz:146},
+ {n:'01',d:'02/12',tipo:'video',tema:'video',tag:'Andaime',h:['PINTE A FACHADA','COM MAIS ESPAÇO'],a:'E SEGURANÇA',ap:'Alugue andaimes com painel, piso, escada e guarda-corpo.',apw:940,foto:'andaimes-estoque-1',fy:560,m:[],sz:146},
  {n:'02',d:'04/12',tipo:'arte',tema:'escuro',tag:'Fim de semana',h:['SEXTA, SÁBADO','E DOMINGO'],a:'POR UMA DIÁRIA',ap:'',dias:690,cta:'Reserve pelo WhatsApp',nota:'Consulte os equipamentos participantes.',hex:[540,1110,250],m:[['lixadeira-de-parede',180,880,235],['martelete-18-3kg',425,885,208,0,4],['lavadora-hd-6-15c',680,880,238]],sz:150},
  {n:'03',d:'07/12',tipo:'carrossel',tema:'claro',tag:'Compactador de solo',h:['BATA O CHÃO','COM O SAPINHO'],a:'SEM TANTO ESFORÇO',ap:'Alugue o compactador pra preparar a base do piso ou da calçada.',cta:'Arraste pro lado',hex:[735,985,355],m:[['compactador-sapinho',545,630,445]],sz:126},
  {n:'04',d:'09/12',tipo:'video',tema:'video',tag:'Betoneira 400 L',h:['DEIXE A BETONEIRA','MISTURAR A MASSA'],a:'POR VOCÊ',ap:'Alugue uma betoneira de 400 litros e reduza o trabalho manual.',apw:940,foto:'betoneira-na-frente',fy:320,m:[],sz:138},

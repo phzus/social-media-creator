@@ -1,5 +1,9 @@
 # Progresso — Mestre da Obra Araruama
 
+## 2026-11-30 (2) — Capa do andaime corrigida, roteiro em PDF e sexta adiantada
+
+PH: a capa estava rosa (parede da foto de estoque 2); trocada pela foto 1 e o planejamento regerado. [Roteiro em PDF](apresentacoes/2026-12-02-roteiro-andaime.pdf) e [sexta 04/12](conteudo/posts/2026-12-04-locacao-fim-de-semana.md).
+
 ## 2026-11-30 — Post de segunda: bomba submersível
 
 PH pediu as peças de 30/11. Sem Black e sem preço liberado, então nada de ressaca. [Arte clara](conteudo/posts/2026-11-30-bomba-submersivel-esvazie-a-cisterna.md) v1.1, validada: "ESVAZIE A CISTERNA / SEM FICAR NO BALDE: / ALUGUE A BOMBA SUBMERSÍVEL" (com variante "caixa d'água" se a bomba for só pra água limpa). É descoberta pela dor (§9), com uma máquina do catálogo que nunca saiu e não está no lote de dezembro. 🔴 A loja confirma a disponibilidade e se a bomba serve pra cisterna. O "Aruaruama" dos fixados segue sem correção.
