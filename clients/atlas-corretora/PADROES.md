@@ -221,3 +221,4 @@ Fonte: [mensagem da seguradora, 23/11](referencias/2026-11-23-black-week-tokio-m
 
 - O "até" e o nome da Tokio Marine acompanham sempre o número. Ressalva: "Descontos e condições variam conforme o perfil e a apólice."
 - 🚫 Renovação, cupom, "de/por" em reais e data pros ramos sem prazo.
+- ⚠️ **30/11:** o Auto venceu em 29/11. A arte que a Atlas publicou trazia Empresarial "até 50% OFF", mas o correto é **até 15%**. Ao reaproveitar arte da cliente, conferir número por número contra esta tabela.

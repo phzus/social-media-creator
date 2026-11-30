@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-11-30 — Black Week refeita com as condições vigentes (pedido de PH)
+
+PH mandou o print da arte que a Atlas publicou ("SEGURO TAMBÉM TEM BLACK FRIDAY!", grade 2×2) e pediu a copy só com o que segue valendo. O Auto venceu em 29/11 e saiu. O Residencial (até 50%, até dom 06/12) virou o bloco principal, e Viagem 60% e Empresarial até 15% ficaram. 🔴 **A arte no ar traz Empresarial "até 50% OFF", mas a Tokio Marine mandou até 15%**: é desconto anunciado acima do real, então a publicada precisa ser corrigida ou arquivada. [Peça](conteudo/posts/2026-11-30-black-week-condicoes-vigentes.md).
+
 ## 2026-11-27 — Estático do Seguro Residencial até 06/12 (pedido de PH)
 
 PH pediu uma peça só dos seguros com prazo até 06/12 e que eu inventasse um bom motivo. Só o **Residencial** tem 06/12 confirmado na mensagem da Tokio Marine (Viagem, Empresarial e os demais vieram sem data, então ficaram de fora). Motivo: a Black Friday é hoje e a compra está chegando em casa ("Tudo que você comprou na Black vai ficar em casa. A casa tem seguro?"). Fundo claro e data gigante, pra não repetir a peça preta de 25/11. Sem afirmação de cobertura. [Peça](conteudo/posts/2026-11-27-residencial-black-week-ate-06-12.md) v1.0, validador-copy ainda não rodou. Datas de 27 e 28/11 pesquisadas (Black Friday entra, Dia do Soldado Desconhecido descartado).

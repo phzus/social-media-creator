@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-11-30 (2) — Atlas: Black Week refeita com as condições vigentes
+
+A partir do print da arte publicada pela Atlas: Auto (venceu 29/11) saiu, Residencial até 50% até dom 06/12 virou destaque, Viagem 60% e Empresarial até 15% ficaram. 🔴 A arte no ar traz Empresarial "até 50%" (a Tokio mandou 15%). [Peça](../clients/atlas-corretora/conteudo/posts/2026-11-30-black-week-condicoes-vigentes.md). Também registrada a referência do carrossel de suspense pra BodySkin e CIIL em 18/12 ([fila](FILA-DE-CRIACAO.md)).
+
 ## 2026-11-30 — Posts de segunda: ressaca da Black + plano (20 clientes)
 
 PH pediu as peças do dia, com a Araruama Tintas na "ressaca da Black" (acabou, mas o preço normal tem cara de Black) e o ângulo levado pra outros clientes onde se sustenta. [Quadro do dia](POSTS-2026-11-30.md).

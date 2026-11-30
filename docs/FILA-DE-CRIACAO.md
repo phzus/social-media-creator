@@ -83,8 +83,8 @@
 | Casa das Telhas | 30% à vista, 10% em até 10x, 21x | 28 ou 30/11 | ✍️ seg 23 |
 | Bazar | Fio 1,5 a 184,90 e 2,5 a 254,90 | sem data | ✍️ seg 23 e sex 27 |
 | Bazar | Fio 4,0 mm, rolo 100 m, a partir de 449,90 | sem data | 🎨 arte de PH por loja (23/11) |
-| Atlas | Tokio: Auto até 10% | 29/11 | ✍️ feed qua 25, stories hoje e sáb 28 |
-| Atlas | Tokio: Residencial até 50% (06/12), Viagem 60%, Empresarial até 15% | 06/12 ou sem data | ✍️ · Residencial: [peça solo 27/11](../clients/atlas-corretora/conteudo/posts/2026-11-27-residencial-black-week-ate-06-12.md) v1.0, validador pendente |
+| ~~Atlas~~ | ~~Tokio: Auto até 10%~~ | ~~29/11~~ | vencido. Sai da arte no ar ([refação 30/11](../clients/atlas-corretora/conteudo/posts/2026-11-30-black-week-condicoes-vigentes.md)) |
+| Atlas | Tokio: Residencial até 50% (06/12), Viagem 60%, Empresarial até 15% | 06/12 ou sem data | ✍️ [refação da arte no ar (30/11)](../clients/atlas-corretora/conteudo/posts/2026-11-30-black-week-condicoes-vigentes.md) · 🔴 a arte publicada diz Empresarial **até 50%** (é 15%) · Residencial: [peça solo 27/11](../clients/atlas-corretora/conteudo/posts/2026-11-27-residencial-black-week-ate-06-12.md) |
 | Atlas | Tokio: placas solares e RC obras até 30% | sem data | ⬜ só na legenda |
 | Veneza | Antonella 2,30, 2.100 → 1.899,99 | 29/11 🟡 | ✅ 16/11 (2 perfis) · de novo na [sex 27](../clients/veneza-estofados/conteudo/posts/2026-11-27-black-friday-e-hoje.md) |
 | Veneza | Grécia, 2.000 → 1.799,99 | 29/11 🟡 | ✅ 13/11 (2 perfis) · de novo na [sex 27](../clients/veneza-estofados/conteudo/posts/2026-11-27-black-friday-e-hoje.md) (última chance) |
@@ -125,6 +125,7 @@
 
 ## 3. Histórico
 
+- **2026-11-30 (3):** arte da Black Week da Atlas refeita só com as condições vigentes (Auto venceu em 29/11). A arte publicada traz Empresarial "até 50%", e a Tokio mandou até 15%.
 - **2026-11-30 (2):** PH mandou a referência do carrossel de suspense (@ladybugkids, Natal) pra BodySkin e CIIL, agendado pra 18/12 ou mais perto. Não produzir antes.
 - **2026-11-30:** lote de segunda ([quadro](POSTS-2026-11-30.md)). As ofertas da Black da Araruama (até 28/11) venceram; o feed dela ficou com a ressaca e os preços de novembro. A vacinação a domicílio da CIIL e o enjoo da WT entraram no dia.
 - **2026-11-23 (2):** pedido da dona da BodySkin entrou no topo. Artes da CRB (brita) e da MR (tico-tico) achadas na Downloads.
