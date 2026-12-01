@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 
 ---
 
+## 2026-12-01 — Carrossel de 14/12 refeito com o texto novo de PH
+
+PH trocou os slides do carrossel do telhado, mantendo a capa. O único ajuste no texto dele: "Com nossa empresa" virou "Na Contele". Legenda nova, alinhada ao texto. [Briefing slide a slide](conteudo/posts/2026-12-01-pedido-designer-dezembro.md) e protótipo dos 5 slides em `apresentacoes/2026-12-planejamento/artes-v2/06-carrossel/` (gerados por `carrossel-06.mjs`), com fotos reais da pasta do designer. Caiu a trava do checklist da visita técnica, porque o texto novo não lista o que a visita olha. Nenhuma data de 14/12 tem ponte com a Contele.
+
 ## 2026-12-01 — Produção de dezembro: pedido ao designer, motion de 02 e substitutos
 
 PH: "aprovou tudo já na reunião, bora pra cima com os posts". [Pacote](conteudo/posts/2026-12-01-pedido-designer-dezembro.md) com status de cada peça e prazo do designer. A copy fica como o cliente aprovou.

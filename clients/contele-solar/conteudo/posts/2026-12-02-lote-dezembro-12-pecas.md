@@ -24,7 +24,7 @@
 ## Travas de publicação
 
 - **03 e 12:** só saem com cidade, potência, valores e autorização confirmados pela Contele. Valor "antes" em Coral (PADROES §1).
-- **01:** regra da comissão (valor, quando paga, quem atende). **02, 07 e 08:** sem prazo de instalação confirmado, nada de "fica pronto antes do verão"; na 02, a linha pra quem já tem placa só entra se a Contele fizer ampliação. **05:** etapas da homologação com o Vinicius. **06:** checklist da visita. **08:** resposta pra quem orçou antes do aumento. **09 e 10:** quais modelos seguram câmera, roteador e luz.
+- **01:** regra da comissão (valor, quando paga, quem atende). **02, 07 e 08:** sem prazo de instalação confirmado, nada de "fica pronto antes do verão"; na 02, a linha pra quem já tem placa só entra se a Contele fizer ampliação. **05:** etapas da homologação com o Vinicius. **08:** resposta pra quem orçou antes do aumento. **09 e 10:** quais modelos seguram câmera, roteador e luz.
 
 ---
 
@@ -201,21 +201,15 @@
 
 **Slides:**
 1. Será que o seu telhado serve para energia solar?
-2. Nem todo telhado recebe o mesmo projeto. A incidência de sol e as áreas de sombra influenciam o aproveitamento dos painéis.
-3. A estrutura também importa. É preciso avaliar as condições do telhado, sua inclinação e o espaço disponível para a instalação.
-4. E não é só o telhado. As condições elétricas do imóvel também fazem parte da avaliação.
-5. Você não precisa descobrir tudo isso sozinho. Envie uma foto do seu telhado e informe sua cidade. Nossa equipe orienta você sobre os próximos passos.
+2. Investir em energia solar é uma ótima forma de reduzir a conta de luz. Mas o que realmente faz a diferença na economia é ter o projeto certo.
+3. Nem todo imóvel tem as mesmas condições para receber energia solar. Por isso, instalar painéis sem uma avaliação adequada pode ser um mau negócio.
+4. Afinal, ninguém quer investir em energia solar e continuar pagando mais do que deveria na conta de luz.
+5. Na Contele, cada projeto é pensado para transformar o investimento em economia de verdade. Para começar, basta enviar uma foto do telhado e informar a cidade. Nossa equipe cuida dos próximos passos!
 
 **Legenda:**
-> Antes de saber quantas placas você precisa, é importante entender as características da sua casa.
+> Duas casas na mesma rua podem ter resultados bem diferentes com energia solar. A sombra do prédio vizinho e o espaço que sobra no telhado mudam o projeto, e por isso a Contele olha o imóvel antes de falar em quantidade de placas.
 > 
-> Afinal, um projeto solar não começa pela escolha dos equipamentos.
-> 
-> Começa pela avaliação do imóvel.
-> 
-> Tem dúvidas sobre a viabilidade do seu telhado?
-> 
-> Envie uma foto e informe sua cidade à equipe da Contele.
+> Quer saber se o seu telhado serve? Mande no WhatsApp uma foto dele e o nome da sua cidade. A equipe da Contele, aqui de Araruama, orienta você nos próximos passos.
 > 
 > WhatsApp (22) 98806-0342 · Araruama/RJ
 >

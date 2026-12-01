@@ -28,7 +28,7 @@ let s=`# Lote de dezembro/2026 — Contele Solar · 3 carrosséis, 4 vídeos e 5
 ## Travas de publicação
 
 - **03 e 12:** só saem com cidade, potência, valores e autorização confirmados pela Contele. Valor "antes" em Coral (PADROES §1).
-- **01:** regra da comissão (valor, quando paga, quem atende). **02, 07 e 08:** sem prazo de instalação confirmado, nada de "fica pronto antes do verão"; na 02, a linha pra quem já tem placa só entra se a Contele fizer ampliação. **05:** etapas da homologação com o Vinicius. **06:** checklist da visita. **08:** resposta pra quem orçou antes do aumento. **09 e 10:** quais modelos seguram câmera, roteador e luz.
+- **01:** regra da comissão (valor, quando paga, quem atende). **02, 07 e 08:** sem prazo de instalação confirmado, nada de "fica pronto antes do verão"; na 02, a linha pra quem já tem placa só entra se a Contele fizer ampliação. **05:** etapas da homologação com o Vinicius. **08:** resposta pra quem orçou antes do aumento. **09 e 10:** quais modelos seguram câmera, roteador e luz.
 
 `;
 for(const p of PECAS){const t=T[p.n];s+=`---

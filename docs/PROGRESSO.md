@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-01 (5) — Contele: carrossel de 14/12 com o texto novo de PH
+
+Slides novos de PH, a capa continua a mesma. Saíram o briefing slide a slide pro designer, a legenda nova e o protótipo dos 5 slides ([pedido](../clients/contele-solar/conteudo/posts/2026-12-01-pedido-designer-dezembro.md)).
+
 ## 2026-12-01 (4) — Dezembro de varejo (Araruama Tintas, Maicom, Dijana) + produção da Contele
 
 Formato novo de PH pro varejo com preço variável ([template](../shared/templates/calendario-varejo-com-substitutos.md)): calendário seg/qua/sex, selo de preço em toda peça (🟢 sem preço · 🔵 preço do site · 🟡 depende · 🎬 vídeo), banco de 6 substitutos por cliente com as referências de PH ("a carta está chegando" e "assim ó"). Três lotes de 11 peças + roteiros, cruzados entre si (colisões de laje, 13º e janeiro trocadas) e validados (v1.1). Preço do site da Araruama Tintas e da Bruno salvo em `referencias/`. Contele: [pedido ao designer](../clients/contele-solar/conteudo/posts/2026-12-01-pedido-designer-dezembro.md) do lote aprovado em 30/11.
