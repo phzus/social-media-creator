@@ -9,6 +9,13 @@
 - **A reunião já respondeu:** os prazos de vídeo, quem grava, as obras que entram na retrospectiva (ela manda painéis e economia), o tempo até gerar (~40 dias) e o tempo de orçamento (até 24 h).
 - **Ficou de fora da reunião:** o valor da comissão do Indique e Ganhe (a peça fala só "comissão em dinheiro") e a foto da equipe pro Natal.
 
+## Fotos reais pro designer (01/12)
+Pasta `~/Downloads/(Contele) Dezembro - fotos pro designer/`, com LEIA-ME:
+- **13 recortes em 4K sem texto** tirados dos vídeos da Contele. Os vídeos de setembro são vídeos editados, com legenda e logo gravados; o recorte pega só a faixa de cima, que fica limpa.
+- **9 fotos de drone** em 1280×720, limpas, mas pequenas. Precisam de Super Resolução no Photoshop. Melhor ainda: pedir à Contele o arquivo original do drone.
+- **52 quadros inteiros**, com legenda, pra referência e pro motion.
+- A equipe aparece em 4 recortes, que servem pro Natal se não vier foto nova.
+
 ## Status (prazo do designer: 1 dia útil antes, até 15h)
 
 | Data | Peça | Protótipo | Status | Designer até | O que falta |
