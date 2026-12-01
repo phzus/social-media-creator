@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Celmapel. Topo = mais recente. Entrada por bloc
 
 ---
 
+## 2026-12-01 (2) — Nome corrigido: Thaysa
+
+PH: a esposa do Max é **Thaysa**. Trocado em todos os docs vivos, conteúdos, estratégia e no HTML do planejamento nov–dez. Os registros literais (BRIEFING, briefing recebido e transcrição) ficam como vieram, com nota no BRIEFING. O PDF da pauta com a Joyce escreve "Thays" e precisa ser corrigido antes de ir.
+
 ## 2026-12-01 — Pauta com a Joyce mesclada com a nossa
 
 PH mandou o PDF "Alinhamento de Conteúdo" (7 tópicos: material pro tráfego, rotina, comunicação, carrosséis do Esquenta, Natal e Ano Novo, legenda padrão, gancho padrão). [PAUTA](reuniao-mensal/PAUTA.md) refeita com os 7 tópicos de espinha e as nossas perguntas ainda vivas encaixadas (entrega, WhatsApp, preço do 04/12, horário de festas, personalização, Festival de Fatias, preço vencido no ar). Itens de outubro e da Black saíram. Legenda e gancho padrão viraram [PADROES §17](PADROES.md). Fatos novos: tráfego pago ativo e a Joyce como contato (OQ #59–63).
@@ -20,7 +24,7 @@ PH definiu sazonalidade forte no planejamento futuro (PADROES §16). Nada a prod
 
 - **[Seg 23](conteudo/posts/2026-11-23-confere-o-estoque-sexta-e-black.md):** "CONFERE O ESTOQUE HOJE, QUE SEXTA É BLACK FRIDAY NA CELMAPEL FESTAS!", lista por categoria, sem preço. Substitui o carrossel com preço do plano (preço não chegou).
 - **[Sex 27](conteudo/posts/2026-11-27-e-hoje-black-friday-celmapel.md):** encarte da Black, versão A com slots e B sem preço.
-- Qua 25 segue no plano: Reels da Taísa, "Achadinho de Black Friday".
+- Qua 25 segue no plano: Reels da Thaysa, "Achadinho de Black Friday".
 - [Preços do Esquenta 17–21/11](referencias/2026-11-23-esquenta-black-precos-publicados.md) registrados como vencidos. O encarte Descartável (empurrado de 20/11) ficou sem data, por falta de preço. OQ #57 e #58.
 
 ## 2026-11-17 — Dia da Consciência Negra (sex 20/11): post de homenagem
@@ -52,7 +56,7 @@ PH recebeu o benchmark de 7 perfis (edição base de 04/11) e pediu síntese, o 
 - **Corrigido:** "tutorial não engaja" (26/10) foi lido só por curtida. A festa na escola teve 6,3 mil views e 28 curtidas, no nível de view do Festival. Nota adicionada no plano e na pesquisa de 26/10.
 - **Achado na grade de 05/11:** nenhum post de BF no ar, nem o anúncio de 03/11 nem a lista VIP de 04/11. O repositório não tem peça de novembro.
 - **Também:** v3 do perfil não aplicada, "atacarejo" já em público apesar do §4, "nossas lojas" na legenda de 28/10 e Festival variando de 58 a 217 curtidas por edição.
-- **Propostas pro PH, nenhuma aprovada e nenhuma mudança na grade:** "Quanto custa só um bolinho", "O Max trouxe", "Taísa cobra o Max", tabela de descartável, "A conta da confeiteira" e um dia de captação.
+- **Propostas pro PH, nenhuma aprovada e nenhuma mudança na grade:** "Quanto custa só um bolinho", "O Max trouxe", "Thaysa cobra o Max", tabela de descartável, "A conta da confeiteira" e um dia de captação.
 
 ---
 
@@ -146,7 +150,7 @@ PH pediu o planejamento de nov → dez, "quase como na Atlas", com trend e anál
 **As três apostas:**
 - Natal de quem vende
 - BF "que não muda de preço" com o Max no bastidor
-- Reels de gente (Max e Taísa)
+- Reels de gente (Max e Thaysa)
 
 **Travas (OQ #44–#48):**
 - 🔴 BF fechada até ~10/11.
@@ -175,7 +179,7 @@ PH pediu o planejamento de nov → dez, "quase como na Atlas", com trend e anál
 - **Mecanismo:** defeito que a pessoa já viu → causa → critério de escolha entre duas opções. Não repete memória (12/10), anúncio (14/10) nem calendário (16/10), nem os mecanismos do lote de 19/10 da carteira.
 - **Linha da semana:** confeitaria de quem vende doce, antes da compra de insumo de Halloween (26 a 28/10). Sexta organizou o prazo; segunda ensina a escolher. Frente que não é festa ([PADROES §3](PADROES.md)) e diferencial "duas opções" do Max sem dizer qual é melhor ([§5](PADROES.md)).
 - **Validação (validador-copy):** 3 bloqueantes e 5 importantes, todos aplicados na v2. A mancha branca virou "causa muito comum" (calor e umidade também mancham); "balcão" saiu por não ter fonte; a coluna do nobre ganhou o que ele entrega (sabor, estalo) pra não pender pro fracionado; temperagem restrita a bombom, casca e pirulito; "quanto quer gastar" saiu (insinuava preço).
-- **Travas:** #41 (a loja tem os dois tipos? nome na embalagem; conferência técnica do Max/Taísa) e #40 (foto). Sem preço, marca, horário, endereço, telefone ou "atacado". CTA na loja, não no WhatsApp (#32).
+- **Travas:** #41 (a loja tem os dois tipos? nome na embalagem; conferência técnica do Max/Thaysa) e #40 (foto). Sem preço, marca, horário, endereço, telefone ou "atacado". CTA na loja, não no WhatsApp (#32).
 
 **Atualizado:** [OPEN-QUESTIONS](OPEN-QUESTIONS.md) #40 e #41.
 
@@ -183,7 +187,7 @@ PH pediu o planejamento de nov → dez, "quase como na Atlas", com trend e anál
 
 ## 2026-10-14 — Roteiro de anúncio (Meta Ads): balão, embalagem e confeitaria na mesma loja
 
-[Roteiro](conteudo/roteiros/2026-10-14-anuncio-produtos-principais.md): vídeo 9:16 de ~30s com a Taísa, dois ganchos pra A/B, bloco opcional de preço (só com produto + preço + validade do Max), texto principal, título, botão e mensagem pronta de WhatsApp.
+[Roteiro](conteudo/roteiros/2026-10-14-anuncio-produtos-principais.md): vídeo 9:16 de ~30s com a Thaysa, dois ganchos pra A/B, bloco opcional de preço (só com produto + preço + validade do Max), texto principal, título, botão e mensagem pronta de WhatsApp.
 
 - **Ângulo:** venda dos carros-chefe (balão, embalagem/descartável, doce/confeitaria). A v1, pra dono de comércio ("sem cadastro de distribuidora e sem boleto"), foi recusada por PH: *"bem mais focado na venda dos produtos principais mesmo"*. Fica no git (ebe083b) pra linha de tráfego de comércio.
 - **Validação (validador-copy):** a dor "roda três lojas" saiu por ser falsa (Armazém das Festas e Vivian também vendem confeitaria e descartável); o diferencial ficou em variedade + duas opções. Fala cortada pra caber em 30s; promessas de disponibilidade sem fonte retiradas.
@@ -251,7 +255,7 @@ PH pediu bio, destaques e fixados a partir da estratégia. [Peça](conteudo/post
 - **Bio** que mantém o slogan do cliente e o estende ("Aqui sua festa acontece. E o seu negócio também."), com o atacarejo sem burocracia na última linha. Alternativa sem slogan.
 - **Links** com WhatsApp de atacado por mensagem pronta (separa e conta o lead PJ).
 - **9 destaques** ordenados por missão de compra: Outubro · Achadinhos · Atacarejo · Montamos nos quatro primeiros; stories novos de Atacarejo e Montamos escritos.
-- **3 fixados em Reels:** "Só loja de festa?" (Taísa) · "Compra pra revender?" (Max) · "Quem decide é você" (Taísa, rotativo com a campanha do mês).
+- **3 fixados em Reels:** "Só loja de festa?" (Thaysa) · "Compra pra revender?" (Max) · "Quem decide é você" (Thaysa, rotativo com a campanha do mês).
 
 **Validação de copy (subagent) aplicada (v2):** "mesa e lembrancinha" saíram do Montamos (só cesta tem lastro na reunião) · "sem cadastro" virou "sem cadastro de distribuidora" · "revenda" virou "pro seu comércio" onde o público é açaiteria/lanchonete · CTA do Montamos foi pra loja, porque o atendimento que o Max descreve é presencial · fixado 3 ganhou gancho de escolha ("Qual você leva?") · bio linha 3 virou "Atacarejo sem boleto nem cadastro de distribuidora".
 
@@ -261,7 +265,7 @@ Ficou de fora: preço da cesta contra as empresas de cesta (são clientes PJ da 
 
 ## 2026-10-06 — Onboarding: pasta criada a partir da reunião de 02/10 e do Briefing Estratégico
 
-Cliente novo, prioridade alta. Fontes: **reunião real de onboarding** (Carlos × Max e Taísa, 02/10, transcrição e PDF salvos em [referencias/](referencias/)) e o **Briefing Estratégico** da Lone (fato + hipótese, separados no [BRIEFING.md](BRIEFING.md)).
+Cliente novo, prioridade alta. Fontes: **reunião real de onboarding** (Carlos × Max e Thaysa, 02/10, transcrição e PDF salvos em [referencias/](referencias/)) e o **Briefing Estratégico** da Lone (fato + hipótese, separados no [BRIEFING.md](BRIEFING.md)).
 
 Criados: [BRIEFING.md](BRIEFING.md) · [context.md](context.md) · [PADROES.md](PADROES.md) · [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) · [PAUTA](reuniao-mensal/PAUTA.md) · [resumo da reunião de 02/10](reuniao-mensal/resumos/2026-10-02-resumo-reuniao.md).
 

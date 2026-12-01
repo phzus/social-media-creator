@@ -58,11 +58,11 @@ Os percentuais do gráfico estão certos na conta, mas o 116% da Plastil é um �
 | Tabela de quantidade | ✅ Entra | Barata, não depende de gravação nem de preço |
 | Festival com collab | ✅ Entra | Já existe. Decisão do Max |
 | Fixar gente real | ✅ Entra | Manter o chefinho. Isso revê a v3, que trocava os três |
-| Separar consumidor e profissional | ✅ Já existe | Taísa e Max, desde 06/10 |
+| Separar consumidor e profissional | ✅ Já existe | Thaysa e Max, desde 06/10 |
 | Encarte por necessidade | ✅ Já existe | Sexta do Encarte |
 | "O que cabe em R$ 100" | 🟡 Adapta | Vira "Quanto custa", com preços do Max |
 | Kit por orçamento, kit festa na escola | 🟡 Adapta | [§15](../PADROES.md): a loja não monta kit |
-| Humor com funcionária | 🟡 Adapta | Taísa e Max primeiro. Equipe só com autorização ([§7](../PADROES.md)). Assalto simulado é o limite ([§2](../PADROES.md)) |
+| Humor com funcionária | 🟡 Adapta | Thaysa e Max primeiro. Equipe só com autorização ([§7](../PADROES.md)). Assalto simulado é o limite ([§2](../PADROES.md)) |
 | "Comenta 20, 30 ou 40 que montamos a lista" | 🟡 Adapta | Gera trabalho manual num WhatsApp lento (#32). A lista já vai na peça |
 | Linha pra pequeno negócio com "lucro" | 🟡 Adapta | Sem prometer lucro. Mostrar custo real |
 | Bio com "atacarejo" | ⏸️ Trava | #29 |
@@ -75,12 +75,12 @@ Os percentuais do gráfico estão certos na conta, mas o 116% da Plastil é um �
 
 | Ideia | O que é | Encaixe sugerido | Depende de |
 |---|---|---|---|
-| **Quanto custa "só um bolinho"?** | O gancho já está no ar (04/11). Junta com o formato do PH: vela, forminha, caixa, descartável, preço de cada e total. Mostra que a conta nunca é só de bolo. Depois vira fala da Taísa, com o refrão "era só um bolinho" | Encarte de 13/11 | Preços do Max |
-| **O Max trouxe** | Série numerada: Max chega com a novidade, Taísa prova e reage, e o preço sai na fala dela. Humor com gente que já é rosto da marca | Piloto no spoiler de 18/11. Série com dia fixo só em janeiro | #21, #37, [§6](../PADROES.md) |
-| **Taísa cobra o Max** | O Reels da indústria em forma de conversa: "Max, como é que essa Black vai ser tão barata?" | 11/11 | BF confirmada, [§14](../PADROES.md) |
-| **Quanto de copo, prato e guardanapo pra 10, 20 e 30 pessoas?** | Tabela em arte única, com a premissa escrita. Descartável, fora de festa | 14/12 | Premissa conferida pelo Max ou pela Taísa |
+| **Quanto custa "só um bolinho"?** | O gancho já está no ar (04/11). Junta com o formato do PH: vela, forminha, caixa, descartável, preço de cada e total. Mostra que a conta nunca é só de bolo. Depois vira fala da Thaysa, com o refrão "era só um bolinho" | Encarte de 13/11 | Preços do Max |
+| **O Max trouxe** | Série numerada: Max chega com a novidade, Thaysa prova e reage, e o preço sai na fala dela. Humor com gente que já é rosto da marca | Piloto no spoiler de 18/11. Série com dia fixo só em janeiro | #21, #37, [§6](../PADROES.md) |
+| **Thaysa cobra o Max** | O Reels da indústria em forma de conversa: "Max, como é que essa Black vai ser tão barata?" | 11/11 | BF confirmada, [§14](../PADROES.md) |
+| **Quanto de copo, prato e guardanapo pra 10, 20 e 30 pessoas?** | Tabela em arte única, com a premissa escrita. Descartável, fora de festa | 14/12 | Premissa conferida pelo Max ou pela Thaysa |
 | **A conta da confeiteira** | Confeiteira do Festival mostra quanto gasta de embalagem por unidade. O preço de venda é com ela | 07 ou 09/12 | OK da confeiteira, preços do Max |
-| **Um dia de captação** | Meio período na loja, com Taísa e Max, pra gravar os Reels de novembro e fotografar a lista da v3 §7. Resolve as fotos pedidas e não recebidas (#38-#42) | Antes de 16/11 | Agenda, equipe de produção |
+| **Um dia de captação** | Meio período na loja, com Thaysa e Max, pra gravar os Reels de novembro e fotografar a lista da v3 §7. Resolve as fotos pedidas e não recebidas (#38-#42) | Antes de 16/11 | Agenda, equipe de produção |
 
 ## 7. O que pedir
 

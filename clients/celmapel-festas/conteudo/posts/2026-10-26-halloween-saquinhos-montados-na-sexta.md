@@ -3,7 +3,7 @@
 **Cliente:** celmapel-festas
 **Data planejada:** 2026-10-26 (segunda) · slot de post estratégico leve/educativo
 **Plataforma(s):** Instagram @celmapelfestas (Facebook opcional, mesma arte)
-**Pilar:** Humanizado/alcance (dica prática, voz da Taísa) + território além de festa (doce e embalagem, [PADROES §3](../../PADROES.md))
+**Pilar:** Humanizado/alcance (dica prática, voz da Thaysa) + território além de festa (doce e embalagem, [PADROES §3](../../PADROES.md))
 **Formato:** Estático, 3:4 (1080×1440)
 **Mecanismo:** **antecipação de data**: cena de sábado (a campainha tocando) → a dica que resolve antes (saquinho montado na sexta) → onde comprar as duas coisas juntas.
 
@@ -26,7 +26,7 @@
 **Tom visual:** cena de casa, luz natural, mesa arrumada. Halloween **como cor e detalhe** (laranja-abóbora e preto sobre neutro quente), igual ao sistema de 16/10, sem fantasia.
 
 **Foto (uma, real):**
-- **Preferida:** foto da própria loja ou da Taísa: mãos adultas fechando um saquinho transparente com doces embalados um por um (bala, pirulito, bombom embrulhado, todos sem marca à mostra), com outros saquinhos prontos ao lado numa bandeja ou cesto. Celular na vertical, perto da janela, 10 minutos. Pedido em [OPEN-QUESTIONS #42](../../OPEN-QUESTIONS.md).
+- **Preferida:** foto da própria loja ou da Thaysa: mãos adultas fechando um saquinho transparente com doces embalados um por um (bala, pirulito, bombom embrulhado, todos sem marca à mostra), com outros saquinhos prontos ao lado numa bandeja ou cesto. Celular na vertical, perto da janela, 10 minutos. Pedido em [OPEN-QUESTIONS #42](../../OPEN-QUESTIONS.md).
 - **Fallback:** banco real, vertical. Busca sugerida: "halloween treat bags candy table", "clear cellophane candy bags hands", "wrapped candy bowl halloween".
 - 🚫 **Nunca IA fotorrealista** ([PADROES §6 e §12](../../PADROES.md)) · sem rótulo ou embalagem de marca legível · **sem criança** (nem de costas, nem fantasiada) · sem personagem licenciado · sem caveira realista, sangue ou cena de susto ([§2](../../PADROES.md)) · sem a edição de Halloween do biscoito (marca não confirmada, [#18](../../OPEN-QUESTIONS.md)).
 
@@ -81,9 +81,9 @@ Doce e embalagem você encontra os dois aqui na Celmapel. Compra antes, e a sext
 
 ## Travas antes de subir
 
-- 🟡 **Foto** ([#42](../../OPEN-QUESTIONS.md)): da loja ou da Taísa; sem ela, banco real (nunca IA). Muda a imagem, não a copy.
+- 🟡 **Foto** ([#42](../../OPEN-QUESTIONS.md)): da loja ou da Thaysa; sem ela, banco real (nunca IA). Muda a imagem, não a copy.
 - 🟢 **Sem trava de dado:** a peça não afirma preço, oferta, horário, endereço, telefone, marca nem item específico além das categorias confirmadas (Doces/Bomboniere e Embalagem, site e perfil, [context](../../context.md)): o CTA e o fecho da legenda dizem "doce e embalagem", não "saquinho transparente" nem "doce embalado um por um". "Laço ou fitilho" está só na legenda, como dica de casa, e não promete estoque. A data 30/10 aparece só na legenda, como dia de montar, nunca como prazo de compra.
-- 🟡 **Junto do pedido de foto (#42), perguntar ao Max/Taísa:** a loja tem saquinho transparente e doce embalado individualmente (bala, pirulito, bombom)? Se sim, o CTA pode voltar a nomear o saquinho.
+- 🟡 **Junto do pedido de foto (#42), perguntar ao Max/Thaysa:** a loja tem saquinho transparente e doce embalado individualmente (bala, pirulito, bombom)? Se sim, o CTA pode voltar a nomear o saquinho.
 - 🟡 **Aniversário na mesma semana ([#43](../../OPEN-QUESTIONS.md)):** a peça de aniversário (fim da semana 27–31/10) não deve pôr doce ou embalagem de Halloween como oferta retroativa: quem comprou na segunda seguindo esta peça veria o desconto depois (risco do [PADROES §1](../../PADROES.md)). Perguntar ao Max se a mecânica toca doce ou embalagem; se tocar, esta peça segue sem prazo e a de aniversário anuncia a condição por conta própria.
 
 ## Checagem
@@ -102,11 +102,11 @@ Doce e embalagem você encontra os dois aqui na Celmapel. Compra antes, e a sext
 - ✅ **Headline fecha a ideia sozinha** (condição → instrução; o resultado vem na linha de apoio) e o **CTA está na arte**. Não remete à legenda.
 - ✅ **Coerência entre frases:** campainha não para → correria na tigela → solução na sexta (saquinhos montados com doce embalado) → no sábado é só entregar → onde comprar os dois → comprar antes, montar na sexta (fecha com a dica, sem prazo de loja).
 - ✅ **Anti-IA:** abre em cena, não em "você sabia"; sem "não é X, é Y"; sem tricolon (os itens da foto são do brief, não da copy; legenda lista 2 coisas, doce e embalagem); zero exclamação; fecho em ação; acentuação conferida; sem PT-PT ("criançada", "saquinho", "fitilho" são do RJ).
-- ✅ **Leitura em voz alta, como a Taísa falaria:** "se tiver criança pedindo doce na sua porta no sábado, monta os saquinhos na sexta, na hora da campainha é só entregar." Soa como amiga dando dica.
+- ✅ **Leitura em voz alta, como a Thaysa falaria:** "se tiver criança pedindo doce na sua porta no sábado, monta os saquinhos na sexta, na hora da campainha é só entregar." Soa como amiga dando dica.
 
 ## Antes de subir
 
-- [ ] Pedir a foto ao Max/Taísa hoje (qui 22/10), resposta até sex 23/10, 12h (#42).
+- [ ] Pedir a foto ao Max/Thaysa hoje (qui 22/10), resposta até sex 23/10, 12h (#42).
 - [ ] Brief pro designer até sex 23/10 de manhã, com o fallback de banco.
 - [ ] Envio ao Max até sex 23/10, 15h; publicação seg 26/10 de manhã.
 

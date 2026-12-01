@@ -40,7 +40,7 @@
 - Copy: muita exclamação e emoji, a mesma assinatura com a lista de endereços das lojas, e o aviso "valores podem variar entre as unidades".
 
 **O que a Celmapel tira disso:**
-1. **Max e Taísa contando a história** é o equivalente direto do Reels da fundadora. Cabe na retrospectiva do ano (30/12).
+1. **Max e Thaysa contando a história** é o equivalente direto do Reels da fundadora. Cabe na retrospectiva do ano (30/12).
 2. **Não brigar com escala.** "5 corredores, 150 tipos de bola" é o jogo da Vivian. O da Celmapel é proximidade, loja única e dono atendendo ([benchmark de 07/10](2026-10-07-benchmark-vivian-festas.md)).
 3. **O território livre é a confeitaria de Natal de quem vende.** A Vivian só chega nesse público pelo evento pago. A Celmapel já tem a comunidade: o Festival de Fatias.
 4. **"Natal Praiano"** tem ponte com a Região dos Lagos. Só entra se a loja tiver os itens, e sem copiar o nome da campanha dela.
@@ -57,7 +57,7 @@
 
 | Assunto | Curtidas / coment. |
 |---|---|
-| Contagem regressiva do aniversário, com Max e Taísa (09/06) | 471 / 46 |
+| Contagem regressiva do aniversário, com Max e Thaysa (09/06) | 471 / 46 |
 | Filho dos donos "apresentando a loja" (15/04) | 314 / 98 |
 | Festival de Fatias (24/10, 10/10, 17/10) | 198 / 30 · 163 / 19 · 54 / 2 |
 | Doce coreano, novidade (24/10) | 180 / 16 |

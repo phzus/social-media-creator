@@ -5,7 +5,7 @@
 ## Fatos novos que o PDF traz
 - **A Celmapel investe em tráfego pago**, e a Lone transforma o material em anúncio.
 - **Joyce** é quem grava na loja, manda fotos, vídeos e preços e responde no canal combinado. Não aparecia em nenhum registro até aqui. Papel exato (funcionária, social media da loja, freelancer) a confirmar.
-- Preços enviados "junto com a **Thays**" (nosso registro diz **Taísa**; grafia a confirmar).
+- Preços enviados "junto com a Thays". ✅ O nome certo é **Thaysa** (PH, 01/12); corrigir no PDF.
 - Conteúdos pedidos pro tráfego e não entregues: **delivery, localização, produto com preço**.
 - Posts de enfeite de Natal ("Coleção de Natal", "Mini caixa de isopor") saíram fora do layout e sem legenda padrão.
 

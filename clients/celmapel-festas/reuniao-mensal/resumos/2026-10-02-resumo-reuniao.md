@@ -1,6 +1,6 @@
 # Resumo de reunião — Onboarding · 2026-10-02
 
-**Participantes:** Carlos Augusto (Lone Mídia) · Max e Taísa (Celmapel Festas) · **Duração:** 67 min
+**Participantes:** Carlos Augusto (Lone Mídia) · Max e Thaysa (Celmapel Festas) · **Duração:** 67 min
 **Fontes:** [transcrição](../../referencias/2026-10-02-transcricao-reuniao-onboarding.txt) · [resumo oficial em PDF](../../referencias/2026-10-02-resumo-reuniao-onboarding.pdf)
 **Status:** fonte confirmada (reunião real com o cliente).
 
@@ -18,7 +18,7 @@ Onboarding antecipado a pedido do cliente, que preferiu colocar campanhas no ar 
 - **Grande dor:** o nome "Festas" prende a marca ao sazonal. Max cogitou rebranding; Carlos defendeu testar comunicação mais assertiva antes.
 - **Diferencial:** atendimento consultivo. Monta cesta pro cliente (as duas empresas de cesta da cidade compram os insumos lá). Sempre mostra marca famosa e alternativa mais em conta.
 - **Carros-chefe pro feed:** balões, embalagens descartáveis, doces.
-- **Conteúdo:** ~200 mil views/30 dias, pico 240 mil, tudo vídeo falado; Taísa é quem mais conecta. Assalto simulado viralizou e foi apagado pelos comentários negativos.
+- **Conteúdo:** ~200 mil views/30 dias, pico 240 mil, tudo vídeo falado; Thaysa é quem mais conecta. Assalto simulado viralizou e foi apagado pelos comentários negativos.
 - **Novidade:** Max traz o que ninguém tem na cidade (edição de Halloween de biscoito, 14 sabores de Trento).
 - **Estética:** achadinho, intimista, pouca edição.
 - **Regra de preço:** campanha com tráfego tem preço fixo por ≥ 1 mês, negociado com a indústria.

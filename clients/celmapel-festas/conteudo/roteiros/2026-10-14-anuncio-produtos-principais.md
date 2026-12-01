@@ -6,7 +6,7 @@
 **Público do anúncio:** consumidora de Araruama e região (mãe, decoradora, confeiteira, quem faz doce pra vender)
 **Tipo de conteúdo (mix Lone):** Venda
 **Duração alvo:** ~30s (~74 palavras faladas)
-**Quem grava:** Taísa (achadinho, intimista, produto na mão, [context.md](../../context.md))
+**Quem grava:** Thaysa (achadinho, intimista, produto na mão, [context.md](../../context.md))
 **Objetivo do anúncio:** mensagem no WhatsApp
 
 ---
@@ -90,8 +90,8 @@ Até 2 produtos, de frentes diferentes (ex.: um de balão e um de confeitaria). 
 ## Observações internas (não vão pro cliente)
 
 - **Legenda queimada obrigatória.** Anúncio roda sem som na maior parte das vezes.
-- **"Mais em conta" só com as duas opções na mão** ([PADROES §5](../../PADROES.md)). Se não der pra mostrar as duas, a fala vira "a marca que você já conhece e uma menos conhecida" (palavra do Max). A Taísa nunca diz que uma é melhor nem "igualzinha".
-- **Sem marca de produto na fala nem na tela** ([PADROES §6](../../PADROES.md)). Produto com rótulo: a Taísa fala do tipo ("esse chocolate"), não da marca.
+- **"Mais em conta" só com as duas opções na mão** ([PADROES §5](../../PADROES.md)). Se não der pra mostrar as duas, a fala vira "a marca que você já conhece e uma menos conhecida" (palavra do Max). A Thaysa nunca diz que uma é melhor nem "igualzinha".
+- **Sem marca de produto na fala nem na tela** ([PADROES §6](../../PADROES.md)). Produto com rótulo: a Thaysa fala do tipo ("esse chocolate"), não da marca.
 - **"Mais de 40 mil"** é o número da bio atual (o Max disse 43 mil na reunião).
 - **"Celmapel Festas" por extenso** no gancho A, no CTA e no texto, pra não confundir com a Celmapel Atacarejo ([#29](../../OPEN-QUESTIONS.md)).
 - **Antes de subir a verba:** [#32](../../OPEN-QUESTIONS.md), quem responde a mensagem pronta e em quanto tempo ("WhatsApp lento" é a reclamação mais recente no Google).
@@ -100,5 +100,5 @@ Até 2 produtos, de frentes diferentes (ex.: um de balão e um de confeitaria). 
 
 ## Histórico
 
-- **2026-10-14 (v2.1)** — validação (validador-copy): a dor "roda três lojas" saiu porque é falsa (concorrentes locais também vendem confeitaria e descartável); fala cortada de ~111 pra ~74 palavras; "balão pra festa inteira", "doce de tudo quanto é tipo" e "resolve tudo" saíram (promessa de disponibilidade sem fonte); gancho B deixou de encenar a Taísa como cliente; nome por extenso no CTA.
-- **2026-10-14 (v2)** — refeito com foco na venda dos produtos principais (balão, embalagem, doce), com a Taísa. Substitui a v1 (comércio).
+- **2026-10-14 (v2.1)** — validação (validador-copy): a dor "roda três lojas" saiu porque é falsa (concorrentes locais também vendem confeitaria e descartável); fala cortada de ~111 pra ~74 palavras; "balão pra festa inteira", "doce de tudo quanto é tipo" e "resolve tudo" saíram (promessa de disponibilidade sem fonte); gancho B deixou de encenar a Thaysa como cliente; nome por extenso no CTA.
+- **2026-10-14 (v2)** — refeito com foco na venda dos produtos principais (balão, embalagem, doce), com a Thaysa. Substitui a v1 (comércio).

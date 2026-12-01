@@ -10,7 +10,7 @@
 
 ## Identidade
 
-**Celmapel Festas** — loja de festas e atacarejo em Araruama/RJ, com 43 mil itens e alta rotatividade de novidades. Dono: **Max** (curador de novidades). Rosto dos vídeos: **Taísa**, esposa do Max. **Desde dez/2026:** a conta roda **tráfego pago** com material da loja, e o contato do dia a dia que grava na loja é a **Joyce** (papel a confirmar, OQ #59).
+**Celmapel Festas** — loja de festas e atacarejo em Araruama/RJ, com 43 mil itens e alta rotatividade de novidades. Dono: **Max** (curador de novidades). Rosto dos vídeos: **Thaysa**, esposa do Max. **Desde dez/2026:** a conta roda **tráfego pago** com material da loja, e o contato do dia a dia que grava na loja é a **Joyce** (papel a confirmar, OQ #59).
 
 **Posicionamento a construir (hipótese da Lone, 60–90 dias de teste):** sair de "loja de festas" pra **"lugar de variedade, novidade, preço e solução pra festa, confeitaria, comércio e revenda"**, sem rebranding por enquanto.
 
@@ -32,7 +32,7 @@
 ## Voice & Tone
 
 **Duas vozes, dois públicos:**
-- **Taísa / consumidor:** achadinho, intimista, "olha o que eu achei", pouca edição, como amiga mostrando promoção. Humor espontâneo vale (coco ralado com gôndola vazia).
+- **Thaysa / consumidor:** achadinho, intimista, "olha o que eu achei", pouca edição, como amiga mostrando promoção. Humor espontâneo vale (coco ralado com gôndola vazia).
 - **Max / PJ:** dono falando com dono de comércio — direto, racional, prático (pagamento, nota, volume, facilidade). É aqui que mora a **autoridade** que o cliente pede.
 
 ✅ Serve: pessoa real, fala natural, produto na mão, preço com validade, novidade, duas opções de preço, "Quanto custa" (itens + preço de cada + total). ⚠️ "A gente monta com você" suspenso: PH, 26/10, *"eles não montam caixas nem kits"* ([PADROES §15](PADROES.md)).
@@ -42,7 +42,7 @@
 
 | Pilar | % inicial | O que carrega |
 |---|---|---|
-| Humanizado / alcance | 40% | Taísa, Max, achadinhos, novidades, bastidores, humor |
+| Humanizado / alcance | 40% | Thaysa, Max, achadinhos, novidades, bastidores, humor |
 | Produto / venda | 35% | Produto + preço + validade, encarte inteligente por missão, kits, campanha |
 | Autoridade | 15% | Comparação de opções, economia, como escolher, atendimento consultivo |
 | Marca | 10% | História, equipe, clientes, loja |
@@ -112,4 +112,4 @@ Reuniões de alinhamento: mensal ou quinzenal, a definir.
 
 - **v1.1 (2026-10-07)** — após o [briefing de identidade](referencias/2026-10-07-briefing-identidade-perfil-recebido.md) e a pesquisa de presença pública, benchmark e regras do Instagram: @ conhecido, perfil lido, Celmapel Atacarejo, concorrência local (Armazém, Vivian em São Pedro), dados de contato achados (a confirmar), Google 4,5★, Festival de Fatias e personalização.
 
-- **v1.0 (2026-10-06)** — criado no onboarding, a partir da reunião real de 02/10 (Carlos × Max e Taísa) e do Briefing Estratégico da Lone. Perfil do cliente como cliente (exigente, foco em engajamento/trends/autoridade) informado por PH no mesmo dia.
+- **v1.0 (2026-10-06)** — criado no onboarding, a partir da reunião real de 02/10 (Carlos × Max e Thaysa) e do Briefing Estratégico da Lone. Perfil do cliente como cliente (exigente, foco em engajamento/trends/autoridade) informado por PH no mesmo dia.

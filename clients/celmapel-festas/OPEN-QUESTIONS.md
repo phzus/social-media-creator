@@ -10,7 +10,7 @@ Log completo. O que vale ocupar a reunião está curado em [reuniao-mensal/PAUTA
 [Registro do PDF](referencias/2026-12-01-pauta-alinhamento-conteudo-joyce.md) · [PAUTA](reuniao-mensal/PAUTA.md).
 
 59. 🟡 **Quem é a Joyce** (funcionária, social media da loja, freelancer)? Grava na loja e é o contato do dia a dia, mas não aparecia em nenhum registro.
-60. 🟡 **"Thays" (PDF) ou "Taísa" (nosso registro)?** Conferir a grafia antes de mandar o PDF.
+60. ~~Grafia do nome da esposa do Max~~ ✅ **Thaysa** (PH, 01/12). O registro antigo dizia "Taísa" e o PDF "Thays"; os dois estavam errados.
 61. 🔴 **Preços do "Quanto custa a mesa de Natal" de sex 04/12** (#44b), até qua 02/12 pro designer.
 62. 🟡 **Lista oficial de hashtags da marca** (PADROES §17).
 63. 🟡 **Quem posta hoje no perfil** (os posts de Natal fora do padrão)?
@@ -64,7 +64,7 @@ Log completo. O que vale ocupar a reunião está curado em [reuniao-mensal/PAUTA
 [Peça](conteudo/posts/2026-10-19-bombom-manchado-tipo-de-chocolate.md).
 
 40. 🟡 **Foto da loja pra arte de 19/10:** bombons ou pedaços de chocolate na bancada (um brilhante, um opaco com mancha branca, se tiver), ou chocolate derretido na tigela, ou barras sem rótulo na prateleira de confeitaria. Celular na vertical, sem rosto e sem marca em destaque. Sem ela, banco real (nunca IA).
-41. 🔴 **A loja vende os dois tipos, chocolate nobre e fracionado (ou cobertura)? E qual o nome na embalagem?** A peça diz "a gente mostra os dois". Se só tiver um, sai com o CTA alternativo ("a gente te ajuda a escolher o chocolate"). Pedir também que Max ou Taísa confiram a explicação técnica (temperagem, mancha branca, sabor e textura) antes de publicar. Resposta até **seg 19/10, 12h**.
+41. 🔴 **A loja vende os dois tipos, chocolate nobre e fracionado (ou cobertura)? E qual o nome na embalagem?** A peça diz "a gente mostra os dois". Se só tiver um, sai com o CTA alternativo ("a gente te ajuda a escolher o chocolate"). Pedir também que Max ou Thaysa confiram a explicação técnica (temperagem, mancha branca, sabor e textura) antes de publicar. Resposta até **seg 19/10, 12h**.
 
 
 ## 🟡 2026-10-22 — Post de segunda 26/10 (Halloween, saquinhos montados na sexta)
@@ -116,7 +116,7 @@ Log completo. O que vale ocupar a reunião está curado em [reuniao-mensal/PAUTA
 
 ## 🟡 Dia das Crianças (peça de 12/10)
 
-38. **Foto da mesa pra arte de 12/10.** Taísa ou a equipe monta uma fatia de bolo + guardanapo liso + 2–3 itens da loja (forminha, vela, caixinha de doce) e fotografa na vertical, perto da janela, em 10 minutos (a mão pode ser a da Taísa, sem rosto). **Resposta até qui 08/10, 12h**; sem ela a arte sai com foto de banco real (nunca IA). PH decide se pede ao Max/Taísa ou vai direto de banco. Muda a fonte da imagem, não a copy. [Peça](conteudo/posts/2026-10-12-dia-das-criancas-bolo-no-guardanapo.md).
+38. **Foto da mesa pra arte de 12/10.** Thaysa ou a equipe monta uma fatia de bolo + guardanapo liso + 2–3 itens da loja (forminha, vela, caixinha de doce) e fotografa na vertical, perto da janela, em 10 minutos (a mão pode ser a da Thaysa, sem rosto). **Resposta até qui 08/10, 12h**; sem ela a arte sai com foto de banco real (nunca IA). PH decide se pede ao Max/Thaysa ou vai direto de banco. Muda a fonte da imagem, não a copy. [Peça](conteudo/posts/2026-10-12-dia-das-criancas-bolo-no-guardanapo.md).
 
 ## 🟡 Atacarejo / PJ
 
@@ -129,7 +129,7 @@ Log completo. O que vale ocupar a reunião está curado em [reuniao-mensal/PAUTA
 18. **Marca da edição de Halloween** (Pesadelo, Terror, Sombrio): Itamaraty, "Look" ou outra? Transcrição não é fonte ([PADROES §6](PADROES.md)).
 19. **Plano contratado:** quantos posts/mês, stories inclusos? O Briefing Estratégico propõe 6 posts/semana + stories diários, acima do padrão Lone.
 20. **Quem aprova e em quanto tempo.** Quem envia os preços.
-21. **Taísa e Max: quantos vídeos por semana conseguem gravar?** Quem edita hoje?
+21. **Thaysa e Max: quantos vídeos por semana conseguem gravar?** Quem edita hoje?
 22. **Parceiro de locução/edição** pro "Fecha Mês" (Carlos verifica com o Roberto).
 23. **Vídeos da conta** pro Roberto analisar (pendência do cliente).
 24. **Rebranding × só comunicação** — decisão em aberto; recomendação da Lone é testar comunicação por 60–90 dias.

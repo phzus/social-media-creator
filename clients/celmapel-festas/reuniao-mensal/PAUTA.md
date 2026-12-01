@@ -18,9 +18,8 @@
 - ➕ **O que conta como resultado pra eles** (#8, #51): conversa no WhatsApp, visita, venda, não só view. Se a Joyce não souber, a pergunta vai pro Max.
 
 ### 02 · Rotina: preços, dias na loja, vídeos, roteiro
-- **No PDF:** quem envia os preços (com a Thays), dias na loja, vídeos por semana, roteiro antes de gravar.
+- **No PDF:** quem envia os preços (com a **Thaysa**), dias na loja, vídeos por semana, roteiro antes de gravar.
 - ➕ **[PDF] Preço com antecedência de uma semana e validade escrita** (PADROES §1, BRIEFING). O próprio Max disse em 02/10 que preço de campanha com tráfego fica fixo por pelo menos um mês.
-- ⚠️ **"Thays" ou "Taísa"?** O PDF escreve **Thays**; todo o nosso registro diz **Taísa** (esposa do Max, rosto dos vídeos). Conferir a grafia antes de mandar o PDF.
 
 ### 03 · Comunicação
 - **No PDF:** canal só da Celmapel, prazo de resposta, dia da lista da semana.
@@ -39,7 +38,7 @@
 - ➕ **Personalização faz painel ou balão de Natal e de 2027?** (#47). Vira Reels próprio.
 - ➕ **Tem Festival de Fatias de Natal?** (#48)
 - ➕ O que a loja tem de embalagem de panetone (caixa, cartucho, lata) e de "Natal praiano" (#45).
-- 💡 A sugestão do PDF ("a loja pronta pro fim de ano") **é o Reels da Taísa de qua 02/12 no nosso plano** ("Você de Araruama já começou o Natal?"). Juntar os dois: mesmo vídeo, que serve de anúncio de localização e de temporada.
+- 💡 A sugestão do PDF ("a loja pronta pro fim de ano") **é o Reels da Thaysa de qua 02/12 no nosso plano** ("Você de Araruama já começou o Natal?"). Juntar os dois: mesmo vídeo, que serve de anúncio de localização e de temporada.
 
 ### 06 · Artes, layout e legenda padrão
 - **No PDF:** posts de enfeite de Natal saíram fora do layout e sem legenda padrão. A Joyce manda foto e vídeo, a Lone monta arte e legenda. Legenda padrão em 5 partes (gancho, produto e preço, chamada, localização, hashtags).
@@ -56,12 +55,12 @@ Celmapel Atacarejo e onde o PJ compra (#29), desconto de atacado (#15), bio e fi
 ## 2. 💡 Insights e oportunidades que a Lone observou
 
 - **(01/12) A conta agora roda tráfego pago**, e o gargalo é material: o anúncio depende do que a loja grava. Daí a lista da semana e o roteiro antes.
-- **Duas vozes, dois públicos:** Taísa fala com o consumidor (achadinho, intimista); Max fala com o comerciante (autoridade, prático).
+- **Duas vozes, dois públicos:** Thaysa fala com o consumidor (achadinho, intimista); Max fala com o comerciante (autoridade, prático).
 - **Ninguém publica a regra do atacado.** A Celmapel tem fato confirmado pra publicar.
 - **Nota 4,5 no Google com 1.959 avaliações** é prova social real e pouco usada.
 - 🔴 **Não falar do Armazém das Festas na reunião** (PH, 26/10). Vivian pode, porque o Max a citou.
 - **Utilidade pode ter alcance sem curtida:** o Reels da festa na escola fez 6,3 mil views e 28 curtidas.
-- **Novidade trazida pelo Max com a Taísa reagindo** pode virar série: dupla de donos é coisa que loja grande não copia.
+- **Novidade trazida pelo Max com a Thaysa reagindo** pode virar série: dupla de donos é coisa que loja grande não copia.
 
 ## 3. ⚠️ Riscos e alertas
 
@@ -87,4 +86,4 @@ Nada consolidado. Linha de base dita pelo cliente em 02/10: ~200 mil views em 30
 
 | Data | Resumo |
 |---|---|
-| 2026-10-02 | Onboarding (Carlos × Max e Taísa) — [resumo](resumos/2026-10-02-resumo-reuniao.md) |
+| 2026-10-02 | Onboarding (Carlos × Max e Thaysa) — [resumo](resumos/2026-10-02-resumo-reuniao.md) |

@@ -1,6 +1,6 @@
 # Perfil — bio, destaques e fixados · Celmapel Festas
 
-> ⚠️ **Superada em 2026-10-07 pela [v3](2026-10-07-perfil-bio-destaques-fixados-v3.md)** (carrosséis fixados, perfil real visto, benchmark verificado). **O que segue valendo aqui:** os roteiros em Reels da seção 4, que na v3 viram **Reels de feed** (com o gancho do Reel da Taísa trocado). Bio, destaques, links e fixados vigentes estão na v3, não aqui.
+> ⚠️ **Superada em 2026-10-07 pela [v3](2026-10-07-perfil-bio-destaques-fixados-v3.md)** (carrosséis fixados, perfil real visto, benchmark verificado). **O que segue valendo aqui:** os roteiros em Reels da seção 4, que na v3 viram **Reels de feed** (com o gancho do Reel da Thaysa trocado). Bio, destaques, links e fixados vigentes estão na v3, não aqui.
 
 **Cliente:** celmapel-festas · **Data:** 2026-10-06 · **Pedido:** PH, "usar nossa estratégia pra fazer os destaques, bio e fixados" · **Base:** reunião de 02/10 ([resumo](../../reuniao-mensal/resumos/2026-10-02-resumo-reuniao.md)) + [Briefing Estratégico](../../referencias/2026-10-02-briefing-estrategico-recebido.md) · **Aplicação:** quem tiver acesso ao Instagram da Celmapel, depois do OK do Max.
 
@@ -74,20 +74,20 @@ Os quatro primeiros aparecem sem rolar no celular. Por isso a ordem é: **campan
 | # | Nome | Pra quem | O que entra | Manutenção |
 |---|---|---|---|---|
 | 1 | **Outubro** | Todo mundo | Campanha vigente: Mês do Aniversário, mecânicas, ofertas com validade, datas (12/10, 15/10, 31/10) | Renomeia todo mês ("Novembro", "Natal"…). Tudo com preço vencido sai no fim da campanha |
-| 2 | **Achadinhos** | Público atual | Taísa mostrando o que chegou e o que está com preço bom: novidades da curadoria do Max (sabores de Trento, edição de Halloween), achados de preço | Revisão todo dia 1º: preço vencido sai ([PADROES §1](../../PADROES.md)) |
+| 2 | **Achadinhos** | Público atual | Thaysa mostrando o que chegou e o que está com preço bom: novidades da curadoria do Max (sabores de Trento, edição de Halloween), achados de preço | Revisão todo dia 1º: preço vencido sai ([PADROES §1](../../PADROES.md)) |
 | 3 | **Atacarejo** | Comércio / revenda | Como comprar em quantidade sem burocracia (stories abaixo) | Fixo. Atualiza quando houver regra de atacado confirmada |
 | 4 | **Montamos** | Quem vai montar uma cesta | Atendimento consultivo e as duas opções de preço (stories abaixo) | Fixo. Soma vídeo novo de cesta montada quando houver |
 | 5 | **Doces** | Festa, revenda, açaí/sorvete | Doces e guloseimas, produto + preço com validade, vídeos curtos | Revisão todo dia 1º |
 | 6 | **Confeitaria** | Confeiteiras, quem faz doce pra vender | Insumos (chocolate, confeitos, formas, tubetes…), conforme o cliente mandar | Revisão todo dia 1º |
 | 7 | **Embalagens** | Lanchonete, restaurante, açaiteria, festa | Embalagens e descartáveis, inclusive caixa fechada | Revisão todo dia 1º |
 | 8 | **Balões** | Festa, decoradoras | Balões de látex, temáticos, decoração de tema | Revisão todo dia 1º |
-| 9 | **A loja** | Quem vai visitar | Endereço, horário, como chegar, fachada, formas de pagamento **[a confirmar]**, Max e Taísa se apresentando | Fixo |
+| 9 | **A loja** | Quem vai visitar | Endereço, horário, como chegar, fachada, formas de pagamento **[a confirmar]**, Max e Thaysa se apresentando | Fixo |
 
-**Por que não tem "Chegou" separado:** novidade e achadinho são o mesmo gesto da Taísa ("olha o que eu achei"). Dois destaques pro mesmo formato dividiriam a audiência.
+**Por que não tem "Chegou" separado:** novidade e achadinho são o mesmo gesto da Thaysa ("olha o que eu achei"). Dois destaques pro mesmo formato dividiriam a audiência.
 
 ### Capas
 
-- **Foto real do produto-símbolo** de cada categoria, recortada, sobre fundo na cor da marca, com a mesma composição em todas: balão (Balões), caixa fechada de copos (Atacarejo — a imagem do "ninguém pensa em ir lá comprar a caixa de copo"), cesta montada pela equipe (Montamos), fachada (A loja), Taísa (Achadinhos).
+- **Foto real do produto-símbolo** de cada categoria, recortada, sobre fundo na cor da marca, com a mesma composição em todas: balão (Balões), caixa fechada de copos (Atacarejo — a imagem do "ninguém pensa em ir lá comprar a caixa de copo"), cesta montada pela equipe (Montamos), fachada (A loja), Thaysa (Achadinhos).
 - 🚫 Ícone de banco de imagem (carrinho, presente de emoji, balão desenhado) e marca de fabricante em destaque na capa.
 - Precisa da identidade visual da Celmapel (logo, cores, fonte) — [OPEN-QUESTIONS](../../OPEN-QUESTIONS.md).
 
@@ -116,15 +116,15 @@ O atendimento que o Max descreve é presencial ("olha no teu olho"), por isso o 
 ## 4. Fixados (3, todos em Reels)
 
 Fixado é **evergreen**: fica meses no topo do grid. Trend vai pro feed, não pro fixado. Os três foram escritos pra durar e pra que cada um responda uma pergunta de quem acabou de chegar:
-1. **O que é a Celmapel?** (Taísa)
+1. **O que é a Celmapel?** (Thaysa)
 2. **Dá pra comprar pro meu comércio?** (Max)
-3. **Por que comprar aqui?** (Taísa, rotativo)
+3. **Por que comprar aqui?** (Thaysa, rotativo)
 
 **Por que Max no fixado 2:** dono falando com dono de comércio é a autoridade que o cliente pede, e separa as duas linhas de comunicação que o Briefing propõe (consumidor intimista × comércio racional).
 
 **Gravação (quem grava é a própria loja):** celular na vertical, na altura do rosto, perto. Grava cada bloco inteiro, com 1–2 segundos de silêncio antes e depois da fala, e repete o bloco se errar, em vez de emendar. Pouca edição é o estilo da conta; o corte só tira o respiro.
 
-### Fixado 1 — "Você acha que a Celmapel é só loja de festa?" (Taísa, 30–40s)
+### Fixado 1 — "Você acha que a Celmapel é só loja de festa?" (Thaysa, 30–40s)
 
 | Bloco | Fala | Texto na tela |
 |---|---|---|
@@ -168,7 +168,7 @@ Fixado é **evergreen**: fica meses no topo do grid. Trend vai pro feed, não pr
 
 ### Fixado 3 — rotativo
 
-**Agora: "Qual você leva?" (Taísa, 20–25s)**
+**Agora: "Qual você leva?" (Thaysa, 20–25s)**
 
 | Bloco | Fala | Texto na tela |
 |---|---|---|
@@ -206,7 +206,7 @@ Fixado é **evergreen**: fica meses no topo do grid. Trend vai pro feed, não pr
 - [ ] 🔴 @, endereço completo, horário, formas de pagamento, WhatsApp (e se há número de atacado), link do catálogo, link do Google Maps.
 - [ ] 🔴 OK do Max na bio (slogan estendido e a palavra "atacarejo") e na troca dos fixados atuais.
 - [ ] 🟡 Identidade visual (logo, cores, fonte) pras capas dos destaques.
-- [ ] 🟡 Gravações: fixado 1 e 3 (Taísa), fixado 2 (Max); stories de Atacarejo e Montamos.
+- [ ] 🟡 Gravações: fixado 1 e 3 (Thaysa), fixado 2 (Max); stories de Atacarejo e Montamos.
 - [ ] Nenhum colchete no que vai ao ar.
 
 ## Histórico de revisões

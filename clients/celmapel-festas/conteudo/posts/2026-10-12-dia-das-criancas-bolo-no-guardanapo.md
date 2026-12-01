@@ -25,7 +25,7 @@
 - **Enquadramento:** de cima (flat lay) ou 3/4 baixo, vertical. A mão e a fatia ocupam o centro; a área limpa da foto fica no terço inferior pra receber o texto.
 
 **Origem da foto (decisão de execução):**
-- **Opção A, melhor resultado, mas só se chegar a tempo (qui 08/10, 12h):** a própria loja monta a mesa (Taísa ou equipe, 10 minutos, celular na vertical, perto da janela) com produto da loja. É a que dá a cara "só a Celmapel tem" e ainda entra no acervo de fotos da [v3 §7](2026-10-07-perfil-bio-destaques-fixados-v3.md). A mão pode ser a da Taísa (sem rosto na foto). Pedido ao cliente: [OPEN-QUESTIONS #38](../../OPEN-QUESTIONS.md), resposta até **qui 08/10, 12h**.
+- **Opção A, melhor resultado, mas só se chegar a tempo (qui 08/10, 12h):** a própria loja monta a mesa (Thaysa ou equipe, 10 minutos, celular na vertical, perto da janela) com produto da loja. É a que dá a cara "só a Celmapel tem" e ainda entra no acervo de fotos da [v3 §7](2026-10-07-perfil-bio-destaques-fixados-v3.md). A mão pode ser a da Thaysa (sem rosto na foto). Pedido ao cliente: [OPEN-QUESTIONS #38](../../OPEN-QUESTIONS.md), resposta até **qui 08/10, 12h**.
 - **Opção B, padrão no brief de hoje (a A só substitui se chegar):** foto de banco, real, vertical, sem pessoa identificável. 🚫 **Nunca IA fotorrealista** de bolo, mão ou produto de marca ([PADROES §6](../../PADROES.md)).
 - Referência Pinterest: o banco da Lone não tem loja de festa (v3 §6). Busca sugerida pra PH: "birthday cake slice napkin flat lay", "party table aftermath photography". "No espírito disso", nunca "igual a esse".
 
@@ -124,12 +124,12 @@ As respostas da tela 1 servem de insumo pro Max (curador de novidades de doce): 
 - ✅ **CTA escolhido de propósito:** **marcar quem embrulhava o seu** (engajamento e compartilhamento), sem CTA de conversão. Motivos: não há oferta confirmada, o horário do feriado é desconhecido, e a data não é hora de empurrar "chama no WhatsApp". É a leitura certa pro cliente que pede engajamento: o resultado desta peça se mede por marcação, compartilhamento, comentário e visita ao perfil, não por view ([PADROES §2](../../PADROES.md)).
 - ✅ **Não repete peça que já está no ar:** o post de 28/09 foi sobre lembrancinhas de Dia das Crianças pra montar. Esta peça não toca lembrancinha nem produto.
 - ✅ **Anti-IA:** sem fragmentação, sem "Não é X. É Y.", sem tricolon no texto, uma exclamação só (a última linha da legenda), sem abertura clichê ("lembra de..."), sem save-bait com julgamento ("marca quem embrulhava o seu" é neutro). Acentuação PT-BR conferida.
-- ✅ **Leitura em voz alta** como a Taísa falaria: *"você voltava da festa com um pedaço de bolo no guardanapo, e agora é você quem embrulha."* Soa como conversa. ("Agora", e não "hoje": com a etiqueta "12 de outubro" no topo, "hoje" presumia que a leitora estava embrulhando bolo naquele dia; o "hoje" fica só na legenda.)
+- ✅ **Leitura em voz alta** como a Thaysa falaria: *"você voltava da festa com um pedaço de bolo no guardanapo, e agora é você quem embrulha."* Soa como conversa. ("Agora", e não "hoje": com a etiqueta "12 de outubro" no topo, "hoje" presumia que a leitora estava embrulhando bolo naquele dia; o "hoje" fica só na legenda.)
 
 ### ⚠️ Duas ressalvas honestas
 
 1. **Teste "troque o nome da loja".** A primeira frase (a memória) vale pra qualquer loja de festa. É isso que faz a peça render marcação, mas não é o que só a Celmapel pode dizer. O que é dela: o público (quem embrulha hoje é a cliente dela), o giro, a ponte pra embalagem no fecho, e a **foto montada com o produto da loja** (opção A). Se a opção A não rolar e a foto for de banco, a peça fica mais genérica do que o ideal. É por isso que a A é a preferida.
-2. **A memória é de todo mundo, não é regional.** "Bolo no guardanapo" é brasileiro, não de Araruama. Se o Max ou a Taísa tiverem um detalhe local da festa de criança da região (um doce, um costume), vale trocar a primeira frase e a pergunta do story 1 por ele. Não inventei nenhum.
+2. **A memória é de todo mundo, não é regional.** "Bolo no guardanapo" é brasileiro, não de Araruama. Se o Max ou a Thaysa tiverem um detalhe local da festa de criança da região (um doce, um costume), vale trocar a primeira frase e a pergunta do story 1 por ele. Não inventei nenhum.
 
 ---
 
@@ -147,6 +147,6 @@ As respostas da tela 1 servem de insumo pro Max (curador de novidades de doce): 
 
 ## Histórico de revisões
 
-- **2026-10-07 v2:** após validação de copy (sem bloqueante). Arte: "Hoje é você quem embrulha" → "Agora é você quem embrulha". Legenda: abre no detalhe que só ela traz (cobertura grudada no papel) em vez de repetir a memória da arte; "são com a Celmapel" (3ª pessoa) → "a gente tem aqui"; o CTA "Marca aqui quem embrulhava o seu" passou a ser a última linha. Alt text sem "em Araruama" (só vale com a foto da loja). **Cronograma da foto:** a opção A (Taísa monta a mesa) chega qui 08/10 12h, mas o envio ao Max é qui 08/10 até 15h e o designer precisa de 1 dia útil, então na prática a arte sai na sexta sem margem. Recomendação: brief ao designer **hoje já com foto de banco como padrão**; a foto da Taísa só substitui se chegar até qui 12h e o designer ainda tiver tempo. Só a opção A deixa a peça "da Celmapel"; com banco, o texto serve a qualquer loja de festa (a peça reconhece o limite).
+- **2026-10-07 v2:** após validação de copy (sem bloqueante). Arte: "Hoje é você quem embrulha" → "Agora é você quem embrulha". Legenda: abre no detalhe que só ela traz (cobertura grudada no papel) em vez de repetir a memória da arte; "são com a Celmapel" (3ª pessoa) → "a gente tem aqui"; o CTA "Marca aqui quem embrulhava o seu" passou a ser a última linha. Alt text sem "em Araruama" (só vale com a foto da loja). **Cronograma da foto:** a opção A (Thaysa monta a mesa) chega qui 08/10 12h, mas o envio ao Max é qui 08/10 até 15h e o designer precisa de 1 dia útil, então na prática a arte sai na sexta sem margem. Recomendação: brief ao designer **hoje já com foto de banco como padrão**; a foto da Thaysa só substitui se chegar até qui 12h e o designer ainda tiver tempo. Só a opção A deixa a peça "da Celmapel"; com banco, o texto serve a qualquer loja de festa (a peça reconhece o limite).
 
 - **2026-10-07 v1:** primeira escrita, a pedido de PH, no lote de Dia das Crianças (12/10).

@@ -191,7 +191,7 @@ PH pediu os posts da semana. Um fork por grupo de clientes, 3 validador-copy no 
 | Império | [Plugue de 20 A](../clients/imperio-material-de-construcao/conteudo/posts/2026-11-23-plugue-de-20-na-tomada-de-10.md) | [Legenda do Reels](../clients/imperio-material-de-construcao/conteudo/posts/2026-11-25-legenda-reels-black-tinta.md) | [Reforma adiada](../clients/imperio-material-de-construcao/conteudo/posts/2026-11-27-a-reforma-adiada-entrou-na-black.md) |
 | Mestre da Obra | [Dia da laje](../clients/mestre-da-obra-araruama/conteudo/posts/2026-11-16-dia-da-laje-nao-tem-segunda-chance.md) (não saiu em 16/11) | — | [Segurança do Trabalho](../clients/mestre-da-obra-araruama/conteudo/posts/2026-11-27-dia-da-seguranca-do-trabalho-andaime.md) |
 | CRB | [125 blocos](../clients/casas-rio-bahia/conteudo/posts/2026-11-23-parede-de-10-metros-125-blocos.md) | — | [Quanto custa o bloco](../clients/casas-rio-bahia/conteudo/posts/2026-11-27-quanto-custa-o-bloco-da-parede.md) |
-| Celmapel | [Confere o estoque](../clients/celmapel-festas/conteudo/posts/2026-11-23-confere-o-estoque-sexta-e-black.md) | Reels da Taísa | [Encarte Black](../clients/celmapel-festas/conteudo/posts/2026-11-27-e-hoje-black-friday-celmapel.md) |
+| Celmapel | [Confere o estoque](../clients/celmapel-festas/conteudo/posts/2026-11-23-confere-o-estoque-sexta-e-black.md) | Reels da Thaysa | [Encarte Black](../clients/celmapel-festas/conteudo/posts/2026-11-27-e-hoje-black-friday-celmapel.md) |
 | Casa das Telhas | [Três condições](../clients/casa-das-telhas-campos/conteudo/posts/2026-11-23-black-do-apocalipse-tres-condicoes.md) | 5 vídeos prontos | [Telha a R$ 1,69](../clients/casa-das-telhas-campos/conteudo/posts/2026-11-27-black-do-apocalipse-telha-a-1-69.md) |
 | Bazar | [Fio 1,5 e 2,5](../clients/bazar-ribeiro/conteudo/posts/2026-11-23-fio-da-luz-1-5-fio-da-tomada-2-5.md) | — | [R$ 1,85 o metro](../clients/bazar-ribeiro/conteudo/posts/2026-11-27-fio-no-rolo-sai-1-85-o-metro.md) |
 | ROP | fixado 1 falta o WhatsApp de Campos | 3 vídeos prontos | — |
@@ -1045,7 +1045,7 @@ Estático educativo: "O cliente aprovou a cor na amostra. No móvel pronto, jura
 
 ## 2026-10-14 — Celmapel: roteiro de anúncio dos produtos principais (Meta Ads)
 
-Vídeo de ~30s com a Taísa: balão, embalagem e confeitaria na mesma loja, marca conhecida × mais em conta. Substitui a v1 (anúncio pra comércio), recusada por PH. Passou por validador-copy. Trava pra subir verba: #32. Detalhes em [clients/celmapel-festas/PROGRESSO.md](../clients/celmapel-festas/PROGRESSO.md).
+Vídeo de ~30s com a Thaysa: balão, embalagem e confeitaria na mesma loja, marca conhecida × mais em conta. Substitui a v1 (anúncio pra comércio), recusada por PH. Passou por validador-copy. Trava pra subir verba: #32. Detalhes em [clients/celmapel-festas/PROGRESSO.md](../clients/celmapel-festas/PROGRESSO.md).
 
 ---
 
@@ -1119,7 +1119,7 @@ PH: *"Dia 12 é feriado de Dia das Crianças, vamos fazer as artes comemorativas
 - **Peça "vizinha" que não existe como arquivo** em três contas: CIIL (Espondilite, 06 da série), BodySkin (carrossel de limpeza de pele de 12/10 e Reels de 14/10) e Atlas (Dia do Corretor de Seguros). A convivência feed × stories de cada peça de Dia das Crianças depende delas; hoje a de data pode ser a única pronta.
 - **Max Contabilidade:** sem Instagram conhecido, a peça não tem onde sair; se o canal não chegar até qui 08/10, é arquivada.
 - **Lagos Padrão:** PH decide se a cena "criança olhando içamento de munck" é aceitável (a peça não afirma distância segura; alternativa registrada no arquivo).
-- **Celmapel:** foto da mesa (Taísa) não cabe no cronograma — brief ao designer já com foto de banco, a da loja só substitui se chegar até qui 12h.
+- **Celmapel:** foto da mesa (Thaysa) não cabe no cronograma — brief ao designer já com foto de banco, a da loja só substitui se chegar até qui 12h.
 - **Bazar:** "Hoje ela pode esperar" é neutro no fato mas não na intenção se a loja abrir em 12/10 (OQ #16).
 - **Império:** primeira peça de humor da conta; sem aprovador definido (OQ #10); criado PADROES.md novo (v1.1 corrigido pela validação).
 - **Dijana:** cidade segue pendente (OQ #8); "Porto da Roça" é bairro de Saquarema segundo conhecimento externo, não verificado.
@@ -1154,9 +1154,9 @@ Três coisas que valem pra além da Celmapel: (1) **dado básico de cliente loca
 
 ## 2026-10-06 (5) — Celmapel Festas: onboarding + bio, destaques e fixados
 
-Cliente novo (loja de festas + atacarejo, Araruama, 43 mil itens). Pasta criada a partir da **reunião real de 02/10** (Carlos × Max e Taísa) e do Briefing Estratégico: [clients/celmapel-festas/](../clients/celmapel-festas/). PH: cliente exigente, focado em engajamento, trends e autoridade.
+Cliente novo (loja de festas + atacarejo, Araruama, 43 mil itens). Pasta criada a partir da **reunião real de 02/10** (Carlos × Max e Thaysa) e do Briefing Estratégico: [clients/celmapel-festas/](../clients/celmapel-festas/). PH: cliente exigente, focado em engajamento, trends e autoridade.
 
-Primeira entrega: [bio, destaques e fixados](../clients/celmapel-festas/conteudo/posts/2026-10-06-bio-destaques-fixados.md). Bio estende o slogan do cliente ("Aqui sua festa acontece. E o seu negócio também."), 9 destaques por missão de compra com Atacarejo e Montamos à vista, 3 fixados em Reels (Taísa pro consumidor, Max pro comerciante). Travada por dados básicos (@, endereço, WhatsApp) e OK do Max.
+Primeira entrega: [bio, destaques e fixados](../clients/celmapel-festas/conteudo/posts/2026-10-06-bio-destaques-fixados.md). Bio estende o slogan do cliente ("Aqui sua festa acontece. E o seu negócio também."), 9 destaques por missão de compra com Atacarejo e Montamos à vista, 3 fixados em Reels (Thaysa pro consumidor, Max pro comerciante). Travada por dados básicos (@, endereço, WhatsApp) e OK do Max.
 
 ---
 

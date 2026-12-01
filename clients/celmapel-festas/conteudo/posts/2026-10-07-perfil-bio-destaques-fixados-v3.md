@@ -127,7 +127,7 @@ Links prontos com a mensagem codificada:
 | 4 | **EMBALAGENS** | Lanchonete, açaiteria, restaurante, festa | Caixa fechada e embalagem de giro · 3–4 itens · como pedir | DESCARTÁVEIS, CAIXAS |
 | 5 | **FESTA** | Festa, decoradoras | **Temas** primeiro (é o que já tem de mais forte) · balões · decoração | TEMAS, BALÕES ×4, VELAS (a parte de festa) |
 | 6 | **DOCES** | Festa, revenda, açaí e sorvete | Doces de complemento · bomboniere · novidades | DOCES |
-| 7 | **NOVIDADES** | Quem acompanha | A Taísa ou o Max mostrando **o que chegou** (no máximo 10 stories; o mais velho sai) | — (novo) |
+| 7 | **NOVIDADES** | Quem acompanha | A Thaysa ou o Max mostrando **o que chegou** (no máximo 10 stories; o mais velho sai) | — (novo) |
 | 8 | **COMO COMPRAR** | Quem vai visitar ou pedir | Endereço e rota · horário · pagamento, retirada e entrega · WhatsApp | — (novo) |
 
 **Por que essa ordem:** só os **4 primeiros aparecem sem rolar**. Vão **ofertas** (venda agora), **atacado** (a percepção a mudar) e **confeitaria + embalagens** (as duas frentes que não são festa). Festa e doces já são o que a conta é conhecida por ter. Na versão do briefing, ATACAREJO ficava em 6º e ninguém via.
@@ -177,7 +177,7 @@ Revisão todo **dia 1º**: preço e oferta vencidos saem ([PADROES §1](../../PA
 - **Medida:** **1080×1440 (3:4)**, que o Instagram aceita nativamente desde mai/2025 e não corta no grid (que é 3:4). Se o agendador não subir 3:4, usar 1080×1350 e **manter capa, texto e rosto dentro dos 1012 px do centro** (o grid corta ~34 px de cada lado).
 - **Slide 2 também é gancho.** Se a pessoa não desliza, o Instagram costuma reapresentar o carrossel **começando pelo slide 2** (Mosseri). Cada slide 2 abaixo funciona sozinho, com um rótulo pequeno no topo.
 - **Ordem no grid:** da esquerda pra direita, 1, 2, 3. **Conferir no app qual ordem de fixação produz isso** (o último fixado costuma ir pra frente).
-- **Foto e vídeo cabem no mesmo carrossel.** Opcional: um clipe de 5–8 s da Taísa ou do Max na capa do fixado 2.
+- **Foto e vídeo cabem no mesmo carrossel.** Opcional: um clipe de 5–8 s da Thaysa ou do Max na capa do fixado 2.
 - **Legenda de cada um** abre com o gancho, traz o endereço e **"Araruama"**: o Instagram passou a deixar o Google indexar posts públicos de conta profissional (alcance no Brasil não confirmado), e a cidade ajuda a busca interna. **Texto alternativo** em cada slide, com a cidade.
 - **Os três não repetem gancho nem fecho**, porque ficam lado a lado. Cada um tem **um trabalho no CTA**: o fixado 1 pede o **seguir**, o 2 leva ao **atendimento** (loja ou WhatsApp) e o 3 dá o **endereço e o pedido**.
 - **Texto na arte:** a capa tem **no máximo 10 palavras**; slide de miolo, **título curto + uma linha de apoio, até ~20 palavras**. O resto vai na legenda.
@@ -188,7 +188,7 @@ Revisão todo **dia 1º**: preço e oferta vencidos saem ([PADROES §1](../../PA
 - **Paleta e tipografia:** da identidade da Celmapel (logo, cores e fonte ainda pendentes, #5).
 - **Hierarquia:** um elemento principal por slide; texto curto na arte (limites no item acima), o resto na legenda.
 - **Imagens:** foto real da loja e dos produtos (lista no §7). 🚫 Banco de imagem, **IA recriando embalagem de marca** ([PADROES §6](../../PADROES.md)), textão central, layout simétrico forçado.
-- **Pessoas:** Taísa e Max; cliente ou criança identificável só com autorização ([PADROES §7](../../PADROES.md)).
+- **Pessoas:** Thaysa e Max; cliente ou criança identificável só com autorização ([PADROES §7](../../PADROES.md)).
 - **Referências Pinterest:** o banco da Lone **só tem farmácia, saúde e skincare**. A mais próxima é `farmacia/` (posts institucionais de horário e localização), útil só pro fixado 3. **PH, antes do brief, curar 2–3 referências de loja de festas, confeitaria ou atacarejo** (busca sugerida: "party supply store instagram carousel", "bakery supply store instagram", "wholesale store instagram post"). "No espírito disso", nunca "igual a esse".
 
 ### Fixado 1 — "O que a Celmapel tem pra você" (5 slides)
@@ -227,7 +227,7 @@ Revisão todo **dia 1º**: preço e oferta vencidos saem ([PADROES §1](../../PA
 
 | Slide | Rótulo | Texto na arte | Imagem |
 |---|---|---|---|
-| **1 (capa)** | — | **Você não precisa chegar sabendo o que comprar.**<br>*Na Celmapel, a gente ajuda a escolher.* | O Max, a Taísa ou um atendente atendendo, foto real |
+| **1 (capa)** | — | **Você não precisa chegar sabendo o que comprar.**<br>*Na Celmapel, a gente ajuda a escolher.* | O Max, a Thaysa ou um atendente atendendo, foto real |
 | **2** | Como a Celmapel atende | **Você conta o que precisa e quanto quer gastar.** | Atendimento no balcão ou no corredor |
 | **3** | Como a Celmapel atende | **Você vê a marca que já conhece e uma mais em conta.**<br>*Quem escolhe é você.* | Dois produtos parecidos lado a lado, nas mãos do Max |
 | **4** | Como a Celmapel atende | **Festa, bolo ou comércio: a gente ajuda a escolher o que levar.**<br>*Quer uma cesta? A gente monta.* | Cesta montada pela equipe |
@@ -295,9 +295,9 @@ Os roteiros da v2 seguem valendo **como Reels de feed**, que é onde a conta já
 
 | Reel | Roteiro | Ajuste da v3 |
 |---|---|---|
-| Taísa, 30–40 s | "Fixado 1" da [v2](2026-10-06-bio-destaques-fixados.md) (seção 4) | **Trocar o gancho** de *"Você acha que a Celmapel é só loja de festa?"* por **"Vai fazer festa, bolo ou abastecer o seu comércio?"**: mesma promessa da capa do carrossel (anúncio, bio, fixados e Reels devem prometer a mesma coisa) e sem repetir "loja de festa" |
+| Thaysa, 30–40 s | "Fixado 1" da [v2](2026-10-06-bio-destaques-fixados.md) (seção 4) | **Trocar o gancho** de *"Você acha que a Celmapel é só loja de festa?"* por **"Vai fazer festa, bolo ou abastecer o seu comércio?"**: mesma promessa da capa do carrossel (anúncio, bio, fixados e Reels devem prometer a mesma coisa) e sem repetir "loja de festa" |
 | Max, 25–30 s | "Fixado 2" da v2 | Mantém. Reforça o link "Compro pro meu comércio" |
-| Taísa, 20–25 s | "Qual você leva?" da v2 | Mantém. É o Reel do carrossel 2 |
+| Thaysa, 20–25 s | "Qual você leva?" da v2 | Mantém. É o Reel do carrossel 2 |
 
 **Trend continua com filtro** ([PADROES §2](../../PADROES.md)) e **nunca vai pro fixado**.
 
@@ -309,7 +309,7 @@ O briefing pede **foto real de fachada, equipe e setores** e a Celmapel não man
 
 - **Fachada** de frente e a entrada, de dia.
 - **Quatro setores**: balões · confeitaria (bancada de chocolate, recheios, formas) · embalagens e descartáveis (caixa fechada empilhada) · doces e bomboniere. Cada um em foto aberta e em detalhe.
-- **Max e Taísa**, em pé na loja, e com produto na mão.
+- **Max e Thaysa**, em pé na loja, e com produto na mão.
 - **Atendimento real** (o Max ou um atendente com cliente, com autorização) ou cena montada com a equipe.
 - **Cesta montada** pela equipe.
 - **Dois produtos parecidos lado a lado**, escolhidos pelo Max.

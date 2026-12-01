@@ -86,7 +86,7 @@ Conta a sua receita aqui na Celmapel, em Araruama, que a gente mostra os dois e 
 ## Travas antes de subir
 
 - 🔴 **[a confirmar] A loja vende os dois tipos (nobre e fracionado)?** O site e o perfil confirmam a categoria Chocolate e Confeitaria ([context](../../context.md)), não os dois tipos. O CTA "a gente mostra os dois" depende disso ([OPEN-QUESTIONS #41](../../OPEN-QUESTIONS.md)). Se só tiver um tipo, a peça não sai como está: troca o CTA por "Conta a sua receita aqui na loja que a gente te ajuda a escolher o chocolate" e a legenda perde "mostra os dois".
-- 🟡 **Max ou Taísa conferem a explicação técnica** (temperagem, mancha branca, sabor e textura do fracionado) **e o nome na embalagem** ("fracionado" ou "cobertura fracionada"; pela norma da Anvisa o produto com gordura vegetal costuma ser rotulado "cobertura") antes de publicar. Se for "cobertura", ajustar a coluna e a hashtag #ChocolateFracionado. É conhecimento geral de confeitaria, mas é a loja assinando autoridade técnica pra confeiteira, que é quem mais vai comentar se estiver errado.
+- 🟡 **Max ou Thaysa conferem a explicação técnica** (temperagem, mancha branca, sabor e textura do fracionado) **e o nome na embalagem** ("fracionado" ou "cobertura fracionada"; pela norma da Anvisa o produto com gordura vegetal costuma ser rotulado "cobertura") antes de publicar. Se for "cobertura", ajustar a coluna e a hashtag #ChocolateFracionado. É conhecimento geral de confeitaria, mas é a loja assinando autoridade técnica pra confeiteira, que é quem mais vai comentar se estiver errado.
 - 🟡 Foto da loja ([#40](../../OPEN-QUESTIONS.md)); sem ela, banco real.
 
 ## Checagem
@@ -110,7 +110,7 @@ Conta a sua receita aqui na Celmapel, em Araruama, que a gente mostra os dois e 
 - ✅ **Coerência entre frases:** mancha → causa (sem temperagem) → o que é temperagem → o que o outro tipo dispensa → depende da receita → por que escolher agora → onde escolher. Cada frase sai da anterior.
 - ✅ **Anti-IA:** abre em cena concreta, não em "você sabia"; duas colunas (não tricolon); zero exclamação; "Nenhum dos dois é o certo pra todo mundo" é afirmação direta, não fórmula "não é X, é Y"; fecho em ação, sem resumo; acentuação conferida.
 - ✅ **CTA único:** na loja. Escolhido em vez do WhatsApp porque o atendimento consultivo que o Max descreve é presencial e porque o WhatsApp lento é a reclamação mais recente lida no Google ([#32](../../OPEN-QUESTIONS.md)); a sexta 16/10 já mandou gente pro WhatsApp na mesma linha.
-- ✅ **Leitura em voz alta, como a Taísa falaria:** "seu bombom amanheceu manchado de branco? Cada tipo de chocolate pede um cuidado, e a mancha mostra qual faltou." Soa como conversa de loja.
+- ✅ **Leitura em voz alta, como a Thaysa falaria:** "seu bombom amanheceu manchado de branco? Cada tipo de chocolate pede um cuidado, e a mancha mostra qual faltou." Soa como conversa de loja.
 
 ## Antes de subir
 

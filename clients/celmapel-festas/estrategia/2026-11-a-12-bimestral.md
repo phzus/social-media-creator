@@ -24,7 +24,7 @@
   - 18/12 Festa (virada)
   - seg 21/12 Confeitaria (ceia)
   - seg 28/12 Descartável (mesa da virada) Nos **stories** entra o **Dia D** semanal, com os dias do próprio Max: **terça da Confeitaria** e **quarta do Descartável**, 3 a 5 produtos com preço e destaque de ofertas. O Dia D pausa de 16 a 27/11, quando o spoiler e a lista VIP fazem esse papel. Com os 9 encartes e o carrossel da BF, são 10 de 27 peças de feed com produto e preço (37%, dentro dos 35% do mix), e o feed não vira encarte ([PADROES §9](../PADROES.md)).
-- **Gente antes de produto:** os Reels são da Taísa (6) e do Max (2), mais a retrospectiva dos dois (30/12). Na grade, família e Festival de Fatias engajam e tutorial não. ⚠️ *Correção de 05/11: essa leitura era só de curtida. O Reels da festa na escola fez 6,3 mil views, perto do melhor Festival ([leitura do benchmark](../referencias/2026-11-05-benchmark-semanal-sintese-e-leitura.md)). Utilidade segue em aberto até ver os Insights.*
+- **Gente antes de produto:** os Reels são da Thaysa (6) e do Max (2), mais a retrospectiva dos dois (30/12). Na grade, família e Festival de Fatias engajam e tutorial não. ⚠️ *Correção de 05/11: essa leitura era só de curtida. O Reels da festa na escola fez 6,3 mil views, perto do melhor Festival ([leitura do benchmark](../referencias/2026-11-05-benchmark-semanal-sintese-e-leitura.md)). Utilidade segue em aberto até ver os Insights.*
 - 🚫 **Armazém das Festas fora de qualquer peça ou documento do cliente** ([PADROES §13](../PADROES.md)).
 
 **Cadência:** **seg estático · qua Reels · sex venda**, sem mudar de dia por feriado. **Exceção:** Finados (seg 02/11) fica sem post, e o anúncio da BF sai na terça 03/11 (PH, 27/10). Só um carrossel, no pico da BF, porque carrossel pesa no designer. Feriado em dia de post: a peça sai, e o horário da loja vai em story.
@@ -52,16 +52,16 @@
 | Semana | Assunto | Data | Dia | Formato | Tema | Objetivo |
 |---|---|---|---|---|---|---|
 | **02 → 06** | **BF · a data** | 03/11 | **ter** | estático | 27/11 TEM BLACK FRIDAY NA CELMAPEL! | Anúncio da data + lista VIP no WhatsApp |
-| | | 04/11 | qua | Reels **Taísa** | "Você de Araruama já entrou na lista VIP da Black?" | Como entrar e o que a lista recebe primeiro |
+| | | 04/11 | qua | Reels **Thaysa** | "Você de Araruama já entrou na lista VIP da Black?" | Como entrar e o que a lista recebe primeiro |
 | | | 06/11 | sex | **encarte** ⓔ | ENCARTE EMBALAGEM · **Quanto custa** a caixinha de doce? | Caixa, forminha, fita, tag + total, pra quem vende doce |
 | **09 → 13** | **BF · por que tão barata** | 09/11 | seg | estático ⓔ | A BLACK FRIDAY CELMAPEL TAMBÉM É PRA QUEM VENDE! | Confeitaria, embalagem e descartável entram na campanha |
 | | | 11/11 | qua | Reels **Max** | "Por que a nossa Black Friday vai ser tão barata?" | Negociação direto com a indústria → preço extremamente baixo. É a autoridade da campanha |
 | | | 13/11 | sex | **encarte** | ENCARTE FESTA · **Quanto custa** um aniversário em casa? | Balão, vela, prato, copo, guardanapo + total |
 | **16 → 20** | **BF · contagem** | 16/11 | seg | estático | FALTAM 11 DIAS PRA BLACK FRIDAY CELMAPEL! | Período, categorias, última chamada da lista VIP |
-| | | 18/11 | qua | Reels **Taísa** | Spoiler da Black | Mostra o que vai entrar; preço só pra lista VIP e no dia |
+| | | 18/11 | qua | Reels **Thaysa** | Spoiler da Black | Mostra o que vai entrar; preço só pra lista VIP e no dia |
 | | | 20/11 | sex | **encarte** ⓔ | ENCARTE DESCARTÁVEL · Especial Revendedor | Copo, prato, talher, guardanapo e embalagem com preço, só fatos de atacado confirmados ([§4](../PADROES.md)). Feriado: conferir se a loja abre |
 | **23 → 27** ⭐ | **Black Friday** | 23/11 | seg | **carrossel** | A BF da Celmapel, categoria por categoria | Festa · confeitaria · embalagem · descartável, um slide cada com preço. Último slide puxa o Natal |
-| | | 25/11 | qua | Reels **Taísa** | Achadinho de Black Friday | Produto na mão, com preço e validade |
+| | | 25/11 | qua | Reels **Thaysa** | Achadinho de Black Friday | Produto na mão, com preço e validade |
 | | | 27/11 | sex | **encarte** | ENCARTE BLACK FRIDAY · É HOJE: BLACK FRIDAY CELMAPEL! | O encarte do dia, com produtos e preços da Black. Se a BF for até 30/11, o último dia vai em story |
 
 ## 4. Dezembro
@@ -69,19 +69,19 @@
 | Semana | Assunto | Data | Dia | Formato | Tema | Objetivo |
 |---|---|---|---|---|---|---|
 | **30/11 → 04/12** | **O Natal chegou** | 30/11 | seg | estático | O NATAL CHEGOU NA CELMAPEL! | Anúncio direto (decorar e mesa). Fim da BF, se houver, em story |
-| | | 02/12 | qua | Reels **Taísa** | "Você de Araruama já começou o Natal?" | Tour de Natal no tom de achadinho. Sem número de variedade, que é o jogo da Vivian |
+| | | 02/12 | qua | Reels **Thaysa** | "Você de Araruama já começou o Natal?" | Tour de Natal no tom de achadinho. Sem número de variedade, que é o jogo da Vivian |
 | | | 04/12 | sex | **encarte** | ENCARTE FESTA · **Quanto custa** a mesa de Natal? | Guardanapo, copo, prato, vela, enfeite + total |
 | **07 → 11** | **Natal de quem vende** | 07/12 | seg | estático ⓔ | O que a confeiteira precisa ter pras encomendas de Natal | Insumo + embalagem (caixa, cartucho, forminha, fita) |
 | | | 09/12 | qua | Reels **Max** | "Vai vender panetone? Separa isso aqui." | Max mostra o que a loja tem pra quem vende. Dono falando com dono |
 | | | 11/12 | sex | **encarte** | ENCARTE EMBALAGEM · Natal | Caixa de panetone, cartucho, sacola, laço, fita com preço |
 | **14 → 18** | **Réveillon e confraternização** | 14/12 | seg | estático ⓔ **Max** | A confraternização da sua empresa começa aqui | Descartável com nota fiscal. Só fatos de atacado confirmados, sem desconto por volume ([§4](../PADROES.md)) |
-| | | 16/12 | qua | Reels **Taísa** | "Montando o 2027" | Balão número e metalizado. Se a personalização fizer painel de Réveillon, entra aqui |
+| | | 16/12 | qua | Reels **Thaysa** | "Montando o 2027" | Balão número e metalizado. Se a personalização fizer painel de Réveillon, entra aqui |
 | | | 18/12 | sex | **encarte** | ENCARTE FESTA · **Quanto custa** a decoração da virada? | Balão 2027, metalizado, painel, mesa + total. Dia da 2ª parcela do 13º |
 | **21 → 25** | **Reta final do Natal** | 21/12 | seg | **encarte** ⓔ | ENCARTE CONFEITARIA · O que falta pra sobremesa da ceia | Creme, chocolate, forminha com preço. Sem receita e sem marca. A sexta é Natal, então o encarte sai na segunda |
-| | | 23/12 | qua | Reels **Taísa** | "Esqueceu alguma coisa da ceia?" | Última chamada, sem pressão. Horário de véspera só em story |
+| | | 23/12 | qua | Reels **Thaysa** | "Esqueceu alguma coisa da ceia?" | Última chamada, sem pressão. Horário de véspera só em story |
 | | | 25/12 | sex | estático | FELIZ NATAL | Homenagem direta, sem oferta |
 | **28/12 → 01/01** | **A virada** | 28/12 | seg | **encarte** | ENCARTE DESCARTÁVEL · ÚLTIMA SEMANA PRA MONTAR A MESA DA VIRADA! | Copo, taça, prato, guardanapo do Réveillon com preço. A sexta é Ano Novo, então o encarte sai na segunda |
-| | | 30/12 | qua | Reels **Max e Taísa** | O ano da Celmapel contado por eles | Retrospectiva do casal (o post mais curtido da Vivian é a fundadora contando a história). Sem número inventado |
+| | | 30/12 | qua | Reels **Max e Thaysa** | O ano da Celmapel contado por eles | Retrospectiva do casal (o post mais curtido da Vivian é a fundadora contando a história). Sem número inventado |
 | | | 01/01 | sex | estático | FELIZ 2027 | Homenagem direta |
 
 ---
@@ -89,7 +89,7 @@
 ## 5. Fora do calendário: ideias pro Max
 
 - **Festival de Fatias de Natal.** A série seguiu em outubro (10, 17 e 24/10). Em dezembro, a edição natalina (fatia de Natal, panetone de confeiteira local) dá comunidade na porta da loja, sem ingresso. Decisão e convite às confeiteiras são do Max.
-- **Personalização de Natal e Réveillon.** Se o setor faz painel, balão com nome ou "2027", ganha um Reels próprio no lugar de um da Taísa. (Interno: o dado de engajamento que motivou a ideia veio de concorrente que não se cita, ver [PADROES §13](../PADROES.md).)
+- **Personalização de Natal e Réveillon.** Se o setor faz painel, balão com nome ou "2027", ganha um Reels próprio no lugar de um da Thaysa. (Interno: o dado de engajamento que motivou a ideia veio de concorrente que não se cita, ver [PADROES §13](../PADROES.md).)
 
 ## 6. Cuidados que atravessam o bimestre
 
@@ -111,7 +111,7 @@
 4. **Encartes e Dia D:** pra cada encarte da semana, os produtos da categoria com preço até a sexta anterior. Pro Dia D, 3 a 5 produtos de confeitaria e de descartável até a segunda de cada semana.
 5. **Natal e Réveillon:** decoração, mesa, embalagem de panetone (caixa, cartucho, lata), balão número 2027.
 6. **Horário dos feriados.**
-7. **Gravações:** 6 Reels da Taísa, 2 do Max e a retrospectiva.
+7. **Gravações:** 6 Reels da Thaysa, 2 do Max e a retrospectiva.
 8. **Festival de Fatias** em novembro e dezembro, e **personalização** de Natal e Réveillon.
 
 ---

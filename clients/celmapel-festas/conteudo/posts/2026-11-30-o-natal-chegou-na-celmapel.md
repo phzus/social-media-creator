@@ -5,7 +5,7 @@
 
 ## Por que essa peça
 
-- **É a peça do plano**, sem troca: "O NATAL CHEGOU NA CELMAPEL!", anúncio direto (decorar e mesa). A semana segue com o Reels da Taísa (qua 02/12) e o encarte "Quanto custa a mesa de Natal?" (sex 04/12).
+- **É a peça do plano**, sem troca: "O NATAL CHEGOU NA CELMAPEL!", anúncio direto (decorar e mesa). A semana segue com o Reels da Thaysa (qua 02/12) e o encarte "Quanto custa a mesa de Natal?" (sex 04/12).
 - **Estilo da casa pra anúncio** ([checklist §2.8](../../../../shared/voice-quality-checklist.md)): novidade explícita, caixa alta e "!" no fecho, sem gancho elaborado.
 - **Sazonalidade forte** ([PADROES §16](../../PADROES.md)): a data manda no mês, e esta peça abre o Natal como tema de dezembro, não como post isolado.
 - **Sem preço, oferta, validade ou horário** ([PADROES §1, §10 e §12](../../PADROES.md)). A venda com preço é o encarte de sexta.
@@ -39,7 +39,7 @@
 >
 > Tem o que vai na mesa da ceia, o que a confeiteira precisa pras encomendas e a embalagem de quem vai vender panetone, caixinha de doce e lembrancinha neste fim de ano.
 >
-> Quarta, 02/12, a Taísa faz o tour de Natal. Sexta, 04/12, sai o encarte com quanto custa a mesa de Natal.
+> Quarta, 02/12, a Thaysa faz o tour de Natal. Sexta, 04/12, sai o encarte com quanto custa a mesa de Natal.
 >
 > Vem escolher o seu Natal na loja! 🎄
 >
@@ -57,7 +57,7 @@
 ## Pendências
 
 - 🟡 **Max confirma se a loja tem decoração de Natal** (o plano fala em "decorar"). A peça já sai sem prometer decoração; se tiver, o 4º bullet pode voltar a "Balões e decoração".
-- 🟡 Foto real do Natal na loja (pedir à Taísa um registro da gôndola). Sem ela, vai a foto de banco sem marca.
+- 🟡 Foto real do Natal na loja (pedir à Thaysa um registro da gôndola). Sem ela, vai a foto de banco sem marca.
 - 🟡 A legenda anuncia o Reels de qua 02/12 e o encarte de sex 04/12. Se um dos dois cair, tirar a frase dele.
 - **Validador-copy (30/11):** saíram do arquivo as menções ao rival e à referência de concorrência (PADROES §13 vale até pra arquivo que o Max lê). Datas relativas viraram absolutas. Ficou um CTA só (o da loja); o "marca aqui" saiu. O 4º bullet já sai sem decoração.
 - 🟡 Se a BF foi até 30/11 (Max), o último dia vai em story, não no feed.

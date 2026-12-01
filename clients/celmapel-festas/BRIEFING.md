@@ -1,5 +1,7 @@
 # Briefing — Celmapel Festas
 
+> ✏️ **Correção (PH, 01/12/2026):** o nome da esposa do Max é **Thaysa**, não "Taísa" como está abaixo. O texto fica como foi registrado.
+
 **Registro imutável do que foi recebido no onboarding.** Não editar; informação nova vai pro [context.md](context.md), [PADROES.md](PADROES.md) ou [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
 
 **Fontes (2026-10-02):**

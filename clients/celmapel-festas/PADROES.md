@@ -48,7 +48,7 @@ O problema central da conta é a percepção "Celmapel = loja de festas".
 
 ## 7. Pessoas na peça
 
-- **Taísa e Max** são os rostos da marca.
+- **Thaysa e Max** são os rostos da marca.
 - Cliente, equipe ou **criança** identificável só com autorização (de responsável, no caso de criança). Vale em dobro em outubro: aniversário da loja, Dia das Crianças, pula-pula.
 
 ## 8. Mecânica promocional com regra antes de divulgar

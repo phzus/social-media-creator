@@ -31,7 +31,7 @@
 3. **Link da bio com poucos botões, cada um com uma ação.**
 4. **Atacado visível como seção**, com a diferença de **publicar a regra** (ponto fraco da Vivian). A regra em si é decisão do Max.
 5. **Aviso de horário especial** em feriado: com loja única, vira um destaque "como chegar" atualizado.
-6. **Copy de cena** ("entra só pra dar uma olhadinha e sai querendo levar tudo"): linguagem de loja física, cabe na voz da Taísa.
+6. **Copy de cena** ("entra só pra dar uma olhadinha e sai querendo levar tudo"): linguagem de loja física, cabe na voz da Thaysa.
 7. **Evento de aniversário com fornecedor** (aula e degustação, 160+ participantes no aniversário de 31 anos da Vivian): ideia pra parceria com marca.
 
 ## O que NÃO aplicar / pontos fracos dela
