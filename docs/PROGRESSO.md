@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-01 — Sex 04/12: Dezembro Laranja (pedido de PH)
+
+PH perguntou da sexta 04/12, que não tinha peça. Feito o [Dezembro Laranja: pinta que mudou](conteudo/posts/2026-12-04-dezembro-laranja-pinta-que-mudou.md), v1: avaliação de pinta com dermatologista + excisão de lesões, critério ABCDE da SBD na legenda, sem tratar câncer na copy. 🔴 Aguarda RT até qua 02, 15h (plano B no arquivo). Data conferida (SBD, desde 2014); não achei o tema de 2026.
+
 ## 2026-12-01 (6) — Tirada a "foto do telhado" de todas as peças (PH)
 
 PH: pedir foto do telhado ou da cidade **não existe** na Contele. O CTA é só **"mande uma mensagem pra gente"** (WhatsApp). Trocado no slide 5 e na legenda do carrossel de 14/12, no objetivo, no pedido ao designer, no lote, na estratégia, no HTML de 26/11 e na versão de PH. Slide 5 regerado. **Regra:** nenhuma peça da Contele pede foto do telhado, cidade ou conta como condição de começar (a conta de luz do "SOL" de 23/10 é outra peça, já publicada).

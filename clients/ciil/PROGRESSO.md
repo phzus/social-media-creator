@@ -4,6 +4,10 @@ Log datado do trabalho feito pra CIIL. Topo = mais recente. Entrada por bloco de
 
 ---
 
+## 2026-12-01 — Sex 04/12: Dezembro Laranja (pedido de PH)
+
+PH perguntou da sexta 04/12, que não tinha peça. Feito o [Dezembro Laranja: pinta que mudou](conteudo/posts/2026-12-04-dezembro-laranja-pinta-que-mudou.md), v1: avaliação de pinta com dermatologista + excisão de lesões, critério ABCDE da SBD na legenda, sem tratar câncer na copy. 🔴 Aguarda RT até qua 02, 15h (plano B no arquivo). Data conferida (SBD, desde 2014); não achei o tema de 2026.
+
 ## 2026-11-30 — Seg 30/11: vacinação a domicílio, arte única (v1.1)
 
 [Post](conteudo/posts/2026-11-30-vacinacao-a-domicilio-sem-sair-de-casa.md) do lote de 30/11, item da fila desde 15/10 ("vacinação a domicílio, 1 estático, sem trava"). "A CIIL leva a vacina até a sua casa!" no molde de anúncio da casa (a pergunta e resposta da v1.0 saiu no validador), com cobertura do BRIEFING §1 e os WhatsApps das 2 unidades. Sem RT (não tem claim clínico). Ficaram de fora o horário flexível e o convênio, que não têm fonte. A série Isso Tem Nome segue presa na PAUTA #4. Validada em 30/11.
