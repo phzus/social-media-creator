@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-01 — Bruno das Tintas: documento base de dezembro
+
+[Direção](../clients/bruno-das-tintas/estrategia/2026-12.md) com a janela de compra (venda até 18/12, sem feed em 23 e 30/12) e [referências visuais de PH](../clients/bruno-das-tintas/referencias/2026-12-01-referencias-visuais-ph.md). Aguarda o portão 1.
+
 ## 2026-11-30 (9) — Casa das Telhas: pauta e campanha de Natal
 
 [Direção](../clients/casa-das-telhas-campos/estrategia/2026-12-campanha-natal.md) com dois conceitos e calendário-base.

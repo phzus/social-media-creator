@@ -1,5 +1,9 @@
 # Progresso — Bruno das Tintas
 
+## 2026-12-01 — Documento base de dezembro + referências visuais de PH
+
+[Direção de dezembro](estrategia/2026-12.md) refeita em cima da V3.1. PH: "ninguém vai ter que comprar tinta dia 23" e quer conteúdo mais contundente. A venda se concentra de 02 a 18/12, porque o último fim de semana pra pintar antes do Natal é 19 e 20/12. Saem 23 e 30/12 do feed, e a peça dos furos dos enfeites vai pra janeiro (enfeite sai depois de 06/01). Ficam 11 peças, com "quanto custa pintar a sala" e o prazo real com data. [Referências visuais](referencias/2026-12-01-referencias-visuais-ph.md): 3 posts da Bruno e 2 de outras lojas. Proposta: manter o azul da conta em tarjas e deixar a paleta areia da V3. Aguarda o portão 1.
+
 ## 2026-11-30 (5) — V3.1: menos venda direta, 4 pares dor → solução (PH)
 
 Calendário refeito na [referência da V3](referencias/2026-11-30-briefing-natal-de-casa-nova-v3-ph.md#v31--menos-venda-direta-pares-dor--solução-ph-3011).
