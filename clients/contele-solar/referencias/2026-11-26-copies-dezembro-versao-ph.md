@@ -229,7 +229,7 @@ As condições elétricas do imóvel também fazem parte da avaliação.
 
 Você não precisa descobrir tudo isso sozinho.
 
-Envie uma foto do seu telhado e informe sua cidade.
+Mande uma mensagem pra gente.
 
 Nossa equipe orienta você sobre os próximos passos.
 
@@ -243,7 +243,7 @@ Começa pela avaliação do imóvel.
 
 Tem dúvidas sobre a viabilidade do seu telhado?
 
-Envie uma foto e informe sua cidade à equipe da Contele.
+Mande uma mensagem pra equipe da Contele.
 
 ---
 

@@ -191,7 +191,7 @@
 
 ## 14/12 (seg) · Viabilidade do telhado · Educativo
 
-**Semana:** O verão com o ar ligado · **Objetivo:** Responder "minha casa serve?" e pedir a foto do telhado.
+**Semana:** O verão com o ar ligado · **Objetivo:** Responder "minha casa serve?" e chamar no WhatsApp.
 **Formato:** carrossel · **Foto final:** Telhado real com painéis
 
 **Arte (protótipo):**
@@ -204,12 +204,12 @@
 2. Investir em energia solar é uma ótima forma de reduzir a conta de luz. Mas o que realmente faz a diferença na economia é ter o projeto certo.
 3. Nem todo imóvel tem as mesmas condições para receber energia solar. Por isso, instalar painéis sem uma avaliação adequada pode ser um mau negócio.
 4. Afinal, ninguém quer investir em energia solar e continuar pagando mais do que deveria na conta de luz.
-5. Na Contele, cada projeto é pensado para transformar o investimento em economia de verdade. Para começar, basta enviar uma foto do telhado e informar a cidade. Nossa equipe cuida dos próximos passos!
+5. Na Contele, cada projeto é pensado para transformar o investimento em economia de verdade. Para começar, é só mandar uma mensagem pra gente. Nossa equipe cuida dos próximos passos!
 
 **Legenda:**
 > Duas casas na mesma rua podem ter resultados bem diferentes com energia solar. A sombra do prédio vizinho e o espaço que sobra no telhado mudam o projeto, e por isso a Contele olha o imóvel antes de falar em quantidade de placas.
 > 
-> Quer saber se o seu telhado serve? Mande no WhatsApp uma foto dele e o nome da sua cidade. A equipe da Contele, aqui de Araruama, orienta você nos próximos passos.
+> Quer saber se o seu telhado serve? Mande uma mensagem pra gente no WhatsApp. A equipe da Contele, aqui de Araruama, orienta você nos próximos passos.
 > 
 > WhatsApp (22) 98806-0342 · Araruama/RJ
 >

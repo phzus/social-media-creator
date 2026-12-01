@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 
 ---
 
+## 2026-12-01 (6) — Tirada a "foto do telhado" de todas as peças (PH)
+
+PH: pedir foto do telhado ou da cidade **não existe** na Contele. O CTA é só **"mande uma mensagem pra gente"** (WhatsApp). Trocado no slide 5 e na legenda do carrossel de 14/12, no objetivo, no pedido ao designer, no lote, na estratégia, no HTML de 26/11 e na versão de PH. Slide 5 regerado. **Regra:** nenhuma peça da Contele pede foto do telhado, cidade ou conta como condição de começar (a conta de luz do "SOL" de 23/10 é outra peça, já publicada).
+
 ## 2026-12-01 — Carrossel de 14/12 refeito com o texto novo de PH
 
 PH trocou os slides do carrossel do telhado, mantendo a capa. O único ajuste no texto dele: "Com nossa empresa" virou "Na Contele". Legenda nova, alinhada ao texto. [Briefing slide a slide](conteudo/posts/2026-12-01-pedido-designer-dezembro.md) e protótipo dos 5 slides em `apresentacoes/2026-12-planejamento/artes-v2/06-carrossel/` (gerados por `carrossel-06.mjs`), com fotos reais da pasta do designer. Caiu a trava do checklist da visita técnica, porque o texto novo não lista o que a visita olha. Nenhuma data de 14/12 tem ponte com a Contele.

@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-01 (6) — Tirada a "foto do telhado" de todas as peças (PH)
+
+PH: pedir foto do telhado ou da cidade **não existe** na Contele. O CTA é só **"mande uma mensagem pra gente"** (WhatsApp). Trocado no slide 5 e na legenda do carrossel de 14/12, no objetivo, no pedido ao designer, no lote, na estratégia, no HTML de 26/11 e na versão de PH. Slide 5 regerado. **Regra:** nenhuma peça da Contele pede foto do telhado, cidade ou conta como condição de começar (a conta de luz do "SOL" de 23/10 é outra peça, já publicada).
+
 ## 2026-12-01 — Sexta 04/12 vira a luva (PH)
 
 PH pediu o formato da luva pra sexta 04/12. Feita a [carta do Papai Noel pra BodySkin](conteudo/posts/2026-12-04-o-natal-ta-chegando-e-as-ofertas-tambem.md) (teaser sem preço, versão B pro caso de a tabela de dezembro não chegar). A [enzima de 04/12](conteudo/posts/2026-12-04-a-calca-fecha-mas-o-pneuzinho-pula.md) fica de reserva, ainda travada pela RT. Designer até qua 02, 15h.
