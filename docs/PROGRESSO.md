@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-01 (2) — Celmapel: pauta da reunião com a Joyce mesclada
+
+[PAUTA](../clients/celmapel-festas/reuniao-mensal/PAUTA.md) nos 7 tópicos do PDF de PH, com as nossas pendências encaixadas. Legenda e gancho padrão no [PADROES §17](../clients/celmapel-festas/PADROES.md).
+
 ## 2026-12-01 — Bruno das Tintas: documento base de dezembro
 
 [Direção](../clients/bruno-das-tintas/estrategia/2026-12.md) com a janela de compra (venda até 18/12, sem feed em 23 e 30/12) e [referências visuais de PH](../clients/bruno-das-tintas/referencias/2026-12-01-referencias-visuais-ph.md). Aguarda o portão 1.

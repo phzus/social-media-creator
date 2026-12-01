@@ -126,6 +126,15 @@ Conteúdo sazonal funciona muito bem pra Celmapel: no planejamento, a data manda
 
 ---
 
+## 17. Legenda padrão e gancho padrão de vídeo (pauta de PH, 01/12/2026)
+
+Fonte: [pauta "Alinhamento de Conteúdo"](referencias/2026-12-01-pauta-alinhamento-conteudo-joyce.md), que vai pro cliente.
+
+- **Legenda, sempre nesta ordem:** gancho (1ª linha chama o público ou o produto) → produto e preço (o que é, pra quem serve, quanto custa) → chamada (WhatsApp ou visita) → localização (endereço + local marcado no post) → hashtags da marca (as mesmas em todo post; lista ainda não registrada).
+- **Gancho de vídeo:** quem + o quê + onde ("Você que é confeiteira, olha o que chegou na Celmapel!"), em até 3 s, produto na mão desde o primeiro quadro, texto na tela igual à fala. Os 8 ganchos prontos estão no registro.
+- ⚠️ O gancho de delivery ("A Celmapel entrega!") só vai pro ar com área, prazo e valor de entrega confirmados (OQ #33).
+- Material vem da loja (Joyce); arte e legenda são da Lone.
+
 ## Histórico
 
 - **2026-10-26 (v1.3)** — novos §13 (Armazém nunca citado), §14 (argumento da BF) e §15 ("Quanto custa", a loja não monta kit), da revisão do PH no planejamento nov–dez.

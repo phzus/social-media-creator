@@ -5,6 +5,16 @@ Log completo. O que vale ocupar a reunião está curado em [reuniao-mensal/PAUTA
 
 ---
 
+## 🔴 2026-12-01 — Pauta com a Joyce (alinhamento de conteúdo e tráfego)
+
+[Registro do PDF](referencias/2026-12-01-pauta-alinhamento-conteudo-joyce.md) · [PAUTA](reuniao-mensal/PAUTA.md).
+
+59. 🟡 **Quem é a Joyce** (funcionária, social media da loja, freelancer)? Grava na loja e é o contato do dia a dia, mas não aparecia em nenhum registro.
+60. 🟡 **"Thays" (PDF) ou "Taísa" (nosso registro)?** Conferir a grafia antes de mandar o PDF.
+61. 🔴 **Preços do "Quanto custa a mesa de Natal" de sex 04/12** (#44b), até qua 02/12 pro designer.
+62. 🟡 **Lista oficial de hashtags da marca** (PADROES §17).
+63. 🟡 **Quem posta hoje no perfil** (os posts de Natal fora do padrão)?
+
 ## 🔴 2026-11-23 — Black Friday de sexta 27/11
 
 57. 🔴 **A Black da loja é na sexta 27/11? Só o dia ou até quando?** E a lista: produto, preço cheio, preço de Black, validade e limite por CPF, **até qua 25/11, 12h**. Sem a lista, sobe a versão sem preço do [encarte](conteudo/posts/2026-11-27-e-hoje-black-friday-celmapel.md).

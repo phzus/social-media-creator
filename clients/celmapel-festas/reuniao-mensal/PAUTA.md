@@ -1,64 +1,87 @@
 # PAUTA DE REUNIÃO — Celmapel Festas
 
-> Documento vivo e **curado** — é o que PH abre minutos antes da reunião de alinhamento.
+> Documento vivo e **curado**, que PH abre minutos antes da reunião de alinhamento.
 > O log completo de pendências continua em [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md).
 
-**Última atualização:** 2026-11-05 · **Próxima reunião:** ❓ a marcar (mensal ou quinzenal, a definir) · **Última reunião:** 2026-10-02 (onboarding)
+**Última atualização:** 2026-12-01 (mesclada com o PDF "Alinhamento de Conteúdo", [registro](../referencias/2026-12-01-pauta-alinhamento-conteudo-joyce.md)) · **Próxima reunião:** com a **Joyce**, data a confirmar · **Última reunião:** 2026-10-02 (onboarding)
+
+**Espinha:** os 7 tópicos do PDF. Em cada um, o que já está no PDF e o que entra da nossa pauta (➕). Os ➕ marcados com **[PDF]** valem a pena entrar no documento que vai pra Joyce. Os outros ficam só como pergunta falada.
 
 ---
 
 ## 1. 🔴 Perguntar nesta reunião
 
-| # | Pergunta | Por que importa (o que destrava) |
-|---|---|---|
-| 1 | **Qual a relação com a Celmapel Atacarejo** (Rua Pedro Luiz Souza, 140; perfil próprio)? Mesmo dono? Onde o comprador de comércio compra? | **Ninguém tinha registrado essa loja.** Trava "Atacado" no nome, na bio e no destaque, o endereço do fixado 3 e o destino do botão "Compro pro meu comércio" ([#29](../OPEN-QUESTIONS.md)). |
-| 2 | **Confirma os dados que achamos em fonte pública?** Rua Iza Domingues Eurico, 162 · seg–sex 9h–18h30, sáb 9h–17h, dom fechado · WhatsApp (22) 2665-3444 · Pix, débito, crédito e dinheiro. E: ponto de referência, **regra de feriado, entrega (área, prazo, valor)**. | Fecha a [v3 do perfil](../conteudo/posts/2026-10-07-perfil-bio-destaques-fixados-v3.md). Achado não é confirmado. |
-| 3 | **Aprova a capa "Vai fazer festa, bolo ou abastecer o seu comércio?", a bio e a troca dos fixados** (um é com o filho dele; desafixar não apaga o vídeo)? | É a primeira coisa que o visitante vê. As extensões de slogan do briefing seguem **não aprovadas**. |
-| 4 | **Existe desconto por volume no atacado?** | Hoje só dá pra publicar cartão/Pix, sem cadastro de distribuidora, sem boleto e nota fiscal. Desconto confirmado vira a oferta de comércio. |
-| 5 | **Mecânicas e preços de outubro, com validade.** E **"estourou o balão" e gamificação: o contador já viu?** | Outubro já começou. Mecânica com sorte ou competição atrelada a compra pode precisar de autorização federal (Lei 5.768/71). |
-| 6 | **Quem atende o WhatsApp, em que horário?** E quantos vídeos por semana Taísa e Max conseguem gravar? | A peça manda mais gente pro WhatsApp, e a avaliação mais recente lida no Google reclama de resposta lenta. Os Reels dependem dos dois. |
-| 7 | **"Personalização" (balões e temas) e o "Festival de Fatias" continuam?** | Os dois existem no perfil e nenhum briefing mencionou. Viram destaque, série ou canal de confeiteiras. |
-| 8 | **Plano contratado, quem aprova e em quanto tempo. O que conta como resultado pra ele?** | O Briefing propõe 6 posts/semana + stories diários, acima do padrão Lone. Cliente fala muito de view: combinar que conversa, visita, venda e lead de comércio entram na régua. **(05/11) Pedir os Insights de 30 dias, com o que foi impulsionado:** os ~200 mil views citados em 02/10 não fecham com a amostra pública (melhor Reels recente: 6,9 mil). |
+### 01 · Conteúdos para o tráfego que não chegaram
+- **No PDF:** delivery, localização e produto com preço. O que trava e até quando chegam.
+- ➕ **[PDF] Entrega: área, prazo, valor e horário** (#33). O site diz que entrega e o Google mostra entrega seg–sex 9h–17h. Sem isso, o anúncio "A Celmapel entrega!" leva gente que mora fora da área ou quer receber no sábado.
+- ➕ **Quem atende o WhatsApp, e até que horas** (#6). O anúncio manda gente pra lá, e a avaliação 1★ mais recente no Google reclama de duas horas de espera.
+- ➕ **O que conta como resultado pra eles** (#8, #51): conversa no WhatsApp, visita, venda, não só view. Se a Joyce não souber, a pergunta vai pro Max.
+
+### 02 · Rotina: preços, dias na loja, vídeos, roteiro
+- **No PDF:** quem envia os preços (com a Thays), dias na loja, vídeos por semana, roteiro antes de gravar.
+- ➕ **[PDF] Preço com antecedência de uma semana e validade escrita** (PADROES §1, BRIEFING). O próprio Max disse em 02/10 que preço de campanha com tráfego fica fixo por pelo menos um mês.
+- ⚠️ **"Thays" ou "Taísa"?** O PDF escreve **Thays**; todo o nosso registro diz **Taísa** (esposa do Max, rosto dos vídeos). Conferir a grafia antes de mandar o PDF.
+
+### 03 · Comunicação
+- **No PDF:** canal só da Celmapel, prazo de resposta, dia da lista da semana.
+- ➕ **Cadência da reunião de alinhamento: mensal ou quinzenal** (#25). Fica em aberto desde o onboarding.
+
+### 04 · Carrosséis do Esquenta Black
+- **No PDF:** o formato funciona, as fotos servem, o que mudaria.
+- ➕ **Os posts com preço vencido continuam no ar** (Esquenta 17–21/11). Arquivar ou deixar? E a Aveia Barano tem "de R$ 5,69" na arte e "de R$ 5,89" na legenda (#58).
+
+### 05 · Natal e Ano Novo
+- **No PDF:** o que está programado, produtos de Natal e de Ano Novo, datas de gravar e publicar, sugestão do vídeo "a loja pronta pro fim de ano".
+- ➕ **[PDF] Preços dos dois "Quanto custa" do plano** (#44b):
+  - **Mesa de Natal, sex 04/12** — precisa dos preços **hoje ou amanhã** (designer pede 1 dia útil). Sem eles, a peça sai sem preço.
+  - **Decoração da virada, sex 18/12** — preços até sex 11/12.
+- ➕ **[PDF] Horário de 24, 25 e 31/12 e 01/01** (#46). Vai por story, nunca no fixado.
+- ➕ **Personalização faz painel ou balão de Natal e de 2027?** (#47). Vira Reels próprio.
+- ➕ **Tem Festival de Fatias de Natal?** (#48)
+- ➕ O que a loja tem de embalagem de panetone (caixa, cartucho, lata) e de "Natal praiano" (#45).
+- 💡 A sugestão do PDF ("a loja pronta pro fim de ano") **é o Reels da Taísa de qua 02/12 no nosso plano** ("Você de Araruama já começou o Natal?"). Juntar os dois: mesmo vídeo, que serve de anúncio de localização e de temporada.
+
+### 06 · Artes, layout e legenda padrão
+- **No PDF:** posts de enfeite de Natal saíram fora do layout e sem legenda padrão. A Joyce manda foto e vídeo, a Lone monta arte e legenda. Legenda padrão em 5 partes (gancho, produto e preço, chamada, localização, hashtags).
+- ➕ **Confirmar quem tem a senha e posta hoje.** O like da @joycenenesc aparece no print da Coleção de Natal; não sabemos se foi ela que postou. Não acusar ninguém: o PDF já fala do jeito certo ("as artes são responsabilidade da Lone").
+- ➕ **Lista oficial de hashtags da marca.** A legenda padrão pede "as mesmas em todos os posts" e a gente não tem a lista registrada.
+
+### 07 · Gancho padrão para os vídeos
+- **No PDF:** quem + o quê + onde em até 3 s, produto na mão, texto na tela igual à fala, 8 ganchos prontos.
+- ⚠️ O gancho de **Delivery** ("A Celmapel entrega!") depende da resposta da entrega (tópico 01). Gravar só depois.
+
+### Fora desta reunião (é com o Max, não com a Joyce)
+Celmapel Atacarejo e onde o PJ compra (#29), desconto de atacado (#15), bio e fixados (#3, #7, #8), rebranding (#24). As mecânicas de outubro e a Black venceram e saíram da pauta.
 
 ## 2. 💡 Insights e oportunidades que a Lone observou
 
-- **As empresas de cesta são clientes PJ dele.** O argumento de preço da cesta (R$ 70–80 × R$ 120–300) atacaria quem compra insumo na Celmapel. A cesta entra pelo serviço ("a gente monta com você").
-- **Duas vozes, dois públicos:** Taísa fala com o consumidor (achadinho, intimista); Max fala com o comerciante (autoridade, prático). Os Reels de feed seguem assim.
-- **Ninguém publica a regra do atacado.** Em 14 de 29 perfis de lojas parecidas "atacado" é só rótulo; nenhum diz quem pode comprar, nota fiscal ou forma de pagamento. A Celmapel tem fato confirmado pra publicar.
-- **A conta já tem uma série própria que ninguém registrou:** o **Festival de Fatias** (sábados em setembro, confeiteiras locais em frente à loja). Liga a loja à comunidade de confeiteiras, que é público e cliente.
-- **Nota 4,5 no Google com 1.959 avaliações** é prova social real e pouco usada. O elogio dominante é variedade ("tem tudo"); o cliente diz isso, a marca não precisa.
-- 🔴 **Não falar do Armazém das Festas na reunião** (PH, 26/10: concorrentes mortais). Vivian pode, porque o Max a citou. Não vale disputar "a maior"; vale disputar atendimento e proximidade.
-- **Ponto fraco da Vivian que a Celmapel pode explorar sem citá-la:** condição de atacado opaca, canal de empresa só até 17h e um telefone central pra 11 lojas.
-- **(26/10) A Vivian já está no Natal desde 22/10** (10 dos 12 posts), e o post que mais engajou foi a fundadora contando a história (2.434 curtidas, o dobro do segundo). Na Celmapel também: família dos donos e Festival de Fatias engajam, e tutorial fica abaixo de 25 curtidas. O plano de novembro e dezembro aposta em Max e Taísa e no **Natal de quem vende** (confeiteira e revenda), que a Vivian só alcança pelo evento pago ([planejamento](../estrategia/2026-11-a-12-bimestral.md)).
-- **(26/10) Personalização de Natal e Réveillon pode ganhar Reels próprio**, se o setor fizer painel ou balão com nome/"2027". ⚠️ Não citar de onde veio o dado ([PADROES §13](../PADROES.md)).
-- **(05/11) Utilidade pode ter alcance sem ter curtida.** O Reels da festa na escola fez 6,3 mil views e 28 curtidas, perto do melhor Festival em view. Vale testar tabela de quantidade antes de descartar o formato ([leitura interna do benchmark](../referencias/2026-11-05-benchmark-semanal-sintese-e-leitura.md), não repassar o PDF como está).
-- **(05/11) Novidade trazida pelo Max com a Taísa reagindo** pode virar série própria: o doce coreano tem o melhor sinal recente entre os não fixados, e dupla de donos é coisa que loja grande não copia.
-- **Mensagem pronta no WhatsApp** separa o lead de comércio e permite contar quantos vêm do Instagram, sem CRM.
+- **(01/12) A conta agora roda tráfego pago**, e o gargalo é material: o anúncio depende do que a loja grava. Daí a lista da semana e o roteiro antes.
+- **Duas vozes, dois públicos:** Taísa fala com o consumidor (achadinho, intimista); Max fala com o comerciante (autoridade, prático).
+- **Ninguém publica a regra do atacado.** A Celmapel tem fato confirmado pra publicar.
+- **Nota 4,5 no Google com 1.959 avaliações** é prova social real e pouco usada.
+- 🔴 **Não falar do Armazém das Festas na reunião** (PH, 26/10). Vivian pode, porque o Max a citou.
+- **Utilidade pode ter alcance sem curtida:** o Reels da festa na escola fez 6,3 mil views e 28 curtidas.
+- **Novidade trazida pelo Max com a Taísa reagindo** pode virar série: dupla de donos é coisa que loja grande não copia.
 
 ## 3. ⚠️ Riscos e alertas
 
-- **Viral sem venda:** o assalto simulado é o exemplo da própria conta. Trend precisa de ponte com produto ou loja ([PADROES §2](../PADROES.md)).
-- **Preço vencido em destaque:** story com preço fica meses no perfil. Revisão todo dia 1º ([PADROES §1](../PADROES.md)).
-- **Expectativa desalinhada:** cliente exigente e focado em view. Sem régua combinada, a conta é julgada só por alcance.
-- **Feed virando encarte gigante** com 43 mil itens e pedido de encarte semanal.
-- **WhatsApp lento:** 1★ de jan/2026 reclama de duas horas de espera, e o Google mostra "atendimento on-line" menor que o horário da loja. Empurrar mais gente pra lá sem resolver isso piora a nota.
-- **Três "Celmapel" misturadas na internet** (Festas, Atacarejo e um CNPJ antigo baixado). Guia de empresa traz endereço, CEP e telefone trocados. Não usar guia como fonte.
-- **Proporção seguidores/seguindo:** ~28 mil seguidores pra ~7,5 mil seguindo. Pra um cliente que pede autoridade, vale conversar antes de qualquer limpeza.
-- **Horário no fixado envelhece:** o Instagram não troca a imagem de post publicado. Feriado vai por story.
+- **Anúncio de entrega sem regra de entrega** (tópico 01).
+- **WhatsApp lento** recebendo o tráfego do anúncio: piora a nota no Google.
+- **Preço vencido no feed e nos destaques** (tópico 04). Revisão todo dia 1º ([PADROES §1](../PADROES.md)).
+- **Posts fora do padrão** saindo em paralelo ao trabalho da Lone (tópico 06).
+- **Expectativa medida em view:** sem régua combinada, a conta é julgada só por alcance.
+- **Horário no fixado envelhece:** feriado vai por story.
 
 ## 4. 📋 Falta fazer do nosso lado
 
-- [ ] Plano estratégico (apresentação aberta a ajustes).
-- [ ] Calendário editorial de outubro com as datas.
-- [x] Encartes por segmento (fluxo esboço → aprovação → publicação): no plano nov–dez v3 (27/10), 6 encartes no feed + Dia D nos stories.
-- [ ] Carlos: falar com o Roberto sobre "Fecha Mês" e parceiro de locução; enviar o resumo da reunião ao cliente.
-- [x] Proposta de bio, destaques e fixados: v1/v2 de [06/10](../conteudo/posts/2026-10-06-bio-destaques-fixados.md), **refeita em [07/10 (v3)](../conteudo/posts/2026-10-07-perfil-bio-destaques-fixados-v3.md)**.
-- [ ] PH: print do perfil atual (fixados e conteúdo dos destaques) e 2–3 referências Pinterest de loja de festas/confeitaria/atacarejo.
-- [ ] Lista de fotos da loja (§7 da v3) e identidade visual.
+- [ ] Peça de sex 04/12 ("Quanto custa a mesa de Natal") e Reels de qua 02/12, conforme o que vier da reunião.
+- [ ] Registrar o resumo da reunião em `resumos/` e propagar (PADROES, context, OPEN-QUESTIONS).
+- [ ] Lista de fotos da loja e identidade visual (pendente desde outubro).
+- [ ] Carlos: resumo da reunião de 02/10 ao cliente e "Fecha Mês" com o Roberto (pendente desde outubro; confirmar se ainda vale).
 
 ## 5. 📊 O que levar de resultado
 
-Nada ainda (conta recém-integrada). Linha de base dita pelo cliente: ~200 mil visualizações em 30 dias, pico de 240 mil.
+Nada consolidado. Linha de base dita pelo cliente em 02/10: ~200 mil views em 30 dias. Insights de 30 dias com o que foi impulsionado seguem pedidos (#51).
 
 ## 6. 🗓️ Histórico de reuniões
 

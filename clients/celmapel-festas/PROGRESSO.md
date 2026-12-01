@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Celmapel. Topo = mais recente. Entrada por bloc
 
 ---
 
+## 2026-12-01 — Pauta com a Joyce mesclada com a nossa
+
+PH mandou o PDF "Alinhamento de Conteúdo" (7 tópicos: material pro tráfego, rotina, comunicação, carrosséis do Esquenta, Natal e Ano Novo, legenda padrão, gancho padrão). [PAUTA](reuniao-mensal/PAUTA.md) refeita com os 7 tópicos de espinha e as nossas perguntas ainda vivas encaixadas (entrega, WhatsApp, preço do 04/12, horário de festas, personalização, Festival de Fatias, preço vencido no ar). Itens de outubro e da Black saíram. Legenda e gancho padrão viraram [PADROES §17](PADROES.md). Fatos novos: tráfego pago ativo e a Joyce como contato (OQ #59–63).
+
 ## 2026-11-30 — Seg 30/11: O Natal chegou na Celmapel Festas! (v1.1)
 
 [Post](conteudo/posts/2026-11-30-o-natal-chegou-na-celmapel.md) do plano bimestral, sem troca: anúncio direto que abre o Natal no feed, com 4 frentes (mesa, confeitaria, embalagem, balões e artigos de festa), sem preço e sem horário. Se a BF foi até hoje, o último dia vai só em story, e só com a palavra do Max. 🟡 Max confirma se a loja tem decoração de Natal e se há foto real da gôndola. A legenda anuncia o Reels de qua 02/12 e o encarte de sex 04/12. Validada em 30/11.

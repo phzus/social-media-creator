@@ -10,7 +10,7 @@
 
 ## Identidade
 
-**Celmapel Festas** — loja de festas e atacarejo em Araruama/RJ, com 43 mil itens e alta rotatividade de novidades. Dono: **Max** (curador de novidades). Rosto dos vídeos: **Taísa**, esposa do Max.
+**Celmapel Festas** — loja de festas e atacarejo em Araruama/RJ, com 43 mil itens e alta rotatividade de novidades. Dono: **Max** (curador de novidades). Rosto dos vídeos: **Taísa**, esposa do Max. **Desde dez/2026:** a conta roda **tráfego pago** com material da loja, e o contato do dia a dia que grava na loja é a **Joyce** (papel a confirmar, OQ #59).
 
 **Posicionamento a construir (hipótese da Lone, 60–90 dias de teste):** sair de "loja de festas" pra **"lugar de variedade, novidade, preço e solução pra festa, confeitaria, comércio e revenda"**, sem rebranding por enquanto.
 
