@@ -21,7 +21,7 @@ Pasta `~/Downloads/(Contele) Dezembro - fotos pro designer/`, com LEIA-ME:
 | Data | Peça | Protótipo | Status | Designer até | O que falta |
 |---|---|---|---|---|---|
 | qua 02 | Indique e Ganhe (vídeo) | 01 | 🎬 **motion** (sem gravação; a fila diz designer, a direção abaixo serve pra ele ou pro Remotion) | — | Direção abaixo |
-| sex 04 | Comprou ar na Black Friday? | 02 | 🟢 **pode ir agora** | **qua 02, 15h** | Cena por IA (prompt 04/12) |
+| sex 04 | Comprou ar na Black Friday? | 02 | 🟢 **pode ir agora** | **qua 02, 15h** | **PH gera a cena** (prompt B de 04/12) e manda pro designer, que encaixa no quadro do layout R do protótipo 02. A foto de painel do protótipo é provisória e sai |
 | seg 07 | Projetos reais da região (carrossel) | 03 | 🟡 **depende da Contele** | qui 03, 15h | 2 obras com cidade, potência, conta antes e depois, e autorização. Se não vier: **S1** |
 | qua 09 | Bastidores de instalação (vídeo) | 04 | 🎬 vídeo da Contele (material até sex 04) | — | Sem vídeo até sex 04: motion com fotos das etapas |
 | sex 11 | Homologação | 05 | 🟢 pode ir | ter 08, 15h | Cena por IA (prompt 11/12). Vinicius confere as etapas na aprovação |
