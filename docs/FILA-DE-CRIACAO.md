@@ -17,7 +17,7 @@
 
 | Cliente | Pediu | Fonte | Status | Falta |
 |---|---|---|---|---|
-| **BodySkin** | **Mais conteúdo de enzima, botox, laser e toxina** | [dona, 23/11](../clients/bodyskin-araruama/referencias/2026-11-23-feedback-dona-mais-conteudo.md) | ✍️ 🔒 RT (versão B sobe sem ela) | Laser já pode: [costas + lombar](../clients/bodyskin-araruama/conteudo/posts/2026-11-27-pelo-nas-costas-voce-nem-alcanca.md). Toxina e enzima prontas pra 02 a 14/12 |
+| **BodySkin** | **Mais conteúdo de enzima, botox, laser e toxina** | [dona, 23/11](../clients/bodyskin-araruama/referencias/2026-11-23-feedback-dona-mais-conteudo.md) | ✍️ 🔒 RT (versão B sobe sem ela) | Laser já pode: [costas + lombar](../clients/bodyskin-araruama/conteudo/posts/2026-11-27-pelo-nas-costas-voce-nem-alcanca.md). Toxina e enzima prontas pra 02 a 14/12. ⚠️ Sex 04/12 virou a [carta da luva](../clients/bodyskin-araruama/conteudo/posts/2026-12-04-o-natal-ta-chegando-e-as-ofertas-tambem.md) (PH, 01/12), depende da tabela de dezembro |
 | Atlas 🟡 | "Faz preto, bem limpa (...) tudo nosso está azul, cansa" | [áudio 23/11](../clients/atlas-corretora/referencias/2026-11-23-audio-feedback-arte-preta.md) | ✍️ | Arte preta da [Black Week](../clients/atlas-corretora/conteudo/posts/2026-11-25-black-week-tokio-marine.md). PH confirma que o áudio é da Atlas |
 | Veneza | Sábado Black com arte própria em 28/11 | [reunião 10/11](../clients/veneza-estofados/reuniao-mensal/resumos/2026-11-10-resumo-reuniao.md) | ⬜ | Arte 9:16 pros 2 perfis. 🔒 horário (OQ #42) |
 | Veneza | Arte de todos os produtos da Black | reunião 10/11 | parcial | Ver bloco 2 |
