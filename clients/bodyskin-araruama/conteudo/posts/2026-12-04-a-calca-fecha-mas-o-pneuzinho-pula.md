@@ -2,7 +2,7 @@
 
 **Cliente:** bodyskin-araruama · **Data:** sexta 04/12/2026 · **Formato:** estático 4:5 (+ animado de 5 s) · **Funil:** MOFU/BOFU
 **Pedido:** [feedback da dona, 23/11](../../referencias/2026-11-23-feedback-dona-mais-conteudo.md) (enzima)
-**Status:** v1.1, validada em 23/11 (validador-copy), correções aplicadas
+**Status:** v1.1, validada em 23/11 (validador-copy). ⏸️ Sexta 04/12 foi pra [carta da luva](2026-12-04-o-natal-ta-chegando-e-as-ofertas-tambem.md) (PH, 01/12); esta fica de reserva, sobe com o OK da RT
 
 ## Por que essa peça
 

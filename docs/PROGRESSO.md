@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-01 — Sexta 04/12 vira a luva (PH)
+
+PH pediu o formato da luva pra sexta 04/12. Feita a [carta do Papai Noel pra BodySkin](conteudo/posts/2026-12-04-o-natal-ta-chegando-e-as-ofertas-tambem.md) (teaser sem preço, versão B pro caso de a tabela de dezembro não chegar). A [enzima de 04/12](conteudo/posts/2026-12-04-a-calca-fecha-mas-o-pneuzinho-pula.md) fica de reserva, ainda travada pela RT. Designer até qua 02, 15h.
+
 ## 2026-12-01 (7) — Bazar Ribeiro: educativo trocado para a bomba sapo
 
 [Peça nova](../clients/bazar-ribeiro/conteudo/posts/2026-12-14-bomba-sapo-mede-a-altura.md); a do aparador ficou como reserva.

@@ -5,6 +5,10 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 ---
 
 
+## 2026-12-01 — Sexta 04/12 vira a luva (PH)
+
+PH pediu o formato da luva pra sexta 04/12. Feita a [carta do Papai Noel pra BodySkin](conteudo/posts/2026-12-04-o-natal-ta-chegando-e-as-ofertas-tambem.md) (teaser sem preço, versão B pro caso de a tabela de dezembro não chegar). A [enzima de 04/12](conteudo/posts/2026-12-04-a-calca-fecha-mas-o-pneuzinho-pula.md) fica de reserva, ainda travada pela RT. Designer até qua 02, 15h.
+
 ## 2026-11-23 (3) — Feedback da dona: mais enzima, toxina e laser (7 peças)
 
 [Feedback](referencias/2026-11-23-feedback-dona-mais-conteudo.md). Regras no [PADROES §12](PADROES.md), o que libera no [OQ 23/11 (2)](OPEN-QUESTIONS.md).
