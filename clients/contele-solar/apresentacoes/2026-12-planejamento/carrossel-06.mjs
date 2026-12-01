@@ -61,9 +61,9 @@ const PAG=[
  // 4: só tipografia, a frase da dor. Arco do horizonte e sol embaixo (elementos do logo)
  `${topo(4)}<div class="txt" style="margin-top:210px"><h2 style="font-size:90px;line-height:1.1">${s3a}<span style="color:${C.laranja}">${s3b}</span></h2></div>
   <div class="arco" style="top:1130px"></div><div class="sol" style="width:120px;height:120px;left:${W-M-150}px;top:1060px"></div><div style="flex:1"></div>${pe}`,
- // 5: a Contele como resposta + o que mandar. Foto de alguém da equipe na frente dos painéis
- `${topo(5)}<div class="quadro" style="margin-top:48px;flex:none;height:540px"><div class="m"></div><div class="f" style="background:url(${b64('contele-2_22s-recorte.jpg')}) center 24%/cover"></div></div>
-  <div class="txt" style="margin-top:62px"><h2 style="font-size:58px">${s4c}<span class="pincel">${s4d}</span></h2>
+ // 5: a Contele como resposta + o que mandar. Foto de PH (01/12): alguém da equipe com o cliente na frente da casa com painéis
+ `${topo(5)}<div class="quadro" style="margin-top:48px;flex:none;height:620px"><div class="m"></div><div class="f" style="background:url(${b64('contele-equipe-com-cliente.jpg')}) center 18%/cover"></div></div>
+  <div class="txt" style="margin-top:62px"><h2 style="font-size:54px">${s4c}<span class="pincel">${s4d}</span></h2>
   <p class="lead" style="margin-top:28px">${s4b}</p></div><div style="flex:1"></div>
   <div class="pe"><div class="cta"><i>${seta}</i>Chame no WhatsApp</div><span class="h">(22) 98806-0342</span></div>`,
 ];
