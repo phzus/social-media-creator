@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-01 (6) — Bazar Ribeiro: educativo do aparador de grama
+
+[Peça de seg 14/12](../clients/bazar-ribeiro/conteudo/posts/2026-12-14-aparador-de-grama-antes-de-ligar.md), baseada no manual da Tramontina, e [registro das ofertas](../clients/bazar-ribeiro/referencias/2026-12-01-ofertas-no-feed.md) que a loja publicou no feed em novembro.
+
 ## 2026-12-01 (5) — Contele: carrossel de 14/12 com o texto novo de PH
 
 Slides novos de PH, a capa continua a mesma. Saíram o briefing slide a slide pro designer, a legenda nova e o protótipo dos 5 slides ([pedido](../clients/contele-solar/conteudo/posts/2026-12-01-pedido-designer-dezembro.md)).

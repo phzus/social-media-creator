@@ -4,6 +4,10 @@ Log datado do trabalho feito pro Bazar Ribeiro. Topo = mais recente. Entrada por
 
 ---
 
+## 2026-12-01 — Educativo do aparador de grama (seg 14/12)
+
+PH pediu um educativo sobre um produto do feed que não tinha mandado. [Ofertas publicadas pela loja](referencias/2026-12-01-ofertas-no-feed.md) em novembro levantadas nos dois perfis. Escolhido o aparador Tramontina AP1000T: [peça](conteudo/posts/2026-12-14-aparador-de-grama-antes-de-ligar.md), sem preço, dicas tiradas do manual do fabricante, Dia do Jardineiro (15/12) na legenda.
+
 ## 2026-11-24 — Roteiro de vídeo: Black Friday, fios (v1.1)
 
 [Roteiro](conteudo/roteiros/2026-11-24-roteiro-black-friday-fios.md) e [PDF](apresentacoes/2026-11-24-roteiro-black-friday.pdf), com legenda e briefing pro plugin de PH. Uma gravação por loja. Preços publicados pela loja, sem falar em desconto (OQ #25). Do validador: entrega virou "consulta a entrega", WhatsApp por loja na tela. Mantidos disjuntor, tomada, interruptor e lâmpada, que estão na curva ABC.
