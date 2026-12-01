@@ -4,6 +4,18 @@ Log datado do trabalho feito pra Dijana. Topo = mais recente. Entrada por bloco 
 
 ---
 
+## 2026-12-01 — Dezembro no formato de varejo com substitutos (v1.1, validada)
+
+PH (01/12): a Dijana muda preço toda semana, então o mês sai num [calendário simples](estrategia/2026-12.md) com post substituto pronto pra quando o preço não chegar. 11 peças no feed (3 vídeos, 8 estáticos), **8 sem depender de preço**; 23 e 30/12 sem feed (véspera, só stories com horário).
+- Linha por semana: **telhado** (motion qua 02 + [oferta sex 04](conteudo/posts/2026-12-04-oferta-da-semana-telha.md)), **laje** (seg 07 + [roteiro qua 09](conteudo/roteiros/2026-12-09-laje-do-churrasco-da-virada.md) + oferta de manta líquida sex 11), **banheiro** (Dia do Pedreiro seg 14 + [roteiro qua 16](conteudo/roteiros/2026-12-16-banheiro-das-visitas.md) + oferta do vaso com gancho da casa cheia sex 18), levar na hora + horário 21, Natal 25, telha pra goteira + horário de Réveillon 28.
+- As 3 sextas são a série "OFERTA DA SEMANA · DEZEMBRO" (1 produto herói, selo numerado), contra o encarte repetitivo. Cada uma tem versão B sem preço no próprio arquivo.
+- [Banco de 6 substitutos](conteudo/posts/2026-12-banco-substitutos.md): carta do Papai Noel, "Assim ó de…" (luva de pedreiro, não o Grinch), vitrine sem preço, "faltam X semanas", segurança no telhado (guia Brasilit) e como comprar.
+- Roteiros no [molde do anúncio vencedor](../../shared/padrao-anuncio-mensagem-vencedor.md), com versão sem preço.
+- Datas: Dia do Pedreiro 13/12 (popular, sem lei) vira homenagem na seg 14; Dia do Engenheiro 11/12 fora do feed; 13º descartado pra não repetir gancho no lote.
+- **Conferência do lote (01/12):** trocados o gancho do 13º (sex 18), o seg 21 (agora "no balcão, pra levar na hora" + horário) e o seg 28 (agora "choveu e o telhado pingou?" + horário de Réveillon); Dia do Pedreiro com apoio e CTA próprios.
+- **v1.1 validada 01/12 (validador-copy):** headline de 07 com "quase sempre", sem "tempo seco", fala 1 do roteiro 09 com preço do balde, headlines de 11, 18 e 28 reescritas, Natal sem cenas inventadas, S4 em dias (14 e 16/12), CTAs variados nas versões B, seg 21 e 28 em 🟡 até a loja responder horário e estoque.
+- **Prioridade:** qua 02 (motion, sem preço) e sex 04 (preço da telha até qua 02, 15h) prontas pra designer.
+
 ## 2026-11-30 — Post de segunda: "O tijolo seco puxa a água da massa" (v1.1)
 
 - [Peça](conteudo/posts/2026-11-30-nesse-calor-molha-o-tijolo-antes-de-assentar.md), validada: educativo do calor, sem preço, com a ressalva de que argamassa colante segue a embalagem. 🔴 Igor confirma a orientação técnica (PADROES §5).

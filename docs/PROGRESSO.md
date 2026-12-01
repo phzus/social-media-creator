@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-01 (4) — Dezembro de varejo (Araruama Tintas, Maicom, Dijana) + produção da Contele
+
+Formato novo de PH pro varejo com preço variável ([template](../shared/templates/calendario-varejo-com-substitutos.md)): calendário seg/qua/sex, selo de preço em toda peça (🟢 sem preço · 🔵 preço do site · 🟡 depende · 🎬 vídeo), banco de 6 substitutos por cliente com as referências de PH ("a carta está chegando" e "assim ó"). Três lotes de 11 peças + roteiros, cruzados entre si (colisões de laje, 13º e janeiro trocadas) e validados (v1.1). Preço do site da Araruama Tintas e da Bruno salvo em `referencias/`. Contele: [pedido ao designer](../clients/contele-solar/conteudo/posts/2026-12-01-pedido-designer-dezembro.md) do lote aprovado em 30/11.
+
 ## 2026-12-01 (3) — Veneza: relatório de tráfego e padrão de roteiro de anúncio
 
 Primeiro relatório de tráfego cruzado com o Gerenciador ([análise](../clients/veneza-estofados/referencias/2026-12-01-relatorio-trafego-novembro.md), [padrão](../clients/veneza-estofados/estrategia/padrao-roteiro-anuncio-whatsapp.md)). Processo repetível em [shared/workflow-relatorio-trafego.md](../shared/workflow-relatorio-trafego.md), com `scripts/meta/` pra baixar e transcrever o vídeo do anúncio.

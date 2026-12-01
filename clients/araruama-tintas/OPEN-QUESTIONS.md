@@ -5,6 +5,28 @@ Atualizar assim que PH ou o cliente responderem. Resposta vira registro em [cont
 
 ---
 
+## 🆕 2026-12-01 — planejamento de dezembro ([plano](estrategia/2026-12.md))
+
+Pergunta pronta pro WhatsApp do Wanderson (formato simples):
+> Wanderson, pra eu fazer as artes de dezembro:
+> • A massa corrida F-E 21kg está em R$ 35,00 ou R$ 38,90? E o selador Rio 15L continua R$ 74,90, só retirando na loja? (é pra sexta, dia 4)
+> • A Bri-Lux 16L continua R$ 159,90? (preciso até quinta, dia 3, pra gravar o vídeo)
+> • Os preços do site continuam valendo? E de que marca é cada um: o Rende Muito+ e o Fosco Completo são Qualyvinil e o Rende Muito Concentrada é Coral?
+> • O verniz Extra Marítimo é pra madeira de área externa, que pega sol e chuva?
+> • Vocês ainda trabalham com Suvinil?
+> • Quando o pintor manda a lista no WhatsApp, vocês separam o pedido pra ele só buscar?
+> • (Vou usar o Rende Muito+ 18L, o Rende Muito Concentrada 16L, o Fosco Completo 18L, o verniz Extra Marítimo, a Emborrachada 6 em 1 18L e a Sol & Chuva Acrílico Total 18L.)
+> • Qual o horário da loja nos dias 24, 25 e 31/12 e 01/01?
+> • Consegue gravar dois vídeos curtos essa semana e na outra? Eu mando o texto pronto.
+
+- **#20 — 🔴 preço da massa F-E 21kg e do selador Rio 15L em dezembro**, até **qua 02/12, 15h** (peça de sex 04). Sem resposta, sai o substituto S1.
+- **#21 — 🟢 os preços do site (08/09) ainda valem?** Base das sextas 11 e 18 e do vídeo de 16 (PH, 01/12: usar o site com "Valores sujeitos a confirmação na loja"). Sem resposta até qua 09 e qua 16, 15h, vale o site.
+- **#23 — 🟡 horário de 24, 25 e 31/12 e 01/01**, até **sex 18, 15h** (post de seg 21).
+- **#24 — 🟡 quem grava os vídeos de qua 09 e qua 16, e até quando.** Roteiros prontos; gravar até seg 07 e seg 14.
+- **#25 — 🟢 nome "PREÇO DE PRESENTE"** pro selo das sextas de oferta (04, 11 e 18/12): o Wanderson aprova ou prefere sem selo?
+- **#27 — 🟡 marca de cada balde do site, rótulo de uso externo do verniz Extra Marítimo, Suvinil no mix, serviço de separar pedido pro pintor, massa F-E a R$ 35,00 ou R$ 38,90, Bri-Lux até qui 03.** Todas na mensagem acima.
+- **#26 — 🟢 existe condição pra pintor?** A peça de seg 28 fala com o pintor sem oferta; com condição, ela ganha uma linha.
+
 ## 🆕 2026-11-11 — lista da Black Friday (23 a 28/11)
 
 - **#18 — 🔴 preço "Por" da Qualyvinil Econômica Branco 18L.** A linha veio só com "De R$ 197,00", e a mensagem termina com um "Por 159,9" solto depois da Resina, que já tinha o seu "Por R$ 439,90". Leitura da Lone: R$ 159,90 é da Econômica (~19%, mesma faixa do resto). Só entra em arte depois de confirmar. Pergunta pronta pro WhatsApp: *"Wanderson, a Qualyvinil Econômica Branco 18L sai por R$ 159,90 na Black? O 159,90 veio no fim da lista, depois da Resina."*

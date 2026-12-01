@@ -7,6 +7,13 @@
 
 ---
 
+> ## 📅 (01/12) Dezembro: o que pedir à loja
+> - **Preço da semana até quarta, 15h** (dinheiro/Pix e m²). Sem preço, a sexta sai sem preço, e o post não fica parado ([calendário](../estrategia/2026-12.md)).
+> - **Quem grava** os vídeos de dezembro e se alguém topa o esquete de férias (09/12).
+> - **Horário de festas:** 24, 25 e 31/12 e 01/01.
+> - **Quem responde o WhatsApp** enquanto os vídeos mandam gente pra lá.
+> - Se vai ter **outro feirão** antes do Natal.
+
 ## ⏰ O timing desta reunião é o ponto principal
 
 A janela de briefing mensal da Lone é **dias 22 a 25** — ou seja, **abre em 4 dias**, pro ciclo de outubro. Esta reunião cai exatamente na véspera.

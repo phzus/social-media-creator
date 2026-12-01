@@ -5,6 +5,17 @@ Atualizar assim que PH ou o cliente responderem. Resposta vira registro em [cont
 
 ---
 
+## 🔴 2026-12-01 — Dezembro (calendário de varejo com substitutos)
+
+[Calendário](estrategia/2026-12.md). Sem resposta no prazo, a sexta sai na versão B (sem preço), já escrita.
+
+1. 🔴 **Preço + validade das telhas de fibrocimento 2,44 × 1,10 m 5 mm e 2,44 × 0,50 m** até **qua 02/12, 15h** (oferta de sex 04). Os R$ 59,00 e R$ 24,90 eram da Black.
+2. 🔴 **Preço + validade da manta líquida Quartzolit 18 kg** (1 unidade e "a partir de 2") até **qua 09/12, 15h** (sex 11). Último publicado: R$ 270,00 / R$ 240,00 cada (18/06).
+3. 🔴 **Preço + validade do vaso Lorenzetti com caixa acoplada (kit) e do rejunte (marca e cor)** até **qua 16/12, 15h** (sex 18). Último publicado do kit: R$ 495,00 (09/07). O kit continua com anel de cera, parafuso e assento?
+4. 🟡 **Quem grava os vídeos de qua 09 (laje) e qua 16 (banheiro)?** Gravar até seg 07 e seg 14. Sem gravação, a quarta vira motion ou fica sem post.
+5. 🟡 **Horário de 24, 25 e 31/12 e 01/01, e se a loja abre entre o Natal e o Ano Novo** (até sex 18/12). Trava os stories de 23 e 30 e o CTA de seg 28.
+6. 🟢 Foto real do estoque (cimento em palete, colunas em pé) pro substituto S3.
+
 ## 🟡 2026-11-23 — Black Dijana
 
 [Preços dos cartazes](referencias/2026-11-18-cartazes-black-dijana-precos.md) · peças de [23/11](conteudo/posts/2026-11-23-black-dijana-telha-2-44-x-0-50.md) e [27/11](conteudo/posts/2026-11-27-black-dijana-coluna-a-partir-de-45.md).

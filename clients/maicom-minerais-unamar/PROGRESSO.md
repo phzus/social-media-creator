@@ -4,6 +4,19 @@ Log datado do trabalho feito pra Maicom. Topo = mais recente. Entrada por bloco 
 
 ---
 
+## 2026-12-01 — Dezembro no formato novo: calendário de varejo com substitutos (v1)
+
+Pedido de PH: planejamento de dezembro pronto até sex 04/12, no [formato de varejo com posts substitutos](../../shared/templates/calendario-varejo-com-substitutos.md), porque o preço da loja muda e chega em cima da hora.
+- [Calendário](estrategia/2026-12.md): 11 peças de feed (3 vídeos, 8 estáticos). Só 3 dependem de preço (04, 11 e 18/12), cada uma com prazo (quarta anterior, 15h) e saída sem preço. Venda pesada até sex 18/12 (janela de obra). Sem feed em qua 23 e qua 30, com o motivo registrado.
+- **Prontas pra designer hoje:** [motion de qua 02](conteudo/roteiros/2026-12-02-voce-de-unamar-piso-antes-do-natal.md) e [sex 04](conteudo/posts/2026-12-04-piso-novo-antes-do-natal.md), em versão com e sem preço.
+- Peças: [07 tapete não esconde piso trincado](conteudo/posts/2026-12-07-tapete-nao-esconde-piso-trincado.md) · [11 área da churrasqueira](conteudo/posts/2026-12-11-piso-pra-area-da-churrasqueira.md) · [14 Dia do Pedreiro (13/12)](conteudo/posts/2026-12-14-dia-do-pedreiro.md) · [18 o 13º caiu](conteudo/posts/2026-12-18-o-13-caiu-o-piso-e-esse-fim-de-semana.md) · [21 faltou piso pra terminar](conteudo/posts/2026-12-21-faltou-piso-pra-terminar.md) · [25 Feliz Natal](conteudo/posts/2026-12-25-feliz-natal-maicom.md) · [28 a visita foi embora](conteudo/posts/2026-12-28-a-familia-foi-embora-e-voce-reparou-no-piso.md).
+- Roteiros: 02 e 16 no [padrão do anúncio vencedor](../../shared/padrao-anuncio-mensagem-vencedor.md) ("Você de Unamar…"); 09 é humor ("Era pra eu estar de férias!"), com motion de fallback.
+- [Banco de 6 substitutos](conteudo/posts/2026-12-banco-substitutos.md): A carta está chegando, Assim ó (luva de pedreiro, sem Grinch), vitrine por uso, caimento da varanda, férias em Unamar e contagem pro Réveillon.
+- Datas pesquisadas: Dia do Pedreiro (13/12) entra na seg 14. Dia do Engenheiro (11/12) e do Arquiteto (15/12) ficam fora (público distante do balcão).
+- O 07/12 trocou "aparece em todas as fotos" por "tapete não esconde piso trincado", porque a Bruno das Tintas tem ideia parecida no mesmo dia.
+- Sem repetir o Super Feirão: não há outro confirmado.
+- **v1.1, validada 01/12 (validador-copy, 0 bloqueante):** WhatsApp na legenda de todas as peças (14 e 25 também); sex 18 sem prometer piso assentado ("SÁBADO, 19/12, É DIA DE ESCOLHER O PISO!"); seg 28 sem empurrar a compra pra janeiro; CTAs e o parágrafo "mais de 1.000 modelos + 10x" variados no lote; regra do "a partir de" escrita nas peças com preço; vídeo 09 com o assunto no texto da cena 1 e WhatsApp no fecho; banco com aviso de feriado e S1/S2/S5 ajustados.
+
 ## 2026-11-30 — Post de segunda: "O feirão foi sábado" (ressaca do Super Feirão, v1.1)
 
 - [Peça](conteudo/posts/2026-11-30-nao-deu-pra-vir-no-feirao.md) v1.1, validada: ângulo de ressaca pedido por PH, adaptado ao feirão de sáb 28/11 (um dia só, palavra do cliente). Versão principal sem número: "O FEIRÃO FOI SÁBADO. / O PISO PRA REFORMAR TÁ AQUI: MAIS DE 1.000 MODELOS NA MAICOM!".

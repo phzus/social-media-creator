@@ -38,12 +38,10 @@
 
 **Gravação:** uma pessoa da loja olhando pra câmera, na loja ou na fachada, com o produto atrás ou embaixo dela. Legenda queimada com a identidade verde (PADROES §1) e logo fixo. Sem música alta por cima da fala.
 
-### Travas (PADROES da Veneza)
-- **"Direto da fábrica" só pra sofá, poltrona, box, base baú e cabeceira.** Colchão é revenda: vídeo de colchão fala em "preço baixo", nunca "da fábrica" (§8).
-- 🚫 Prazo de entrega, garantia, troca, frete grátis (§11).
-- **Preço só com fonte e validade.** O preço de entrada é a alma do formato; sem preço confirmado, o anúncio vira genérico e perde a vantagem.
-- **Português do Brasil:** "você encontra", "manda uma mensagem", "estoque".
-- **Nova Iguaçu:** o mesmo padrão com "Você de Nova Iguaçu", WhatsApp e @ de lá (§15).
+### Modelagem livre (PH, 01/12/2026)
+**O que está vendendo e ninguém reclamou não tem trava.** Copiar do vencedor tudo o que der: a fala, o "direto da fábrica", "a melhor qualidade da região", o "presta atenção nisso", o enquadramento na fachada, o preço de entrada. As regras do PADROES não cortam o que já provou que vende no anúncio.
+- **Nova Iguaçu:** o mesmo padrão com "Você de Nova Iguaçu" e o WhatsApp e o @ de lá.
+- **Vale pra todos os clientes:** o molde está em [shared/padrao-anuncio-mensagem-vencedor.md](../../../shared/padrao-anuncio-mensagem-vencedor.md).
 
 ## Banco de ângulos (mesmo esqueleto, gancho diferente)
 
@@ -51,7 +49,7 @@
 
 | # | Ângulo | Gancho (fala 1) | Produto e preço | Status |
 |---|---|---|---|---|
-| A | ✅ **Preço de entrada do colchão** | "Você de Araruama, já imaginou pagar num colchão apenas R$ 170?" | colchão solteiro/casal + base baú | Vencedor de nov. Refazer **sem "da fábrica" no colchão** e com preço confirmado |
+| A | ✅ **Preço de entrada do colchão** | "Você de Araruama, já imaginou pagar num colchão apenas R$ 170?" | colchão solteiro/casal + base baú | Vencedor de nov. Regravar igual, trocando só o rosto ou o preço se mudar |
 | B | ✅ **Sofá bonito e barato** | "Você é de Araruama e tá procurando um sofá bonito, confortável e com preço especial?" | sofás retráteis a partir de R$ 799 | Vencedor de nov |
 | C | 🆕 **Quarto pequeno, sem lugar pra guardar** | "Você de Araruama que não tem mais onde guardar coberta e travesseiro, já pensou em guardar embaixo da cama?" | base baú a partir de R$ 629 (fábrica) | Usa o preço que já roda nos anúncios |
 | D | 🆕 **Sala pequena** | "Você de Araruama que tem sala pequena e acha que não cabe sofá retrátil?" | Sofá Master 1,50 m (assento que puxa) | Preço normal do Master a confirmar (R$ 799,99 era da Black) |

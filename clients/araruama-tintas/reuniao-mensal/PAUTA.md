@@ -20,6 +20,8 @@
 | 8 | **Os preços de novembro seguem em dezembro?** (até 30/11 valiam os de outubro) E a embalagem do Selador Rio, que diz "Complemento Acrílico", está certa? | Em 05/11 PH informou que os preços de outubro seguem, sem data final. Nomes e condições já estão nas artes publicadas ([PADROES §7](../PADROES.md), [OQ #12 e #17](../OPEN-QUESTIONS.md)). |
 | 7 | Vocês fazem **tintometria**? Vendem **amostra/quarto de galão** pro cliente testar? | Muda o fecho de toda peça de cor: de "manda a foto que a gente orienta" pra "leva uma amostra e olha junto do seu piso". Hoje a gente não pode afirmar que o serviço existe. |
 
+> **(01/12) Dezembro — o que precisa vir da loja ([plano](../estrategia/2026-12.md), OQ #20–#26):** preço da massa F-E (R$ 35,00 ou R$ 38,90?) e do selador Rio até qua 02 · Bri-Lux até qui 03 · os preços do site (08/09) ainda valem, e de que marca é cada balde? · verniz Extra Marítimo é de área externa? · ainda tem Suvinil? · separam pedido pro pintor? · horário de 24, 25, 31/12 e 01/01 até sex 18 · quem grava os vídeos de 09 e 16 · nome "Preço de Presente" pro selo · condição pra pintor.
+
 ## 2. 💡 Insights e oportunidades que a Lone observou
 
 - **A chuva é a janela comercial do trimestre.** A campanha de impermeabilizante amarra preparação → impermeabilização e chega antes do período chuvoso — quem compra impermeabilizante depois que infiltrou já perdeu a parede.

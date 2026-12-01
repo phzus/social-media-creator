@@ -2,6 +2,21 @@
 
 Pendências a resolver com PH / com o cliente. Resolver as **bloqueantes** antes de fechar a 1ª estratégia mensal.
 
+## 🔴 2026-12-01 — Dezembro (calendário com substitutos)
+
+[Calendário](estrategia/2026-12.md). Nenhum item trava: cada peça de oferta tem saída sem preço.
+
+| Pergunta | Prazo | Se não vier |
+|---|---|---|
+| **Preço de dezembro do piso da vitrine (m² e condição: dinheiro/Pix?)** | qua 02/12, 15h | sex 04 sai na versão sem preço |
+| **Qual piso de área externa e o preço** | qua 09/12, 15h | sex 11 vira o substituto S2 |
+| **1 a 3 pisos com preço pro 13º** | qua 16/12, 15h | sex 18 sai sem preço |
+| **Quem grava os vídeos de dezembro?** E alguém topa o esquete "Era pra eu estar de férias" (09/12)? | sex 04/12 | as quartas saem em motion feito por PH |
+| **Horário de 24, 25 e 31/12 e 01/01** | sex 18/12 | stories de 23 e 30/12 não saem; legendas sem horário especial |
+| **A tabela de setembro (a partir de R$ 19,99) ainda vale?** | — | não entra em peça |
+| **Quem responde o WhatsApp em dezembro?** Os vídeos de 02 e 16 mandam pra lá (padrão de anúncio) | antes de rodar tráfego | risco registrado, não trava |
+| **Haverá outro feirão em dezembro?** | — | nenhuma peça repete a mecânica |
+
 ## 🟡 2026-10-22 — Argamassa de piso sobre piso (não trava)
 
 A [segunda 26/10](conteudo/posts/2026-10-26-piso-novo-em-cima-do-velho.md) ensina que dá pra assentar piso novo sobre o velho "com argamassa própria pra piso sobre piso", sem dizer que a Maicom vende (a legenda deixa a escolha com o pedreiro e "no balcão a gente tira a dúvida"). **A loja tem essa argamassa?** Se tiver, a próxima sexta pode amarrar piso + argamassa certa num anúncio (hoje só a AC-1 está confirmada, [PADROES §4](PADROES.md)).

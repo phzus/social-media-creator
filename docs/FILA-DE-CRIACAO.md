@@ -35,7 +35,7 @@
 | Celmapel | Encarte por semana | [plano](../clients/celmapel-festas/estrategia/2026-11-a-12-bimestral.md), reunião 02/10 | ✍️ | Só a de 27/11 tem copy. 🔒 preços do Max até qua 25, 12h |
 | Celmapel | Reels de qua 25 (Thaysa) | plano | ⬜ | **Não tem roteiro.** 🔒 produto e preço |
 | Contele | Reels de qua 25 (estação, "a luz cai") | [plano](../clients/contele-solar/estrategia/2026-11-black-friday.md) | ⬜ | **Não tem roteiro.** 🔒 material do Vinicius, ou motion |
-| Contele | Planejamento de dezembro com prévia (PH, 25-26/11) | [documento](../clients/contele-solar/apresentacoes/2026-11-26-planejamento-dezembro.pdf) · [lote](../clients/contele-solar/conteudo/posts/2026-12-02-lote-dezembro-12-pecas.md) | ✍️ v1 com a copy de PH. 26/11: 04, 16 e 18/12 viraram venda do verão (18/12 com a copy do plugin corrigida, [registro](../clients/contele-solar/conteudo/posts/2026-11-26-prompt-plugin-copy-18-12-verao-ar-ligado.md)) | ✅ **Cliente aprovou em 30/11** ([resumo](../clients/contele-solar/reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md)). 🔴 Motion do Indique e Ganhe pro designer hoje (qua 02/12). Material de vídeo até 04/12 e 16/12 |
+| Contele | Planejamento de dezembro com prévia (PH, 25-26/11) | [documento](../clients/contele-solar/apresentacoes/2026-11-26-planejamento-dezembro.pdf) · [lote](../clients/contele-solar/conteudo/posts/2026-12-02-lote-dezembro-12-pecas.md) | ✍️ v1 com a copy de PH. 26/11: 04, 16 e 18/12 viraram venda do verão (18/12 com a copy do plugin corrigida, [registro](../clients/contele-solar/conteudo/posts/2026-11-26-prompt-plugin-copy-18-12-verao-ar-ligado.md)) | ✅ **Cliente aprovou em 30/11** ([resumo](../clients/contele-solar/reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md)). 🔴 Motion do Indique e Ganhe pro designer hoje (qua 02/12). Material de vídeo até 04/12 e 16/12. **01/12: [pedido ao designer](../clients/contele-solar/conteudo/posts/2026-12-01-pedido-designer-dezembro.md) com status por peça, direção do motion e 2 substitutos** |
 
 | Contele | Peça de sistema com bateria (gravação + anúncio), reunião 30/11 | ⬜ dezembro sem garantia, foco em janeiro | PH decide; confirmar híbrido × off-grid |
 
@@ -132,3 +132,11 @@
 - **2026-11-30:** lote de segunda ([quadro](POSTS-2026-11-30.md)). As ofertas da Black da Araruama (até 28/11) venceram; o feed dela ficou com a ressaca e os preços de novembro. A vacinação a domicílio da CIIL e o enjoo da WT entraram no dia.
 - **2026-11-23 (2):** pedido da dona da BodySkin entrou no topo. Artes da CRB (brita) e da MR (tico-tico) achadas na Downloads.
 - **2026-11-23:** fila criada a pedido de PH.
+
+## Dezembro/2026 · varejo com substitutos (01/12)
+
+| Cliente | Calendário | Status |
+|---|---|---|
+| Araruama Tintas | [2026-12](../clients/araruama-tintas/estrategia/2026-12.md) | v1.1 validada. 🟡 sex 04 espera massa F-E e selador até qua 02, 15h; Bri-Lux até qui 03 pro vídeo de 09 |
+| Maicom | [2026-12](../clients/maicom-minerais-unamar/estrategia/2026-12.md) | v1.1 validada. 🟡 preço do piso até qua 02, 15h (sex 04) |
+| Dijana | [2026-12](../clients/dijana-materiais-construcao/estrategia/2026-12.md) | v1.1 validada. 🟡 telha até qua 02, 15h (sex 04); 07 depende do Igor conferir a frase técnica |

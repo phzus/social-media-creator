@@ -82,7 +82,9 @@ Os vencedores seguram em média **4 s de visualização**, e **12% de quem dá p
 
 **Vídeo 4 · Blogueira (100 conversas)** — fala parcial (trecho do meio com música): "Amiga, olha esses sofás que você vai encontrar aqui na Veneza Estofados a partir de 499… têm garantia, são direto da fábrica e meus seguidores têm desconto… Vem pra Veneza Estofados!"
 
-## 4. ⚠️ Problemas encontrados nos anúncios no ar
+## 4. Pontos encontrados nos anúncios no ar
+
+> **PH, 01/12: não são trava.** O que está vendendo e ninguém reclamou se modela inteiro. Só o número de WhatsApp fica como pergunta, porque decide pra onde vai a conversa.
 
 1. **WhatsApp diferente do registrado.** O texto do anúncio do vídeo 3 e a fachada da loja (visível no vídeo 1) trazem **(22) 99222-7461**. O PADROES diz que o oficial é **(22) 98811-4216** (PH, 11/08). Um dos dois está velho, ou a loja tem dois números. → OQ.
 2. **"Direto da fábrica" em colchão.** Os vídeos 1 e 3 dizem "tudo direto da fábrica" mostrando colchões **Ortobom** embalados. Colchão é revenda (PADROES §8). Base baú pode; colchão não.
@@ -90,4 +92,4 @@ Os vencedores seguram em média **4 s de visualização**, e **12% de quem dá p
 4. **"Garantia"** na fala da blogueira: o PADROES proíbe mencionar garantia (regra permanente de 11/08).
 5. **Preços sem validade:** colchão R$ 169,90 / R$ 269,90 e base baú R$ 629 rodam desde setembro. Confirmar se ainda valem.
 
-Os itens 2 a 4 são da produção antiga e do texto do tráfego, não das peças da Lone desde a reunião de outubro. O ajuste é combinar com o tráfego antes de reaproveitar esses vídeos.
+

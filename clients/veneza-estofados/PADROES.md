@@ -248,7 +248,7 @@ Fonte: [relatório de tráfego de novembro](referencias/2026-12-01-relatorio-tra
 
 - Os 3 vídeos que mais trouxeram conversa (302, 215 e 152, de R$ 1,71 a R$ 2,32) abrem com **"Você (é) de Araruama…"** + desejo + **preço de entrada na primeira frase**, apresentam a Veneza como resposta, dão um ou dois preços e fecham no WhatsApp. São 28 a 38 s, com uma pessoa da loja falando pra câmera.
 - **Engajamento orgânico não escolhe vídeo de anúncio:** o maior vencedor nunca foi postado no feed, e os outros dois tiveram 26 e 27 curtidas.
-- Vídeo de **colchão** não diz "da fábrica" (§8). O texto do tráfego também passa por aqui.
+- **Modelagem livre (PH, 01/12):** o que vende no anúncio e ninguém reclamou não tem trava. Copiar fala, claim e enquadramento do vencedor; as regras deste PADROES não cortam isso.
 
 ## Histórico
 

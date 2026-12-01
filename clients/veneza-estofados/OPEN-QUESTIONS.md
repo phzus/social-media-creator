@@ -13,7 +13,7 @@ Pendências herdadas da "Fase 0 — Destravar" e do §12 do [documento-fonte](re
 
 58. 🔴 **Qual é o WhatsApp oficial de Araruama?** A fachada da loja e o anúncio de colchão trazem **(22) 99222-7461**; o nosso registro diz **(22) 98811-4216** (PH, 11/08). São dois números ativos ou um está velho?
 59. 🟡 **Os preços que rodam nos anúncios desde setembro ainda valem?** Colchão solteiro R$ 169,90, casal R$ 269,90, base baú R$ 629 e sofás a partir de R$ 799. São o coração do formato vencedor.
-60. 🟡 **Ajuste no texto do tráfego** (combinar com o setor, não com o cliente): "direto da fábrica" em vídeo de colchão Ortobom (revenda), português de Portugal nas legendas dos anúncios ("stock", "encontra preços") e "garantia" na fala da blogueira.
+60. ~~Ajuste no texto do tráfego~~ ✅ **Não é trava** (PH, 01/12): o que vende e ninguém reclamou se modela inteiro.
 61. 🟢 **Quem é o rapaz dos vídeos 1 e 2** (vencedores de novembro)? Ele grava de novo? É o rosto que mais vende hoje.
 62. 🟢 **Por que os vídeos da Black (Gabriela) não rodaram em anúncio?** A campanha de Black usou os vídeos de setembro. E o pico de 128 conversas em 30/11 teve aumento de verba?
 

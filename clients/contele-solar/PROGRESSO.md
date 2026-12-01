@@ -4,6 +4,13 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 
 ---
 
+## 2026-12-01 — Produção de dezembro: pedido ao designer, motion de 02 e substitutos
+
+PH: "aprovou tudo já na reunião, bora pra cima com os posts". [Pacote](conteudo/posts/2026-12-01-pedido-designer-dezembro.md) com status de cada peça e prazo do designer. A copy fica como o cliente aprovou.
+- 🟢 Podem ir já: sex 04 (até qua 02, 15h), 11, 14, 18 e 21. 🎬 Quartas: 02 em motion de PH (direção pro Remotion pronta), 09 e 16 dependem do bruto da Contele (sex 04 e seg 14), 23 usa o vídeo do Vinicius.
+- 🟡 07 e 28 dependem dos dados das obras; se não vierem, entram os substitutos S1 ("Se acabar a luz, fico sem energia?", pergunta nº 1 do WhatsApp) e S2 ("Assim ó de passar o verão com medo de ligar o ar"). 25 depende de foto da equipe.
+- Mensagem pronta pra Contele com tudo o que falta e os prazos.
+
 ## 2026-11-30 — Reunião: dezembro aprovado pela cliente
 
 [Resumo](reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md). Aprovado conteúdo e visual. Ampliação entrou na legenda da 04/12. Fatos novos no PADROES §8 (prazo de ~40 dias, limpeza, orçamento em 24 h, bateria). 🔴 02/12 sem gravação prevista e comissão do Indique e Ganhe não foi tratada.

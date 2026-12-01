@@ -3,9 +3,21 @@
 > Documento vivo e **curado** — é o que PH abre minutos antes da reunião de alinhamento.
 > O log completo e técnico de pendências continua em [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md); aqui entra só o que vale ocupar o tempo da reunião.
 
-**Última atualização:** 2026-09-18 · **Próxima reunião:** ❓ a marcar · **Última reunião:** — (nenhuma registrada)
+**Última atualização:** 2026-12-01 (dezembro em calendário de varejo) · **Próxima reunião:** ❓ a marcar · **Última reunião:** 2026-09-02 (Carlos × Igor, [resumo em referencias/](../referencias/2026-09-02-resumo-reuniao-setembro-do-cliente.md))
 
 ---
+
+> ## 🔴 (01/12) Dezembro: o que o Igor precisa mandar, com prazo
+> O mês está no [calendário de varejo com substitutos](../estrategia/2026-12.md): 3 sextas de oferta (telha, manta líquida, banheiro) e o resto sem preço. Texto pronto pra colar no WhatsApp:
+>
+> Igor, pra eu fazer as ofertas de dezembro:
+> • Preço e até quando vale das telhas de fibrocimento 2,44 × 1,10 e 2,44 × 0,50 (até quarta, 02/12, 15h)
+> • Preço da manta líquida Quartzolit 18 kg, 1 unidade e levando 2 (até 09/12)
+> • Preço do vaso Lorenzetti com caixa acoplada e do rejunte (até 16/12)
+> • Quem consegue gravar um vídeo curto na loja até 07/12 e outro até 14/12?
+> • Horário da loja em 24, 25 e 31/12 e 01/01, e se abre entre o Natal e o Ano Novo
+>
+> Sem o preço no prazo, a sexta sai sem preço ("pergunta o preço do dia"), já escrita.
 
 ## 1. 🔴 Perguntar nesta reunião
 

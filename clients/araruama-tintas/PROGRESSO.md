@@ -4,6 +4,19 @@ Log datado do trabalho feito pra Araruama Tintas. Topo = mais recente. Entrada p
 
 ---
 
+## 2026-12-01 — Dezembro no formato varejo com substitutos (11 peças + 6 substitutos + 2 roteiros)
+
+Pedido de PH (prazo sex 04/12): calendário simples pra cliente com preço que varia, com post substituto pronto pra quando o preço não chega ([formato](../../shared/templates/calendario-varejo-com-substitutos.md)). [Plano](estrategia/2026-12.md):
+- **11 peças de feed.** Só a sex 04 ainda depende da loja; as sextas 11 e 18 e o vídeo de 16 usam o [preço do site](referencias/2026-12-01-precos-do-site.md) (PH, 01/12), e o vídeo de 09 usa o preço da arte de 30/11. Linha semanal: abertura (roleta + massa/selador) → tinta de parede (dentro × fora, vídeo Bri-Lux, baldes grandes) → área externa no sol (madeira, verniz, fachada com Emborrachada e Sol & Chuva) → horário de festas, Natal e pintor.
+- **Conferência do lote (01/12):** a semana da laje e da mancha no teto saiu, porque colidia com a Dijana (mancha no teto em 07/12, manta Quartzolit em 11/12).
+- **Sem feed em 23 e 30/12** (vésperas, fora da janela de compra); horário em story.
+- **qua 02 em motion flyer** (roleta "o que a sua parede precisa?"), porque não dá tempo de gravar.
+- **Roteiros de 09 e 16** no [padrão do anúncio vencedor](../../shared/padrao-anuncio-mensagem-vencedor.md), com versão sem preço.
+- **[Banco de substitutos](conteudo/posts/2026-12-banco-substitutos.md):** carta chegando, "assim ó" com mão de pintor, vitrine sem preço, foto da parede, selador e onde fica.
+- Dia do Pedreiro (13/12, domingo) só em story opcional; Engenheiro e Arquiteto descartados.
+- **Isolamento da Bruno das Tintas** conferido por ângulo. O risco que sobra: os vídeos de 09 e 16 abrem com "Você de Araruama…", e os da Bruno não podem abrir igual nos mesmos dias.
+- **v1.1, validada em 01/12 (validador-copy).** Bloqueantes aplicados: sex 18 sem fachada/muro (semana "frente da casa" da Bruno), selador só "retirando em loja" (§7), rótulo de uso externo do verniz só com confirmação, "com quem importa" trocado no Natal. Também: "Vai pintar antes das festas?" saiu (ângulo da Bruno), marca dos baldes e Suvinil só com confirmação, "a gente separa e você só busca" saiu até confirmar o serviço, mofo e encardido da roleta corrigidos e "preço do dia" virou "pergunta o preço". Pendências na mensagem pro Wanderson (OQ #20–#27).
+
 ## 2026-11-30 — Ressaca da Black: preço normal com cara de Black
 
 Pedido de PH pra segunda 30/11. [Peça](conteudo/posts/2026-11-30-ressaca-da-black-preco-com-cara-de-black.md) v1.1, validada: "A BLACK FRIDAY ACABOU. / ESSE PREÇO TEM CARA DE BLACK!" (o validador tirou o "AINDA", que dizia que o preço normal é igual ao da Black), com Bri-Lux 16L (R$ 159,90) e Selador F-E 14L (R$ 59,90) da tabela de novembro. Só entram produtos que não estavam na Black. A Massa F-E ficou de fora, porque o preço normal dela (R$ 35,00) faria o "de R$ 38,90" da Black parecer inflado. Tem headline alternativa sem citar a Black. Wanderson confere.

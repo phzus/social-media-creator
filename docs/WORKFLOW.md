@@ -121,6 +121,14 @@ PH: *"você olha os nossos feedbacks? eles precisam ser colocados como prioridad
 5. **Lembrete:** toda entrega de lote, e a primeira resposta de cada semana, termina com as ofertas que vencem em até 7 dias sem arte e os feedbacks abertos. Curto, com o que falta.
 6. **Status:** copy pronta não é peça pronta. A linha só fecha com ✅ no ar.
 
+## 10. Varejo com preço variável: calendário com substitutos (PH, 2026-12-01)
+
+Casas Rio Bahia, Dijana, Maicom Minerais, Império Material de Construção, Araruama Tintas e Bazar Ribeiro não entram no planejamento mensal completo, porque o preço muda o tempo todo. O mês sai num calendário simples com peças de oferta em [PREÇO] e um banco de posts substitutos prontos, sem preço: [template](../shared/templates/calendario-varejo-com-substitutos.md). Vale também pra cliente com planejamento incompleto.
+
+## 11. Relatório de tráfego → padrão de vídeo (PH, 2026-12-01)
+
+PH manda os relatórios do Lone OS; o vídeo vencedor se modela inteiro, sem trava ([processo](../shared/workflow-relatorio-trafego.md), [molde](../shared/padrao-anuncio-mensagem-vencedor.md)).
+
 ## Convenções de nome
 
 - Arquivos de conteúdo: `YYYY-MM-DD-descricao-kebab.md` (data = data planejada de publicação).
