@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-01 (3) — Veneza: relatório de tráfego e padrão de roteiro de anúncio
+
+Primeiro relatório de tráfego cruzado com o Gerenciador ([análise](../clients/veneza-estofados/referencias/2026-12-01-relatorio-trafego-novembro.md), [padrão](../clients/veneza-estofados/estrategia/padrao-roteiro-anuncio-whatsapp.md)). Processo repetível em [shared/workflow-relatorio-trafego.md](../shared/workflow-relatorio-trafego.md), com `scripts/meta/` pra baixar e transcrever o vídeo do anúncio.
+
 ## 2026-12-01 (2) — Celmapel: pauta da reunião com a Joyce mesclada
 
 [PAUTA](../clients/celmapel-festas/reuniao-mensal/PAUTA.md) nos 7 tópicos do PDF de PH, com as nossas pendências encaixadas. Legenda e gancho padrão no [PADROES §17](../clients/celmapel-festas/PADROES.md).

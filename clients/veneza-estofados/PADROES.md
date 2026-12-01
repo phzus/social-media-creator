@@ -242,6 +242,14 @@ São **dois perfis ativos** — **@venezaestofados_araruama** (Araruama) e **@ve
 
 ---
 
+## 17. Vídeo pra anúncio de mensagem — o molde que vende (dados de nov/2026)
+
+Fonte: [relatório de tráfego de novembro](referencias/2026-12-01-relatorio-trafego-novembro.md). Padrão completo e banco de ângulos: [estrategia/padrao-roteiro-anuncio-whatsapp.md](estrategia/padrao-roteiro-anuncio-whatsapp.md).
+
+- Os 3 vídeos que mais trouxeram conversa (302, 215 e 152, de R$ 1,71 a R$ 2,32) abrem com **"Você (é) de Araruama…"** + desejo + **preço de entrada na primeira frase**, apresentam a Veneza como resposta, dão um ou dois preços e fecham no WhatsApp. São 28 a 38 s, com uma pessoa da loja falando pra câmera.
+- **Engajamento orgânico não escolhe vídeo de anúncio:** o maior vencedor nunca foi postado no feed, e os outros dois tiveram 26 e 27 curtidas.
+- Vídeo de **colchão** não diz "da fábrica" (§8). O texto do tráfego também passa por aqui.
+
 ## Histórico
 
 - **2026-11-10 (2)** — lista da Black recebida: §11 ganha a linha de preços da Black (fonte única na referência de 10/11) e §16 ganha a regra do "de/por" só nos sofás, colado no à vista.

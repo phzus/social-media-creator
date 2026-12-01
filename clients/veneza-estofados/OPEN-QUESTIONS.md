@@ -7,6 +7,16 @@ Pendências herdadas da "Fase 0 — Destravar" e do §12 do [documento-fonte](re
 
 ---
 
+## 🔴 2026-12-01 — Relatório de tráfego de novembro
+
+[Análise](referencias/2026-12-01-relatorio-trafego-novembro.md) · [padrão de roteiro de anúncio](estrategia/padrao-roteiro-anuncio-whatsapp.md).
+
+58. 🔴 **Qual é o WhatsApp oficial de Araruama?** A fachada da loja e o anúncio de colchão trazem **(22) 99222-7461**; o nosso registro diz **(22) 98811-4216** (PH, 11/08). São dois números ativos ou um está velho?
+59. 🟡 **Os preços que rodam nos anúncios desde setembro ainda valem?** Colchão solteiro R$ 169,90, casal R$ 269,90, base baú R$ 629 e sofás a partir de R$ 799. São o coração do formato vencedor.
+60. 🟡 **Ajuste no texto do tráfego** (combinar com o setor, não com o cliente): "direto da fábrica" em vídeo de colchão Ortobom (revenda), português de Portugal nas legendas dos anúncios ("stock", "encontra preços") e "garantia" na fala da blogueira.
+61. 🟢 **Quem é o rapaz dos vídeos 1 e 2** (vencedores de novembro)? Ele grava de novo? É o rosto que mais vende hoje.
+62. 🟢 **Por que os vídeos da Black (Gabriela) não rodaram em anúncio?** A campanha de Black usou os vídeos de setembro. E o pico de 128 conversas em 30/11 teve aumento de verba?
+
 ## 🟡 2026-11-18 — Roteiro de Nova Iguaçu
 
 57. 🟡 **Os 4 produtos estão expostos na loja de Nova Iguaçu?** Antonella, Grécia, **Master 1,50 m** (incluído em 19/11 a pedido do cliente) e as camas completas de casal e de solteiro. O [roteiro do Vitor](conteudo/roteiros/2026-11-18-roteiro-black-nova-iguacu-sala-e-quarto.md) grava os quatro. Se faltar algum, entra a cama box baú de casal. Junto com a #44 (WhatsApp de NI), vai pro Mateus com o roteiro.

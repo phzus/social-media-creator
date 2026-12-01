@@ -52,6 +52,12 @@ Estamos no dia 10 dos 22 do Black November e **a campanha ainda não entrou no f
 
 ---
 
+> ## 📈 (01/12) Tráfego de novembro, pra levar na próxima reunião
+> - **1.086 conversas** (+203%) com R$ 2.716,78, a **R$ 2,50** cada. Vídeo trouxe 81% das conversas a R$ 2,00; estático, R$ 3,77 ([análise](../referencias/2026-12-01-relatorio-trafego-novembro.md)).
+> - O vídeo que mais vendeu (302 conversas) é um rapaz da loja na fachada dizendo **"Você de Araruama, já imaginou pagar num colchão apenas R$ 170?"**. **Perguntar quem é e se grava mais** (OQ #61).
+> - 🔴 **Qual WhatsApp é o oficial:** 99222-7461 (fachada e anúncio) ou 98811-4216 (nosso registro)? (OQ #58)
+> - **Os preços de entrada ainda valem?** Colchão R$ 169,90/269,90, base baú R$ 629, sofá a partir de R$ 799 (OQ #59).
+
 ## 1. 📊 Análise: como a conta está (mostrar na reunião)
 
 **O que está dando certo**

@@ -5,6 +5,14 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 ---
 
 
+## 2026-12-01 — Relatório de tráfego de novembro + padrão de roteiro de anúncio
+
+PH mandou o relatório do Lone OS e pediu pra modelar os vídeos vencedores. Cruzei com o Gerenciador (conta VENEZA ARARUAMA, via MCP da Meta), baixei e transcrevi os 5 vídeos que mais trouxeram conversa e comparei com o orgânico. [Análise](referencias/2026-12-01-relatorio-trafego-novembro.md) · [padrão + 8 ângulos + 3 roteiros v1](estrategia/padrao-roteiro-anuncio-whatsapp.md) · PADROES §17.
+- 1.086 conversas a R$ 2,50; vídeo 81% das conversas a R$ 2,00, estático a R$ 3,77.
+- O "Você de Araruama, já imaginou pagar num colchão R$ 170?" fez 302 conversas a R$ 1,71 **sem nunca ter ido pro feed**. Os outros dois vencedores tiveram 26 e 27 curtidas no orgânico.
+- O "MSG WPP · Colchoes" do relatório é um conjunto de anúncios, não um vídeo. A campanha de Black rodou com vídeos de setembro.
+- Problemas no ar: WhatsApp 99222-7461 na fachada e no anúncio (OQ #58), "da fábrica" em colchão, PT-PT e "garantia" no texto do tráfego (OQ #60).
+
 ## 2026-11-30 (2) — Thaisa trocado pelo Athenas 2,70 m
 
 PH não reconheceu o Thaisa (só no briefing de agosto, sem post localizado). A [peça do dia](conteudo/posts/2026-11-30-familia-reunida-ninguem-no-braco-do-sofa.md) usa o Athenas 2,70 m. Confirmar medida e foto.
