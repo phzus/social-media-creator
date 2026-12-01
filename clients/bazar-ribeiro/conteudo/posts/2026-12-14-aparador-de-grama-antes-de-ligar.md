@@ -2,7 +2,7 @@
 
 **Cliente:** bazar-ribeiro · **Data sugerida:** segunda 14/12/2026 · **Plataforma:** Instagram, Maricá e Saquarema, rodapé por loja · **Formato:** estático 4:5, layout diversificado (modelo WD-40, [PADROES §8](../../PADROES.md)) · **Objetivo:** educativo · **Funil:** MOFU
 **Mecanismo:** erro comum corrigido na headline + lista de uso
-**Status:** v1 · conferida com o manual do fabricante
+**Status:** ❌ descartada por PH em 01/12 ("esse já foi"). Fica como reserva. No lugar: [bomba sapo](2026-12-14-bomba-sapo-mede-a-altura.md)
 
 > 🟢 **SEM PREÇO** — pode ir pro designer.
 
