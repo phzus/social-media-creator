@@ -1,0 +1,194 @@
+{
+ "cliente": "CONTELE SOLAR",
+ "rodape": "CONTELE SOLAR · VÍDEOS DE DEZEMBRO",
+ "capa": {
+  "linha1": "Vídeos de",
+  "linha2": "dezembro",
+  "lede": "Três vídeos pra Contele gravar: bastidores da instalação (qua 09/12), o verão com o ar ligado (qua 16/12) e as estações de energia na falta de luz (qua 23/12). A Contele grava e manda o bruto; a Lone edita e manda pra aprovação."
+ },
+ "como_gravar": [
+  "Celular na vertical, câmera de trás, com o microfone que vocês vão comprar preso na roupa de quem fala.",
+  "Uma fala por vez. Errou, respira e repete só aquela frase: na edição a gente corta.",
+  "Grave também 5 a 10 segundos de imagem sem fala em cada lugar (placas, telhado, equipe, estação). É isso que cobre a narração.",
+  "Prazos pra manter o calendário: bastidores até sex 04/12, verão até seg 14/12 e estações até sex 18/12. Se não der, avisem 2 dias antes que a gente monta com as fotos que temos.",
+  "Mandem o vídeo bruto no WhatsApp da Lone, sem filtro e sem música."
+ ],
+ "roteiros": [
+  {
+   "eyebrow": "ROTEIRO 01 · QUA 09/12 · BASTIDORES · VINICIUS NARRANDO",
+   "titulo": "Você conhece quem vai subir no telhado da sua casa?",
+   "meta": [
+    [
+     "Cenas",
+     "06"
+    ],
+    [
+     "Duração",
+     "~35s"
+    ],
+    [
+     "Formato",
+     "Reels"
+    ],
+    [
+     "CTA",
+     "WhatsApp"
+    ]
+   ],
+   "cenas": [
+    {
+     "titulo": "GANCHO",
+     "acao": "Equipe chegando na obra com as placas no ombro (como o vídeo que vocês já mandaram).",
+     "fala": "Você conhece quem vai subir no telhado da sua casa?"
+    },
+    {
+     "titulo": "O QUE POUCA GENTE VÊ",
+     "acao": "Equipe subindo a escada e andando no telhado.",
+     "fala": "Antes de um sistema de energia solar começar a gerar energia, existe um trabalho que pouca gente vê."
+    },
+    {
+     "titulo": "AS ETAPAS",
+     "acao": "Takes curtos: alguém medindo o telhado, a estrutura sendo fixada, os painéis indo pro lugar, as conexões e o teste no inversor.",
+     "fala": "A avaliação do imóvel. A preparação da estrutura. A instalação dos painéis. As conexões e os testes."
+    },
+    {
+     "titulo": "A EQUIPE",
+     "acao": "Equipe reunida no telhado ou ao lado da casa pronta.",
+     "fala": "Esse é o trabalho da nossa equipe na Região dos Lagos."
+    },
+    {
+     "titulo": "POR QUÊ",
+     "acao": "Painéis prontos no telhado, de longe.",
+     "fala": "Porque escolher energia solar também é escolher quem vai cuidar da sua casa."
+    },
+    {
+     "titulo": "ASSINATURA",
+     "acao": "Equipe acenando pra câmera.",
+     "fala": "Contele. Energia solar feita por gente daqui."
+    }
+   ],
+   "notas": [
+    {
+     "titulo": "Na edição",
+     "paragrafos": [
+      "A fala pode ser gravada depois, só no áudio, por cima dos takes da obra. Fecho com WhatsApp (22) 98806-0342."
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "ROTEIRO 02 · QUA 16/12 · VERÃO COM O AR LIGADO · ALGUÉM DA EQUIPE",
+   "titulo": "Quanto vai custar o seu verão com o ar ligado?",
+   "meta": [
+    [
+     "Cenas",
+     "05"
+    ],
+    [
+     "Duração",
+     "~35s"
+    ],
+    [
+     "Formato",
+     "Reels"
+    ],
+    [
+     "CTA",
+     "WhatsApp"
+    ]
+   ],
+   "cenas": [
+    {
+     "titulo": "GANCHO",
+     "acao": "Alguém da Contele na frente de uma casa com painéis, num dia de sol forte, olhando pra câmera.",
+     "fala": "O ar vai ficar ligado de tarde e de noite até março. E a conta de luz acompanha."
+    },
+    {
+     "titulo": "PROBLEMA",
+     "acao": "Mesma pessoa, andando com o telhado de painéis atrás.",
+     "fala": "Na Região dos Lagos, é de dezembro a março que o calor aperta, e é quando a conta de luz costuma pesar mais."
+    },
+    {
+     "titulo": "SOLUÇÃO",
+     "acao": "Close nos painéis no sol, depois volta pra pessoa.",
+     "fala": "Com energia solar, o projeto é calculado com o consumo de verão da sua casa, ar-condicionado incluído."
+    },
+    {
+     "titulo": "BENEFÍCIOS",
+     "acao": "Takes da equipe no telhado e da pessoa falando.",
+     "fala": "Você liga o ar sabendo que o sistema foi dimensionado pra esse consumo. E a visita técnica, o projeto, a homologação na Enel e a instalação ficam com a nossa equipe, aqui de Araruama."
+    },
+    {
+     "titulo": "CTA",
+     "acao": "Pessoa olhando pra câmera.",
+     "fala": "Manda sua conta de luz no WhatsApp que a gente calcula o projeto pro consumo do seu verão."
+    }
+   ],
+   "notas": [
+    {
+     "titulo": "Na edição",
+     "paragrafos": [
+      "Texto na tela no começo: “Quanto vai custar o seu verão com o ar ligado?”. No fim: WhatsApp (22) 98806-0342."
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "ROTEIRO 03 · QUA 23/12 · ESTAÇÕES DE ENERGIA · VINICIUS",
+   "titulo": "O que acontece com a sua casa quando falta luz?",
+   "meta": [
+    [
+     "Cenas",
+     "05"
+    ],
+    [
+     "Duração",
+     "até 30s"
+    ],
+    [
+     "Formato",
+     "Reels"
+    ],
+    [
+     "CTA",
+     "WhatsApp"
+    ]
+   ],
+   "cenas": [
+    {
+     "titulo": "GANCHO",
+     "acao": "Vinicius numa sala com luz acesa, roteador e câmera ligados, as estações EcoFlow e BLUETTI ao lado.",
+     "fala": "O que acontece com a sua casa quando falta luz?"
+    },
+    {
+     "titulo": "A LUZ CAI",
+     "acao": "Vinicius desliga o disjuntor. A luz apaga e o roteador desliga.",
+     "fala": "A internet cai. As luzes apagam. Equipamentos deixam de funcionar."
+    },
+    {
+     "titulo": "AS ESTAÇÕES",
+     "acao": "Vinicius liga a estação e conecta o roteador, a câmera e uma luz.",
+     "fala": "Mas você pode se preparar para esse momento."
+    },
+    {
+     "titulo": "O QUE FICA LIGADO",
+     "acao": "Roteador, câmera e luz funcionando pela estação.",
+     "fala": "Com uma estação de energia adequada, você pode manter equipamentos essenciais funcionando mesmo durante uma queda de energia."
+    },
+    {
+     "titulo": "CTA",
+     "acao": "Vinicius olhando pra câmera, ao lado das duas estações.",
+     "fala": "Você não precisa esperar a próxima falta de luz para pensar nisso. Fale com a Contele e descubra qual estação atende às suas necessidades."
+    }
+   ],
+   "notas": [
+    {
+     "titulo": "Na edição",
+     "paragrafos": [
+      "Na tela, na cena 4: “Chuveiro elétrico e ar-condicionado ficam de fora.” EcoFlow e BLUETTI aparecem juntas, no mesmo peso. Se não der pra gravar, usamos o vídeo que o Vinicius já fez."
+     ]
+    }
+   ]
+  }
+ ]
+}

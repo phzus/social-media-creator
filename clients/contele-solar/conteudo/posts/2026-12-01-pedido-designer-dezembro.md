@@ -3,6 +3,12 @@
 **Base:** [lote aprovado](2026-12-02-lote-dezembro-12-pecas.md) (copy de PH, validada) · aprovado pela cliente na [reunião de 30/11](../../reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md) · PH, 01/12: "aprovou tudo já, bora pra cima com os posts".
 **A copy das peças não muda:** o cliente aprovou como está. O protótipo de cada peça está em `apresentacoes/2026-12-planejamento/artes-v2/NN.jpg` (layout V, T ou R, PADROES §0). Os prompts das cenas de IA estão [aqui](2026-11-26-prompts-ia-artes-dezembro.md).
 
+## Atualização (01/12, depois de reler a transcrição da reunião)
+- **Tudo vai pro designer agora (PH, 01/12).** As peças 🟡 entram com a foto que temos ou com espaço marcado, e a foto real troca quando chegar.
+- **Roteiros dos vídeos 09, 16 e 23** na [pasta de roteiros](../roteiros/2026-12-roteiros-videos-dezembro.md), com PDF pro cliente. As cenas seguem o combinado na reunião: o Vinicius grava os takes da instalação (09) e a demonstração da estação no escritório, desligando o disjuntor (23).
+- **A reunião já respondeu:** os prazos de vídeo, quem grava, as obras que entram na retrospectiva (ela manda painéis e economia), o tempo até gerar (~40 dias) e o tempo de orçamento (até 24 h).
+- **Ficou de fora da reunião:** o valor da comissão do Indique e Ganhe (a peça fala só "comissão em dinheiro") e a foto da equipe pro Natal.
+
 ## Status (prazo do designer: 1 dia útil antes, até 15h)
 
 | Data | Peça | Protótipo | Status | Designer até | O que falta |
