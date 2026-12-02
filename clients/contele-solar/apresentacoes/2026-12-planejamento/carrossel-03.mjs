@@ -50,14 +50,14 @@ export const SLIDES_03=[
  'Casa do Dragão (vídeo do Vinícius rodando no slide): 21 painéis solares e economia de mais de R$ 1.500 por mês.',
  'Bendita Pizzaria, Araruama: projeto de ampliação com 24 painéis, que geram cerca de 1.700 kWh por mês.',
  'Top Fitness: 119 painéis no telhado de uma academia, com economia de R$ 96.000 por ano.',
- 'Mais de 700 sistemas instalados. E quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.',
+ 'Mais de 700 sistemas instalados. Quer saber quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.',
 ];
 const PAG=[
  caso(2,'casa-do-dragao-video.jpg','center 30%','Casa do Dragão','21 painéis e <span class="pincel">mais de R$ 1.500 por mês</span> de economia.',[['21','painéis solares'],['+ R$ 1.500','de economia por mês']],'Números da Contele.','Vídeo do projeto'),
  caso(3,'benditta-drone.jpg','center 32%','Bendita Pizzaria · Araruama','Uma ampliação com <span class="pincel">24 painéis</span> no telhado da pizzaria.',[['24','painéis na ampliação'],['~1.700 kWh','gerados por mês']],'Números da Contele.',''),
  caso(4,'top-fitness-drone.jpg','center 42%','Top Fitness','<span class="pincel">119 painéis</span> no telhado de uma academia.',[['119','painéis instalados'],['R$ 96 mil','de economia por ano']],'Números da Contele.',''),
  `${topo(5)}<div class="txt" style="margin-top:150px"><h2 style="font-size:88px;line-height:1.08">Mais de <span style="color:${C.laranja}">700 sistemas</span> instalados.</h2>
-  <p class="lead" style="margin-top:40px">E quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.</p></div>
+  <p class="lead" style="margin-top:40px">Quer saber quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.</p></div>
   <div class="arco" style="top:1090px"></div><div class="sol" style="width:120px;height:120px;left:${W-M-150}px;top:1020px"></div><div style="flex:1"></div>
   <div class="pe"><div class="cta"><i>${seta}</i>Chame no WhatsApp</div><span class="h">(22) 98806-0342</span></div>`,
 ];

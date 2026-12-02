@@ -99,7 +99,7 @@
 2. **Casa do Dragão** (vídeo do Vinícius rodando): "21 painéis e mais de R$ 1.500 por mês de economia." · 21 painéis solares · + R$ 1.500 de economia por mês.
 3. **Bendita Pizzaria · Araruama** (foto do drone): "Uma ampliação com 24 painéis no telhado da pizzaria." · 24 painéis na ampliação · ~1.700 kWh gerados por mês.
 4. **Top Fitness** (foto de drone de PH, 02/12): "119 painéis no telhado de uma academia." · 119 painéis instalados · R$ 96 mil de economia por ano.
-5. **Mais de 700 sistemas instalados.** E quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação. *(tipográfico, sem foto)*
+5. **Mais de 700 sistemas instalados.** Quer saber quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação. *(tipográfico, sem foto)*
 
 Rodapé dos slides de caso: *"Números da Contele."*
 
