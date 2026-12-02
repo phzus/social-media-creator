@@ -1,5 +1,5 @@
 // Carrossel de seg 07/12 (projetos reais), cases pedidos por PH em 02/12. Uso: node carrossel-03.mjs
-// Capa = artes-v2/03.jpg. Gera os slides 2 a 6 em artes-v2/03-carrossel/ + tira.
+// Capa = artes-v2/03.jpg. 5 slides (PH, 02/12): o último junta os 700 sistemas e o CTA, sem foto. Gera os slides 2 a 5 em artes-v2/03-carrossel/ + tira.
 // Números: os que a própria Contele publicou (Instagram e anúncio). Casa do Dragão: anúncio ativo; Bendita: Reels de 06/12/2025; Top Fitness: Reels de 03/12/2025.
 import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
 import { C } from './artes-v2.mjs';
@@ -8,7 +8,7 @@ const require=createRequire(path.join(AQUI,'../../../../package.json')); const {
 const FONTE=fs.readFileSync(path.join(AQUI,'../../identidade/fontes/plus-jakarta-sans.css'),'utf8');
 const b64=f=>'data:image/jpeg;base64,'+fs.readFileSync(path.join(AQUI,'ia',f)).toString('base64');
 const SIMBOLO='data:image/png;base64,'+fs.readFileSync(path.join(AQUI,'../../identidade/logo-simbolo.png')).toString('base64');
-const W=1080,H=1440,M=72,N=6;
+const W=1080,H=1440,M=72,N=5;
 const PINCEL='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 30" preserveAspectRatio="none"><path d="M3 18 C 70 8, 170 6, 297 12 L 295 24 C 175 18, 85 21, 5 28 Z" fill="#FC6C00"/></svg>');
 const CSS=`${FONTE}*{box-sizing:border-box;margin:0}
 body{width:${W}px;height:${H}px;overflow:hidden;position:relative;font-family:'Plus Jakarta Sans',sans-serif;color:#fff;display:flex;flex-direction:column;padding:${M-6}px 0 ${M}px;
@@ -50,19 +50,15 @@ export const SLIDES_03=[
  'Casa do Dragão (vídeo do Vinícius rodando no slide): 21 painéis solares e economia de mais de R$ 1.500 por mês.',
  'Bendita Pizzaria, Araruama: projeto de ampliação com 24 painéis, que geram cerca de 1.700 kWh por mês.',
  'Top Fitness: 119 painéis no telhado de uma academia, com economia de R$ 96.000 por ano.',
- 'Mais de 700 sistemas instalados. Cada projeto começa entendendo a realidade de quem vai usar.',
- 'E quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.',
+ 'Mais de 700 sistemas instalados. E quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.',
 ];
 const PAG=[
  caso(2,'casa-do-dragao-video.jpg','center 30%','Casa do Dragão','21 painéis e <span class="pincel">mais de R$ 1.500 por mês</span> de economia.',[['21','painéis solares'],['+ R$ 1.500','de economia por mês']],'Números da Contele.','Vídeo do projeto'),
  caso(3,'benditta-drone.jpg','center 32%','Bendita Pizzaria · Araruama','Uma ampliação com <span class="pincel">24 painéis</span> no telhado da pizzaria.',[['24','painéis na ampliação'],['~1.700 kWh','gerados por mês']],'Números da Contele.',''),
  caso(4,'top-fitness-drone.jpg','center 42%','Top Fitness','<span class="pincel">119 painéis</span> no telhado de uma academia.',[['119','painéis instalados'],['R$ 96 mil','de economia por ano']],'Números da Contele.',''),
- `${topo(5)}<div class="txt" style="margin-top:210px"><h2 style="font-size:96px;line-height:1.08">Mais de <span style="color:${C.laranja}">700 sistemas</span> instalados.</h2>
-  <p class="lead" style="margin-top:40px">Cada projeto começa entendendo a realidade de quem vai usar.</p></div>
-  <div class="arco" style="top:1130px"></div><div class="sol" style="width:120px;height:120px;left:${W-M-150}px;top:1060px"></div><div style="flex:1"></div>${pe}`,
- `${topo(6)}<div class="quadro" style="margin-top:48px;height:600px"><div class="m"></div><div class="f" style="background:url(${b64('contele-equipe-com-cliente.jpg')}) center 18%/cover"></div></div>
-  <div class="txt" style="margin-top:62px"><h2 style="font-size:60px">E quanto o seu imóvel <span class="pincel">poderia economizar?</span></h2>
-  <p class="lead" style="margin-top:28px">Chame a nossa equipe no WhatsApp e peça a sua simulação.</p></div><div style="flex:1"></div>
+ `${topo(5)}<div class="txt" style="margin-top:150px"><h2 style="font-size:88px;line-height:1.08">Mais de <span style="color:${C.laranja}">700 sistemas</span> instalados.</h2>
+  <p class="lead" style="margin-top:40px">E quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.</p></div>
+  <div class="arco" style="top:1090px"></div><div class="sol" style="width:120px;height:120px;left:${W-M-150}px;top:1020px"></div><div style="flex:1"></div>
   <div class="pe"><div class="cta"><i>${seta}</i>Chame no WhatsApp</div><span class="h">(22) 98806-0342</span></div>`,
 ];
 if(process.argv[1]===fileURLToPath(import.meta.url)){
@@ -71,7 +67,7 @@ if(process.argv[1]===fileURLToPath(import.meta.url)){
   const so=await pg.evaluate(()=>{const p=document.querySelector('.pe').getBoundingClientRect().top;const t=[...document.querySelectorAll('.txt')].map(e=>e.getBoundingClientRect().bottom);return Math.max(...t)>p-20?'texto encosta no rodapé':''}); if(so)console.log(i+2,so);
   await pg.screenshot({path:`${OUT}/0${i+2}.jpg`,type:'jpeg',quality:88}); }
  fs.copyFileSync(path.join(AQUI,'artes-v2','03.jpg'),path.join(OUT,'01.jpg'));
- const imgs=[1,2,3,4,5,6].map(n=>`<img src="data:image/jpeg;base64,${fs.readFileSync(`${OUT}/0${n}.jpg`).toString('base64')}" style="width:100%;display:block">`).join('');
- await pg.setViewportSize({width:2400,height:540}); await pg.setContent(`<body style="margin:0;background:#fff;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:8px">${imgs}`); await pg.waitForTimeout(300);
+ const imgs=[1,2,3,4,5].map(n=>`<img src="data:image/jpeg;base64,${fs.readFileSync(`${OUT}/0${n}.jpg`).toString('base64')}" style="width:100%;display:block">`).join('');
+ await pg.setViewportSize({width:2000,height:540}); await pg.setContent(`<body style="margin:0;background:#fff;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:8px">${imgs}`); await pg.waitForTimeout(300);
  await pg.screenshot({path:`${OUT}/tira.jpg`,type:'jpeg',quality:85,fullPage:true}); await b.close();
 }
