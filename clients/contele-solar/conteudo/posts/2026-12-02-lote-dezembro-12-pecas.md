@@ -101,7 +101,7 @@
 4. **Top Fitness** (foto de drone de PH, 02/12): "Uma academia com R$ 96.000 por ano de economia." · R$ 8 mil de economia por mês (96.000 ÷ 12) · 119 painéis instalados.
 5. **Mais de 700 sistemas instalados.** Quer saber quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação. *(tipográfico, sem foto)*
 
-Rodapé dos slides de caso: *"Números da Contele."*
+Sem rodapé de fonte nos slides de caso (PH, 02/12).
 
 **Legenda:**
 > Esses são alguns telhados da Região dos Lagos que já geram a própria energia com a Contele.

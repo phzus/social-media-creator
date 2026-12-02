@@ -44,7 +44,7 @@ const topo=n=>`<div class="topo"><div class="logo"><img src="${SIMBOLO}" alt="">
 const pe=`<div class="pe"><span class="h">@contelesolarenergy</span><div class="prox">${seta}</div></div>`;
 const caso=(n,foto,pos,kick,h2,dados,fonte,video)=>`${topo(n)}<div class="quadro" style="margin-top:44px"><div class="m"></div><div class="f" style="background:url(${b64(foto)}) ${pos}/cover"></div>${video?`<div class="play"><i>${tri}</i>${video}</div>`:''}</div>
  <div class="txt" style="margin-top:56px"><div class="kick">${kick}</div><h2 style="font-size:54px">${h2}</h2>
- <div class="dados">${dados.map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('')}</div><p class="fonte">${fonte}</p></div><div style="flex:1"></div>${pe}`;
+ <div class="dados">${dados.map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('')}</div>${fonte?`<p class="fonte">${fonte}</p>`:''}</div><div style="flex:1"></div>${pe}`;
 export const SLIDES_03=[
  'Capa: Você pode encontrar nosso trabalho nos telhados da Região dos Lagos.',
  'Casa do Dragão (vídeo do Vinícius rodando no slide): 21 painéis solares e economia de mais de R$ 1.500 por mês.',
@@ -53,9 +53,9 @@ export const SLIDES_03=[
  'Mais de 700 sistemas instalados. Quer saber quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.',
 ];
 const PAG=[
- caso(2,'casa-do-dragao-video.jpg','center 30%','Casa do Dragão','21 painéis e <span class="pincel">mais de R$ 1.500 por mês</span> de economia.',[['21','painéis solares'],['+ R$ 1.500','de economia por mês']],'Números da Contele.','Vídeo do projeto'),
- caso(3,'benditta-drone.jpg','center 32%','Bendita Pizzaria · Araruama','Uma ampliação com <span class="pincel">24 painéis</span> no telhado da pizzaria.',[['24','painéis na ampliação'],['~1.700 kWh','gerados por mês']],'Números da Contele.',''),
- caso(4,'top-fitness-drone.jpg','center 42%','Top Fitness','Uma academia com <span class="pincel">R$&nbsp;96.000 por ano</span> de economia.',[['R$ 8 mil','de economia por mês'],['119','painéis instalados']],'Números da Contele.',''),
+ caso(2,'casa-do-dragao-video.jpg','center 30%','Casa do Dragão','21 painéis e <span class="pincel">mais de R$ 1.500 por mês</span> de economia.',[['21','painéis solares'],['+ R$ 1.500','de economia por mês']],'','Vídeo do projeto'),
+ caso(3,'benditta-drone.jpg','center 32%','Bendita Pizzaria · Araruama','Uma ampliação com <span class="pincel">24 painéis</span> no telhado da pizzaria.',[['24','painéis na ampliação'],['~1.700 kWh','gerados por mês']],'',''),
+ caso(4,'top-fitness-drone.jpg','center 42%','Top Fitness','Uma academia com <span class="pincel">R$&nbsp;96.000 por ano</span> de economia.',[['R$ 8 mil','de economia por mês'],['119','painéis instalados']],'',''),
  `${topo(5)}<div class="txt" style="margin-top:150px"><h2 style="font-size:88px;line-height:1.08">Mais de <span style="color:${C.laranja}">700 sistemas</span> instalados.</h2>
   <p class="lead" style="margin-top:40px">Quer saber quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.</p></div>
   <div class="arco" style="top:1090px"></div><div class="sol" style="width:120px;height:120px;left:${W-M-150}px;top:1020px"></div><div style="flex:1"></div>
