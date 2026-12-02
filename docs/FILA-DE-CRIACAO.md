@@ -115,6 +115,7 @@
 | Cliente | Oferta | Status |
 |---|---|---|
 | WT | Shampoo Pet Júnior + sabonete, 17,80 | ✍️ [sex 04/12](../clients/wt-shopping/conteudo/posts/2026-12-04-pet-recebe-visita-de-banho-tomado.md), sem preço (🔒 preço de dez) |
+| WT | **Dezembro inteiro (12 peças + 5 anúncios)** | ✍️ [PDF v3](../clients/wt-shopping/apresentacoes/2026-12-02-planejamento-dezembro.pdf), copy aprovada | 🔒 preços, marcas, jardim, CRMV, gravação, horário |
 | WT | Matacura Equinos 1 L, 30,40 | ⬜ |
 | WT | Tapete gelado 74,95 · Tutelo 30% · piscina (3 combos) | ✍️ |
 | Dijana | Telha 2,44×0,50 a 24,90 · coluna 1/4 a 45,00 | ✍️ seg 23 e sex 27 |

@@ -21,7 +21,11 @@ h1{position:relative;text-align:center;font:400 104px/0.98 Lilita;z-index:5;text
 .lar .bar{background:${COR.lar};border:4px solid #fff}.azul .bar{background:#fff;color:${COR.azul}}
 .bar>div{display:flex;align-items:center;gap:16px;font:700 26px/1.2 Nunito}.bar b{display:block;font:900 34px/1.1 Nunito}
 .bar .mid{justify-content:center;border-left:2px solid rgba(255,255,255,.5);border-right:2px solid rgba(255,255,255,.5);height:96px}.azul .bar .mid{border-color:rgba(29,59,214,.3)}
-.bar .mid img{width:92px}.ic{width:52px;height:52px;flex:none}`;
+.bar .mid img{width:92px}.ic{width:52px;height:52px;flex:none}
+.tipo{position:absolute;left:44px;top:44px;width:76px;height:76px;border-radius:50%;background:#fff;display:grid;place-items:center;z-index:9;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.tag{position:absolute;left:24px;bottom:24px;background:#fff;color:${COR.tinta};font:900 34px/1 Nunito;padding:14px 22px;border-radius:14px;z-index:5}
+.natalbox{flex:1;align-self:stretch;margin:0 46px;border-radius:44px;background:rgba(255,255,255,.1);display:grid;place-items:center;text-align:center;color:#fff;padding:60px;font:700 46px/1.35 Nunito}
+.natalbox small{display:block;margin-top:30px;font:800 32px/1.3 Nunito;color:${COR.lar2}}`;
 const WA=c=>`<svg class="ic" viewBox="0 0 24 24" fill="${c}"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.6-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>`;
 const PIN=c=>`<svg class="ic" viewBox="0 0 24 24" fill="${c}"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>`;
 export const PROTO=[
@@ -34,10 +38,10 @@ export function html(p){
  const patas=[[40,560,120,-20],[930,520,110,18],[70,1000,90,10],[920,1020,100,-14],[480,40,70,8]].map(([x,y,s,r])=>pata(x,y,s,r,branco?'#fff':COR.lar,branco?.16:.18)).join('');
  const blobs=p.tema==='creme'?`<div class="blob" style="left:-160px;top:-120px;width:620px;height:520px;background:${COR.pessego}"></div><div class="blob" style="right:-200px;bottom:120px;width:640px;height:600px;background:${COR.pessego}"></div>`:`<div class="blob" style="left:-180px;bottom:180px;width:600px;height:560px;background:rgba(255,255,255,.08)"></div><div class="blob" style="right:-160px;top:-140px;width:560px;height:520px;background:rgba(255,255,255,.08)"></div>`;
  const icc=p.tema==='azul'?COR.azul:'#fff';
- const foto=p.vazio?`<div class="foto vazio">${p.vazio}</div>`:`<div class="foto" style="background-image:url(${b64('fotos/'+p.foto,'image/jpeg')});background-position:${p.fpos};background-size:${p.fsz||'cover'}"></div>`;
+ const foto=p.natal?`<div class="natalbox"><div>Que o nascimento de Jesus renove a esperança, a fé e o amor em cada lar.<small>A família WT deseja a todos os nossos clientes e amigos um Feliz Natal!</small></div></div>`:p.vazio?`<div class="foto vazio">${p.vazio}</div>`:`<div class="foto" style="background-image:url(${b64('fotos/'+p.foto,'image/jpeg')});background-position:${p.fpos};background-size:${p.fsz||'cover'}">${p.tag?`<div class="tag">${p.tag}</div>`:''}</div>`;
  return `<!doctype html><meta charset="utf-8"><style>${CSS}</style><body class="${p.tema}">${blobs}${patas}
- <h1>${p.h}</h1><div class="pill">${p.pill}</div>${foto}
- <div class="bar"><div>${WA(icc)}<span>${p.cta}<b>(22) 99789-8072</b></span></div><div class="mid"><img src="${LOGO}" alt="WT Shopping"></div><div>${PIN(icc)}<span>Estrada do Morro Grande, s/n<br>Itatiquara · Araruama</span></div></div></body>`;
+ ${p.tipo==='video'?`<div class="tipo"><svg width="34" height="34" viewBox="0 0 24 24" fill="${COR.azul}"><path d="M7 4v16l13-8z"/></svg></div>`:p.tipo==='carrossel'?`<div class="tipo"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="${COR.azul}" stroke-width="2.6"><rect x="3" y="7" width="13" height="13" rx="2.5"/><path d="M8 4h10a3 3 0 0 1 3 3v10"/></svg></div>`:''}<h1>${p.h}</h1><div class="pill">${p.pill}</div>${foto}
+ ${p.natal?'':`<div class="bar"><div>${WA(icc)}<span>${p.cta}<b>(22) 99789-8072</b></span></div><div class="mid"><img src="${LOGO}" alt="WT Shopping"></div><div>${PIN(icc)}<span>Estrada do Morro Grande, s/n<br>Itatiquara · Araruama</span></div></div>`}</body>`;
 }
 if(process.argv[1]===fileURLToPath(import.meta.url)){
  const b=await chromium.launch({channel:'chrome'}); const pg=await b.newPage({viewport:{width:1080,height:1350}});

@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-02 — WT: planejamento de dezembro v3 (copy do ChatGPT aprovada) + PDF
+
+[PDF de 16 páginas](../clients/wt-shopping/apresentacoes/2026-12-02-planejamento-dezembro.pdf) com 12 peças, 5 anúncios, stories, WhatsApp e indicadores. As copies seguem a revisão do ChatGPT que PH aprovou.
+
 ## 2026-12-02 — WT: direção de dezembro + identidade nova (portão 1)
 
 [Direção](../clients/wt-shopping/estrategia/2026-12.md) com 11 peças (castração, ração, consulta, cavalo, jardim) e protótipos na referência de PH com a paleta da WT. Aguarda PH.

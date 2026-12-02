@@ -4,6 +4,18 @@ Log datado do trabalho feito pra WT Shopping. Topo = mais recente. Entrada por b
 
 ---
 
+## 2026-12-02 (3) — Planejamento de dezembro v3: copy do ChatGPT aprovada + documento completo em PDF
+
+PH mandou o brief v2 (12 peças, feito a partir da direção) pro ChatGPT e aprovou todas as mudanças. [Revisão salva](referencias/2026-12-02-revisao-chatgpt-planejamento-dezembro.md). Aplicado em [pecas.mjs](apresentacoes/2026-12-planejamento/pecas.mjs). Gerado o [PDF](apresentacoes/2026-12-02-planejamento-dezembro.pdf), 16 páginas, na identidade nova:
+- conceito "Cuide de tudo que faz parte da sua vida";
+- calendário de 12 peças e prévia do feed;
+- copy, legenda, roteiro ou cards por peça;
+- 5 anúncios e simulação de verba (R$ 1.500, 40/40/20);
+- stories, WhatsApp, indicadores e checklist.
+
+**Mudanças de data:** fogos 28 → 21/12; carrossel (agora "5 perguntas antes de castrar") 21 → 28/12. A peça de 04/12 trocou de copy.
+🔒 Pendências: preços, marcas (ração pet e cavalo), produto de jardim, CRMV, quem grava, horário de fim de ano.
+
 ## 2026-12-02 (2) — Planejamento de dezembro: direção v1 + proposta de identidade (portão 1)
 
 Pedido de PH: dezembro com a referência visual de pet shop na paleta do perfil. Entram ração de cavalo, jardinagem (agora prioridade), castração (venda + pré e pós-operatório pro público rural) e headlines diretas de venda. Banho e tosa não existe.

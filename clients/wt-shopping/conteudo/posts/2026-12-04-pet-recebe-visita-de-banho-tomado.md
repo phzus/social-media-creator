@@ -2,7 +2,7 @@
 
 **Cliente:** wt-shopping · **Data:** sexta 04/12/2026 · **Plataforma:** Instagram, feed 4:5 · **Formato:** estático (sexta de venda) · **Funil:** BOFU · **Categoria:** pet/loja ([PADROES §2](../../PADROES.md))
 **Objetivo:** vender um item de pet que ainda não teve peça
-**Status:** 🟡 v1.0 · pedido de PH em 02/12 · revisão de PH/cliente pendente · validador-copy não rodado
+**Status:** 🔄 **substituída pela v3 do planejamento de dezembro (02/12)**: copy aprovada por PH a partir da revisão do ChatGPT. Arte: “Banho tomado, pet cheiroso e casa cheia de carinho.” · faixa “Produtos de higiene pro seu pet”. Legenda e criativo em [apresentacoes/2026-12-planejamento/pecas.mjs](../../apresentacoes/2026-12-planejamento/pecas.mjs) (peça 01). O texto abaixo é a v1, só como histórico.
 
 ---
 
