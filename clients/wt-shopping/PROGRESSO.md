@@ -4,6 +4,10 @@ Log datado do trabalho feito pra WT Shopping. Topo = mais recente. Entrada por b
 
 ---
 
+## 2026-12-02 (4) — Foto sem moldura (PH)
+
+PH não gostou das margens e do quadrado no centro da arte. A foto agora sangra pra borda na parte de baixo e se dissolve na cor do fundo (máscara radial), como na referência. Protótipos e [PDF](apresentacoes/2026-12-02-planejamento-dezembro.pdf) refeitos. Gerar foto por IA (Figma, pago) aguarda o OK de PH.
+
 ## 2026-12-02 (3) — Planejamento de dezembro v3: copy do ChatGPT aprovada + documento completo em PDF
 
 PH mandou o brief v2 (12 peças, feito a partir da direção) pro ChatGPT e aprovou todas as mudanças. [Revisão salva](referencias/2026-12-02-revisao-chatgpt-planejamento-dezembro.md). Aplicado em [pecas.mjs](apresentacoes/2026-12-planejamento/pecas.mjs). Gerado o [PDF](apresentacoes/2026-12-02-planejamento-dezembro.pdf), 16 páginas, na identidade nova:

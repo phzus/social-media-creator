@@ -77,9 +77,9 @@ h2{font-size:clamp(34px,4.4vw,48px);margin-bottom:10px}.sub{font-size:18px;color
 <div><h2>Prévia do feed e direção visual</h2><p class="sub">O perfil no fim do mês, do mais novo pro mais antigo.</p><div class="regras">
 <div><b>Cor por assunto</b><p>Clínica em azul, ração e pet em laranja, jardim e cavalos em creme. Quem passa o dedo sabe na hora do que é o post.</p></div>
 <div><b>Frase grande e direta</b><p>Fonte Lilita One na chamada, com a segunda parte na outra cor da marca, e Nunito na faixa de apoio.</p></div>
-<div><b>Produto e lugar de verdade</b><p>Sacos de ração, a clínica, a equipe e a prateleira de jardim da WT. Nada de imagem genérica.</p></div>
+<div><b>Foto sem moldura</b><p>A foto ocupa a parte de baixo da arte e se dissolve na cor do fundo, sem quadrado nem margem. Produto, clínica e equipe sempre reais.</p></div>
 <div><b>A patinha da logo e o rodapé fixo</b><p>WhatsApp, logo e endereço sempre no mesmo lugar, em toda arte.</p></div></div>
-<p class="nota">As imagens são protótipos: as caixas tracejadas marcam onde entra a foto real. O designer finaliza cada arte.</p></div></div></div></section>
+<p class="nota">As imagens são protótipos. Onde aparece “Foto:”, entra a foto real, sangrando pra borda e se dissolvendo no fundo, sem moldura. O designer finaliza cada arte.</p></div></div></div></section>
 <section class="pecas"><div class="in"><div class="head"><h2>As 12 publicações</h2></div><div class="cards">${cards}</div></div></section>
 <section><div class="in"><h2>Tráfego pago: 5 anúncios</h2><p class="sub">Criativos feitos pra trazer cliente novo, separados por assunto. Clínica mede agendamento, ração mede venda.</p><div class="anus">${anuncios}</div>
 <h3 style="font:400 26px Lilita;color:var(--azul);margin-top:30px">Distribuição da verba (simulação)</h3>
