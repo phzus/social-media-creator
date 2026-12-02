@@ -21,6 +21,7 @@
 | Atlas 🟡 | "Faz preto, bem limpa (...) tudo nosso está azul, cansa" | [áudio 23/11](../clients/atlas-corretora/referencias/2026-11-23-audio-feedback-arte-preta.md) | ✍️ | Arte preta da [Black Week](../clients/atlas-corretora/conteudo/posts/2026-11-25-black-week-tokio-marine.md). PH confirma que o áudio é da Atlas |
 | Veneza | Sábado Black com arte própria em 28/11 | [reunião 10/11](../clients/veneza-estofados/reuniao-mensal/resumos/2026-11-10-resumo-reuniao.md) | ⬜ | Arte 9:16 pros 2 perfis. 🔒 horário (OQ #42) |
 | Veneza | Arte de todos os produtos da Black | reunião 10/11 | parcial | Ver bloco 2 |
+| Veneza | Sex 04/12: Poltrona Opala em veludo, R$ 299,99 (PIX 5% ou 12x) | PH 02/12 | ✍️ [v1](../clients/veneza-estofados/conteudo/posts/2026-12-04-poltrona-opala-veludo-299.md) | 🔒 preço de dez (Mateus) · 🎨 foto da Opala + 10 cores |
 | Veneza | Arte da abertura de Unamar | reunião 10/11 | ⬜ | 🔒 data (OQ #50) |
 | Veneza | Preto e verde no perfil inteiro (destaques, fixado, bio) | reunião 10/11 | parcial | Capas de destaque, fixado e bio |
 | Casa das Telhas | 2 vídeos da Black, com e sem preço | [reunião 05/11](../clients/casa-das-telhas-campos/reuniao-mensal/resumos/2026-11-05-resumo-reuniao.md) | ⬜ | Conferir se algum dos 5 vídeos da Downloads serve |

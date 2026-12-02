@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-02 — Veneza: sex 04/12, Poltrona Opala por R$ 299,99 (pedido de PH)
+
+[Peça](../clients/veneza-estofados/conteudo/posts/2026-12-04-poltrona-opala-veludo-299.md) v1.0: estático de venda com preço, identidade padrão, fora da Black. 🔴 Preço de dezembro (Mateus), foto da Opala + 10 cores, 🔒 WhatsApp de NI. Validador-copy não rodado.
+
 ## 2026-12-01 — Sex 04/12: Dezembro Laranja (pedido de PH)
 
 PH perguntou da sexta 04/12, que não tinha peça. Feito o [Dezembro Laranja: pinta que mudou](conteudo/posts/2026-12-04-dezembro-laranja-pinta-que-mudou.md), v1: avaliação de pinta com dermatologista + excisão de lesões, critério ABCDE da SBD na legenda, sem tratar câncer na copy. 🔴 Aguarda RT até qua 02, 15h (plano B no arquivo). Data conferida (SBD, desde 2014); não achei o tema de 2026.
