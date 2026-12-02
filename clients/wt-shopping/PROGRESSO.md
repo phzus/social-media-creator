@@ -4,6 +4,10 @@ Log datado do trabalho feito pra WT Shopping. Topo = mais recente. Entrada por b
 
 ---
 
+## 2026-12-02 — Sex 04/12: pet recebe visita de banho tomado (v1.0)
+
+Pedido de PH (a WT estava sem peça na sexta). [Estático de pet](conteudo/posts/2026-12-04-pet-recebe-visita-de-banho-tomado.md): shampoo Pet Júnior 500 ml + sabonete, item da lista de 03/11 que nunca teve peça. Versão principal **sem preço** (o §7 vale só pra novembro), versão B com R$ 17,80 se a cliente confirmar. Piscina fora (excesso reprovado), gancho é a visita de fim de ano. 🟡 foto do produto, 🟡 preço de dezembro. Validador-copy não rodado.
+
 ## 2026-11-23 — Semana da Black: qua 25 e sex 27 escritas, piscina 2 e 3 nos stories
 
 - **Seg 23:** piscina, arte 1 (já validada).

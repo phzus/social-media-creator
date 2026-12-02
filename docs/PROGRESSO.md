@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-02 — WT Shopping: sex 04/12, pet recebe visita de banho tomado (pedido de PH)
+
+[Peça](../clients/wt-shopping/conteudo/posts/2026-12-04-pet-recebe-visita-de-banho-tomado.md) v1.0, shampoo + sabonete Pet Júnior, sem preço (versão B com R$ 17,80 se a cliente confirmar). Validador-copy não rodado.
+
 ## 2026-12-02 — Max Contabilidade: sex 04/12, "Em 2027 o imposto da sua empresa muda" (pedido de PH)
 
 [Peça](../clients/max-contabilidade/conteudo/posts/2026-12-04-em-2027-o-imposto-muda-confira-o-regime.md) v1.0, arte de venda direta tributária com prazo de 20/12 (3 fontes públicas, versão B sem prazo). 🔴 Escritório valida, 🔴 canal do CTA. Validador-copy não rodado.
