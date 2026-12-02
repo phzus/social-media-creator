@@ -61,6 +61,14 @@ const PAG=[
   <div class="arco" style="top:1090px"></div><div class="sol" style="width:120px;height:120px;left:${W-M-150}px;top:1020px"></div><div style="flex:1"></div>
   <div class="pe"><div class="cta"><i>${seta}</i>Chame no WhatsApp</div><span class="h">(22) 98806-0342</span></div>`,
 ];
+if(process.argv[1]===fileURLToPath(import.meta.url)&&process.argv[2]==='overlay'){
+ // slide 2 sem o selo de vídeo, pra virar a camada de cima do vídeo no Remotion; mede a moldura
+ const D=path.join(OUT,'video-slide-2'); fs.mkdirSync(D,{recursive:true});
+ const b=await chromium.launch({channel:'chrome'}); const pg=await b.newPage({viewport:{width:W,height:H}});
+ await pg.setContent(`<!doctype html><meta charset="utf-8"><style>${CSS}.play{display:none}</style><body>${PAG[0]}</body>`); await pg.evaluate(()=>document.fonts.ready);
+ const r=await pg.evaluate(()=>{const e=document.querySelector('.quadro .f').getBoundingClientRect();return {left:Math.round(e.left),top:Math.round(e.top),width:Math.round(e.width),height:Math.round(e.height),radius:'26px 0 0 26px'}});
+ await pg.screenshot({path:`${D}/slide2-base.png`}); fs.writeFileSync(`${D}/moldura.json`,JSON.stringify(r,null,1)); console.log(JSON.stringify(r)); await b.close(); process.exit(0);
+}
 if(process.argv[1]===fileURLToPath(import.meta.url)){
  const b=await chromium.launch({channel:'chrome'}); const pg=await b.newPage({viewport:{width:W,height:H}});
  for(const [i,h] of PAG.entries()){ await pg.setContent(`<!doctype html><meta charset="utf-8"><style>${CSS}</style><body>${h}</body>`); await pg.evaluate(()=>document.fonts.ready);
