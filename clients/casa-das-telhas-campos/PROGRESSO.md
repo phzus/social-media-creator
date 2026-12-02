@@ -1,5 +1,9 @@
 # Progresso — Casa das Telhas Campos
 
+## 2026-12-02 (2) — PDF do planejamento pra reunião
+
+[PDF](apresentacoes/2026-12-02-planejamento-dezembro.pdf) com a ideia do mês, os dois conceitos lado a lado, o calendário, a prévia do feed e as 11 peças. As artes estão no conceito A, e a versão B de cada peça vai no card. Fechando o PDF, as 8 perguntas pra reunião. Protótipos na identidade vinho e vermelho da logo, com quadros dos vídeos da loja (Getúlio, fachada, pátio). Gerador em `apresentacoes/2026-12-planejamento/`. Preços da lista de 05/11, marcados como "a confirmar".
+
 ## 2026-12-02 — Planejamento de dezembro (rascunho pra reunião)
 
 Pedido de PH: visão do mês pra levar à reunião. [Planejamento](estrategia/2026-12.md) com 12 slots: os dois conceitos de Natal no mesmo calendário, um produto da lista por peça e a janela de compra até 18/12. Datas do segmento: Engenheiro (11/12) e Pedreiro (13/12, fonte fraca). [PAUTA](reuniao-mensal/PAUTA.md) §1 reordenada pelas 4 perguntas que travam o mês.
