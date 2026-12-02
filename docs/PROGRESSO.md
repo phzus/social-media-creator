@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-02 — Max Contabilidade: sex 04/12, "Em 2027 o imposto da sua empresa muda" (pedido de PH)
+
+[Peça](../clients/max-contabilidade/conteudo/posts/2026-12-04-em-2027-o-imposto-muda-confira-o-regime.md) v1.0, arte de venda direta tributária com prazo de 20/12 (3 fontes públicas, versão B sem prazo). 🔴 Escritório valida, 🔴 canal do CTA. Validador-copy não rodado.
+
 ## 2026-12-02 — Veneza: sex 04/12, Poltrona Opala por R$ 299,99 (pedido de PH)
 
 [Peça](../clients/veneza-estofados/conteudo/posts/2026-12-04-poltrona-opala-veludo-299.md) v1.0: estático de venda com preço, identidade padrão, fora da Black. 🔴 Preço de dezembro (Mateus), foto da Opala + 10 cores, 🔒 WhatsApp de NI. Validador-copy não rodado.

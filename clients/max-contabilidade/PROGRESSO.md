@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-02 — Sex 04/12: "Em 2027 o imposto da sua empresa muda" (v1.0)
+
+Pedido de PH (a Max estava sem peça na sexta). [Arte de venda direta](conteudo/posts/2026-12-04-em-2027-o-imposto-muda-confira-o-regime.md) da direção de dezembro: CBS no lugar de PIS/Cofins + prazo de 20/12 (conferido em COAD, Correio da Manhã e Jornal Contábil, cancelamento irretratável) + "manda o regime". Versão B sem prazo. Datas de 04/12 descartadas (sem gancho tributário). 🔴 Escritório valida o conceito e o prazo, 🔴 canal do CTA, 🟡 sem @. Validador-copy não rodado.
+
 ## 2026-11-30 — Ressaca da Black pelo lado do imposto
 
 PH pediu a ressaca da Black em vários clientes. Na Max, ela entra pelo comércio que vendeu bem: [estático](conteudo/posts/2026-11-30-antes-de-gastar-o-dinheiro-da-black-separe-o-imposto.md) v1.1, validada: "Se a Black Friday foi boa, separe o imposto antes de gastar o caixa." (a v1.0 pressupunha que a Black foi boa pra quem lê) Sem dia de vencimento, sem alíquota e sem regime de caixa (o fim dele anunciado pelo CGSN em ago/2026 ainda não tem vigência confirmada). 13º fora (§0). 🔴 Escritório valida, e o CTA segue `[canal a confirmar]`.
