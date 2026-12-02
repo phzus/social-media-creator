@@ -5,6 +5,16 @@ Atualizar assim que PH ou o cliente responderem. Resposta vira registro em [cont
 
 ---
 
+## 🟡 2026-12-02 — Planejamento de dezembro ([direção](estrategia/2026-12.md))
+
+1. 🟡 **Cliente:** a castração tem preço ou condição em dezembro? Faz em cão e gato?
+2. 🟡 **Cliente:** quais marcas e tipos de ração de cavalo a WT tem?
+3. 🟡 **Cliente:** o que a WT vende de jardinagem (mudas, terra, adubo, vasos, ferramentas)? Faz serviço de jardinagem?
+4. 🟡 **Cliente:** quem grava os 3 vídeos de dezembro (09, 16 e 23)?
+5. 🟡 **Cliente:** horário da loja e da clínica em 24, 25 e 31/12 e 01/01.
+6. 🟡 **PH:** o destaque "Banho & Tosa" do perfil anuncia um serviço que não existe. Pedir pra tirar?
+7. 🟡 **PH:** aprova a identidade nova (referência de 02/12 + cor por frente) no lugar do layout Benestar?
+
 ## 🟡 2026-11-11 — Posts de clínica de viagem (enjoo 16/11 + atestado 30/11), pedido da Luziane
 
 [Registro](referencias/2026-11-09-pedido-luziane-atestado-e-enjoo.md)

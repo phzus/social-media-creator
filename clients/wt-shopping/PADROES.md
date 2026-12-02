@@ -86,6 +86,8 @@ Sazonal aqui é o que muda o que o cliente vai comprar: calor chegando (piscina)
 
 ## 9. Layout no modelo Benestar (PH, 2026-11-19)
 
+> 🟡 **Proposta de 02/12, aguardando PH:** em dezembro, trocar por outra [referência de PH](referencias/2026-12-02-referencia-visual-pet-shop.md): headline em Lilita One, faixa azul e barra de contato. A cor muda por frente: clínica em azul, pet em laranja, jardim e agro em creme. Ver [direção](estrategia/2026-12.md) §6.
+
 PH trouxe [@benestar.pet](https://www.instagram.com/benestar.pet/) como referência visual pra WT e, principalmente, pra Veterinária Regional, *"colocando as cores deles"*. Análise completa em [VR referencias/2026-11-19](../veterinaria-regional/referencias/2026-11-19-referencia-visual-benestar.md).
 
 - **Fundo:** azul royal da WT **liso** (quase o mesmo azul da Benestar) ou creme, este pra clínica. Saem a textura de chevron e o degradê.

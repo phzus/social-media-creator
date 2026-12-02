@@ -4,6 +4,14 @@ Log datado do trabalho feito pra WT Shopping. Topo = mais recente. Entrada por b
 
 ---
 
+## 2026-12-02 (2) — Planejamento de dezembro: direção v1 + proposta de identidade (portão 1)
+
+Pedido de PH: dezembro com a referência visual de pet shop na paleta do perfil. Entram ração de cavalo, jardinagem (agora prioridade), castração (venda + pré e pós-operatório pro público rural) e headlines diretas de venda. Banho e tosa não existe.
+- [Direção](estrategia/2026-12.md): 11 peças. Clínica 5 (castração 3, com o Dezembro Verde de gancho; consulta 2, incluindo fogos da virada), pet 2, agro 1, jardim 2, Natal 1. 1 carrossel e 3 vídeos.
+- [Raio-x de 02/12](referencias/instagram/2026-12-02/): 0 a 6 curtidas em novembro e destaque "Banho & Tosa" no ar.
+- [Identidade proposta](referencias/2026-12-02-referencia-visual-pet-shop.md): Lilita One + Nunito, cor por frente. 3 protótipos em `apresentacoes/2026-12-planejamento/artes/`.
+- Sem colisão com a VR (o único post de dezembro dela é 21/12).
+
 ## 2026-12-02 — Sex 04/12: pet recebe visita de banho tomado (v1.0)
 
 Pedido de PH (a WT estava sem peça na sexta). [Estático de pet](conteudo/posts/2026-12-04-pet-recebe-visita-de-banho-tomado.md): shampoo Pet Júnior 500 ml + sabonete, item da lista de 03/11 que nunca teve peça. Versão principal **sem preço** (o §7 vale só pra novembro), versão B com R$ 17,80 se a cliente confirmar. Piscina fora (excesso reprovado), gancho é a visita de fim de ano. 🟡 foto do produto, 🟡 preço de dezembro. Validador-copy não rodado.

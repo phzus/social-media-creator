@@ -16,7 +16,15 @@
 
 **Peso das frentes na comunicação (PH, 2026-09-30):** pet/loja e clínica carregam a conta · agro e piscina entram quando o gancho sazonal abre · **jardinagem é eventual** — não é foco, aparece só se houver motivo real, nunca pra completar cobertura. O que diversifica o mês é **sazonalidade/data**, não rodízio de categoria ([PADROES §6](PADROES.md)).
 
+**Atualização (PH, 2026-12-02):**
+- **Banho e tosa não existe** na WT. O perfil tem um destaque "Banho & Tosa" que precisa sair.
+- **Jardinagem sobe de prioridade em dezembro:** "mais importante ainda", o que revoga o "eventual" de 30/09 pra este mês.
+- **Ração de cavalo** entra como agro.
+
 ## Público
+
+- **Perfil do público (PH, 2026-12-02):** "mais rural e não possui tanta instrução". Conteúdo de clínica em passos simples e linguagem direta, como pré e pós-operatório da castração.
+
 
 - **Tutores de pet em Araruama** — porta de entrada principal, recompra de ração/higiene/acessórios.
 - **Clientes da clínica veterinária** — precisam perceber a clínica como serviço real, com profissional e agendamento, não como anexo do pet shop.

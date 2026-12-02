@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-02 — WT: direção de dezembro + identidade nova (portão 1)
+
+[Direção](../clients/wt-shopping/estrategia/2026-12.md) com 11 peças (castração, ração, consulta, cavalo, jardim) e protótipos na referência de PH com a paleta da WT. Aguarda PH.
+
 ## 2026-12-02 — BodySkin: documento de dezembro (enxuto) + benchmark Espaçolaser/Maislaser
 
 [PDF](../clients/bodyskin-araruama/apresentacoes/2026-12-02-planejamento-dezembro.pdf) com 10 peças e prévia do feed, copy validada. [Benchmark](../clients/bodyskin-araruama/referencias/2026-12-02-benchmark-espacolaser-e-maislaser-dezembro.md) interno.
