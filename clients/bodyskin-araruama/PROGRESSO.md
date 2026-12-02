@@ -5,6 +5,10 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 ---
 
 
+## 2026-12-02 (4) — Identidade: volta a antiga, natalino só na oferta direta (PH)
+
+PH preferiu a identidade antiga (preto, turquesa e laranja) como base. Só as ofertas diretas de 07, 18 e 23/12 ficam em verde, dourado e vermelho, com a fita, e a luva de 04/12 volta ao vermelho. [PDF](apresentacoes/2026-12-02-planejamento-dezembro.pdf) e protótipos refeitos; PADROES §13 atualizado.
+
 ## 2026-12-02 (3) — Identidade natalina no padrão Lone (PH)
 
 PH: a cliente está em clima de Natal, então o documento e os posts seguem as cores das artes dela, mas sem o "AI slop". Viraram verde-escuro, dourado chapado e creme, com a fita dourada "Natal Body dos Sonhos" no canto (PADROES §13). [PDF](apresentacoes/2026-12-02-planejamento-dezembro.pdf) e protótipos refeitos. O brief da luva de 04/12 trocou o fundo vermelho pelo verde.

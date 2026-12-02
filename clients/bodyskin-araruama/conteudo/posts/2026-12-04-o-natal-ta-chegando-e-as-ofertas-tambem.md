@@ -39,8 +39,8 @@ Mesma arte e mesma luva, cartão com **"O NATAL TÁ CHEGANDO… E O VERÃO JÁ E
 ## Brief pro designer
 
 - **Cena:** mão de luva branca com punho de pelúcia vermelha e branca saindo de uma janela/abertura em arco, segurando um cartão em papel creme, inclinado, como na referência. Foto real de stock ou montagem com foto real. 🚫 IA fotorrealista, 🚫 logo do chriho (é de outra marca), 🚫 Grinch ou mão peluda verde.
-- **Cartão:** headline em 2 linhas, letra grossa em **verde-escuro**, com a última linha em destaque dourado (`#C9A14A`), "E AS OFERTAS DA BODYSKIN TAMBÉM!" maior que a linha de cima. Selo "FIQUE DE OLHO NO PERFIL!" em turquesa no rodapé do cartão.
-- **Fundo (mudou em 02/12, PH):** verde-escuro do Natal Body dos Sonhos (`#0E3B34`), com a fita dourada "Natal Body dos Sonhos" no canto, igual ao resto do mês ([protótipo](../../apresentacoes/2026-12-planejamento/artes/01.jpg)). Sem neon, sem dourado 3D e sem brilho. Antes era vermelho; logo da BodySkin pequeno no canto superior esquerdo (onde a referência tem a marca).
+- **Cartão:** headline em 2 linhas, letra grossa e arredondada em **laranja BodySkin**, "E AS OFERTAS DA BODYSKIN TAMBÉM!" maior que a linha de cima. Selo "FIQUE DE OLHO NO PERFIL!" em turquesa no rodapé do cartão.
+- **Fundo:** vermelho escuro de Natal da referência, com neve leve; logo da BodySkin pequeno no canto superior esquerdo (onde a referência tem a marca).
 - Mandar pro designer **qua 02, 15h** (1 dia útil). Animado de 5 s opcional: luva entra, cartão sobe, texto aparece.
 
 ## Gate

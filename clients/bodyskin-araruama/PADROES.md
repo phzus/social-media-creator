@@ -370,13 +370,11 @@ Fonte única de preço de **dezembro**, substitui a de novembro (§7) a partir d
 
 **Arte 1 da cliente traz "COMUNICADO À EQUIPE" impresso.** Não sobe sem tirar. Encarte da cliente vai pros stories, não pro feed (§7).
 
-**Identidade de dezembro (PH, 02/12):** o clima natalino da campanha da cliente, no padrão Lone. PH achou as artes dela "muito feias e AI slop".
-- **Cores:** verde-escuro `#0E3B34`, dourado chapado `#C9A14A` e creme `#F5EEDF`. O laranja fica só na tag "ATÉ 24/12".
-- **Fita dourada** no canto com "Natal Body dos Sonhos" em Didot itálico, em toda peça da oferta.
-- Última linha da headline em destaque dourado.
-- 🚫 Sem neon, dourado 3D em degradê, brilho/estrela, laço realista ou preço gigante.
-- Toxina e enzima ficam no creme, fora da campanha.
-- Protótipos: `apresentacoes/2026-12-planejamento/`.
+**Identidade de dezembro (PH, 02/12, revisada no mesmo dia):**
+- **Base:** a identidade de sempre da Lone pra BodySkin (preto, turquesa e laranja), com o selo turquesa "NATAL BODY DOS SONHOS". PH: *"vamos colocar a nossa identidade mesmo antiga, gostei mais."*
+- **Peças de oferta direta** (07, 18 e 23/12) usam o clima natalino da campanha da cliente, em verde-escuro `#0E3B34` e dourado chapado `#C9A14A`. Levam a fita dourada "Natal Body dos Sonhos" no canto e a tag "ATÉ 24/12" em vermelho `#B3202E`.
+- **Luva (04/12):** continua vermelha, como no brief original.
+- 🚫 Mesmo nas natalinas, nada do que fez PH chamar a arte da cliente de "muito feia e AI slop": neon, dourado 3D, brilho, laço realista e preço gigante.
 
 **12.12:** a tabela não traz condição própria do dia. Vale a regra 5 do §8: sem condição, a data não vai ao ar.
 
