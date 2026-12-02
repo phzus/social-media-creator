@@ -98,16 +98,16 @@
 1. Você pode encontrar nosso trabalho nos telhados da Região dos Lagos. *(capa de sempre)*
 2. **Casa do Dragão** (vídeo do Vinícius rodando): "21 painéis e mais de R$ 1.500 por mês de economia." · 21 painéis solares · + R$ 1.500 de economia por mês.
 3. **Bendita Pizzaria · Araruama** (foto do drone): "Uma ampliação com 24 painéis no telhado da pizzaria." · 24 painéis na ampliação · ~1.700 kWh gerados por mês.
-4. **Top Fitness:** "Uma academia com R$ 96.000 por ano de economia." · R$ 96 mil de economia por ano · 🔒 painéis e potência.
+4. **Top Fitness** (foto de drone de PH, 02/12): "119 painéis no telhado de uma academia." · 119 painéis instalados · R$ 96 mil de economia por ano.
 5. Mais de 700 sistemas instalados. Cada projeto começa entendendo a realidade de quem vai usar.
 6. E quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.
 
-Rodapé dos slides de caso: *"Números divulgados pela Contele."*
+Rodapé dos slides de caso: *"Números da Contele."*
 
 **Legenda:**
 > Esses são alguns telhados da Região dos Lagos que já geram a própria energia com a Contele.
 >
-> Na Casa do Dragão, foram 21 painéis, com economia de mais de R$ 1.500 por mês. Na Bendita Pizzaria, em Araruama, a ampliação levou 24 painéis, que geram cerca de 1.700 kWh por mês. E a Top Fitness economiza R$ 96.000 por ano.
+> Na Casa do Dragão, foram 21 painéis, com economia de mais de R$ 1.500 por mês. Na Bendita Pizzaria, em Araruama, a ampliação levou 24 painéis, que geram cerca de 1.700 kWh por mês. E a Top Fitness, com 119 painéis, economiza R$ 96.000 por ano.
 >
 > Cada projeto começa pela realidade de quem vai usar. Quer saber quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.
 >
@@ -118,11 +118,10 @@ Rodapé dos slides de caso: *"Números divulgados pela Contele."*
 **Fontes dos números:**
 - Casa do Dragão: anúncio ativo da Contele ("Instalamos 21 painéis solares na famosa Casa do Dragão… economia de mais de R$1.500,00 por mês").
 - Bendita: Reels de 06/12/2025 ("Neste projeto de ampliação, instalamos 24 painéis solares que geram cerca de 1700 kWh / mês").
-- Top Fitness: Reels de 03/12/2025 ("A Top Fitness economiza R$ 96.000 por ano").
+- Top Fitness: Reels de 03/12/2025 ("A Top Fitness economiza R$ 96.000 por ano") e 119 painéis informados por PH em 02/12.
 
 **Pendências:**
-- 🔒 **Top Fitness:** quantidade de painéis e kWp. O Reels de 2025 não abre sem login.
-- 🔒 **Foto da Top Fitness:** o drone `WhatsApp Video 2026-12-01 12.18.28` mostra um galpão com letreiro de caveira e banner. Está no protótipo, mas falta PH confirmar que é a Top Fitness.
+- ✅ **Top Fitness resolvida (PH, 02/12):** 119 painéis e foto de drone de PH. O vídeo de WhatsApp de 01/12 (galpão com caveira) é da **Arena F22**, outro projeto, e não da Top. O drone da Top também está na pasta de vídeos.
 - 🔒 Cidade da Casa do Dragão.
 - O vídeo de 9 s (`casa do dragão.mp4`) só mostra a escultura, sem fala. O "vídeo do Vinícius falando" deve ser o do anúncio (34 s).
 - PADROES: número publicado pela Contele ainda não foi confirmado pela Lone. PH decidiu usar em 02/12, com a fonte no rodapé.
