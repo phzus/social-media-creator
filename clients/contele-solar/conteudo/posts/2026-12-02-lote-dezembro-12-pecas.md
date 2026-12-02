@@ -90,35 +90,43 @@
 
 ## 07/12 (seg) · Projetos reais da região · Prova
 
-**Semana:** Uma obra de verdade · **Objetivo:** Quem pensa em instalar vê casas da região que já têm o sistema.
-**Formato:** carrossel · **Foto final:** Fotos das obras escolhidas, com cidade
+**v2 (02/12, PH):** três casos com os números que a própria Contele publicou. A Casa do Dragão leva o vídeo rodando dentro do carrossel. Protótipo: [artes-v2/03-carrossel/](../../apresentacoes/2026-12-planejamento/artes-v2/03-carrossel/tira.jpg), gerador em `carrossel-03.mjs`.
 
-**Arte (protótipo):**
-> Projetos reais · Região dos Lagos · 07/12
-> **Você pode encontrar nosso trabalho nos telhados da Região dos Lagos.**
-> Arraste pro lado
+**Formato:** carrossel de 6, com o slide 2 em vídeo (carrossel misto).
 
 **Slides:**
-1. Você pode encontrar nosso trabalho nos telhados da Região dos Lagos.
-2. [Cidade] · Uma casa com suas próprias necessidades. Um projeto pensado para atendê-las. Potência, conta anterior e conta atual confirmadas.
-3. [Cidade] · Outro telhado, outra rotina de consumo, outra solução. Potência, conta anterior e conta atual confirmadas.
-4. Mais de 700 sistemas instalados. Cada projeto começa entendendo a realidade de quem mora ali.
-5. E quanto a sua casa poderia economizar? Envie sua conta de luz para a nossa equipe e descubra.
+1. Você pode encontrar nosso trabalho nos telhados da Região dos Lagos. *(capa de sempre)*
+2. **Casa do Dragão** (vídeo do Vinícius rodando): "21 painéis e mais de R$ 1.500 por mês de economia." · 21 painéis solares · + R$ 1.500 de economia por mês.
+3. **Bendita Pizzaria · Araruama** (foto do drone): "Uma ampliação com 24 painéis no telhado da pizzaria." · 24 painéis na ampliação · ~1.700 kWh gerados por mês.
+4. **Top Fitness:** "Uma academia com R$ 96.000 por ano de economia." · R$ 96 mil de economia por ano · 🔒 painéis e potência.
+5. Mais de 700 sistemas instalados. Cada projeto começa entendendo a realidade de quem vai usar.
+6. E quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.
+
+Rodapé dos slides de caso: *"Números divulgados pela Contele."*
 
 **Legenda:**
-> Não existe uma casa exatamente igual à outra.
-> 
-> Por isso, cada projeto de energia solar precisa considerar o imóvel, o consumo e as necessidades de quem vive nele.
-> 
-> Conheça alguns dos trabalhos realizados pela Contele na Região dos Lagos.
-> 
-> O próximo projeto pode ser na sua casa.
-> 
-> Envie sua conta de luz para a nossa equipe.
-> 
+> Esses são alguns telhados da Região dos Lagos que já geram a própria energia com a Contele.
+>
+> Na Casa do Dragão, foram 21 painéis, com economia de mais de R$ 1.500 por mês. Na Bendita Pizzaria, em Araruama, a ampliação levou 24 painéis, que geram cerca de 1.700 kWh por mês. E a Top Fitness economiza R$ 96.000 por ano.
+>
+> Cada projeto começa pela realidade de quem vai usar. Quer saber quanto o seu imóvel poderia economizar? Chame a nossa equipe no WhatsApp e peça a sua simulação.
+>
 > WhatsApp (22) 98806-0342 · Araruama/RJ
 >
 > #ConteleSolar #EnergiaSolar #Araruama #CaboFrio #SãoPedroDaAldeia #Búzios #RegiãoDosLagos
+
+**Fontes dos números:**
+- Casa do Dragão: anúncio ativo da Contele ("Instalamos 21 painéis solares na famosa Casa do Dragão… economia de mais de R$1.500,00 por mês").
+- Bendita: Reels de 06/12/2025 ("Neste projeto de ampliação, instalamos 24 painéis solares que geram cerca de 1700 kWh / mês").
+- Top Fitness: Reels de 03/12/2025 ("A Top Fitness economiza R$ 96.000 por ano").
+
+**Pendências:**
+- 🔒 **Top Fitness:** quantidade de painéis e kWp. O Reels de 2025 não abre sem login.
+- 🔒 **Foto da Top Fitness:** o drone `WhatsApp Video 2026-12-01 12.18.28` mostra um galpão com letreiro de caveira e banner. Está no protótipo, mas falta PH confirmar que é a Top Fitness.
+- 🔒 Cidade da Casa do Dragão.
+- O vídeo de 9 s (`casa do dragão.mp4`) só mostra a escultura, sem fala. O "vídeo do Vinícius falando" deve ser o do anúncio (34 s).
+- PADROES: número publicado pela Contele ainda não foi confirmado pela Lone. PH decidiu usar em 02/12, com a fonte no rodapé.
+- CTA sem "envie sua conta de luz": regra de PH de 01 e 02/12, só mensagem.
 
 ---
 

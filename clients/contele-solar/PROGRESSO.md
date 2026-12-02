@@ -4,6 +4,16 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 
 ---
 
+
+## 2026-12-02 — Seg 07/12: carrossel de casos (PH)
+
+PH pediu Casa do Dragão (com vídeo rodando no carrossel), Bendita Pizzaria e Top Fitness. Busquei os números nos vídeos e na pasta (sem texto na tela nem fala útil), no Drive (vídeos brutos da Top Fitness) e nas publicações da própria Contele:
+- **Dragão:** 21 painéis, + R$ 1.500 por mês (anúncio).
+- **Bendita:** 24 painéis, ~1.700 kWh por mês, ampliação (Reels de 06/12/2025).
+- **Top Fitness:** R$ 96 mil por ano (Reels de 03/12/2025), sem número de painéis.
+
+Carrossel de 6 em [protótipo](apresentacoes/2026-12-planejamento/artes-v2/03-carrossel/tira.jpg) e no [lote](conteudo/posts/2026-12-02-lote-dezembro-12-pecas.md). 🔒 Painéis da Top Fitness, foto dela e cidade da Casa do Dragão.
+
 ## 2026-12-01 (6) — Tirada a "foto do telhado" de todas as peças (PH)
 
 PH: pedir foto do telhado ou da cidade **não existe** na Contele. O CTA é só **"mande uma mensagem pra gente"** (WhatsApp). Trocado no slide 5 e na legenda do carrossel de 14/12, no objetivo, no pedido ao designer, no lote, na estratégia, no HTML de 26/11 e na versão de PH. Slide 5 regerado. **Regra:** nenhuma peça da Contele pede foto do telhado, cidade ou conta como condição de começar (a conta de luz do "SOL" de 23/10 é outra peça, já publicada).
