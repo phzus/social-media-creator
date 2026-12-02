@@ -2,7 +2,9 @@
 
 **Cliente:** veneza-estofados · **Data:** sexta 04/12/2026 · **Perfis:** @venezaestofados_araruama e @venezaestofados (mesma arte, muda só a assinatura, [PADROES §15](../../PADROES.md))
 **Formato:** estático 4:5, ficha + preço ([PADROES §8](../../PADROES.md)) · **Objetivo:** venda · **Funil:** BOFU
-**Status:** v1.0 · pedido de PH em 02/12 · revisão de PH/cliente pendente
+**Status:** v1.1 · pedido de PH em 02/12 · **PH confirmou que a Opala existe** (02/12) · validada (validador-copy, 02/12) · revisão de PH/cliente pendente
+
+**v1.1 (validador):** a v1.0 repetia o molde da Opala de 28/08 (mesma ficha, selo, CTA e frase da legenda). Mudou o ângulo: da ficha com rótulo pra **cena concreta (o canto vazio da sala) + preço de entrada na primeira frase**. O selo e a linha do produto seguem iguais porque são a régua do §8, e o que muda é headline e legenda. Hashtag com acento, WhatsApp de NI sem número de Araruama.
 
 ## Por que essa peça
 
@@ -17,8 +19,8 @@
 **Topo:** logo + @ (do perfil em que sai)
 
 **Headline (2 linhas, caixa alta):**
-> **POLTRONA DE VELUDO**
-> **POR R$ 299,99!**
+> **AQUELE CANTO VAZIO DA SALA**
+> **JÁ PODE TER POLTRONA POR R$ 299,99!**
 
 **Produto (PNG recortado com sombra, grande, no centro)** + as 10 cores em miniatura num canto
 
@@ -39,15 +41,15 @@
 
 ## Legenda
 
-> Poltrona Opala, em veludo, com pés palito e 10 cores pra escolher. R$ 299,99, com 5% off no PIX ou em até 12x no cartão.
+> Aquele canto vazio da sala já pode ter poltrona. A Opala é de veludo, tem pés palito, vem em 10 cores e é produção própria da Veneza.
 >
-> Cabe na sala pequena, no quarto e no canto de leitura. Produção própria, direto da fábrica.
+> R$ 299,99, com 5% off no PIX ou em até 12x no cartão.
 >
 > Chama no WhatsApp pra ver as cores: (22) 98811-4216
 >
-> #venezaestofados #poltrona #poltronaopala #estofados #decoracao #veludo
+> #venezaestofados #poltrona #poltronaopala #estofados #decoração #veludo
 
-*(Legenda igual nos dois perfis, mas o WhatsApp da legenda muda: em @venezaestofados trocar pelo número de Nova Iguaçu quando a OQ #23 fechar, ou tirar a linha e deixar só "Chama no WhatsApp".)*
+*(Legenda igual nos dois perfis, menos a linha do WhatsApp. No @venezaestofados a linha vira "Chama no WhatsApp do perfil pra ver as cores", sem número, até a OQ #23/#44 fechar. Não usar o 21 96901-3856 na arte nem na legenda sem confirmação de que é WhatsApp.)*
 
 ## Brief de design
 
@@ -62,11 +64,12 @@
 ## Checagem
 
 - Régua do §8 (modelo, ficha, preço) ✓ · um CTA só ✓ · sem prazo, garantia nem "de/por" ✓ · "produção própria" vale pra poltrona (colchão é o único revenda) ✓ · sem fórmula binária, sem "Imagine", sem "transforme" ✓ · acentuação conferida ✓.
-- Validador-copy não foi rodado nesta peça. Rodar antes de mandar pro cliente.
+- Validador-copy rodado em 02/12: sem PT-PT, sem prazo/garantia, produção própria ok, um CTA só. A crítica foi a repetição do molde de agosto, resolvida na v1.1.
 
 ## Pendências
 
 - 🔴 **Preço de R$ 299,99 vem do site e do briefing de agosto.** Confirmar com o Mateus que continua o mesmo em dezembro e que o PIX 5% e o 12x valem pra esse item. Sem confirmação, a versão B tira o preço: headline **"POLTRONA DE VELUDO EM 10 CORES"** e o selo some.
 - 🔴 **Foto recortada da Opala + as 10 cores.** A curadoria de agosto ficou pendente e não há arquivo da Opala na Downloads. Sem foto real, trocar por outro item com foto.
 - 🔒 **WhatsApp de Nova Iguaçu** (OQ #23): sem ele, o @venezaestofados espera.
-- Conferir no feed se a Opala de 28/08 saiu e quantas vezes, pra não repetir o molde da arte de agosto.
+- Conferir no feed se a Opala de 28/08 saiu. Se saiu, a foto e a arte de agosto não podem ser reaproveitadas: o designer faz outra composição.
+- Buscar a foto da Opala também no Drive da Lone (pasta da Veneza), além da Downloads.

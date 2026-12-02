@@ -6,7 +6,7 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ## 2026-12-02 — WT Shopping: sex 04/12, pet recebe visita de banho tomado (pedido de PH)
 
-[Peça](../clients/wt-shopping/conteudo/posts/2026-12-04-pet-recebe-visita-de-banho-tomado.md) v1.0, shampoo + sabonete Pet Júnior, sem preço (versão B com R$ 17,80 se a cliente confirmar). Validador-copy não rodado.
+[Peça](../clients/wt-shopping/conteudo/posts/2026-12-04-pet-recebe-visita-de-banho-tomado.md) v1.0, shampoo + sabonete Pet Júnior, sem preço (versão B com R$ 17,80 se a cliente confirmar). v1.1 validada (validador-copy): ângulo novo pra não repetir o molde de agosto. PH confirmou que a Opala existe.
 
 ## 2026-12-02 — Max Contabilidade: sex 04/12, "Em 2027 o imposto da sua empresa muda" (pedido de PH)
 

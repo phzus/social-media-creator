@@ -7,7 +7,7 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 
 ## 2026-12-02 — Sex 04/12: Poltrona Opala em veludo por R$ 299,99 (v1.0)
 
-Pedido de PH. [Peça](conteudo/posts/2026-12-04-poltrona-opala-veludo-299.md): estático de venda com preço, identidade padrão, produto fora da Black, sem ângulo de ressaca. Datas de 04/12 pesquisadas e descartadas (propaganda, pedicuro, orientador, perito). 🔴 Confirmar com o Mateus o preço de dezembro (vem do site/briefing de agosto), 🔴 foto recortada da Opala + 10 cores, 🔒 WhatsApp de NI (OQ #23). Versão B sem preço pronta. Validador-copy não rodado.
+Pedido de PH. [Peça](conteudo/posts/2026-12-04-poltrona-opala-veludo-299.md): estático de venda com preço, identidade padrão, produto fora da Black, sem ângulo de ressaca. Datas de 04/12 pesquisadas e descartadas (propaganda, pedicuro, orientador, perito). 🔴 Confirmar com o Mateus o preço de dezembro (vem do site/briefing de agosto), 🔴 foto recortada da Opala + 10 cores, 🔒 WhatsApp de NI (OQ #23). Versão B sem preço pronta. **PH confirmou que a Opala existe (02/12).** Validador-copy rodou e pegou repetição do molde de 28/08: v1.1 com ângulo novo ("aquele canto vazio da sala já pode ter poltrona por R$ 299,99"), hashtag com acento e WhatsApp de NI sem número de Araruama.
 
 ## 2026-12-01 — Relatório de tráfego de novembro + padrão de roteiro de anúncio
 
