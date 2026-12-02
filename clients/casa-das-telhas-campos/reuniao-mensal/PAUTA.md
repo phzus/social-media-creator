@@ -2,7 +2,7 @@
 
 > Documento vivo e **curado**: é o que PH abre na reunião. O log completo está no [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md). A análise está na [leitura do briefing e do perfil](../referencias/2026-11-05-leitura-briefing-e-perfil.md).
 
-**Última atualização:** 2026-11-30 (dezembro e Natal) · **Próxima reunião:** ❓ a marcar · **Última reunião:** [05/11, onboarding](resumos/2026-11-05-resumo-reuniao.md)
+**Última atualização:** 2026-12-02 (planejamento de dezembro) · **Próxima reunião:** ❓ a marcar · **Última reunião:** [05/11, onboarding](resumos/2026-11-05-resumo-reuniao.md)
 
 ---
 
@@ -13,16 +13,18 @@
 
 ## 1. 🔴 Perguntar na próxima conversa (foco: dezembro e Natal)
 
+Base: [planejamento de dezembro](../estrategia/2026-12.md). Em ordem: as 4 primeiras travam o mês.
+
 | # | Pergunta | O que destrava |
 |---|---|---|
-| 1 | **A Black do Apocalipse acabou (28 ou 30/11)? Como foi a venda?** | Fecha a campanha e mede |
-| 2 | **Quais condições e preços em dezembro?** 21x, à vista, frete. Tem produto pra puxar ou estoque parado? | Selo e peças de venda |
-| 3 | **Campanha de Natal: Papai Noel pode? Getúlio topa virar Noel na caricatura?** Se não, vamos de "Natal debaixo do mesmo teto" | Escolhe o conceito ([direção](../estrategia/2026-12-campanha-natal.md)) |
-| 4 | **Até que dia dá pra comprar e receber antes do Natal? Quais cidades têm frete grátis?** | Peça de entrega |
-| 5 | **Horário de Natal e Réveillon nas 3 lojas?** | Avisos |
-| 6 | **Quem grava em dezembro?** Getúlio e vendedores topam 4 vídeos? | Vídeos de quarta |
-| 7 | **Telha Wave 2 faces é esmaltada nos dois lados e Cejatel?** E o Telhão 3,66 é 6 ou 7 mm? | Peças de produto |
-| 8 | **O WhatsApp de divulgação é mesmo o 99858-4910?** | CTA de tudo |
+| 1 | **Campanha de Natal: o Papai Noel pode? O Getúlio topa virar Noel na caricatura, como na Black?** Se não, vamos de "Natal debaixo do mesmo teto" | O conceito do mês inteiro |
+| 2 | **Quais preços e condições valem em dezembro?** A lista de 05/11 continua? Tem produto pra puxar ou estoque parado? | Peças de 07, 11, 14, 18 e 21/12 |
+| 3 | **Até que dia dá pra comprar e receber antes do Natal? Quais cidades têm frete grátis?** | Vídeo de entrega (16/12) e encarte (18/12) |
+| 4 | **Quem grava 3 vídeos curtos em dezembro (09, 16 e 23)?** Getúlio e os vendedores? | As quartas |
+| 5 | **Dia do Engenheiro (11/12) e Dia do Pedreiro (13/12): tem oferta pra esses dias?** | Peças de 11 e 14/12 |
+| 6 | **Horário de 24, 25 e 31/12 e 01/01 nas 3 lojas?** | Vídeo de 23/12 e stories |
+| 7 | **A Black do Apocalipse foi bem? Acabou em 28 ou 30/11?** | Fecha a campanha e mede |
+| 8 | **Telha Plan PVC tem estoque pra dezembro? O Telhão 3,66 é de 6 ou 7 mm?** E o WhatsApp de divulgação é mesmo o 99858-4910? | Peças de produto e CTA |
 
 ### 1.1 Checklist de onboarding
 

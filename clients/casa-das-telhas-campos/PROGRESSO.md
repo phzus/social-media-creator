@@ -1,5 +1,9 @@
 # Progresso — Casa das Telhas Campos
 
+## 2026-12-02 — Planejamento de dezembro (rascunho pra reunião)
+
+Pedido de PH: visão do mês pra levar à reunião. [Planejamento](estrategia/2026-12.md) com 12 slots: os dois conceitos de Natal no mesmo calendário, um produto da lista por peça e a janela de compra até 18/12. Datas do segmento: Engenheiro (11/12) e Pedreiro (13/12, fonte fraca). [PAUTA](reuniao-mensal/PAUTA.md) §1 reordenada pelas 4 perguntas que travam o mês.
+
 ## 2026-11-30 (4) — Pauta de dezembro e campanha de Natal
 
 [Direção](estrategia/2026-12-campanha-natal.md): "Natal do Trenó" (Getúlio Noel, recomendado) ou "Natal debaixo do mesmo teto" (plano B pela fé). [PAUTA](reuniao-mensal/PAUTA.md) refeita.
