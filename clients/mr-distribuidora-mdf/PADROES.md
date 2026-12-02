@@ -42,7 +42,7 @@ Toda peça do pilar "Oferta com motivo" leva: produto identificado + aplicação
 | Ferramenta | "Fale com a equipe e confirme modelo, voltagem e disponibilidade" (ferramenta pneumática: sem "voltagem" — 2026-10-20, pinador) |
 | Oferta | "Consulte a condição no WhatsApp" |
 | Projeto | "Envie sua lista para orçamento" |
-| Consumidor leigo | "Mande uma foto da peça ou do problema" |
+| Consumidor leigo | "Chama no WhatsApp e conta o que você precisa" (🚫 nada de "mande foto", PH 02/12/2026) |
 | Educativo (sem produto) | Salvar a regra/conta ("Salve esta conta antes de…") — 2026-10-20, corrediça |
 
 ## 6. Meta Ads — nunca "loja inteira" no mesmo criativo

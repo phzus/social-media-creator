@@ -31,7 +31,7 @@ const PIN=c=>`<svg class="ic" viewBox="0 0 24 24" fill="${c}"><path d="M12 2a7 7
 export const PROTO=[
  {n:'a',tema:'azul',h:'AGENDE A CASTRAÇÃO <b>DO SEU PET</b>',pill:'Clínica veterinária WT',pillTop:400,foto:'gatos.jpg',fpos:'center 0%',fsz:'150% auto',cta:'Agende pelo WhatsApp'},
  {n:'b',tema:'lar',h:'ACABOU A RAÇÃO? <b>TEM NA WT!</b>',pill:'Marcas pra cão e gato',pillTop:400,foto:'racao-zuppy.jpg',fpos:'30% 0%',fsz:'118% auto',cta:'Peça pelo WhatsApp'},
- {n:'c',tema:'creme',h:'NO CALOR, SUA PLANTA <b>PEDE CUIDADO</b>',pill:'Manda a foto que a gente ajuda',pillTop:400,vazio:'Foto real: canteiro ou vaso<br>no sol forte, da loja ou de cliente',fy:500,fh:600,cta:'Manda a foto no WhatsApp'},
+ {n:'c',tema:'creme',h:'NO CALOR, SUA PLANTA <b>PEDE CUIDADO</b>',pill:'Tudo pro seu jardim na WT',pillTop:400,vazio:'Foto real: canteiro ou vaso<br>no sol forte, da loja ou de cliente',fy:500,fh:600,cta:'Chame no WhatsApp'},
 ];
 export function html(p){
  const branco=p.tema!=='creme', cp=branco?'rgba(255,255,255,1)':COR.lar;

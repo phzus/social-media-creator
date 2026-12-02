@@ -73,7 +73,7 @@ O objetivo de cada peça **não é ser curtida — é ser encaminhada no WhatsAp
 Toda legenda tem, nesta ordem:
 1. **Gancho que conversa com a arte** (não pode servir pra qualquer post).
 2. **Miolo** com a informação que interessa.
-3. **CTA único e específico** — "Manda foto da sua conta de luz", "Manda a altura que você precisa", nunca "saiba mais".
+3. **CTA único e específico** — "Manda a altura que você precisa", "Chama no WhatsApp e pede o orçamento" (🚫 nada de "manda foto", PH 02/12/2026), nunca "saiba mais".
 4. **Bloco de contato** — @lagospadrao · WhatsApp (22) 99215-4774 · RJ-124 A, km 30, Araruama · cidades atendidas.
 5. **Hashtags locais** (Araruama, São Vicente, Iguaba, Região dos Lagos).
 
@@ -95,7 +95,7 @@ O cliente **não posta com regularidade** — publica quando precisa (PH, 2026-0
 
 - ❌ **Tudo com preço.** Só o poste padrão de fibra tem valor confirmado ([§4](#-4-preço-em-peça)). As outras linhas continuam saindo com CTA de orçamento.
 - ❌ **Tudo com o mesmo mecanismo.** Produto fixo, mecanismo variável — foi o que separou as 3 peças de 01/09. Lote de venda que repete o mesmo caminho vira a mesma peça três vezes.
-- ❌ **Abandonar educativo e prova social.** Eles continuam entrando — como **mecanismo de venda**, não como cota de equilíbrio. "Você é Enel ou CERAL?" é educativa na superfície e faz o cara mandar a foto da conta de luz. O que sai da pauta é conteúdo que existe só pra "posicionar".
+- ❌ **Abandonar educativo e prova social.** Eles continuam entrando — como **mecanismo de venda**, não como cota de equilíbrio. "Você é Enel ou CERAL?" é educativa na superfície e faz o cara chamar no WhatsApp pra perguntar (sem pedir foto, PH 02/12/2026). O que sai da pauta é conteúdo que existe só pra "posicionar".
 - ❌ **Discurso de marca disfarçado de venda.** Continua valendo o [§6](#6-copy--o-que-este-cliente-pede): sem manifesto, sem propósito.
 
 **Na prática:** todo lote pode ser 100% BOFU/MOFU orientado a orçamento. A variedade se garante no **ângulo** (ordem de operação · norma da concessionária · maresia · erro que custa caro · uma empresa só), não em espalhar o lote por tipos de conteúdo.

@@ -33,7 +33,7 @@
 > • Rende Muito Concentrada 16L: R$ 430,00 à vista ou R$ 489,00 em até 12x
 > • Fosco Completo Premium 18L: R$ 440,00 à vista ou R$ 489,00 em até 12x
 >
-> Não sabe qual combina com a sua parede? Manda uma foto no WhatsApp (22) 99245-8813 que a gente te ajuda a escolher e a calcular quanto levar.
+> Não sabe qual combina com a sua parede? Chama no WhatsApp (22) 99245-8813 que a gente te ajuda a escolher e a calcular quanto levar.
 >
 > 📍 Rod. Araruama–Rio Bonito, 1.815, km 3, Rio do Limão (ao lado do Armazém do Ferro)
 > Valores sujeitos a confirmação na loja.

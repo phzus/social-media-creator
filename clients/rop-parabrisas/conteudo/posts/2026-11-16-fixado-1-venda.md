@@ -31,7 +31,7 @@
 - Lojas em Rio das Ostras, Macaé e Campos
 - Atendimento móvel, conforme cidade e agenda
 
-**CTA:** MANDE A FOTO DO VIDRO NO WHATSAPP!
+**CTA:** CHAME NO WHATSAPP E FAÇA SEU ORÇAMENTO!
 
 **Rodapé (WhatsApp por loja):** Rio das Ostras (22) 99996-8991 · Macaé (22) 99945-1806 · Campos [__] · @ro_parabrisas
 
@@ -43,7 +43,6 @@ Os três números vão na arte, porque o estático precisa fechar sozinho. Se o 
 >
 > Pra pedir orçamento, manda no WhatsApp da loja mais perto:
 >
-> • foto do vidro
 > • modelo e ano do veículo
 > • cidade e bairro
 >

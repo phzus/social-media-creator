@@ -35,7 +35,7 @@
 >
 > A ROP Para-brisas troca para-brisa nas lojas de Rio das Ostras, Macaé e Campos. Também tem atendimento móvel, a gente confirma conforme a cidade e a agenda.
 >
-> Pra pedir orçamento, manda no WhatsApp da loja mais perto a foto do vidro e o modelo e ano do carro:
+> Pra pedir orçamento, manda no WhatsApp da loja mais perto o modelo e o ano do carro:
 >
 > 📲 Rio das Ostras: (22) 99996-8991
 > 📲 Macaé: (22) 99945-1806

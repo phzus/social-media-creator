@@ -18,7 +18,7 @@
 | 2 | Pega um balde da Bri-Lux | Então presta atenção nisso. |
 | 3 | Com o balde na mão | Aqui na Araruama Tintas, no Rio do Limão, ao lado do Armazém do Ferro, a Bri-Lux 16 litros Standard Branco sai por R$ 159,90, pagando à vista e retirando na loja. |
 | 4 | Aponta pras latas de Coral e Qualyvinil na prateleira | E se a parede for de fora, pegando sol e chuva, a gente te mostra a linha certa pra ela, de Coral e Qualyvinil. |
-| 5 | De volta pra câmera | Clica agora no WhatsApp, manda uma foto da parede e faz o seu orçamento! |
+| 5 | De volta pra câmera | Clica agora no WhatsApp e faz o seu orçamento! |
 
 ## Versão B (sem preço)
 Troca só a fala 1 e a 3:
@@ -37,7 +37,7 @@ Fala 1 da versão B: "Você de Araruama que vai pintar a casa nesse verão e nã
 ## Legenda
 > Tinta branca de balde por R$ 159,90: a Bri-Lux 16L Standard Branco sai por R$ 159,90 aqui na Araruama Tintas, pagando à vista e retirando na loja.
 >
-> Se a parede for de fora, a gente te mostra a linha certa de Coral ou Qualyvinil. Manda uma foto da parede no WhatsApp (22) 99245-8813.
+> Se a parede for de fora, a gente te mostra a linha certa de Coral ou Qualyvinil. Chama no WhatsApp (22) 99245-8813.
 >
 > 📍 Rod. Araruama–Rio Bonito, 1.815, km 3, Rio do Limão (ao lado do Armazém do Ferro)
 > Condições e validade dos preços: confirmar com a loja.

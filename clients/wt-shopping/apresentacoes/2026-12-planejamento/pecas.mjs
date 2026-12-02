@@ -5,7 +5,7 @@ export const PECAS=[
  {n:'01',d:'04/12',dia:'sex',sem:1,frente:'Pet / higiene',tipo:'arte',tema:'lar',foto:'gatos-de-cima.jpg',fpos:'center 0%',fsz:'145% auto',
   h:'BANHO TOMADO, PET CHEIROSO <b>E CASA CHEIA DE CARINHO</b>',pill:'Produtos de higiene pro seu pet',cta:'Peça pelo WhatsApp',
   eq:'Banho tomado',obj:'Abre o mês vendendo produto de higiene. Deixa claro que a WT vende o produto e não faz o banho.',
-  leg:`Banho tomado, pet cheiroso e casa cheia de carinho. 🐾\n\nOs produtos de higiene do seu pet você encontra aqui na WT Shopping. Manda no WhatsApp uma foto do que você usa, que a gente confere se tem.\n\n${RODA}`,
+  leg:`Banho tomado, pet cheiroso e casa cheia de carinho. 🐾\n\nOs produtos de higiene do seu pet você encontra aqui na WT Shopping. Chama no WhatsApp e fala qual você usa, que a gente confere se tem.\n\n${RODA}`,
   criativo:'Embalagem real de produto de higiene fotografada na loja. Nada que sugira banho e tosa como serviço.'},
  {n:'02',d:'07/12',dia:'seg',sem:2,frente:'Clínica / castração',tipo:'arte',tema:'azul',foto:'gatos.jpg',fpos:'center 0%',fsz:'175% auto',
   h:'ESTÁ PENSANDO EM <b>CASTRAR SEU PET?</b>',pill:'Comece pela avaliação veterinária na WT',cta:'Agende pelo WhatsApp',
@@ -21,7 +21,7 @@ export const PECAS=[
  {n:'04',d:'11/12',dia:'sex',sem:2,frente:'Pet / ração',tipo:'arte',tema:'lar',foto:'racao-zuppy.jpg',fpos:'30% 0%',fsz:'118% auto',tag:'[Marca e linha] · [Peso] — R$ [Preço]',
   h:'A RAÇÃO QUE SEU PET <b>JÁ CONHECE ESTÁ AQUI</b>',pill:'Consulte pelo WhatsApp',cta:'Peça pelo WhatsApp',
   eq:'A ração que ele já conhece',obj:'Venda direta de recompra: produto, peso e preço em destaque, sem criatividade demais.',
-  leg:`A ração do seu pet está acabando? Manda uma foto da embalagem pra nossa equipe e confira se temos a mesma ração aqui na WT.\n\n[Marca e linha], embalagem de [peso], por R$ [preço]. (Só com preço confirmado.)\n\n${RODA}`,
+  leg:`A ração do seu pet está acabando? Chama a nossa equipe no WhatsApp, fala a marca e confira se temos a mesma ração aqui na WT.\n\n[Marca e linha], embalagem de [peso], por R$ [preço]. (Só com preço confirmado.)\n\n${RODA}`,
   criativo:'Uma embalagem real, grande e legível, com o preço em destaque. Sem cão e gato genéricos cobrindo o produto.'},
  {n:'05',d:'14/12',dia:'seg',sem:3,frente:'Jardim',tipo:'arte',tema:'creme',vazio:'a mangueira da loja num jardim de verdade',
   h:'SEU JARDIM PRECISA DE ÁGUA. <b>NÃO DE MAIS TRABALHO.</b>',pill:'Mangueiras e acessórios na WT',cta:'Manda no WhatsApp',
@@ -38,8 +38,8 @@ export const PECAS=[
  {n:'07',d:'18/12',dia:'sex',sem:3,frente:'Agro / equinos',tipo:'video',tema:'creme',vazio:'os sacos de ração de cavalo na loja',
   h:'CRIA CAVALOS EM <b>ARARUAMA E REGIÃO?</b>',pill:'Conheça as rações da WT',cta:'Manda no WhatsApp',
   eq:'Ração pra cavalo',obj:'Descoberta e venda: revela a frente agro com o produto na mão, marca e peso legíveis.',
-  video:`Reels de 20 a 30 segundos, alguém da equipe com os sacos reais na loja:\n“Você que cria cavalos aqui na região, sabia que a WT Shopping também trabalha com rações pra equinos? Aqui temos [marcas e embalagens confirmadas]. Se você precisa repor a ração dos seus cavalos, manda no WhatsApp o nome ou a foto da embalagem, que a equipe confere.”\nTela final: Ração pra cavalo · (22) 99789-8072.`,
-  leg:`Cria cavalos em Araruama e região? Conheça as rações pra equinos da WT, aqui em Itatiquara: [marcas e pesos confirmados].\n\nManda no WhatsApp (22) 99789-8072 o nome da ração ou a foto da embalagem, que a equipe confere disponibilidade e preço.`,
+  video:`Reels de 20 a 30 segundos, alguém da equipe com os sacos reais na loja:\n“Você que cria cavalos aqui na região, sabia que a WT Shopping também trabalha com rações pra equinos? Aqui temos [marcas e embalagens confirmadas]. Se você precisa repor a ração dos seus cavalos, manda no WhatsApp o nome da ração, que a equipe confere.”\nTela final: Ração pra cavalo · (22) 99789-8072.`,
+  leg:`Cria cavalos em Araruama e região? Conheça as rações pra equinos da WT, aqui em Itatiquara: [marcas e pesos confirmados].\n\nManda no WhatsApp (22) 99789-8072 o nome da ração, que a equipe confere disponibilidade e preço.`,
   criativo:'Sacos reais, close da marca e do peso, cortes rápidos. Sem recomendação nutricional individual.'},
  {n:'08',d:'21/12',dia:'seg',sem:4,frente:'Clínica / fogos',tipo:'arte',tema:'azul',vazio:'cão ou gato tranquilo em casa',
   h:'A VIRADA DO ANO NÃO PRECISA <b>SER UM SUSTO PRO SEU PET</b>',pill:'Converse com a veterinária antes do dia 31',cta:'Agende pelo WhatsApp',
@@ -75,7 +75,7 @@ export const ANUNCIOS=[
  {n:'01',t:'Clínica veterinária',f:'Estático · reconhecimento local',arte:['Procurando uma clínica veterinária em Itatiquara?','Conheça a clínica da WT Shopping.','Consulte os horários de atendimento pelo WhatsApp.','📍 Itatiquara, Araruama'],texto:'Mora em Itatiquara ou região e precisa de atendimento veterinário para o seu pet? Conheça a clínica veterinária da WT Shopping. Clique no botão abaixo, fale com nossa equipe e consulte os horários disponíveis para agendamento.',nota:'Vende localização, acesso e atendimento, pra uma demanda que já existe.'},
  {n:'02',t:'Castração',f:'Estático · intenção específica',arte:['Planejando a castração do seu pet?','Agende uma avaliação na clínica veterinária da WT.','📍 Itatiquara, Araruama'],texto:'Se você está pensando em castrar seu cão ou gato, o primeiro passo é a avaliação veterinária. Na clínica da WT, você pode esclarecer suas dúvidas e entender os cuidados necessários para o procedimento. Fale com nossa equipe pelo WhatsApp e consulte os horários disponíveis.',nota:'Só depois de confirmar espécies atendidas, agenda, identificação da profissional e aprovação da clínica.'},
  {n:'03',t:'Ração pet com preço',f:'Estático · venda direta',arte:['[Nome da ração]','[Peso da embalagem]','R$ XX,XX','Consulte a disponibilidade na WT.','📍 Itatiquara, Araruama'],texto:'',nota:'Sem copy longa: se o produto tem procura e preço competitivo, o produto vende.'},
- {n:'04',t:'Ração pet sem preço',f:'Reels · variedade e conveniência',arte:['Onde você costuma comprar a ração do seu pet?','Conheça as opções da WT Shopping em Itatiquara.'],texto:'“Você que mora em Itatiquara ou aqui na região de Araruama, já conhece a WT Shopping? Aqui você encontra opções de rações para cães e gatos. Quer saber se temos a marca que seu pet já consome? Clique no botão abaixo e mande uma foto da embalagem para a nossa equipe.” Mostrar produtos reais enquanto a pessoa fala.',nota:'Busca um comprador que volta todo mês, não uma venda só.'},
+ {n:'04',t:'Ração pet sem preço',f:'Reels · variedade e conveniência',arte:['Onde você costuma comprar a ração do seu pet?','Conheça as opções da WT Shopping em Itatiquara.'],texto:'“Você que mora em Itatiquara ou aqui na região de Araruama, já conhece a WT Shopping? Aqui você encontra opções de rações para cães e gatos. Quer saber se temos a marca que seu pet já consome? Clique no botão abaixo e fale a marca para a nossa equipe.” Mostrar produtos reais enquanto a pessoa fala.',nota:'Busca um comprador que volta todo mês, não uma venda só.'},
  {n:'05',t:'Ração para equinos',f:'Reels · público específico',arte:['Ração para cavalos em Araruama e região.','Conheça as opções disponíveis na WT Shopping.'],texto:'“Você que cria cavalos aqui na região, sabia que a WT Shopping também trabalha com rações para equinos? Aqui temos [marcas e embalagens disponíveis]. Se você está precisando repor a alimentação dos seus cavalos, clique no botão abaixo e consulte nossa equipe pelo WhatsApp.”',nota:'Pode trazer um público que ainda não conhece o agro da WT.'},
 ];
 export const STORIES=[
@@ -87,9 +87,9 @@ export const STORIES=[
  ['30 e 31/12','Horário da virada e lembrete da ração.'],
 ];
 export const WHATS=[
- ['Ração (cão e gato)','“Qual a marca, a linha e o peso da ração do seu pet? Se preferir, manda uma foto da embalagem.”'],
- ['Ração de cavalo','“Qual ração você usa? Pode mandar o nome ou a foto do saco.”'],
- ['Jardim','“O que você está procurando? Manda uma foto do produto ou do que precisa cuidar.”'],
+ ['Ração (cão e gato)','“Qual a marca, a linha e o peso da ração do seu pet?”'],
+ ['Ração de cavalo','“Qual ração você usa? Pode mandar o nome.”'],
+ ['Jardim','“O que você está procurando? Me conta o que você precisa pro jardim.”'],
  ['Clínica','“Quer agendar uma avaliação? Qual o nome, a espécie e a idade do seu pet?” Sem diagnóstico pelo chat.'],
 ];
 export const KPIS=[

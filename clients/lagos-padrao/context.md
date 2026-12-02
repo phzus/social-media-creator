@@ -55,7 +55,7 @@ Informal-profissional. Fala como quem explica no balcão pra quem vai comprar. N
 - Concreto e verificável: "conforme as normas da Enel e da CERAL", "a partir de R$ 945 à vista", "fabricação própria em Araruama", "munck próprio".
 - Local: "aqui em Araruama", "atendemos Araruama, São Vicente e Iguaba".
 - Resolução: "a gente fabrica, entrega e iça", "resolve com uma empresa só".
-- CTA de verdade: "Manda foto da sua conta de luz", "Manda a altura que você precisa", "Chama no WhatsApp e pede o orçamento".
+- CTA de verdade: "Manda a altura que você precisa", "Chama no WhatsApp e pede o orçamento".
 
 ### Phrases to avoid
 - Discurso de marca e propósito ("transformando sonhos em concreto", "energia que move vidas"). **Ninguém compra poste por identificação.**

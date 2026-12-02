@@ -22,7 +22,7 @@
    - PAREDE ENCARDIDA → **TINTA LAVÁVEL**
    - CHÃO DA GARAGEM GASTO → **PINTA PISO**
 4. *(9–11 s)* Para em "PAREDE DESCASCANDO → MASSA E SELADOR".
-5. *(11–15 s)* **A SUA NÃO SAIU? MANDA A FOTO DELA NO WHATSAPP QUE A GENTE TE FALA!** · (22) 99245-8813
+5. *(11–15 s)* **A SUA NÃO SAIU? CHAMA NO WHATSAPP QUE A GENTE TE FALA!** · (22) 99245-8813
 
 **Ressalva pequena no fim:** O produto certo depende da superfície e da causa do problema.
 
@@ -34,7 +34,7 @@
 > • Madeira da varanda acinzentada: verniz de área externa
 > • Chão da garagem gasto: Pinta Piso
 >
-> Se a sua parede tem outro problema, manda uma foto no WhatsApp (22) 99245-8813 que a gente te diz o que levar.
+> Se a sua parede tem outro problema, chama no WhatsApp (22) 99245-8813 que a gente te diz o que levar.
 >
 > 📍 Rod. Araruama–Rio Bonito, 1.815, km 3, Rio do Limão (ao lado do Armazém do Ferro)
 

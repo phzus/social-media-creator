@@ -28,7 +28,7 @@ Quem fala: técnico ou atendente da ROP, no local do atendimento.
 | 2 | Situação | Seja na garagem de casa ou no estacionamento do trabalho, tem dia que não dá pra parar tudo pra levar o carro até a loja. | Veículo parado no local |
 | 3 | Aqui na ROP | Aqui na ROP Para-brisas, a equipe pode ir até o seu endereço, conforme a cidade e a agenda, e a gente confirma antes de sair. | Chegada da equipe e o serviço no local |
 | 4 | E o melhor | E o melhor: se o atendimento móvel não for possível pra você, tem loja da ROP em Rio das Ostras, Macaé e Campos. | Resultado: vidro novo e veículo inteiro |
-| 5 | CTA | Chama no WhatsApp, manda uma foto do vidro e a sua cidade, que a gente confirma o atendimento móvel pra você. | — |
+| 5 | CTA | Chama no WhatsApp e fala a sua cidade, que a gente confirma o atendimento móvel pra você. | — |
 | 6 | Assinatura | **[SLOGAN NÃO APROVADO, OQ #10]** | Logo |
 
 **Cena 3:** se o cliente confirmar que a troca é feita no local (OQ #4), acrescentar "e faz a troca do vidro ali mesmo". Sem essa confirmação, quem mostra a troca é a imagem, não a fala.
@@ -43,7 +43,7 @@ Quem fala: técnico ou atendente da ROP, no local do atendimento.
 
 > Para-brisa trincado e o carro não pode sair de casa ou do trabalho? Em vez de você levar o carro até a loja, a equipe da ROP pode ir até ele, conforme a cidade e a agenda, e a gente confirma antes.
 >
-> Manda uma foto do vidro e a sua cidade no WhatsApp: [número — VALIDAR].
+> Chama no WhatsApp e fala a sua cidade: [número — VALIDAR].
 >
 > #ParaBrisa #AtendimentoMóvel #VidroAutomotivo #Macaé #RioDasOstras #CamposDosGoytacazes
 

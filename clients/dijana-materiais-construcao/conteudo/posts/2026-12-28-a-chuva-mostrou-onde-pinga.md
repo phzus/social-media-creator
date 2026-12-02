@@ -30,7 +30,7 @@
 
 > Telha trincada é a primeira a entregar o problema quando a chuva engrossa. Com a casa cheia pro Réveillon, a telha pra trocar tem na Dijana.
 >
-> É telha de fibrocimento e telha colonial de PVC, à vista no dinheiro ou Pix, retirando na loja. Manda a foto da goteira no WhatsApp (22) 99752-1356 e a gente separa as telhas do orçamento.
+> É telha de fibrocimento e telha colonial de PVC, à vista no dinheiro ou Pix, retirando na loja. Chama no WhatsApp (22) 99752-1356 e a gente separa as telhas do orçamento.
 >
 > Horário de Réveillon: 31/12 [HORÁRIO] · 01/01 [ABERTA/FECHADA].
 >

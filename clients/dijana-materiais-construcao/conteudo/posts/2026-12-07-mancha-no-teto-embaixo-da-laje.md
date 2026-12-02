@@ -21,7 +21,7 @@
 
 **Apoio:** Se a mancha cresce depois de cada chuva, o problema pode estar na laje.
 
-**CTA:** MANDA A FOTO DA MANCHA NO WHATSAPP (22) 99752-1356 E VÊ O QUE LEVAR!
+**CTA:** CHAMA NO WHATSAPP (22) 99752-1356 E VÊ O QUE LEVAR!
 
 **Rodapé:** logo Dijana · Av. Saquarema, 3156 — Porto da Roça · (22) 99752-1356
 
@@ -31,7 +31,7 @@
 >
 > A hora de impermeabilizar é antes da chuva de verão engrossar. Na Dijana tem manta líquida e impermeabilizante pra laje.
 >
-> Tira uma foto da mancha e outra da laje e manda no WhatsApp (22) 99752-1356 pra gente te ajudar a montar o orçamento. Na dúvida sobre o serviço, quem decide é o seu pedreiro.
+> Chama no WhatsApp (22) 99752-1356 pra gente te ajudar a montar o orçamento. Na dúvida sobre o serviço, quem decide é o seu pedreiro.
 >
 > 📍 Av. Saquarema, 3156 — Porto da Roça, Saquarema
 >

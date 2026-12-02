@@ -27,7 +27,7 @@
 > • Emborrachada 6 em 1 Premium Branco 18L: R$ 530,00 à vista ou R$ 590,00 em até 12x
 > • Sol & Chuva Acrílico Total Branco 18L: R$ 600,00 à vista ou R$ 670,00 em até 12x
 >
-> Manda uma foto da parede no WhatsApp (22) 99245-8813 que a gente te diz qual das duas combina com ela e quanto levar.
+> Chama no WhatsApp (22) 99245-8813, conta como é a parede, que a gente te diz qual das duas combina com ela e quanto levar.
 >
 > 📍 Rod. Araruama–Rio Bonito, 1.815, km 3, Rio do Limão (ao lado do Armazém do Ferro)
 > Valores sujeitos a confirmação na loja.

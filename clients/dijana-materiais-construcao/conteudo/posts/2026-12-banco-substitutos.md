@@ -56,7 +56,7 @@
 **Legenda:**
 > A chuva de verão não avisa, e goteira em noite de Réveillon ninguém merece.
 >
-> Na Dijana tem telha de fibrocimento, telha colonial de PVC e manta líquida pra laje. Manda a foto do problema no WhatsApp (22) 99752-1356 e faz o seu orçamento. À vista no dinheiro ou Pix, retirando na loja.
+> Na Dijana tem telha de fibrocimento, telha colonial de PVC e manta líquida pra laje. Chama no WhatsApp (22) 99752-1356 e faz o seu orçamento. À vista no dinheiro ou Pix, retirando na loja.
 >
 > 📍 Av. Saquarema, 3156 — Porto da Roça, Saquarema
 >
@@ -112,7 +112,7 @@
 > #Dijana #Natal #Saquarema #PortoDaRoca
 
 **Legenda (14):**
-> O Natal é dia 25. O que ainda falta pra fechar o serviço, manda a foto da lista no WhatsApp (22) 99752-1356 que a gente monta o orçamento, e você retira na loja pagando à vista no dinheiro ou Pix.
+> O Natal é dia 25. O que ainda falta pra fechar o serviço, manda a lista no WhatsApp (22) 99752-1356 que a gente monta o orçamento, e você retira na loja pagando à vista no dinheiro ou Pix.
 >
 > #Dijana #Natal #Saquarema #PortoDaRoca
 
@@ -157,7 +157,7 @@
 **CTA:** WHATSAPP (22) 99752-1356
 
 **Legenda:**
-> Um jeito de comprar na Dijana sem esperar fila: tira foto da lista que o pedreiro passou, manda no WhatsApp (22) 99752-1356 e recebe o orçamento por lá. Depois é só passar na loja, pagar à vista no dinheiro ou Pix e retirar.
+> Um jeito de comprar na Dijana sem esperar fila: manda no WhatsApp (22) 99752-1356 a lista que o pedreiro passou e recebe o orçamento por lá. Depois é só passar na loja, pagar à vista no dinheiro ou Pix e retirar.
 >
 > 📍 Av. Saquarema, 3156 — Porto da Roça, Saquarema
 >

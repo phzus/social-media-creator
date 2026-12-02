@@ -4,6 +4,16 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-02 — Regra nova: nada de "manda uma foto" no CTA (PH)
+
+PH: pedir foto atrapalha o atendimento no WhatsApp dos clientes. Trocado por "chama no WhatsApp" + pergunta simples (marca, modelo, cidade, dentro ou fora) em:
+- **Araruama Tintas:** 5 posts, 2 roteiros e o banco de dezembro. O S4 virou "Antes de comprar, chama no WhatsApp".
+- **Dijana:** 2 posts e o banco.
+- **ROP:** fixado 1, a peça de 30/11, a reserva e o roteiro do atendimento móvel.
+- **WT:** planejamento, PDF e PADROES §3.
+- **Regras:** PADROES de Lagos e MR, e o checklist da casa §1.9.
+⚠️ Roteiros que já foram em PDF pro cliente precisam do CTA corrigido na gravação.
+
 ## 2026-12-02 — WT: planejamento de dezembro v3 (copy do ChatGPT aprovada) + PDF
 
 [PDF de 16 páginas](../clients/wt-shopping/apresentacoes/2026-12-02-planejamento-dezembro.pdf) com 12 peças, 5 anúncios, stories, WhatsApp e indicadores. As copies seguem a revisão do ChatGPT que PH aprovou.

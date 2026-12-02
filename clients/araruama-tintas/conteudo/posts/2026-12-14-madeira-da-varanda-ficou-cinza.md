@@ -12,13 +12,13 @@
 **Kicker:** SOL DE DEZEMBRO:
 **Headline:** **A MADEIRA DA VARANDA FICOU CINZA E RESSECADA?**
 **Apoio:** Quase sempre é o verniz que já foi embora. Sem ele, o sol e a chuva entram direto na madeira.
-**CTA:** MANDA A FOTO DA MADEIRA NO WHATSAPP QUE A GENTE TE DIZ O QUE PASSAR!
+**CTA:** CHAMA NO WHATSAPP QUE A GENTE TE DIZ O QUE PASSAR!
 **Rodapé:** Araruama Tintas · (22) 99245-8813 · Rio do Limão
 
 ## Legenda
 > Varanda, pergolado, porta ou banco de madeira que ficou acinzentado e áspero: quase sempre é o verniz que já foi embora. Sem ele, o sol de verão resseca a madeira e a chuva entra pelas rachaduras.
 >
-> Manda uma foto no WhatsApp (22) 99245-8813 e conta se a madeira fica no sol ou na sombra, que a gente te diz o que passar.
+> Chama no WhatsApp (22) 99245-8813 e conta se a madeira fica no sol ou na sombra, que a gente te diz o que passar.
 >
 > 📍 Rod. Araruama–Rio Bonito, 1.815, km 3, Rio do Limão (ao lado do Armazém do Ferro)
 

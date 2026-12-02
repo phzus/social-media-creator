@@ -10,7 +10,7 @@
 | S1 | A carta está chegando | 16/12 (a oferta tem que vir depois) | — |
 | S2 | "Assim ó de…" (mão de pintor) | 21/12 | — |
 | S3 | Vitrine sem preço (três marcas) | qualquer dia | — |
-| S4 | Manda a foto da parede | qualquer dia | — |
+| S4 | Antes de comprar, chama no WhatsApp | qualquer dia | — |
 | S5 | Sem selador, a parede bebe a tinta | qualquer dia | — |
 | S6 | Sabe a loja ao lado do Armazém do Ferro? | qualquer dia | — |
 
@@ -42,11 +42,11 @@
 > VOCÊ TÁ ASSIM Ó
 > **DE PASSAR O NATAL OLHANDO PRA AQUELA PAREDE DESCASCADA!**
 
-**Apoio:** Manda a foto dela no WhatsApp que a gente diz o que resolve.
+**Apoio:** Chama no WhatsApp que a gente diz o que resolve.
 **CTA:** (22) 99245-8813
 
 **Legenda:**
-> Aquela parede que descascou no começo do ano e ficou pra depois… dá pra resolver. Manda uma foto dela no WhatsApp (22) 99245-8813 que a gente te diz o que levar: massa, selador e a tinta certa pra ela.
+> Aquela parede que descascou no começo do ano e ficou pra depois… dá pra resolver. Chama no WhatsApp (22) 99245-8813 que a gente te diz o que levar: massa, selador e a tinta certa pra ela.
 >
 > 📍 Rod. Araruama–Rio Bonito, 1.815, km 3, Rio do Limão (ao lado do Armazém do Ferro)
 
@@ -69,15 +69,15 @@
 
 ---
 
-## S4 · Manda a foto da parede
+## S4 · Antes de comprar, chama no WhatsApp
 **Arte:**
 > NÃO SABE QUAL TINTA LEVAR?
-> **MANDA UMA FOTO DA PAREDE!**
+> **ANTES DE COMPRAR, CHAMA NO WHATSAPP!**
 > A gente te diz o produto e a quantidade antes de você sair de casa.
 > (22) 99245-8813
 
 **Legenda:**
-> Antes de comprar, manda uma foto da parede no WhatsApp (22) 99245-8813 e conta se ela é de dentro ou de fora. A gente te fala qual tinta, se precisa de massa ou selador e quanto levar. O resultado final também muda com a luz e a superfície do lugar.
+> Antes de comprar, chama no WhatsApp (22) 99245-8813 e conta se a parede é de dentro ou de fora. A gente te fala qual tinta, se precisa de massa ou selador e quanto levar. O resultado final também muda com a luz e a superfície do lugar.
 >
 > 📍 Rod. Araruama–Rio Bonito, 1.815, km 3, Rio do Limão (ao lado do Armazém do Ferro)
 

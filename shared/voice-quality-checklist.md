@@ -114,6 +114,18 @@ Vale pra arte, legenda e roteiro. O validador também confere.
 
 ---
 
+### 1.9. CTA de "manda uma foto" (PH, 2026-12-02)
+
+🚫 **Nunca pedir foto no CTA**, em nenhum cliente: "manda uma foto da parede", "foto do vidro", "foto da embalagem", "tira foto da lista". PH: *"isso para os clientes é ruim, porque atrapalha o atendimento no nosso WhatsApp"*.
+
+✅ **No lugar:**
+- "Chama no WhatsApp e faz o seu orçamento."
+- "Chama no WhatsApp e conta se a parede é de dentro ou de fora."
+- "Fala a marca/o modelo e ano/a sua cidade."
+- "Manda a lista" (texto).
+
+A dúvida vira pergunta simples, não anexo.
+
 ## Parte 2 — Padrões que funcionam (validados)
 
 ### 2.1. Tríade de dor concreta

@@ -17,7 +17,7 @@
 | 2 | Mostra a lata de perto | Então presta atenção nisso. |
 | 3 | Na prateleira de vernizes e esmaltes | Aqui na Araruama Tintas, no Rio do Limão, ao lado do Armazém do Ferro, o verniz Extra Marítimo de 3,6 litros sai por R$ 144 à vista. |
 | 4 | Passa a mão numa tábua envernizada (se tiver) ou aponta pra lata | **Com o rótulo confirmado pelo Wanderson:** Ele é feito pra madeira que fica do lado de fora, pegando sol e chuva: varanda, pergolado, porta e banco do quintal. **Sem confirmação:** Pergunta no WhatsApp qual verniz serve pra madeira que fica do lado de fora, que a gente te mostra. |
-| 5 | Olhando pra câmera | Clica agora no WhatsApp, manda uma foto da madeira e faz o seu orçamento! |
+| 5 | Olhando pra câmera | Clica agora no WhatsApp e faz o seu orçamento! |
 
 ## Versão B (sem preço)
 1. Você de Araruama que tem varanda de madeira ficando cinza e ressecada no sol? Então presta atenção nisso.
@@ -34,7 +34,7 @@
 >
 > *(Com o rótulo confirmado, acrescentar: "e é feito pra madeira de área externa.")*
 >
-> Manda uma foto da madeira no WhatsApp (22) 99245-8813 que a gente te ajuda a calcular quanto levar.
+> Chama no WhatsApp (22) 99245-8813 que a gente te ajuda a calcular quanto levar.
 >
 > 📍 Rod. Araruama–Rio Bonito, 1.815, km 3, Rio do Limão (ao lado do Armazém do Ferro)
 > Valores sujeitos a confirmação na loja.

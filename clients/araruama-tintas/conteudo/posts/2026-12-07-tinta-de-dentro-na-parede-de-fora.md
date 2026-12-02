@@ -22,7 +22,7 @@
 >
 > Antes de levar o balde, olha na lata se ela é de uso externo ou "exterior e interior". Se a parede é de fora, essa informação vale mais que a marca.
 >
-> Ficou na dúvida? Manda uma foto da parede no WhatsApp (22) 99245-8813 que a gente te diz qual levar. O resultado também muda com a superfície e a luz do lugar.
+> Ficou na dúvida? Chama no WhatsApp (22) 99245-8813 e conta se a parede é de dentro ou de fora, que a gente te diz qual levar. O resultado também muda com a superfície e a luz do lugar.
 >
 > 📍 Rod. Araruama–Rio Bonito, 1.815, km 3, Rio do Limão (ao lado do Armazém do Ferro)
 

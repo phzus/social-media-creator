@@ -20,10 +20,9 @@
 > **MANDA ISSO:**
 
 **Lista (numerada, grande):**
-1. FOTO DO VIDRO
-2. MODELO E ANO DO VEÍCULO
-3. CIDADE E BAIRRO
-4. LOJA OU ATENDIMENTO MÓVEL*
+1. MODELO E ANO DO VEÍCULO
+2. CIDADE E BAIRRO
+3. LOJA OU ATENDIMENTO MÓVEL*
 
 **Nota, pequena:** *Atendimento móvel conforme cidade e agenda.
 
@@ -35,7 +34,6 @@
 
 > Pra pedir orçamento do seu para-brisa, manda numa mensagem só:
 >
-> • foto do vidro danificado
 > • modelo e ano do veículo
 > • cidade e bairro
 > • se prefere ir à loja ou receber o atendimento móvel

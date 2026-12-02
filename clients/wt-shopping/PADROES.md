@@ -26,7 +26,7 @@ Regra explícita do briefing: pet, clínica, agro, jardim e piscina não dividem
 
 - Pet/loja → "chama no WhatsApp" / "comprar hoje".
 - Clínica → "agendar" / "tirar dúvida".
-- Casa/agro/jardim/piscina → "manda uma foto" / "conversa por categoria".
+- Casa/agro/jardim/piscina → "chama no WhatsApp" / "conversa por categoria". 🚫 Nunca "manda uma foto" (PH, 02/12/2026: foto atrapalha o atendimento no WhatsApp).
 
 Não repetir o mesmo CTA em peças de categorias diferentes na mesma semana — dificulta medir o que converte, que é justamente o problema que o briefing aponta.
 
