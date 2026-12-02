@@ -5,6 +5,14 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 ---
 
 
+## 2026-12-02 (2) — Documento de dezembro (versão enxuta) + benchmark Espaçolaser e Maislaser
+
+PH: 1 carrossel se as promoções não couberem, pelo menos 1 motion, e um documento como o da Mestre/Contele com menos ideias e menos estratégia, usando Espaçolaser e Maislaser de base.
+- **[Benchmark](referencias/2026-12-02-benchmark-espacolaser-e-maislaser-dezembro.md):** Instagram da Espaçolaser e Biblioteca de Anúncios da Maislaser (o @maislaseroficial está parado desde 2022). Formatos usados: calendário de dezembro, preço por sessão, nome de campanha, vídeo com gente. Raio-x da BodySkin no mesmo arquivo (2 posts desde 05/10).
+- **[PDF pro cliente](apresentacoes/2026-12-02-planejamento-dezembro.pdf)**, 9 páginas, gerado de [apresentacoes/2026-12-planejamento/](apresentacoes/2026-12-planejamento/) (`pecas.mjs` = fonte única da copy). 10 peças: 6 artes, 1 carrossel (11/12, as 9 áreas), 2 motions (09 e 23/12) e 1 vídeo da equipe (16/12, B em motion). Toxina 14/12 e enzima 21/12 com o OK da RT.
+- **Validador-copy (7 peças novas):** tirou "costas" (fora da oferta), o molde de praia de 06/11, a foto de axila (fora das 9 áreas), a 23/12 que repetia a 09/12 (virou "É dia 23. A oferta vai até 24/12."), a antropomorfização "o Natal te dá" e o "#Verão".
+- Fotos de protótipo recortadas de artes antigas da própria BodySkin em `identidade/fotos/`.
+
 ## 2026-12-02 — Tabela do Natal Body dos Sonhos + direção de dezembro (portão 1, enxuta)
 
 PH mandou as 2 artes de dezembro da cliente e pediu um planejamento 360 mais simples, no processo da Mestre e da Contele.

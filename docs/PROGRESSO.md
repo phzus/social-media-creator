@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-02 — BodySkin: documento de dezembro (enxuto) + benchmark Espaçolaser/Maislaser
+
+[PDF](../clients/bodyskin-araruama/apresentacoes/2026-12-02-planejamento-dezembro.pdf) com 10 peças e prévia do feed, copy validada. [Benchmark](../clients/bodyskin-araruama/referencias/2026-12-02-benchmark-espacolaser-e-maislaser-dezembro.md) interno.
+
 ## 2026-12-02 — BodySkin: tabela de dezembro + direção do mês (pedido de PH)
 
 Tabela do Natal Body dos Sonhos em [referencias](../clients/bodyskin-araruama/referencias/2026-12-02-natal-body-dos-sonhos-tabela-cliente.md) e PADROES §13 (laser R$ 899 por área + 2 pequenas, validade até 24/12). [Direção v1](../clients/bodyskin-araruama/estrategia/2026-12.md) enxuta, portão 1: 11 peças, laser na frente, injetável só com versão B. Aguarda PH.
