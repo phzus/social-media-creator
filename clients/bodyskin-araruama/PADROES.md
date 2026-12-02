@@ -370,6 +370,14 @@ Fonte única de preço de **dezembro**, substitui a de novembro (§7) a partir d
 
 **Arte 1 da cliente traz "COMUNICADO À EQUIPE" impresso.** Não sobe sem tirar. Encarte da cliente vai pros stories, não pro feed (§7).
 
+**Identidade de dezembro (PH, 02/12):** o clima natalino da campanha da cliente, no padrão Lone. PH achou as artes dela "muito feias e AI slop".
+- **Cores:** verde-escuro `#0E3B34`, dourado chapado `#C9A14A` e creme `#F5EEDF`. O laranja fica só na tag "ATÉ 24/12".
+- **Fita dourada** no canto com "Natal Body dos Sonhos" em Didot itálico, em toda peça da oferta.
+- Última linha da headline em destaque dourado.
+- 🚫 Sem neon, dourado 3D em degradê, brilho/estrela, laço realista ou preço gigante.
+- Toxina e enzima ficam no creme, fora da campanha.
+- Protótipos: `apresentacoes/2026-12-planejamento/`.
+
 **12.12:** a tabela não traz condição própria do dia. Vale a regra 5 do §8: sem condição, a data não vai ao ar.
 
 ---

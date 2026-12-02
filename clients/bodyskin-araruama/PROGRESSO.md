@@ -5,6 +5,10 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 ---
 
 
+## 2026-12-02 (3) — Identidade natalina no padrão Lone (PH)
+
+PH: a cliente está em clima de Natal, então o documento e os posts seguem as cores das artes dela, mas sem o "AI slop". Viraram verde-escuro, dourado chapado e creme, com a fita dourada "Natal Body dos Sonhos" no canto (PADROES §13). [PDF](apresentacoes/2026-12-02-planejamento-dezembro.pdf) e protótipos refeitos. O brief da luva de 04/12 trocou o fundo vermelho pelo verde.
+
 ## 2026-12-02 (2) — Documento de dezembro (versão enxuta) + benchmark Espaçolaser e Maislaser
 
 PH: 1 carrossel se as promoções não couberem, pelo menos 1 motion, e um documento como o da Mestre/Contele com menos ideias e menos estratégia, usando Espaçolaser e Maislaser de base.
