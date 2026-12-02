@@ -4,6 +4,18 @@ Legenda: 🔴 bloqueante · 🟡 importante (não trava tudo) · 🟢 calibraç�
 Atualizar assim que PH ou a cliente responderem. Resposta vira registro em [context.md](context.md), [BRIEFING.md](BRIEFING.md) ou [PADROES.md](PADROES.md).
 
 
+## 🔴 2026-12-02 — Tabela do Natal Body dos Sonhos (laser e harmonização)
+
+[Registro](referencias/2026-12-02-natal-body-dos-sonhos-tabela-cliente.md) · [direção](estrategia/2026-12.md).
+1. 🟡 **Cintia:** quais são as "2 áreas pequenas" de presente? A arte manda "consultar".
+2. 🟡 **Cintia:** "Virilha" da lista é a virilha total? Em novembro eram R$ 699 e agora R$ 899.
+3. 🟡 **Cintia:** o laser de R$ 899 tem parcela no cartão? Sem resposta, nenhuma peça escreve parcela.
+4. 🟡 **Cintia:** pode tirar o "COMUNICADO À EQUIPE" da arte 1 pra usar nos stories?
+5. 🟡 **Cintia:** condição própria do 12.12? Sem ela, a data não vai ao ar (§8, regra 5).
+6. 🟡 **Cintia:** tabela de janeiro até 25/12?
+7. 🔴 **RT:** a arte 2 da cliente (toxina e preenchimento com preço) pode ir ao ar? A Lone não estampa preço de injetável sem o aval (§2).
+8. 🟡 **PH:** carrosséis (0 ou 1), 3 peças de injetável com versão B ou mês só de laser, motion nas quartas, raio-x agora.
+
 ## 🔴 2026-11-23 (2) — Pedido da dona (enzima, toxina, laser): o que libera
 
 [Feedback](referencias/2026-11-23-feedback-dona-mais-conteudo.md). Seis peças de injetável prontas, esperando a RT. É a lista que vale (substitui a de 24/09 pro que for educativo).

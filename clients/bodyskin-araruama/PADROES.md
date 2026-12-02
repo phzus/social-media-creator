@@ -336,8 +336,47 @@ Peça: [2026-10-12-dia-das-criancas-feriado-nao-e-dia-off.md](conteudo/posts/202
 
 ---
 
+## 13. Natal Body dos Sonhos — tabela de dezembro/2026 (cliente, 02/12)
+
+Fonte única de preço de **dezembro**, substitui a de novembro (§7) a partir de 02/12. Registro literal e observações: [referencias/2026-12-02](referencias/2026-12-02-natal-body-dos-sonhos-tabela-cliente.md).
+
+**Validade escrita pela cliente: até 24/12/2026.** Pode entrar em peça com a data absoluta ("até 24/12"). Fora isso, nenhuma peça inventa "últimos dias", "só hoje" nem número de vouchers.
+
+**Depilação a laser (sem trava de RT pra preço, ver §2)**
+
+| Oferta | Condição |
+|---|---|
+| **R$ 899 por área**, 10 sessões por área | Áreas: virilha, barba, meia perna, lombar, abdômen, glúteos médios, cabeça, rosto, tórax |
+| **Na compra de uma dessas áreas, ganhe 2 áreas pequenas** | 10 sessões por área de presente. Lista das áreas pequenas não veio ("consulte") |
+
+- 🚫 **Sem parcela:** a arte não traz. Nada de "10x", "12x" nem "sem juros".
+- 🚫 Sem "de/por", sem citar o preço de novembro (virilha e rosto eram R$ 699), sem % de desconto.
+- 🚫 Sem listar as 2 áreas pequenas de presente até a cliente mandar.
+- "Valor por área" fica na peça, sempre.
+
+**Harmonização facial 🔴 (tudo no gate da RT, §2 e §12)**
+
+| Procedimento | Preço |
+|---|---|
+| Bioestimulador de colágeno | R$ 1.699,00 |
+| Toxina botulínica 50 UI | R$ 859,00 |
+| Toxina botulínica global 60 UI | R$ 999,00 |
+| Preenchimento labial 1 ml | R$ 899,00 |
+| Preenchimento 1 ml | R$ 859,00 |
+| **Combo:** toxina 50 UI + preenchimento labial 1 ml | R$ 1.599,00 em 10x de R$ 159,90, com preparação de pele de brinde |
+
+- **A Lone não estampa nenhum desses preços** até a RT autorizar por escrito (§2, §12). A arte 2 da cliente é dela: se ela postar, é decisão da cliente, e a Lone avisa do risco ([Lei 6.360/76, art. 58 §1º](https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6360-23-setembro-1976-357079-normaatualizada-pl.html)).
+- Peça de injetável segue com **versão B** (sem procedimento, sem preço).
+
+**Arte 1 da cliente traz "COMUNICADO À EQUIPE" impresso.** Não sobe sem tirar. Encarte da cliente vai pros stories, não pro feed (§7).
+
+**12.12:** a tabela não traz condição própria do dia. Vale a regra 5 do §8: sem condição, a data não vai ao ar.
+
+---
+
 ## Histórico
 
+- **2026-12-02 (v2.6)** — §13 nova: tabela do Natal Body dos Sonhos (laser R$ 899 por área com 2 áreas pequenas de presente, harmonização no gate da RT), validade até 24/12 escrita pela cliente, sem parcela de laser, 12.12 sem condição própria.
 - **2026-11-23 (v2.5)** — §12 nova: pedido da dona de mais conteúdo de enzima, toxina e laser, com o que a copy de injetável pode ter.
 - **2026-11-06 (v2.4)** — §7: menção genérica a "outros procedimentos" entra no gate da RT; regras de verão + laser e de "a partir de" na parcela; selo da campanha Novembro Black; parcela em destaque; pessoa gerada com IA descartada por PH no anúncio. §9: "Passamos laser nos preços" aprovada.
 - **2026-11-04 (v2.3)** — §7: "de/por" de novembro restrito às coxas até a Cintia confirmar os preços cheios. Pernas completas e meia perna conflitam com as peças do 9.9.

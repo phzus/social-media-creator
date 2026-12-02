@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-02 — BodySkin: tabela de dezembro + direção do mês (pedido de PH)
+
+Tabela do Natal Body dos Sonhos em [referencias](../clients/bodyskin-araruama/referencias/2026-12-02-natal-body-dos-sonhos-tabela-cliente.md) e PADROES §13 (laser R$ 899 por área + 2 pequenas, validade até 24/12). [Direção v1](../clients/bodyskin-araruama/estrategia/2026-12.md) enxuta, portão 1: 11 peças, laser na frente, injetável só com versão B. Aguarda PH.
+
 ## 2026-12-02 — WT Shopping: sex 04/12, pet recebe visita de banho tomado (pedido de PH)
 
 [Peça](../clients/wt-shopping/conteudo/posts/2026-12-04-pet-recebe-visita-de-banho-tomado.md) v1.0, shampoo + sabonete Pet Júnior, sem preço (versão B com R$ 17,80 se a cliente confirmar). v1.1 validada (validador-copy): ângulo novo pra não repetir o molde de agosto. PH confirmou que a Opala existe.

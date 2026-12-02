@@ -5,6 +5,14 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 ---
 
 
+## 2026-12-02 — Tabela do Natal Body dos Sonhos + direção de dezembro (portão 1, enxuta)
+
+PH mandou as 2 artes de dezembro da cliente e pediu um planejamento 360 mais simples, no processo da Mestre e da Contele.
+- **[Tabela registrada](referencias/2026-12-02-natal-body-dos-sonhos-tabela-cliente.md) e [PADROES §13](PADROES.md):** laser R$ 899 por área (10 sessões) + 2 áreas pequenas de presente; harmonização no gate da RT; **validade até 24/12 escrita pela cliente**; sem parcela de laser; 12.12 sem condição própria.
+- **[Direção de dezembro v1](estrategia/2026-12.md):** 11 peças, laser na frente (4 de venda), 3 de injetável só com versão B, 0 carrosséis (PH decide), quartas em motion sem rosto, 25/12 sem post, 28 e 30 sem oferta de Natal. Raio-x do Instagram desatualizado (15/10).
+- **A luva de 04/12 se paga:** a tabela chegou, então a revelação é a segunda 07/12.
+- 🟡 "Comunicado à equipe" impresso na arte 1; preço de virilha e rosto subiu de R$ 699 pra R$ 899.
+
 ## 2026-12-01 — Sexta 04/12 vira a luva (PH)
 
 PH pediu o formato da luva pra sexta 04/12. Feita a [carta do Papai Noel pra BodySkin](conteudo/posts/2026-12-04-o-natal-ta-chegando-e-as-ofertas-tambem.md) (teaser sem preço, versão B pro caso de a tabela de dezembro não chegar). A [enzima de 04/12](conteudo/posts/2026-12-04-a-calca-fecha-mas-o-pneuzinho-pula.md) fica de reserva, ainda travada pela RT. Designer até qua 02, 15h.

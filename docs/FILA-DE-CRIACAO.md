@@ -99,6 +99,8 @@
 | Veneza | Base baú solteiro, 599,99 | 29/11 🟡 | só no Esquenta (23/10) · ✍️ legenda da [sex 27](../clients/veneza-estofados/conteudo/posts/2026-11-27-black-friday-e-hoje.md) |
 | Veneza | King Riviera, 1.890,00 | 29/11 🟡 | só no Esquenta (26/10, com 30% OFF) · ✍️ legenda da [sex 27](../clients/veneza-estofados/conteudo/posts/2026-11-27-black-friday-e-hoje.md) |
 | Bruno | 15% à vista, 10% em até 6x, 12x sem juros | 🟡 período | ✍️ 23, 25 e 27 |
+| BodySkin | **Natal Body dos Sonhos:** laser R$ 899 por área (10 sessões) + 2 áreas pequenas de presente, **até 24/12** | cliente, 02/12 | ✍️ [direção](../clients/bodyskin-araruama/estrategia/2026-12.md), revela na seg 07/12 | 🎨 sem arte · 🔒 parcela, áreas pequenas, "Comunicado à equipe" na arte |
+| BodySkin | Harmonização Natal (toxina, preenchimento, bioestimulador, combo R$ 1.599) | cliente, 02/12 | 🔴 RT | Lone não estampa preço de injetável sem o aval |
 | BodySkin | Virilha ou glúteos completos, 10x 69,90 | Novembro Black | ✍️ [qua 25](../clients/bodyskin-araruama/conteudo/posts/2026-11-25-calor-danado-e-voce-recusou-a-piscina.md) |
 | BodySkin | Meia perna + joelhos, 10x 79,90 | Novembro Black | ✍️ [seg 30](../clients/bodyskin-araruama/conteudo/posts/2026-11-30-banheiro-abafado-e-a-gilete-na-primeira-perna.md) |
 | BodySkin | Rosto, 10x 69,90 | Novembro Black | ✍️ reserva |
