@@ -3,7 +3,7 @@
 > Documento vivo e **curado** — é o que PH abre minutos antes da reunião de alinhamento.
 > O log completo e técnico de pendências continua em [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md); aqui entra só o que vale ocupar o tempo da reunião.
 
-**Última atualização:** 2026-11-30 · ⚠️ reunião de 30/11 **não aconteceu**. Em conversa rápida a dona disse: sem promoção nova, condições de sempre (10% à vista, até 12x). Perguntas 1 e 3 respondidas por PH ([direção "Natal de Casa Nova"](../estrategia/2026-12-natal-de-casa-nova.md)); o resto segue · **Próxima reunião:** ❓ a marcar · **Última reunião:** — (nenhuma registrada)
+**Última atualização:** 2026-12-04 · reunião feita em 04/12 (Carlos + dona), [resumo](resumos/2026-12-04-resumo-reuniao.md). Fechadas: 1, 3, 4. Parciais: 5, 7, 8. Abertas: 2, 6, 9, 10 · **Próxima reunião:** ❓ a marcar (início de janeiro) · **Última reunião:** 04/12/2026
 
 ---
 
@@ -11,14 +11,16 @@
 
 | # | Pergunta | O que destrava |
 |---|---|---|
-| 1 | **Quais condições vocês vão oferecer em dezembro?** À vista, até 6x e 12x sem juros. A da Black (15% / 10%) continua? | Selo e toda peça de venda |
-| 2 | **De que dia até que dia vale? Vale nas duas lojas e pra loja toda, ou tem marca/produto de fora?** | Data na peça e abrangência |
-| 3 | **Podemos tratar essas condições como campanha de Natal?** Opções de nome: "Natal de Casa Pintada" · "Pinte antes da ceia" · "Casa Nova pro Natal" | Nome, selo e identidade do mês |
-| 4 | **Quais produtos e cores querem puxar? Tem preço fechado de algum?** | Produto de cada peça |
-| 5 | **Fazem tintometria? Entregam? Até que dia dá pra comprar e receber antes do Natal?** | Argumento de prazo |
-| 6 | **Qual o WhatsApp certo de cada loja?** Araruama 99822-4630? Iguaba **99227**-2479 ou **99927**-2479? | CTA e rodapé |
-| 7 | **Horário de Natal e Ano Novo nas duas lojas?** | Aviso e fixado |
-| 8 | **Dá pra gravar na loja ou numa obra? Tem cliente com antes e depois que autoriza?** | Vídeo da campanha |
+| 1 | ~~Condições de dezembro~~ ✅ 10% à vista + até 12x, sem a da Black (04/12) | — |
+| 2 | **De que dia até que dia vale o nome "Natal de Casa Nova"? Vale nas duas lojas e pra loja toda?** (condição é permanente; a pergunta é só sobre o nome) | Data na peça |
+| 3 | ~~Campanha de Natal~~ ✅ PH decidiu "Natal de Casa Nova" (30/11) | — |
+| 4 | ~~Produtos~~ ✅ Qualyvinil, Rende Muito, massa acrílica, massa corrida (04/12) | — |
+| 5 | 🟡 Entrega ✅ existe ("entrega rápida"). **Falta: em quanto tempo entrega? Até que dia compra e recebe antes do Natal? Fazem tintometria?** | Argumento de prazo e vídeo de 09/12 |
+| 6 | **WhatsApp:** com os perfis unificados, os dois números do site (Araruama 99822-4630, Iguaba 99227-2479) seguem valendo? | CTA e rodapé |
+| 7 | 🟡 Horário muda pela escala 5x2 (vem no grupo). **Falta: horário de 24, 25, 31/12 e 01/01** | Aviso e fixado |
+| 8 | 🟡 Gravação: Roberto (agenda), roteiro ou takes sem áudio (04/12). **Falta: cliente com antes e depois que autoriza?** | Vídeo |
+| 9 | 🆕 **Quem é o contato fixo da loja** pra passar movimento, produto e condição? (João?) | Comunicação sem reunião |
+| 10 | 🆕 **Qual @ ficou depois da unificação dos perfis?** | Handle em toda peça |
 
 ---
 
@@ -29,13 +31,18 @@
 
 ## 3. ⚠️ Riscos e alertas
 
-- ⚠️ Não prometer entrega nem pintura pronta até o Natal sem a resposta 5.
+- ⚠️ "Entrega rápida" foi pedida pela dona (04/12), mas sem prazo. Pode dizer que entrega; não pode dizer quanto tempo nem "chega antes do Natal".
+- ⚠️ Site tem nome, imagem e alguns preços errados (dona, 04/12). Preço do site na arte só com "valores sujeitos a confirmação na loja".
+- ⚠️ Instagram caiu em novembro (perfil derrubado, unificado com Iguaba). Comparar alcance de novembro com outros meses não vale.
 - 🔴 **Corredor saturado:** rede de 7 e rede de 17 lojas na mesma avenida, mais Araruama Tintas na carteira da própria Lone. Isolamento de ângulo entre as duas contas de tinta é obrigatório.
 - O briefing de reset traz ângulos e frases já queimadas — conferir antes de reusar.
 
 ## 4. 📋 Falta fazer do nosso lado
 
 - [ ] Catalogar a produção feita fora do repo (abril a agosto/2026).
+- [ ] Carlos: resposta sobre a visita pra corrigir o site (04/12).
+- [ ] Carlos: agenda do Roberto pra gravar na loja; senão, roteiro pra loja gravar (04/12).
+- [ ] Tráfego: priorizar demanda pro site (04/12).
 
 ## 5. 📊 O que levar de resultado
 
@@ -45,7 +52,7 @@ Sem métrica consolidada pra esse ciclo — se o cliente cobrar número, dizer q
 
 | Data | Resumo |
 |---|---|
-| — | Nenhuma reunião registrada ainda |
+| 04/12/2026 | Novembro forte, com mensagem vindo do site e Instagram em queda (perfil caiu, unificado com Iguaba). Site precisa de correção. Dezembro: sem promoção, 10% à vista + 12x + entrega rápida; ênfase em Qualyvinil, Rende Muito, massas. Dona quer mais vídeo gravado na loja. [Resumo](resumos/2026-12-04-resumo-reuniao.md) |
 
 ---
 

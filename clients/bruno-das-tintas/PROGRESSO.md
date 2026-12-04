@@ -1,5 +1,9 @@
 # Progresso — Bruno das Tintas
 
+## 2026-12-04 — 1ª reunião de alinhamento registrada (Carlos + dona)
+
+[Resumo](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md) e [transcrição](referencias/2026-12-04-transcricao-reuniao-alinhamento.txt). Novembro forte, com mensagem vindo do site e Instagram em queda (perfil caiu e foi unificado com Iguaba). Dezembro sem promoção: 10% à vista, 12x e entrega rápida, com ênfase em Qualyvinil, Rende Muito e massas. A dona quer mais vídeo gravado na loja. Site com nome, imagem e preço errados (João manda prints). Propagado: PAUTA (1, 3, 4 fechadas; 9 e 10 novas), OPEN-QUESTIONS, PADROES §8 e §11, context, nota na [direção de dezembro](estrategia/2026-12.md) (massa acrílica fora do plano, "entrega" pra PH decidir).
+
 ## 2026-12-01 — Documento base de dezembro + referências visuais de PH
 
 [Direção de dezembro](estrategia/2026-12.md) refeita em cima da V3.1. PH: "ninguém vai ter que comprar tinta dia 23" e quer conteúdo mais contundente. A venda se concentra de 02 a 18/12, porque o último fim de semana pra pintar antes do Natal é 19 e 20/12. Saem 23 e 30/12 do feed, e a peça dos furos dos enfeites vai pra janeiro (enfeite sai depois de 06/01). Ficam 11 peças, com "quanto custa pintar a sala" e o prazo real com data. [Referências visuais](referencias/2026-12-01-referencias-visuais-ph.md): 3 posts da Bruno e 2 de outras lojas. Proposta: manter o azul da conta em tarjas e deixar a paleta areia da V3. Aguarda o portão 1.

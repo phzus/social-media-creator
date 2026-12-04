@@ -27,6 +27,7 @@
 | Veneza | Artes unitárias "Comprando hoje, chega até o Natal" (Araruama): Master, Athenas, colchões, Ipanema | reunião 04/12 · PH 04/12 | ✍️ [v1](../clients/veneza-estofados/conteudo/posts/2026-12-05-artes-unitarias-chega-ate-o-natal.md) | 🎨 designer já (prazo curto) · 🔒 preço do Ipanema · ⏰ saem do ar em 11/12 |
 | Veneza | ~~Arte da abertura de Unamar~~ → vira o vídeo inaugural (roteiro C) | reunião 04/12 | ✍️ | Sem inauguração (loja já funciona) |
 | Veneza | Preto e verde no perfil inteiro (destaques, fixado, bio) | reunião 10/11 | parcial | Capas de destaque, fixado e bio |
+| Bruno | **Mais vídeo, gravado na loja** + ênfase em Qualyvinil, Rende Muito, massa acrílica e massa corrida · 10% à vista, 12x e entrega rápida | [reunião 04/12](../clients/bruno-das-tintas/reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md) | ⬜ | 🔒 portão 1 da [direção de dezembro](../clients/bruno-das-tintas/estrategia/2026-12.md) · quem grava (Roberto/roteiro/takes) · PH decide "entrega" sem prazo · massa acrílica fora do plano |
 | Casa das Telhas | 2 vídeos da Black, com e sem preço | [reunião 05/11](../clients/casa-das-telhas-campos/reuniao-mensal/resumos/2026-11-05-resumo-reuniao.md) | ⬜ | Conferir se algum dos 5 vídeos da Downloads serve |
 | Casa das Telhas | Encarte "fecha mês" e artes unitárias | reunião 05/11 | ⬜ | Ver bloco 2 |
 | BodySkin | Post de avaliações tipo o da CIIL | PH, 18/11 | ✍️ | Arte com os prints, [copy](../clients/bodyskin-araruama/conteudo/posts/2026-11-23-avaliacoes-de-clientes.md) |

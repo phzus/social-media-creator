@@ -1,6 +1,6 @@
 # Social Media Context — Bruno das Tintas
 
-last_updated: 2026-08-13
+last_updated: 2026-12-04
 status: 🟡 Em onboarding no repositório — cliente **já ativo** da Lone (produção contínua desde ~abril/2026, fora deste sistema). Em 13/08/2026 PH trouxe um **briefing estratégico de reset** completo. Ver [BRIEFING.md](BRIEFING.md).
 
 > Fonte de verdade pra todas as skills `*-sms` quando trabalhando com a Bruno das Tintas. Substitui `.agents/social-media-context-sms.md` (ver [CLAUDE.md](../../CLAUDE.md) sobre o redirecionamento). Regras rígidas de paleta/tipografia/fichas técnicas em [PADROES.md](PADROES.md).
@@ -17,7 +17,7 @@ status: 🟡 Em onboarding no repositório — cliente **já ativo** da Lone (pr
 - **Local:**
   - Araruama — Rodovia Amaral Peixoto (RJ-106), 89.920, Lojas 01 e 02, Vila Capri, CEP 28981-630.
   - Iguaba Grande — R. Capitão Jorge Soares, 102, Loja A, Estação. ⚠️ **Não localizada no CNPJ da matriz** — ver [PADROES §11](PADROES.md) e [OPEN-QUESTIONS #2](OPEN-QUESTIONS.md).
-- **Site:** `brunotintas.com.br` fora do ar (DNS não resolve) — Instagram é o canal digital inteiro.
+- **Site:** `brunodastintas.com` (feito pela Lone), no ar, com catálogo, preço e pedido que cai no WhatsApp. Em novembro/26 trouxe boa parte das mensagens, enquanto o Instagram caiu (reunião 04/12). Tem erros de nome, imagem e preço a corrigir. O antigo `brunotintas.com.br` está fora do ar.
 - **Assinatura atual:** "Qualidade e Preço Justo" — mantém na logo, mas **não pode ser o argumento central** (é o que toda loja de tinta do Brasil escreve).
 - **Momento estratégico:** cliente com produção contínua da Lone desde abril/2026 (dezenas de artes e vídeos já feitos/postados fora deste repositório). Em 13/08/2026, PH trouxe um briefing estratégico completo que audita os 16 posts do feed atual do @brunotintas, propõe reset de sistema visual e 3 pilares de posicionamento novos, e pede explicitamente para **não reaproveitar nenhum dos 16 ângulos/frases já publicados** — ver [Seção 6 do BRIEFING.md](BRIEFING.md). ⚠️ Ver nota de reconciliação em [OPEN-QUESTIONS #12](OPEN-QUESTIONS.md): PH sinalizou que a identidade visual atual já recebe elogios, o que pode não bater 100% com o diagnóstico duro do documento — tratar o documento como direção estratégica a seguir daqui pra frente, não como fato definitivo sobre a qualidade do trabalho já feito.
 
@@ -32,7 +32,7 @@ status: 🟡 Em onboarding no repositório — cliente **já ativo** da Lone (pr
 **B2B — pintor, pedreiro, mestre de obras.** Quem carrega a lata, calcula a quantidade e diz "compra ali" — hoje o feed nunca fala diretamente com eles.
 
 ### Onde estão
-- **Instagram** (@brunotintas) — canal único. CTA de conversão: WhatsApp — mas **nenhum dos 4 números que circulam está confirmado como oficial** ([OPEN-QUESTIONS #1](OPEN-QUESTIONS.md)) — nunca cravar um número sem confirmação.
+- **Instagram** (@brunotintas) + **site** brunodastintas.com. Em nov/26 o perfil caiu várias vezes e a Lone unificou o perfil de Iguaba com o principal (reunião 04/12); o tráfego voltou pra fase de aprendizado e vai priorizar levar demanda pro site. CTA de conversão: WhatsApp das duas lojas, números do site ([PADROES §8](PADROES.md)).
 
 ### Cenário competitivo (apertado)
 Corredor saturado na Amaral Peixoto: **Tintas 1000** (rede de 7 lojas, literalmente a porta ao lado) e **Casa das Tintas** (rede de 17 lojas, CD próprio, Lucro Real) são os concorrentes de peso. Localização e sortimento não diferenciam mais nada — todo mundo tem Coral. **O que sobra pra competir é conhecimento, cor, gente e relacionamento** — nenhum concorrente da região investe nisso hoje (o concorrente com mais avaliação no Google tem só 13).
@@ -122,6 +122,19 @@ Direto, concreto, sem "leia a legenda" — a arte tem que entregar o essencial s
 
 ---
 
+## Reunião de 04/12/2026 (fonte confirmada)
+
+- **A dona quer mais vídeo, gravado na loja.** Os vídeos são o que ela vê dar engajamento. Plano: Roberto grava (agenda a ver), senão roteiro pra loja, senão takes sem áudio.
+- **Produtos que ela quer na frente:** Qualyvinil, Rende Muito, massa acrílica, massa corrida.
+- **Condições:** 10% à vista, até 12x (ênfase), entrega rápida (sem prazo informado).
+- **Estética do perfil agrada.**
+- A loja não tem tempo em nov/dez; contato fixo pra passar informação ainda não definido.
+- [Resumo completo](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md).
+
+---
+
 ## Histórico de revisões
+
+- **2026-12-04** — reunião de alinhamento: site no ar e corrigindo, perfil unificado com Iguaba, produtos de ênfase, pedido de mais vídeo.
 
 - **2026-08-13** — v1.0 criado no onboarding formal deste cliente no repositório, a partir do briefing estratégico de reset que PH recebeu/produziu (agosto/2026). Cliente já era ativo pra Lone desde abril/2026 fora deste sistema — pilares/cadência do documento tratados como **direção estratégica a seguir a partir de agora**, não como histórico de qualidade do trabalho anterior.

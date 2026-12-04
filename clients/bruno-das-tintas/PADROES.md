@@ -74,6 +74,8 @@ A Lone atende **duas lojas de tinta em Araruama** — **Bruno das Tintas** e **A
 - **Condição permanente:** 10% à vista (PIX, dinheiro, débito) e crédito em até 12x sem juros. Está no site o ano todo.
 - **Dezembro:** a dona não tem promoção nova. As condições de sempre viram a campanha **"Natal de Casa Nova"** ([direção](estrategia/2026-12-natal-de-casa-nova.md)), sem "especial", "exclusiva", "só no Natal" ou "por tempo limitado".
 - WhatsApp do site: Araruama (22) 99822-4630 · Iguaba (22) 99227-2479.
+- **Reunião 04/12 (dona):** confirmou 10% à vista + até 12x pra Natal e Ano Novo, sem promoção nova. Pediu ênfase no **12x** e em **"entrega rápida"** (sem prazo: pode dizer que entrega, nunca quanto tempo nem "chega antes do Natal"). **Produtos de ênfase:** Qualyvinil, Rende Muito, massa acrílica, massa corrida.
+- ⚠️ **Preço do site tem erros pontuais** (dona, 04/12). Toda arte com preço do site leva "Valores sujeitos a confirmação na loja".
 
 ## 10. Condições comerciais — Black Friday 2026 (cliente, 11/11) · ⚠️ período a confirmar
 
@@ -118,15 +120,16 @@ Registro literal: [referencias/2026-11-11-black-friday-condicoes-cliente.md](ref
 
 | Fato | Valor | Status |
 |---|---|---|
-| Handle | @brunotintas | Confirmado |
+| Handle | @brunotintas | 🟡 Perfil caiu várias vezes em nov/26 e a Lone unificou o perfil de Iguaba com o principal (reunião 04/12). Confirmar qual @ ficou |
 | Loja Araruama | Rodovia Amaral Peixoto (RJ-106), 89.920, Lojas 01-02, Vila Capri, CEP 28981-630 | Confirmado |
 | Loja Iguaba | R. Capitão Jorge Soares, 102, Loja A, Estação | Confirmado (endereço); **CNPJ da unidade não localizado** |
 | Tempo de mercado | 11 anos (aberta 23/01/2015) | Confirmado |
 | WhatsApp oficial | Araruama (22) 99822-4630 · Iguaba (22) 99227-2479 | 🟡 site brunodastintas.com (Lone), 30/11. "99927" no cartaz de 29/10 é erro |
 | Parcelamento | Até 12x sem juros | ✅ "Sem juros" confirmado pelo cliente por escrito em 11/11/2026 (mensagem da Black) |
-| Tintometria | — | ⚠️ **Não confirmado** se a loja faz/quantas cores/cobra |
-| Horário | Seg-sex 7h30-18h · sáb 8h-14h | Fonte: diretório, **não confirmado com a loja** |
-| Site | brunotintas.com.br | Fora do ar |
+| Tintometria | — | ⚠️ **Não confirmado** se a loja faz/quantas cores/cobra. Site diz "cor feita na máquina, na hora" (Coral Decora, Qualyvinil Fosco Completo); a loja não confirmou |
+| Entrega | Faz entrega | ✅ Dona, 04/12 ("entrega rápida"). Prazo não informado |
+| Horário | Seg-sex 7h30-18h · sáb 8h-14h | Fonte: diretório, **não confirmado com a loja**. ⚠️ Vai mudar pela escala 5x2 (dona, 04/12): não usar até chegar o novo |
+| Site | brunodastintas.com (feito pela Lone) | ✅ No ar. Em nov/26 trouxe boa parte das mensagens. ⚠️ Nome, imagem e alguns preços errados (dona, 04/12). brunotintas.com.br antigo está fora do ar |
 | Mix de acessórios (Iguaba) | rolos, pincéis, kits com bandeja, espátulas de aço, fita crepe, lixas, luvas e máscaras | 🟡 **Evidência fotográfica de 10/06** (Downloads do PH); **só Iguaba**, não confirmado por escrito nem pra Araruama — [OPEN-QUESTIONS #6](OPEN-QUESTIONS.md) |
 
 ---

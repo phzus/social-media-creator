@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-04 — Bruno das Tintas: reunião de alinhamento (Carlos + dona)
+
+Primeira reunião registrada. Dezembro sem promoção (10% à vista, 12x, entrega rápida), ênfase em Qualyvinil, Rende Muito e massas, pedido de mais vídeo gravado na loja, site com erros a corrigir e perfil unificado com Iguaba. [Resumo](../clients/bruno-das-tintas/reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md).
+
 ## 2026-12-04 — Veneza: reunião de dezembro + 4 roteiros
 
 Resumo da reunião registrado (temporal recusado, prazo como argumento só em Araruama até 11/12, Unamar no ar, NI institucional). 4 roteiros: fim de ano e colchão com prazo (Araruama), Unamar inaugural e institucional de autoridade adaptável. [Detalhes](../clients/veneza-estofados/PROGRESSO.md).

@@ -2,6 +2,19 @@
 
 Pendências a resolver com PH / com o cliente. Resolver as **bloqueantes** antes de fechar a 1ª estratégia mensal formal (o calendário de 12 semanas do [BRIEFING.md](BRIEFING.md) é proposta, ainda não validada com o cliente).
 
+## 2026-12-04 — Reunião de alinhamento ([resumo](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md))
+
+- ✅ Condições de dezembro: 10% à vista + até 12x + entrega rápida. Sem promoção nova.
+- ✅ Produtos de ênfase: Qualyvinil, Rende Muito, massa acrílica, massa corrida.
+- ✅ Entrega existe. 🟡 Prazo de entrega e data-limite pra receber antes do Natal não vieram.
+- 🟡 "@brunotintas apareceu indisponível em 30/11": explicado. O perfil caía toda hora em novembro e a Lone unificou o perfil de Iguaba com o principal. **Falta: qual @ ficou.**
+- 🟡 Horário novo (escala 5x2): a dona manda no grupo. Natal e Ano Novo seguem sem resposta.
+- 🟡 Site tem produtos com nome e imagem trocados e alguns preços errados. João manda prints. Preços de [01/12](referencias/2026-12-01-precos-do-site.md) valem com "sujeitos a confirmação" até lá.
+- 🟡 Vídeo: dona quer gravação na loja. Carlos vê o Roberto; plano B roteiro, plano C takes sem áudio. Quem grava as quartas de dezembro segue em aberto.
+- 🟡 **(PH decide)** A direção de dezembro proíbe "prazo de entrega" (V3), e a dona pediu ênfase em "entrega rápida". Sugestão: liberar "entrega" e "pedido pronto em 15 min pra retirar" sem prometer prazo de entrega.
+- 🆕 Contato fixo da loja pra passar movimento, produto e condição: não definido (João?).
+- ⬜ Tintometria: não foi falada.
+
 ## 2026-11-30
 
 - ✅ Iguaba é (22) 99227-2479 (site). O 99927 do cartaz de feriado de 29/10 é erro.
