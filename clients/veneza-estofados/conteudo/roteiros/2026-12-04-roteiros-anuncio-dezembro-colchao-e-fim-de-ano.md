@@ -30,7 +30,8 @@
 
 ### CENA 04 · BASE BAÚ | BENEFÍCIO NA MÃO
 **Imagem:** Atendente levanta o tampo da base baú e mostra o espaço dentro.
-**Fala:** "E tem mais: base baú a partir de R$ [629], feita na fábrica da Veneza, pra guardar coberta e travesseiro sem ocupar o armário!"
+**Fala:** "E tem mais: base baú a partir de R$ [629], com mais de [X] opções de cores pra você escolher, pra guardar coberta e travesseiro sem ocupar o armário!"
+*(Pedido de PH, 04/12. 🔒 Número de cores: não consta em nenhum doc da Veneza, o Mateus confirma. Sem número, vira "com várias opções de cores".)*
 
 ### CENA 05 · CTA
 **Imagem:** Atendente de volta à frente da loja, apontando pra baixo (onde fica o botão).
