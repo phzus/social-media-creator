@@ -5,6 +5,14 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 ---
 
 
+## 2026-12-04 — Roteiros de anúncio de dezembro: variação do vencedor + fim de ano (v1.1)
+
+Pedido de PH. [Roteiros](conteudo/roteiros/2026-12-04-roteiros-anuncio-dezembro-colchao-e-fim-de-ano.md) + [briefing do plugin](estrategia/2026-12-contexto-para-copy-roteiros-anuncio.md), unidade de Araruama.
+- **Roteiro 01, variação do "Já imaginou pagar num colchão R$ 170?"** (302 conversas a R$ 1,71): 5 cenas, ~30 s, evergreen. O gancho passa pro colchão de casal (R$ 270), o solteiro vira a 2ª oferta e a base baú ganha frase de uso. Teste de gancho A/B opcional.
+- **Roteiro 02, fim de ano:** gancho de PH sem mudança ("Quer receber sua família com mais conforto nesse fim de ano? Então olha esses preços da Veneza!"), esqueleto A da §2B, 8 cenas: sofá grande → Opala → cama box solteiro → colchão → fábrica → "só algumas das ofertas" → CTA duplo (WhatsApp ou loja do KM 90, em frente ao João da Roçadeira). Versão de ~35 s indicada.
+- **Validador-copy (v1.1):** 0 bloqueante. Aplicado: duração real do Roteiro 02 (~55 s, versão de anúncio com 5 cenas), "vai tudo direto pra loja" virou "leva direto pra loja" (colchão é revenda), cenas 03 e 05 sem o mesmo molde, "garante o seu preço", teste B igual ao vencedor, CTA do Roteiro 01 igual ao vencedor, Athenas 2,70 m trocado por Antonella (confirmar exposição, OQ #55).
+- 🔒 Preços (PH vai mandar, pode ter condição especial). Fala não promete entrega antes do Natal; sugestão de rodar o de fim de ano até ~20/12 (7 dias úteis de entrega). Datas: sem data de publicação fixa, âncoras Natal e Réveillon.
+
 ## 2026-12-02 — Sex 04/12: Poltrona Opala em veludo por R$ 299,99 (v1.0)
 
 Pedido de PH. [Peça](conteudo/posts/2026-12-04-poltrona-opala-veludo-299.md): estático de venda com preço, identidade padrão, produto fora da Black, sem ângulo de ressaca. Datas de 04/12 pesquisadas e descartadas (propaganda, pedicuro, orientador, perito). 🔴 Confirmar com o Mateus o preço de dezembro (vem do site/briefing de agosto), 🔴 foto recortada da Opala + 10 cores, 🔒 WhatsApp de NI (OQ #23). Versão B sem preço pronta. **PH confirmou que a Opala existe (02/12).** Validador-copy rodou e pegou repetição do molde de 28/08: v1.1 com ângulo novo ("aquele canto vazio da sala já pode ter poltrona por R$ 299,99"), hashtag com acento e WhatsApp de NI sem número de Araruama.

@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-04 — Veneza: roteiros de anúncio de dezembro (variação do vencedor + fim de ano)
+
+Variação do vídeo de 302 conversas (colchão + base baú, 5 cenas) e roteiro de fim de ano com o gancho de PH (8 cenas, esqueleto A da §2B), com briefing do plugin. Preços pendentes. [Detalhes](../clients/veneza-estofados/PROGRESSO.md).
+
 ## 2026-12-02 — Regra nova: nada de "manda uma foto" no CTA (PH)
 
 PH: pedir foto atrapalha o atendimento no WhatsApp dos clientes. Trocado por "chama no WhatsApp" + pergunta simples (marca, modelo, cidade, dentro ou fora) em:

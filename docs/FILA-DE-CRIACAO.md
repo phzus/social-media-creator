@@ -23,6 +23,7 @@
 | Veneza | Arte de todos os produtos da Black | reunião 10/11 | parcial | Ver bloco 2 |
 | Max | Sex 04/12: em 2027 o imposto muda, confira o regime (CBS + prazo de 20/12) | PH 02/12 | ✍️ [v1](../clients/max-contabilidade/conteudo/posts/2026-12-04-em-2027-o-imposto-muda-confira-o-regime.md) | 🔒 escritório valida prazo · canal do CTA |
 | Veneza | Sex 04/12: Poltrona Opala em veludo, R$ 299,99 (PIX 5% ou 12x) | PH 02/12 | ✍️ [v1](../clients/veneza-estofados/conteudo/posts/2026-12-04-poltrona-opala-veludo-299.md) | 🔒 preço de dez (Mateus) · 🎨 foto da Opala + 10 cores |
+| Veneza | 2 roteiros de anúncio: variação do vencedor (colchão, 302 conversas) + fim de ano "Quer receber sua família com mais conforto…" | PH 04/12 | ✍️ [v1](../clients/veneza-estofados/conteudo/roteiros/2026-12-04-roteiros-anuncio-dezembro-colchao-e-fim-de-ano.md) + [briefing do plugin](../clients/veneza-estofados/estrategia/2026-12-contexto-para-copy-roteiros-anuncio.md) | 🔒 preços (PH manda; condição especial?) · fim de ano rodar até ~20/12 |
 | Veneza | Arte da abertura de Unamar | reunião 10/11 | ⬜ | 🔒 data (OQ #50) |
 | Veneza | Preto e verde no perfil inteiro (destaques, fixado, bio) | reunião 10/11 | parcial | Capas de destaque, fixado e bio |
 | Casa das Telhas | 2 vídeos da Black, com e sem preço | [reunião 05/11](../clients/casa-das-telhas-campos/reuniao-mensal/resumos/2026-11-05-resumo-reuniao.md) | ⬜ | Conferir se algum dos 5 vídeos da Downloads serve |
