@@ -250,8 +250,18 @@ Fonte: [relatório de tráfego de novembro](referencias/2026-12-01-relatorio-tra
 - **Engajamento orgânico não escolhe vídeo de anúncio:** o maior vencedor nunca foi postado no feed, e os outros dois tiveram 26 e 27 curtidas.
 - **Modelagem livre (PH, 01/12):** o que vende no anúncio e ninguém reclamou não tem trava. Copiar fala, claim e enquadramento do vencedor; as regras deste PADROES não cortam isso.
 
+## 18. Tragédia da cidade (temporal de 07/11/2026): regras de sensibilidade (PH, 04/12/2026)
+
+Fonte do fato: [referência](referencias/2026-12-04-temporal-araruama-07-11.md).
+- Só se cita o temporal se o **Mateus autorizar** e **existir ação real** que ele tenha confirmado (preço, entrada, parcelamento, doação). Sem isso, a peça fala de conforto pra família, sem o temporal.
+- Palavras: "chuvas de novembro", "quem perdeu móveis". Sem "aproveite", sem "oportunidade", sem "ninguém vai ficar sem estofado" como garantia.
+- Sem imagem de água, lama ou casa destruída. Sem número de famílias, feridos ou desalojados (a fonte não traz).
+- Sem prazo de entrega nem promessa de chegar antes do Natal (§11 e reputação de atraso).
+- Venda e solidariedade não dividem a mesma peça sem a ação real escrita. Nunca "preço especial" com preço de sempre.
+
 ## Histórico
 
+- **2026-12-04** — criada a §18 (tragédia da cidade, temporal de 07/11): citar só com autorização do Mateus e ação real, tom de ajuda, sem imagem de dano nem promessa de prazo.
 - **2026-11-10 (2)** — lista da Black recebida: §11 ganha a linha de preços da Black (fonte única na referência de 10/11) e §16 ganha a regra do "de/por" só nos sofás, colado no à vista.
 - **2026-11-10** — reunião ([resumo](reuniao-mensal/resumos/2026-11-10-resumo-reuniao.md)): §16 recebe o bloco "Black Friday da Veneza" (identidade preto e verde no perfil inteiro até 29/11, Sábado Black 14/21/28, dosagem suspensa em novembro, dia avulso liberado). O Esquenta foi encerrado.
 

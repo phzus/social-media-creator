@@ -40,6 +40,15 @@ Pendências herdadas da "Fase 0 — Destravar" e do §12 do [documento-fonte](re
 
 ---
 
+## 🔴 2026-12-04 — Temporal de 07/11 e ação de fim de ano (pauta de dezembro)
+
+Ideia de PH: Natal com a família + quem perdeu estofado no temporal de 07/11 ([fato checado](referencias/2026-12-04-temporal-araruama-07-11.md)). Pauta em [reuniao-mensal/PAUTA.md](reuniao-mensal/PAUTA.md).
+- **#62** A loja, a fábrica ou clientes foram atingidos? Chegou procura por causa do temporal?
+- **#63** Existe ação real de fim de ano (preço, entrada, parcelamento, doação)? Sem ela, vai a versão A (só conforto, sem citar o temporal).
+- **#64** Prazo real de entrega até o Natal e data-limite de pedido (só ele diz; a Lone não promete).
+- **#65** Mateus quer citar o temporal e com que palavras? Nova Iguaçu foi atingida?
+- Também abertos: modelo e preço do sofá, preço da cama box de solteiro, nº de cores da base baú.
+
 ## 🔴 2026-11-10 (2) — Saídas da reunião de 10/11
 
 [Resumo](reuniao-mensal/resumos/2026-11-10-resumo-reuniao.md).

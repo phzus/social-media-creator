@@ -5,6 +5,10 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 ---
 
 
+## 2026-12-04 (4) — Pauta de dezembro: Natal em família + temporal de 07/11
+
+PH pediu a pauta de reunião de dezembro com a ideia de juntar conforto pras visitas e a perda de estofados na enchente, como ação de fim de ano. **Fato checado** em fonte (Folha do Leste, 10/11): temporal de 07/11 em Araruama, ~80 mm em 1 h, +150 t de entulho, colchões e sofás destruídos. Sem número de desalojados nem decreto. [Referência](referencias/2026-12-04-temporal-araruama-07-11.md) · [PAUTA](reuniao-mensal/PAUTA.md) (bloco de dezembro no topo, 8 perguntas, duas versões: A só conforto, B com o temporal só se houver ação real) · [PADROES §18](PADROES.md) · OQ #62 a #65.
+
 ## 2026-12-04 (3) — Opala: R$ 349 à vista (PH)
 
 PH corrigiu o preço da Poltrona Opala: **R$ 349 à vista**, não R$ 299,99. Atualizado no [post de hoje](conteudo/posts/2026-12-04-poltrona-opala-veludo-349.md) (v1.2: headline, selo e legenda só com "à vista", sem PIX 5% nem 12x), nos roteiros, no briefing do plugin, no BRIEFING e no PADROES §11. Roteiro 2 de PH: cena 04 trocada pra R$ 349 (pedido de PH, único ajuste de fato na versão dele).

@@ -3,10 +3,87 @@
 > Documento vivo e **curado** — é o que PH abre minutos antes da reunião de alinhamento.
 > O log completo e técnico de pendências continua em [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md); aqui entra só o que vale ocupar o tempo da reunião.
 
-**Última atualização:** 2026-11-10 (análise dos dois perfis no ar + Black) · **Reunião:** **hoje, ter 10/11/2026** · **Última reunião:** [2026-10-13](resumos/2026-10-13-resumo-reuniao.md)
+**Última atualização:** 2026-12-04 (pauta de dezembro no topo; o resto é o registro de 10/11) · **Próxima reunião:** ❓ a marcar (dezembro) · **Reunião de 10/11:** feita · **Última reunião:** [2026-10-13](resumos/2026-10-13-resumo-reuniao.md)
 **Roteiro de condução (ordem + "se responder X, fala Y"):** [2026-11-10-roteiro-conducao.md](2026-11-10-roteiro-conducao.md)
 **Contato do cliente:** Mateus. **Base da análise:** últimos 12 posts de cada perfil, coletados hoje ([análise](../referencias/2026-11-10-analise-perfil-instagram.md)).
 
+
+## 🎄 PAUTA DE DEZEMBRO (04/12/2026): Natal em família + temporal de novembro
+
+## ⭐ Não esquecer de falar
+
+**A ideia (de PH):** juntar dois fatos. (1) Quem recebe a família no fim de ano quer sala e cama pra todo mundo ([Roteiro 2](../referencias/2026-12-04-roteiro-2-fim-de-ano-versao-plugin-ph.md), aprovado). (2) O temporal de **07/11** destruiu estofado de muita gente em Araruama ([fato checado](../referencias/2026-12-04-temporal-araruama-07-11.md): ~80 mm em 1 hora, +150 t de entulho recolhido, colchões e sofás citados). Proposta: uma **ação de fim de ano com preços em produtos que a Veneza já tem**, pra ninguém ficar sem estofado no Natal.
+
+**Por que vale propor:** a Veneza fabrica e vende direto, e já tem preço de entrada que vende (colchão R$ 169,90 e R$ 269,90, base baú R$ 629, Opala R$ 349). Quem perdeu móvel vai repor, e esse público quer preço.
+
+**O que não prometer (e por quê):**
+- Nada de "aproveite", "enchente é oportunidade" ou comemorar a venda. O tom é de quem ajuda, e a decisão de citar o temporal é do Mateus.
+- Nada de "ninguém vai ficar sem sofá" como garantia, nem prazo antes do Natal. A reputação da loja é de atraso, e prometer a quem perdeu tudo e atrasar é pior do que não citar.
+- Nada de doação, desconto ou condição que o Mateus não confirmou. Se a ação for só "os preços de sempre", o roteiro diz isso sem inventar "preço especial de Natal".
+- Nada de imagem de lama, água ou casa destruída, e nada de número de famílias atingidas (a matéria não traz).
+
+**Dois jeitos de rodar (o Mateus escolhe):**
+- **A. Só conforto:** Roteiro 2 como está, sem citar o temporal. Zero risco de parecer oportunista.
+- **B. Com o temporal:** uma fala curta no começo ou uma peça de feed própria ("Perdeu estofado nas chuvas de novembro? A Veneza tem preço pra você receber a família no Natal"), **só se existir ação real** (pergunta 2).
+
+---
+
+## 1. 🔴 Perguntas pra fazer pro cliente
+
+**A. O que trava produção**
+
+**1. "Mateus, o temporal de 7 de novembro pegou a loja, a fábrica ou clientes de vocês? Chegou gente procurando móvel por causa disso?"**
+> *Aviso:* não sabemos. A resposta decide se a Veneza tem uma história real pra contar e se é ela que quer falar disso.
+
+**2. "Vocês querem fazer alguma ação de fim de ano pra quem perdeu móvel? O que dá pra oferecer de verdade: preço, entrada facilitada, parcelamento diferente?"**
+> *Aviso:* sem ação real, vai a versão A (só conforto). Não escrever "preço especial" nem "ação solidária" se for o preço de sempre. Se ele falar em doação, perguntar o que e quanto, e só citar o que ele confirmar.
+
+**3. "Quais produtos entram e por quanto?"** Sofá (modelo e preço), cama box de solteiro, Opala (R$ 349 à vista, confirmado), colchão (R$ 169,90 e R$ 269,90), base baú (R$ 629) e **quantas cores a base baú tem**.
+> *Aviso:* os preços de colchão e base baú rodam desde setembro. A cama de solteiro só tem o preço da Black (OQ #59).
+
+**4. "Dá pra entregar antes do Natal? Até que dia o cliente fecha pra chegar?"**
+> *Aviso:* quem diz é ele. A Lone só usa data que ele mandar por escrito e que a fábrica dê conta (reclamação nº 1 da marca é atraso). Sem resposta, nenhuma peça fala de entrega.
+
+**B. O que vai estar na tela**
+
+**5. "Como você quer falar do temporal? Tem alguma palavra que a loja usa ou evita?"** Eu usaria "chuvas de novembro" e não "enchente" (a matéria fala em temporal).
+> *Aviso:* ele pode preferir não citar, e tudo bem.
+
+**6. "Nova Iguaçu foi atingida? O Roteiro 2 vale lá?"**
+> *Aviso:* a matéria é só de Araruama. O Vitor grava lá, com os produtos expostos na loja deles.
+
+**7. "Qual é o WhatsApp oficial: 99222-7461 (fachada e anúncio) ou 98811-4216?"**
+> *Aviso:* OQ #58, o botão resolve, mas a tela do fecho depende disso.
+
+**C. Se der tempo**
+
+**8. Briefing de dezembro (5 perguntas do playbook)** + os números de novembro: vendas, % sobre outubro e o que explica os 128 contatos de 30/11 (OQ #61).
+
+## 2. 💡 Insights e oportunidades
+
+- **Tráfego de novembro:** 1.086 conversas a R$ 2,50. Vídeo trouxe 81% das conversas a R$ 2,00, contra R$ 3,77 do estático ([análise](../referencias/2026-12-01-relatorio-trafego-novembro.md)).
+- **Dois roteiros de anúncio já prontos** pra gravar: a variação do vencedor (colchão e base baú) e o de fim de ano, versão de PH. Faltam sofá, cama box de solteiro e as cores da base baú.
+- **Quem perdeu móvel procura preço de entrada.** O molde do vencedor ("Você de Araruama… R$ X") já fala com esse público sem citar a tragédia.
+- **Conforto pra família funciona nas duas versões:** o gancho é a visita, o temporal é um motivo a mais, não o assunto.
+
+## 3. ⚠️ Riscos e alertas
+
+- 🔴 **Parecer oportunista.** Usar o prejuízo dos outros pra vender é o risco maior. Mitigação: o Mateus decide, só entra se houver ação real, tom de ajuda, sem imagem de dano.
+- 🔴 **Atraso na entrega no Natal.** Quem perdeu tudo e recebe depois da ceia vira reclamação pública (Reclame Aqui 5,6/10). Sem data confirmada, não se fala em prazo.
+- 🟡 **Informação:** a matéria não traz número de desalojados nem decreto. Qualquer número na peça é invenção.
+- 🟡 **Já passou 1 mês.** Em dezembro o tom é "quem perdeu nas chuvas de novembro", não notícia do dia.
+- 🟡 **Preços:** Opala mudou de R$ 299,99 pra R$ 349 sem aviso. Confirmar o resto antes de gravar.
+
+## 4. 📋 Falta fazer do nosso lado
+
+- [ ] Fechar roteiros com os preços que faltam (sofá, cama box solteiro, cores da base baú).
+- [ ] Se o Mateus topar a versão B: escrever a fala do temporal e a peça de feed, e passar no validador.
+- [ ] Arte da Opala de hoje com R$ 349 à vista.
+- [ ] Resumo da reunião de dezembro e fechar as perguntas aqui e no OPEN-QUESTIONS.
+
+---
+
+# Registro: pauta da reunião de 10/11 (já realizada)
 
 > ## ✅ Reunião de 10/11 feita: o que fechou e o que sobra
 >
