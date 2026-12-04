@@ -5,6 +5,10 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 ---
 
 
+## 2026-12-04 (2) — Roteiros 1 e 2: versões do plugin e cores da base baú
+
+PH passou os roteiros no plugin. [Roteiro 1 (colchão)](referencias/2026-12-04-roteiro-1-colchao-versao-plugin.md): versão do plugin guardada; PH pediu citar as cores da base baú ("com mais de X opções de cores"), aplicado no .md da Lone, 🔒 número de cores (Mateus). [Roteiro 2 (fim de ano)](referencias/2026-12-04-roteiro-2-fim-de-ano-versao-plugin-ph.md): **PH aprovou ("ficou ótimo"), é a versão final**, 7 cenas ~50 s. Conferido: fabricação só em sofá, boxes e cabeceiras (colchão fora), sem prazo/garantia, endereço bate. Pendências: modelo e preço do sofá, preço da cama box de solteiro, Opala, colchão e base baú.
+
 ## 2026-12-04 — Roteiros de anúncio de dezembro: variação do vencedor + fim de ano (v1.1)
 
 Pedido de PH. [Roteiros](conteudo/roteiros/2026-12-04-roteiros-anuncio-dezembro-colchao-e-fim-de-ano.md) + [briefing do plugin](estrategia/2026-12-contexto-para-copy-roteiros-anuncio.md), unidade de Araruama.
