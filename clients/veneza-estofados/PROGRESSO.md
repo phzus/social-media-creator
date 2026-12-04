@@ -7,7 +7,7 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 
 ## 2026-12-04 (3) — Opala: R$ 349 à vista (PH)
 
-PH corrigiu o preço da Poltrona Opala: **R$ 349 à vista**, não R$ 299,99. Atualizado no [post de hoje](conteudo/posts/2026-12-04-poltrona-opala-veludo-349.md) (v1.2: headline, selo e legenda só com "à vista", sem PIX 5% nem 12x), nos roteiros, no briefing do plugin, no BRIEFING e no PADROES §11. ⚠️ O Roteiro 2 de PH (cena 04) ainda traz 299,99 e precisa trocar na gravação.
+PH corrigiu o preço da Poltrona Opala: **R$ 349 à vista**, não R$ 299,99. Atualizado no [post de hoje](conteudo/posts/2026-12-04-poltrona-opala-veludo-349.md) (v1.2: headline, selo e legenda só com "à vista", sem PIX 5% nem 12x), nos roteiros, no briefing do plugin, no BRIEFING e no PADROES §11. Roteiro 2 de PH: cena 04 trocada pra R$ 349 (pedido de PH, único ajuste de fato na versão dele).
 
 ## 2026-12-04 (2) — Roteiros 1 e 2: versões do plugin e cores da base baú
 

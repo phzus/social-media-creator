@@ -16,7 +16,7 @@
 
 ### CENA 04 — OFERTA | SALA
 **IMAGEM:** Apresentador mostra o sofá escolhido e a Poltrona Opala.
-**FALA:** "Olha esse sofá [MODELO] por R$ [CONFIRMAR] à vista! E a Poltrona Opala em veludo por R$ 299,99 à vista! **[PH corrigiu depois: R$ 349 à vista]**"
+**FALA:** "Olha esse sofá [MODELO] por R$ [CONFIRMAR] à vista! E a Poltrona Opala em veludo por R$ 349 à vista!"
 
 ### CENA 05 — OFERTA | QUARTO
 **IMAGEM:** Apresentador mostra os colchões de solteiro e casal.
@@ -30,4 +30,4 @@
 **IMAGEM:** Apresentador na fachada da Veneza.
 **FALA:** "E essas são só algumas das ofertas! Clique agora no WhatsApp, peça seu orçamento ou venha pra Veneza, na Amaral Peixoto, KM 90, em frente ao João da Roçadeira!"
 
-**Pendências:** 🔒 modelo e preço do sofá · 🔒 preço da cama box de solteiro (fora da Black, OQ #59) · ✅ Opala: R$ 349 à vista (PH, 04/12), a fala do plugin traz 299,99 e precisa trocar · 🔒 colchão e base baú rodam desde setembro, confirmar · ⚠️ sem condição especial confirmada, nada de "só no Natal".
+**Pendências:** 🔒 modelo e preço do sofá · 🔒 preço da cama box de solteiro (fora da Black, OQ #59) · ✅ Opala: R$ 349 à vista (PH, 04/12), já trocado na cena 04 (a fala do plugin trazia R$ 299,99) · 🔒 colchão e base baú rodam desde setembro, confirmar · ⚠️ sem condição especial confirmada, nada de "só no Natal".
