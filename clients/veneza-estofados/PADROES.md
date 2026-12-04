@@ -105,7 +105,7 @@ Rotacionar entre: "Chama no WhatsApp (22) 98811-4216" · "Vem sentir na loja" ·
 | Tecidos | Suede e veludo, 10 cores | Documento-fonte |
 | Ficha técnica (sofás) | Espuma D28, fibra siliconada, molas bonnel, pillow 18cm, estrutura eucalipto reflorestado | Documento-fonte |
 | Preço — sofás | R$ 949,99 a R$ 2.599,90 | Site |
-| Preço — Poltrona Opala | R$ 299,99 | Site |
+| Preço — Poltrona Opala | **R$ 349 à vista** (era R$ 299,99 no site/agosto) | PH, 2026-12-04 |
 | Preço — Sofanete 3 em 1 | R$ 449,90 | Site |
 | Preço — Conjugado (quarto/colchão) | A partir de R$ 649,90 | Feed do perfil (não está no site) |
 | Condições de pagamento | PIX 5% off · até 12x no cartão | Site |

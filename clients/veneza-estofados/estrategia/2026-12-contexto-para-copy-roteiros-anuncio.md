@@ -11,7 +11,7 @@ Morador de Araruama e Região dos Lagos. Quem vê o anúncio: 68% mulheres, meta
 # OFERTAS (preços a confirmar, vou mandar depois)
 - Colchão de solteiro: R$ 169,90 · colchão de casal: R$ 269,90
 - Base baú: a partir de R$ 629
-- Poltrona Opala em veludo: R$ 299,99
+- Poltrona Opala em veludo: R$ 349 à vista (PH, 04/12)
 - Cama box completa de solteiro (colchão + box + cabeceira): R$ [preço]
 - Sofá grande (Athenas 2,70 m ou Antonella 2,30 m): R$ [preço]
 Se vier condição especial de fim de ano, ela entra no lugar do preço. Preço falado sempre com "à vista".

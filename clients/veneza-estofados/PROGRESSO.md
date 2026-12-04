@@ -5,6 +5,10 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 ---
 
 
+## 2026-12-04 (3) — Opala: R$ 349 à vista (PH)
+
+PH corrigiu o preço da Poltrona Opala: **R$ 349 à vista**, não R$ 299,99. Atualizado no [post de hoje](conteudo/posts/2026-12-04-poltrona-opala-veludo-349.md) (v1.2: headline, selo e legenda só com "à vista", sem PIX 5% nem 12x), nos roteiros, no briefing do plugin, no BRIEFING e no PADROES §11. ⚠️ O Roteiro 2 de PH (cena 04) ainda traz 299,99 e precisa trocar na gravação.
+
 ## 2026-12-04 (2) — Roteiros 1 e 2: versões do plugin e cores da base baú
 
 PH passou os roteiros no plugin. [Roteiro 1 (colchão)](referencias/2026-12-04-roteiro-1-colchao-versao-plugin.md): versão do plugin guardada; PH pediu citar as cores da base baú ("com mais de X opções de cores"), aplicado no .md da Lone, 🔒 número de cores (Mateus). [Roteiro 2 (fim de ano)](referencias/2026-12-04-roteiro-2-fim-de-ano-versao-plugin-ph.md): **PH aprovou ("ficou ótimo"), é a versão final**, 7 cenas ~50 s. Conferido: fabricação só em sofá, boxes e cabeceiras (colchão fora), sem prazo/garantia, endereço bate. Pendências: modelo e preço do sofá, preço da cama box de solteiro, Opala, colchão e base baú.
@@ -19,7 +23,7 @@ Pedido de PH. [Roteiros](conteudo/roteiros/2026-12-04-roteiros-anuncio-dezembro-
 
 ## 2026-12-02 — Sex 04/12: Poltrona Opala em veludo por R$ 299,99 (v1.0)
 
-Pedido de PH. [Peça](conteudo/posts/2026-12-04-poltrona-opala-veludo-299.md): estático de venda com preço, identidade padrão, produto fora da Black, sem ângulo de ressaca. Datas de 04/12 pesquisadas e descartadas (propaganda, pedicuro, orientador, perito). 🔴 Confirmar com o Mateus o preço de dezembro (vem do site/briefing de agosto), 🔴 foto recortada da Opala + 10 cores, 🔒 WhatsApp de NI (OQ #23). Versão B sem preço pronta. **PH confirmou que a Opala existe (02/12).** Validador-copy rodou e pegou repetição do molde de 28/08: v1.1 com ângulo novo ("aquele canto vazio da sala já pode ter poltrona por R$ 299,99"), hashtag com acento e WhatsApp de NI sem número de Araruama.
+Pedido de PH. [Peça](conteudo/posts/2026-12-04-poltrona-opala-veludo-349.md): estático de venda com preço, identidade padrão, produto fora da Black, sem ângulo de ressaca. Datas de 04/12 pesquisadas e descartadas (propaganda, pedicuro, orientador, perito). 🔴 Confirmar com o Mateus o preço de dezembro (vem do site/briefing de agosto), 🔴 foto recortada da Opala + 10 cores, 🔒 WhatsApp de NI (OQ #23). Versão B sem preço pronta. **PH confirmou que a Opala existe (02/12).** Validador-copy rodou e pegou repetição do molde de 28/08: v1.1 com ângulo novo ("aquele canto vazio da sala já pode ter poltrona por R$ 299,99"), hashtag com acento e WhatsApp de NI sem número de Araruama.
 
 ## 2026-12-01 — Relatório de tráfego de novembro + padrão de roteiro de anúncio
 

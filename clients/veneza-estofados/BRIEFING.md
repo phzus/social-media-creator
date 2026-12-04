@@ -28,7 +28,7 @@ Catálogo do site: 37 produtos, majoritariamente sofá retrátil/reclinável. Li
 
 **Preços confirmados (fonte: site, agosto/2026):**
 - Sofás: R$ 949,99 a R$ 2.599,90 (grosso entre R$ 1.000–1.600)
-- Poltrona Opala (veludo, pés palito): R$ 299,99
+- Poltrona Opala (veludo, pés palito): ~~R$ 299,99~~ **R$ 349 à vista (PH, 04/12/2026)**
 - Sofanete 3 em 1: R$ 449,90
 - Conjugado (quarto/colchão): a partir de R$ 649,90 (só aparece no feed, não no site)
 
