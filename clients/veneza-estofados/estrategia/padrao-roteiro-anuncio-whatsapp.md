@@ -2,6 +2,8 @@
 
 **Criado:** 2026-12-01, a pedido de PH ("modelar cada vez mais os conteúdos vencedores").
 **Base:** os 3 vídeos que mais trouxeram conversa em novembro ([análise e transcrições](../referencias/2026-12-01-relatorio-trafego-novembro.md)): 302, 215 e 152 conversas, a R$ 1,71, R$ 1,87 e R$ 2,32, contra R$ 3,77 do estático.
+> ⚠️ **Preços de 04/12 (Matheus):** sofás a partir de **R$ 899,99** (Master), colchão solteiro **R$ 179,99** e casal **R$ 279,99**. Os R$ 799 / R$ 169,90 / R$ 269,90 abaixo estão velhos: trocar antes de gravar qualquer ângulo.
+
 **Status:** v1, aguarda PH. Vale pra vídeo que vai rodar como anúncio de mensagem no WhatsApp. O institucional e o roteiro de campanha com várias ofertas ([template §2B](../../../shared/templates/roteiro-institucional.md)) continuam valendo pro que não é anúncio de conversa.
 
 ## O que os três vencedores têm em comum

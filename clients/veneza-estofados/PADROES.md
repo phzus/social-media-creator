@@ -105,9 +105,10 @@ Rotacionar entre: "Chama no WhatsApp (22) 98811-4216" · "Vem sentir na loja" ·
 | Medidas | 1,50m a 2,90m | Documento-fonte |
 | Tecidos | Suede e veludo, 10 cores | Documento-fonte |
 | Ficha técnica (sofás) | Espuma D28, fibra siliconada, molas bonnel, pillow 18cm, estrutura eucalipto reflorestado | Documento-fonte |
-| Preço — sofás | R$ 949,99 a R$ 2.599,90 · **sofá baú a partir de R$ 1.800, o de 3 m ~R$ 3.000** (pode divulgar) | Site · reunião 2026-12-04 |
+| Preço — sofás | **Reajuste (04/12): a partir de R$ 899,99 (Master 1,50 m) · Athenas 2,00 m R$ 1.299,99 ou 12x R$ 124,00** · ~~R$ 949,99 a R$ 2.599,90 (site)~~ · **sofá baú a partir de R$ 1.800, o de 3 m ~R$ 3.000** (pode divulgar) | Site · reunião 2026-12-04 |
 | Preço — Poltrona Opala | **R$ 349 à vista** (era R$ 299,99 no site/agosto) | PH, 2026-12-04 |
 | Preço — Sofanete 3 em 1 | R$ 449,90 | Site |
+| Preço — Colchões (04/12) | **Solteiro a partir de R$ 179,99 · casal a partir de R$ 279,99** (os R$ 169,90/269,90 do anúncio estão velhos) | Matheus no grupo, 2026-12-04 |
 | Preço — Conjugado (quarto/colchão) | A partir de R$ 649,90 | Feed do perfil (não está no site) |
 | Condições de pagamento | PIX 5% off · até 12x no cartão | Site |
 | **Preços da Black Friday da Veneza (10–29/11/2026)** | 8 itens com à vista e 12x. **"De/por" só no Antonella 2,30 m (de R$ 2.100) e no Grécia baú 2,00 m (de R$ 2.000)**. Nas camas completas, box, base baú e cabeceira são da fábrica, o colchão é Inova (revenda). Fonte única dos números: [lista de 10/11](referencias/2026-11-10-lista-produtos-black-friday.md) | Cliente, 2026-11-10 |
@@ -265,9 +266,10 @@ Fonte do fato: [referência](referencias/2026-12-04-temporal-araruama-07-11.md).
 ## 19. Prazo como argumento (reunião de 04/12/2026) — substitui o "nunca prometer prazo" em dezembro
 
 Fonte: [reunião 04/12](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md). No último sábado da Black, o que fez comprar foi receber antes do Natal, e a Veneza entrega mais rápido que as lojas da região.
+- **Lista com prazo (Matheus, 04/12):** Master, Ipanema, Athenas e colchões pronta entrega (10 dias úteis). **Frase liberada por PH (04/12): "Comprando hoje, chega até o Natal"**, com "válido pra compras até 11/12" na arte. Fora da lista, nada de prazo.
 - **Só em Araruama.** Nova Iguaçu não fala de prazo nenhum ("meu único medo é ofertar esse prazo"). Unamar sem promessa de entrega rápida.
 - **A oferta é a data-limite de compra, não a promessa de entrega:** "Quer receber antes do Natal? Compra até 11/12". Nunca "entregamos antes do Natal" nem "entrega garantida". É como a loja já fala ("comprando hoje, você recebe até o dia X").
-- **11/12 só depois do OK do Matheus** (conta feita ao vivo). Se a produção normalizar por volta de 15/12, reavaliar.
+- **11/12 confirmado por PH (04/12).** Vídeo e arte com prazo saem do ar no fim de 11/12. Se a produção normalizar por volta de 15/12, reavaliar.
 - Produto com prazo: só **estoque/mostruário** e **Master/Ipanema** (fábrica de Araruama). Sofá baú e linhas superiores caem pra janeiro e não entram em peça de prazo.
 - Logística como diferencial ("entrega mais rápido que as lojas da região") é claim do Matheus: só Araruama, redação conferida com ele.
 - Artes unitárias com selo "chega antes do Natal" (pedido da reunião), mesmas regras.

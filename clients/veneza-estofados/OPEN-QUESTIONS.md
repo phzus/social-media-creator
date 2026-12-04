@@ -43,14 +43,16 @@ Pendências herdadas da "Fase 0 — Destravar" e do §12 do [documento-fonte](re
 ## 🔴 2026-12-04 (2) — Saídas da reunião de 04/12 ([reunião 04/12](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md))
 
 - ✅ #62 a #65 respondidas: **temporal recusado** pelo Matheus. Prazo real: estoque no mesmo dia, encomenda 10 dias úteis, data-limite 11/12. NI sem oferta de prazo. Unamar sem dado do temporal.
-- **#66** 🔴 Lista de produtos de Araruama (mostruário e estoque) com nome, preço e entrega antes do Natal. Veneza manda no grupo. Destrava os roteiros A e B e as artes com selo.
-- **#67** 🔴 Colchão de solteiro: R$ 169,90 ou R$ 179?
-- **#68** 🔴 Matheus confirma a data-limite de 11/12 antes de ir ao ar.
+- **#66** ✅ (04/12: Master, Ipanema, Athenas, colchões) ~~ Lista de produtos de Araruama (mostruário e estoque) com nome, preço e entrega antes do Natal. Veneza manda no grupo. Destrava os roteiros A e B e as artes com selo.~~
+- **#67** ✅ (R$ 179,99 / R$ 279,99) ~~ Colchão de solteiro: R$ 169,90 ou R$ 179?~~
+- **#68** ✅ (PH: até 11/12) ~~ Matheus confirma a data-limite de 11/12 antes de ir ao ar.~~
 - **#69** 🟡 Unamar: endereço/referência, WhatsApp, mix exposto. Inauguração fica pra depois ou abandona?
 - **#70** 🟡 Nova Iguaçu: quem grava depois da saída do Vitor (ele ainda grava criativos?).
 - **#71** 🟡 Data da Gabriela pros 2 vídeos.
 - **#72** 🟢 "Fábrica do Sul": é própria, onde fica? (registro antigo dizia fábrica em NI)
-- **#73** 🟢 Base baú: número de cores; entrega antes do Natal?
+- **#73** 🟢 Base baú: número de cores e preço atual (não está na lista de prazo).
+- **#74** 🔴 Ipanema 1,50 m: preço depois do reajuste (destrava a arte 4).
+- **#75** 🟡 Master: tem parcelado no preço novo?
 
 ## ✅ 2026-12-04 — Temporal de 07/11 e ação de fim de ano (pauta de dezembro)
 

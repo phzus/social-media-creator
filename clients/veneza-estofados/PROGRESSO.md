@@ -5,6 +5,13 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 ---
 
 
+## 2026-12-04 (6) — Lista de prazo do Matheus: roteiros A e B v1.2 + artes unitárias
+
+Matheus no grupo: com prazo antes do Natal (10 dias úteis) só **Master, Ipanema, Athenas e colchões pronta entrega**; Athenas 2,00 m R$ 1.299,99 ou 12x R$ 124,00; colchão solteiro a partir de R$ 179,99, casal R$ 279,99; sofás com reajuste, a partir de R$ 899,99 (Master). PH liberou "Comprando hoje, chega até o Natal" até 11/12.
+- [Roteiros](conteudo/roteiros/2026-12-04-roteiros-dezembro-pos-reuniao.md) v1.2: **A** com Master + Athenas e colchões, sem Opala/cama box/base baú (fora da lista), 7 cenas, pronto pra gravar. **B** com os colchões novos e o prazo só no colchão, base baú no fim sem prazo.
+- [Artes unitárias](conteudo/posts/2026-12-05-artes-unitarias-chega-ate-o-natal.md): Master, Athenas, colchões e Ipanema (🔒 preço), só no perfil de Araruama, saem do ar em 11/12. Datas de 07 a 11/12 descartadas.
+- PADROES §11 e §19, OQ #66–#68 fechadas, #74–#75 novas, padrão de anúncio com aviso dos preços velhos.
+
 ## 2026-12-04 (5) — Reunião de 04/12 + 4 roteiros de dezembro
 
 PH fez a reunião e mandou o resumo ([.md](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md) · [PDF](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.pdf)). **Temporal recusado pelo Matheus**; prazo vira argumento só em Araruama (estoque no mesmo dia, encomenda 10 dias úteis, comprar até 11/12); Unamar já funciona sem inauguração; NI só institucional sem prazo; Vitor saiu; novembro recorde. Propagado: PADROES §11, §18 (recusado) e §19 (prazo como argumento), context, OQ #66 a #73, PAUTA fechada, FILA.

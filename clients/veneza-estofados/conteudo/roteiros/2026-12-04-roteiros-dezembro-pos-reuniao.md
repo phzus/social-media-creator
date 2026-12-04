@@ -6,16 +6,16 @@
 - um institucional para todas as unidades, focado em autoridade.
 
 **Base:** [resumo da reunião de 04/12](../../reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md) · [Roteiro 2, versão de PH](../../referencias/2026-12-04-roteiro-2-fim-de-ano-versao-plugin-ph.md) · [Roteiro 1, versão do plugin](../../referencias/2026-12-04-roteiro-1-colchao-versao-plugin.md) · [template §2 e §2B](../../../../shared/templates/roteiro-institucional.md)
-**Status:** v1.1 (validador-copy: 2 bloqueantes e 5 ajustes aplicados) · 🔴 **A e B não gravam antes da lista de produtos de Araruama** · substitui o arquivo [2026-12-04-roteiros-anuncio-dezembro-colchao-e-fim-de-ano.md](2026-12-04-roteiros-anuncio-dezembro-colchao-e-fim-de-ano.md)
+**Status:** v1.3 (lista e preços do Matheus, 04/12 + validador) · A pronto pra gravar · B falta o preço e as cores da base baú · substitui o arquivo [2026-12-04-roteiros-anuncio-dezembro-colchao-e-fim-de-ano.md](2026-12-04-roteiros-anuncio-dezembro-colchao-e-fim-de-ano.md)
 
 ## Regras da reunião que valem pros 4
 
 | Regra | Onde |
 |---|---|
 | Prazo de entrega **só em Araruama**. Nova Iguaçu não fala de prazo nenhum, e Unamar não promete entrega rápida | Roteiros A e B só. C e D sem prazo |
-| **A oferta é a data-limite de compra, não a promessa de entrega.** "Quer receber antes do Natal? Compra até o dia 11", e não "entregamos antes do Natal" | A e B |
-| **11/12 a confirmar com o Matheus** antes de ir ao ar (conta feita ao vivo) | 🔒 |
-| Produto citado com prazo tem que estar na lista de Araruama (mostruário e estoque, ou Master e Ipanema da fábrica de Araruama). **Sofá baú e linha superior caem pra janeiro** | A e B |
+| **Frase do prazo (PH, 04/12): "Comprando hoje, chega até o Natal"**, só em produto de 10 dias úteis (Master, Ipanema, Athenas, colchões pronta entrega) e só até 11/12 | A e B |
+| **Vídeos e artes com prazo saem do ar em 11/12** (último dia de compra) | ⏰ |
+| Lista de prazo (Matheus, 04/12): **Master, Ipanema, Athenas e colchões pronta entrega**. Opala, cama box, base baú, sofá baú e linhas superiores ficam fora de peça de prazo | A e B |
 | Temporal de 07/11 **descartado pelo cliente**. A dor é a família que vem e não tem colchão nem lugar pra dormir | A |
 | Quem grava: **Gabriela** (A e B, Araruama) · vendedor de Unamar com a lapela, sáb 05/12 (C) · D: cada loja (NI sem responsável desde a saída do Vitor) | — |
 
@@ -23,8 +23,8 @@
 
 ## ROTEIRO A · Fim de ano com prazo (Araruama) — versão de PH + prazo
 
-**O que mudou na versão de PH:** só entrou a **cena 07 (prazo)**. A cena 02 ganhou o colchão, como o Matheus pediu ("falta colchão e lugar pra dormir"). O resto é o texto de PH, palavra por palavra.
-**Cenas:** 8 · **Duração:** ~55 s · **Formato:** Reels · Meta Ads · **CTA:** WhatsApp / loja
+**v1.2 (lista do Matheus, 04/12 15h09):** com prazo antes do Natal só **Master, Ipanema, Athenas e colchões pronta entrega** (10 dias úteis). Saíram Opala, cama box de solteiro e base baú, porque o prazo da cena 06 vale pra tudo que aparece antes. As cenas 05 e 06 de PH viraram uma só ("Vai receber visitas pra dormir?" + colchões). Frase do prazo de PH: "Comprando hoje, chega até o Natal", válida até 11/12.
+**Cenas:** 7 · **Duração:** ~45 s · **Formato:** Reels · Meta Ads · **CTA:** WhatsApp / loja · **No ar até:** 11/12
 
 ### CENA 01 — HOOK | SITUAÇÃO
 **IMAGEM:** Gabriela em uma sala montada na loja, próxima aos sofás.
@@ -33,46 +33,41 @@
 ### CENA 02 — DOR | IDENTIFICAÇÃO
 **IMAGEM:** Gabriela sentada em um sofá, mostrando o ambiente.
 **FALA:** "Porque quando a família chega, falta lugar pra sentar, falta colchão e cama pras visitas, e ninguém quer deixar quem ama desconfortável, né?"
-*(Única mudança de palavra: "falta cama" virou "falta colchão e cama", que é a dor que o Matheus pediu.)*
 
 ### CENA 03 — SOLUÇÃO | AUTORIDADE
 **IMAGEM:** Gabriela mostra os sofás, boxes e cabeceiras da loja.
 **FALA:** "E é pra isso que existe a Veneza Estofados! Temos fabricação própria de sofás, boxes e cabeceiras, com venda direta na nossa loja!"
 
 ### CENA 04 — OFERTA | SALA
-**IMAGEM:** Gabriela mostra o sofá e a Poltrona Opala.
-**FALA:** "Olha esse sofá [Master ou Ipanema] por R$ [CONFIRMAR] à vista! E a Poltrona Opala em veludo por R$ 349 à vista!"
-*(Sofá: **só Master ou Ipanema**, os que a fábrica de Araruama entrega antes do Natal.)*
-> 🔴 **Bloqueio de gravação:** a cena 07 amarra o prazo a tudo que aparece antes. Opala (04), cama box de solteiro e base baú (06) só ficam se estiverem na lista de Araruama. O que não estiver sai da fala.
+**IMAGEM:** Gabriela mostra o sofá Master e depois o Athenas.
+**FALA:** "Olha esse sofá Master de 1,50 m por R$ 899,99 à vista! E pra quem tem sala maior, o Athenas de 2 metros por R$ 1.299,99 à vista!"
 
 ### CENA 05 — OFERTA | QUARTO
-**IMAGEM:** Gabriela mostra os colchões de solteiro e casal.
-**FALA:** "Além de colchão de solteiro por R$ [169,90] e de casal por R$ 269,90 à vista!"
+**IMAGEM:** Gabriela senta nos colchões de solteiro e de casal.
+**FALA:** "Vai receber visitas pra dormir? Tem colchão de solteiro a partir de R$ 179,99 e de casal a partir de R$ 279,99!"
 
-### CENA 06 — MAIS OPÇÕES | DESEJO
-**IMAGEM:** Gabriela mostra uma cama box completa e uma base baú.
-**FALA:** "Vai receber visitas pra dormir? Cama box completa de solteiro por R$ [CONFIRMAR] à vista e base baú a partir de R$ 629,00 à vista!"
-
-### CENA 07 — PRAZO | URGÊNCIA *(nova)*
+### CENA 06 — PRAZO | URGÊNCIA
 **IMAGEM:** Gabriela no meio da loja, olhando pra câmera.
-**FALA:** "E quer receber antes do Natal? É só comprar até o dia 11 de dezembro!"
+**FALA:** "E o melhor: comprando hoje, o Master, o Athenas e os colchões chegam até o Natal!"
+*(Nomeia os produtos pra o prazo não valer pra boxes e cabeceiras da cena 03.)*
 
-### CENA 08 — CTA | CONVERSÃO
+### CENA 07 — CTA | CONVERSÃO
 **IMAGEM:** Gabriela na fachada da Veneza.
 **FALA:** "E essas são só algumas das ofertas! Clique agora no WhatsApp, peça seu orçamento ou venha pra Veneza, na Amaral Peixoto, KM 90, em frente ao João da Roçadeira!"
 
-**Na edição:** selo "COMPRE ATÉ 11/12 PRA RECEBER ANTES DO NATAL" na cena 07 e no fecho (data-limite, não promessa), preço + "à vista" em cada oferta, logo fixo.
+**Na edição:** selo "COMPRANDO HOJE, CHEGA ATÉ O NATAL" + "válido pra compras até 11/12" na cena 06 e no fecho · Athenas: "ou 12x de R$ 124,00" só na tela · preço + "à vista" nos sofás, "a partir de" nos colchões · logo fixo.
+**Ipanema:** também entrega antes do Natal, mas o preço depois do reajuste não veio. Se vier, entra na cena 04 no lugar do Athenas ou como terceira oferta.
 
 ---
 
-## ROTEIRO B · Variação do colchão (Araruama) — versão do plugin + cores + prazo
+## ROTEIRO B · Variação do colchão (Araruama) — versão do plugin + prazo + cores
 
-**O que mudou na versão do plugin:** a cena 04 ganhou as cores da base baú (pedido de PH) e entrou a **cena 05 (prazo)**. O resto é igual. A base baú segue como "mais uma oferta no final", que é o teste combinado na reunião.
-**Cenas:** 6 · **Duração:** ~35 s · **Formato:** Reels · Meta Ads · **CTA:** WhatsApp
+**v1.2:** preços novos do Matheus (solteiro R$ 179,99, casal R$ 279,99). O prazo fala **só do colchão** (cena 04), porque a base baú não está na lista de prazo; ela fica como a "mais uma oferta no final" do teste.
+**Cenas:** 6 · **Duração:** ~35 s · **Formato:** Reels · Meta Ads · **CTA:** WhatsApp · **No ar até:** 11/12 (depois sai a cena 04 e o vídeo segue)
 
 ### CENA 01 — HOOK
 **IMAGEM:** Gabriela na fachada da Veneza Estofados, olhando pra câmera.
-**FALA:** "Você de Araruama, já imaginou comprar um colchão de solteiro por apenas R$ [169,90] e um de casal por só R$ 269,90 à vista?"
+**FALA:** "Você de Araruama, já imaginou comprar um colchão de solteiro por apenas R$ 179,99 e um de casal por só R$ 279,99?"
 
 ### CENA 02 — APRESENTAÇÃO
 **IMAGEM:** Gabriela entra na loja e mostra os colchões disponíveis.
@@ -82,19 +77,20 @@
 **IMAGEM:** Gabriela mostra os sofás e boxes da loja.
 **FALA:** "Aqui, nossos sofás, boxes e cabeceiras são de fabricação própria, vendidos direto na loja, sem intermediários!"
 
-### CENA 04 — MAIS UMA OFERTA
-**IMAGEM:** Gabriela abre uma base baú e mostra as cores ao lado.
-**FALA:** "E tem mais! Base baú pra aproveitar melhor o espaço do seu quarto, com mais de [X] opções de cores, a partir de R$ 629,00 à vista!"
-
-### CENA 05 — PRAZO *(nova)*
+### CENA 04 — PRAZO
 **IMAGEM:** Gabriela senta no colchão de casal, olhando pra câmera.
-**FALA:** "Quer receber antes do Natal? Então compra até o dia 11 de dezembro!"
+**FALA:** "E comprando hoje, o seu colchão chega até o Natal!"
+
+### CENA 05 — MAIS UMA OFERTA
+**IMAGEM:** Gabriela abre uma base baú e mostra as cores ao lado.
+**FALA:** "E tem mais! Base baú pra aproveitar melhor o espaço do seu quarto, com mais de [X] opções de cores, a partir de R$ [629,00] à vista!"
 
 ### CENA 06 — CTA
 **IMAGEM:** Gabriela na entrada da loja.
 **FALA:** "Não perde tempo! Clique agora no WhatsApp, consulte os modelos disponíveis e peça seu orçamento na Veneza Estofados!"
 
-**Na edição:** preço do colchão em destaque já na cena 01, selo "COMPRE ATÉ 11/12 PRA RECEBER ANTES DO NATAL" na cena 05 e no fecho.
+**Na edição:** preço do colchão em destaque na cena 01, selo "COMPRANDO HOJE, CHEGA ATÉ O NATAL" + "válido pra compras até 11/12" na cena 04.
+🔒 Base baú: o preço de R$ 629 é de setembro (os sofás tiveram reajuste) e falta o número de cores. **Sem preço novo, a cena 05 sai e o vídeo vai direto pro CTA.**
 
 ---
 
@@ -176,11 +172,10 @@
 
 ## Pendências (não vão pro PDF)
 
-1. 🔒 **Lista de produtos de Araruama** (Veneza manda no grupo): modelo e preço do sofá (Master ou Ipanema), cama box de solteiro, se a Opala e a base baú entregam antes do Natal.
-2. 🔒 **Colchão de solteiro:** R$ 169,90 (o que roda no anúncio) ou R$ 179 (citado na reunião).
-3. 🔒 **Data-limite de 11/12:** o Matheus confirma antes de ir ao ar. Se a produção normalizar por volta de 15/12, a peça de prazo perde força e se reavalia.
-4. 🔒 **Número de cores da base baú.**
-5. 🔒 **Unamar:** endereço ou referência, WhatsApp e o que está exposto.
-6. 🔒 **Nova Iguaçu:** quem grava o Roteiro D (o Vitor saiu) e o WhatsApp de lá (OQ #23).
-7. **"Fábrica do Sul":** a reunião fala em duas fábricas (Sul e Araruama). O registro tinha fábrica em NI. O Roteiro D não cita quantas fábricas nem onde, só "fábrica própria". Vale esclarecer.
-8. **Datas:** anúncios sem data fixa de publicação. Âncoras: Natal (25/12) e data-limite (11/12).
+1. ✅ Lista de prazo, preços de colchão (R$ 179,99 / R$ 279,99), Master R$ 899,99, Athenas 2,00 m R$ 1.299,99 ou 12x R$ 124,00 e data-limite 11/12: Matheus e PH, 04/12.
+2. 🔒 **Ipanema:** preço depois do reajuste.
+3. 🔒 **Base baú:** preço atual e número de cores (Roteiro B).
+4. 🔒 **Unamar:** endereço ou referência, WhatsApp e o que está exposto.
+5. 🔒 **Nova Iguaçu:** quem grava o Roteiro D (o Vitor saiu) e o WhatsApp de lá (OQ #23).
+6. **"Fábrica do Sul":** o Roteiro D não cita quantas fábricas nem onde, só "fábrica própria".
+7. **Datas:** âncoras Natal (25/12) e data-limite (11/12).
