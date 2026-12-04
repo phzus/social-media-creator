@@ -5,6 +5,16 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 ---
 
 
+## 2026-12-04 (5) — Reunião de 04/12 + 4 roteiros de dezembro
+
+PH fez a reunião e mandou o resumo ([.md](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md) · [PDF](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.pdf)). **Temporal recusado pelo Matheus**; prazo vira argumento só em Araruama (estoque no mesmo dia, encomenda 10 dias úteis, comprar até 11/12); Unamar já funciona sem inauguração; NI só institucional sem prazo; Vitor saiu; novembro recorde. Propagado: PADROES §11, §18 (recusado) e §19 (prazo como argumento), context, OQ #66 a #73, PAUTA fechada, FILA.
+[Roteiros](conteudo/roteiros/2026-12-04-roteiros-dezembro-pos-reuniao.md), substituindo o arquivo anterior:
+- **A · Fim de ano com prazo** (versão de PH + cena de prazo "Quer receber antes do Natal? É só comprar até o dia 11 de dezembro!"; "falta colchão e cama" na dor, pedido do Matheus; sofá só Master/Ipanema).
+- **B · Colchão** (versão do plugin + cores da base baú + cena de prazo).
+- **C · Unamar** (gancho de PH "Você de Unamar, sabia que acabou de chegar…", sem prazo, "não precisa mais ir até Araruama").
+- **D · Institucional de autoridade** adaptável às 3 lojas: abre na dúvida do preço, fábrica própria, desde 2011, 3 lojas, cena de logística só em Araruama.
+- **Validador (v1.1):** 2 bloqueantes aplicados. A cena de logística trocou o comparativo ("mais rápido que a região") pelo fato confirmado ("o que tá na loja você leva no mesmo dia"), com OK do Matheus. A e B não gravam antes da lista de produtos. Ajustes: B cena 05 sem soar promessa, selo "compre até 11/12 pra receber", D cena 05 restrita ao sofá (colchão é revenda), "desde 2011".
+
 ## 2026-12-04 (4) — Pauta de dezembro: Natal em família + temporal de 07/11
 
 PH pediu a pauta de reunião de dezembro com a ideia de juntar conforto pras visitas e a perda de estofados na enchente, como ação de fim de ano. **Fato checado** em fonte (Folha do Leste, 10/11): temporal de 07/11 em Araruama, ~80 mm em 1 h, +150 t de entulho, colchões e sofás destruídos. Sem número de desalojados nem decreto. [Referência](referencias/2026-12-04-temporal-araruama-07-11.md) · [PAUTA](reuniao-mensal/PAUTA.md) (bloco de dezembro no topo, 8 perguntas, duas versões: A só conforto, B com o temporal só se houver ação real) · [PADROES §18](PADROES.md) · OQ #62 a #65.

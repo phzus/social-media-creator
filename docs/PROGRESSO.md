@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-04 — Veneza: reunião de dezembro + 4 roteiros
+
+Resumo da reunião registrado (temporal recusado, prazo como argumento só em Araruama até 11/12, Unamar no ar, NI institucional). 4 roteiros: fim de ano e colchão com prazo (Araruama), Unamar inaugural e institucional de autoridade adaptável. [Detalhes](../clients/veneza-estofados/PROGRESSO.md).
+
 ## 2026-12-04 — Veneza: roteiros de anúncio de dezembro (variação do vencedor + fim de ano)
 
 Variação do vídeo de 302 conversas (colchão + base baú, 5 cenas) e roteiro de fim de ano com o gancho de PH (8 cenas, esqueleto A da §2B), com briefing do plugin. Preços pendentes. [Detalhes](../clients/veneza-estofados/PROGRESSO.md).

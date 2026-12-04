@@ -3,10 +3,24 @@
 > Documento vivo e **curado** — é o que PH abre minutos antes da reunião de alinhamento.
 > O log completo e técnico de pendências continua em [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md); aqui entra só o que vale ocupar o tempo da reunião.
 
-**Última atualização:** 2026-12-04 (pauta de dezembro no topo; o resto é o registro de 10/11) · **Próxima reunião:** ❓ a marcar (dezembro) · **Reunião de 10/11:** feita · **Última reunião:** [2026-10-13](resumos/2026-10-13-resumo-reuniao.md)
+**Última atualização:** 2026-12-04 (reunião de dezembro feita) · **Próxima reunião:** ❓ a marcar (janeiro) · **Última reunião:** [2026-12-04](resumos/2026-12-04-resumo-reuniao.md) · **Última reunião:** [2026-10-13](resumos/2026-10-13-resumo-reuniao.md)
 **Roteiro de condução (ordem + "se responder X, fala Y"):** [2026-11-10-roteiro-conducao.md](2026-11-10-roteiro-conducao.md)
 **Contato do cliente:** Mateus. **Base da análise:** últimos 12 posts de cada perfil, coletados hoje ([análise](../referencias/2026-11-10-analise-perfil-instagram.md)).
 
+
+> ## ✅ Reunião de 04/12 feita ([resumo](resumos/2026-12-04-resumo-reuniao.md)): o que fechou e o que sobra
+>
+> **Fechou:**
+> - **Temporal recusado** pelo Matheus. No lugar: falta de colchão e de lugar pra dormir quando a família vem.
+> - **Prazo vira argumento, só em Araruama:** estoque no mesmo dia, encomenda 10 dias úteis, comprar até 11/12 pra receber antes do Natal (data-limite, não promessa).
+> - Unamar funcionando sem inauguração → vídeo "inaugural". NI → institucional sem prazo.
+> - Novembro foi o melhor mês da loja, meta batida.
+>
+> **Cobrar no grupo:** lista de produtos de Araruama (#66), colchão 169,90 ou 179 (#67), OK do 11/12 (#68), dados de Unamar (#69), data da Gabriela (#71).
+>
+> **Pra próxima reunião:** quem grava NI (#70), inauguração de Unamar, "fábrica do Sul" (#72), como foi a campanha de prazo.
+>
+> O conteúdo abaixo é a pauta como foi preparada pra 04/12 e fica como registro.
 
 ## 🎄 PAUTA DE DEZEMBRO (04/12/2026): Natal em família + temporal de novembro
 
@@ -261,6 +275,7 @@ Até 22/11 não pode ser tudo campanha: prova (avaliação do Google) e fábrica
 
 | Data | Resumo |
 |---|---|
+| 2026-12-04 | [Prazo de entrega como argumento](resumos/2026-12-04-resumo-reuniao.md): novembro recorde, temporal recusado, prazo só em Araruama (comprar até 11/12), Unamar no ar sem inauguração, NI institucional, Vitor saiu · Carlos conduziu |
 | 2026-11-10 | [Black Friday da Veneza](resumos/2026-11-10-resumo-reuniao.md): Black em tudo de 10 a 29/11, preto e verde, Sábado Black 14/21/28, Gabriela com 2 Reels (um na fábrica) e stories no 28, Unamar em ~2 semanas · Carlos conduziu |
 | 2026-10-13 | [Mês recorde e plano de Black Friday](resumos/2026-10-13-resumo-reuniao.md): identidade unificada nos dois perfis, conteúdo de fábrica, Esquenta Black com identidade própria e Gabriela quase certa |
 | 2026-09-03 | [Alinhamento de conteúdo e vídeo](resumos/2026-09-03-resumo-reuniao.md): primeiro mês, mix de venda e fábrica, combo base baú + colchão (5% a 10%), pacote de 4 vídeos com a Gabriela e o gargalo de quem apresenta |

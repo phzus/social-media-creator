@@ -93,7 +93,8 @@ Rotacionar entre: "Chama no WhatsApp (22) 98811-4216" · "Vem sentir na loja" ·
 | Fato | Valor confirmado | Fonte |
 |---|---|---|
 | Handles | **@venezaestofados_araruama** (Araruama) · **@venezaestofados** (Nova Iguaçu) — dois perfis ativos, mesma identidade visual | PH, 2026-10-13 |
-| Unidades | Araruama (loja + fábrica) · Nova Iguaçu (fábrica + loja, mesmo endereço) · Unamar (em obra, sem data) | Reunião 2026-10-13 |
+| Unidades | Araruama (loja + fábrica) · Nova Iguaçu (fábrica + loja, mesmo endereço) · **Unamar: loja funcionando desde ~dez/2026, sem inauguração** (vendedor vindo de NI; endereço a confirmar) | Reunião 2026-12-04 |
+| Fábricas (dez/2026) | **Fábrica do Sul:** sofás em geral, baús e linhas superiores · **Fábrica de Araruama:** Ipanema e Master. "Fábrica do Sul" a esclarecer (própria? onde?) | Reunião 2026-12-04 |
 | Vendedores Araruama | Lucas e Rafael | Reunião 2026-10-13 |
 | Endereço | Rod. Amaral Peixoto, KM 90, nº 3 — Bananeiras, Araruama/RJ | Documento-fonte |
 | Horário | Seg-sex 8h-18h · sáb 8h-12h | Documento-fonte |
@@ -104,7 +105,7 @@ Rotacionar entre: "Chama no WhatsApp (22) 98811-4216" · "Vem sentir na loja" ·
 | Medidas | 1,50m a 2,90m | Documento-fonte |
 | Tecidos | Suede e veludo, 10 cores | Documento-fonte |
 | Ficha técnica (sofás) | Espuma D28, fibra siliconada, molas bonnel, pillow 18cm, estrutura eucalipto reflorestado | Documento-fonte |
-| Preço — sofás | R$ 949,99 a R$ 2.599,90 | Site |
+| Preço — sofás | R$ 949,99 a R$ 2.599,90 · **sofá baú a partir de R$ 1.800, o de 3 m ~R$ 3.000** (pode divulgar) | Site · reunião 2026-12-04 |
 | Preço — Poltrona Opala | **R$ 349 à vista** (era R$ 299,99 no site/agosto) | PH, 2026-12-04 |
 | Preço — Sofanete 3 em 1 | R$ 449,90 | Site |
 | Preço — Conjugado (quarto/colchão) | A partir de R$ 649,90 | Feed do perfil (não está no site) |
@@ -115,7 +116,7 @@ Rotacionar entre: "Chama no WhatsApp (22) 98811-4216" · "Vem sentir na loja" ·
 | Missão declarada | Liderar a consolidação da marca na Região dos Lagos/RJ | Questionário |
 | Data de fundação | **2011** (usar este; não usar 2018/CNPJ) | PH, 2026-08-11 |
 | Cadência | 3 posts/semana — 2 estáticos + 1 Reels, padrão Lone | PH, 2026-08-11 |
-| Prazo de entrega | 7 dias úteis (fato, não usar como gancho de venda) | PH, 2026-08-11 |
+| Prazo de entrega | **Dez/2026:** estoque e mostruário (colchão, cama, o que está na loja) = **mesmo dia**, qualquer dia da semana · sob encomenda em Araruama = **10 dias úteis** · sofás da fábrica do Sul = início de janeiro (sofá baú ~04/01). **Comprar até 11/12 pra receber até o Natal** (a confirmar com o Matheus). Ver §19. ~~7 dias úteis (ago)~~ | Reunião 2026-12-04 |
 | Telefone oficial | (22) 98811-4216 — definitivo | PH, 2026-08-11 |
 | Fabricação × revenda | Tudo é produção própria, **exceto colchão** (revenda) | PH, 2026-08-11 |
 | Garantia/troca/pagamento na entrega | Nunca mencionar — regra permanente | PH, 2026-08-11 |
@@ -252,6 +253,8 @@ Fonte: [relatório de tráfego de novembro](referencias/2026-12-01-relatorio-tra
 
 ## 18. Tragédia da cidade (temporal de 07/11/2026): regras de sensibilidade (PH, 04/12/2026)
 
+> **Reunião de 04/12: o Matheus recusou o ângulo do temporal.** Ele não se sente confortável e o cenário muda rápido. **Não citar o temporal em peça nenhuma.** No lugar: a falta de colchão e de lugar pra dormir quando a família vem no fim de ano. As regras abaixo ficam como registro.
+
 Fonte do fato: [referência](referencias/2026-12-04-temporal-araruama-07-11.md).
 - Só se cita o temporal se o **Mateus autorizar** e **existir ação real** que ele tenha confirmado (preço, entrada, parcelamento, doação). Sem isso, a peça fala de conforto pra família, sem o temporal.
 - Palavras: "chuvas de novembro", "quem perdeu móveis". Sem "aproveite", sem "oportunidade", sem "ninguém vai ficar sem estofado" como garantia.
@@ -259,8 +262,20 @@ Fonte do fato: [referência](referencias/2026-12-04-temporal-araruama-07-11.md).
 - Sem prazo de entrega nem promessa de chegar antes do Natal (§11 e reputação de atraso).
 - Venda e solidariedade não dividem a mesma peça sem a ação real escrita. Nunca "preço especial" com preço de sempre.
 
+## 19. Prazo como argumento (reunião de 04/12/2026) — substitui o "nunca prometer prazo" em dezembro
+
+Fonte: [reunião 04/12](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md). No último sábado da Black, o que fez comprar foi receber antes do Natal, e a Veneza entrega mais rápido que as lojas da região.
+- **Só em Araruama.** Nova Iguaçu não fala de prazo nenhum ("meu único medo é ofertar esse prazo"). Unamar sem promessa de entrega rápida.
+- **A oferta é a data-limite de compra, não a promessa de entrega:** "Quer receber antes do Natal? Compra até 11/12". Nunca "entregamos antes do Natal" nem "entrega garantida". É como a loja já fala ("comprando hoje, você recebe até o dia X").
+- **11/12 só depois do OK do Matheus** (conta feita ao vivo). Se a produção normalizar por volta de 15/12, reavaliar.
+- Produto com prazo: só **estoque/mostruário** e **Master/Ipanema** (fábrica de Araruama). Sofá baú e linhas superiores caem pra janeiro e não entram em peça de prazo.
+- Logística como diferencial ("entrega mais rápido que as lojas da região") é claim do Matheus: só Araruama, redação conferida com ele.
+- Artes unitárias com selo "chega antes do Natal" (pedido da reunião), mesmas regras.
+- Depois de 11/12, a peça de prazo sai do ar ou muda pra "comprando hoje, você recebe até [data real]".
+
 ## Histórico
 
+- **2026-12-04 (2)** — [reunião 04/12](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md): §11 ganha prazos de dezembro, fábricas, Unamar no ar e preço do sofá baú; criada a §19 (prazo como argumento, só Araruama, data-limite e não promessa); §18 marcada como recusada pelo cliente.
 - **2026-12-04** — criada a §18 (tragédia da cidade, temporal de 07/11): citar só com autorização do Mateus e ação real, tom de ajuda, sem imagem de dano nem promessa de prazo.
 - **2026-11-10 (2)** — lista da Black recebida: §11 ganha a linha de preços da Black (fonte única na referência de 10/11) e §16 ganha a regra do "de/por" só nos sofás, colado no à vista.
 - **2026-11-10** — reunião ([resumo](reuniao-mensal/resumos/2026-11-10-resumo-reuniao.md)): §16 recebe o bloco "Black Friday da Veneza" (identidade preto e verde no perfil inteiro até 29/11, Sábado Black 14/21/28, dosagem suspensa em novembro, dia avulso liberado). O Esquenta foi encerrado.

@@ -40,7 +40,19 @@ Pendências herdadas da "Fase 0 — Destravar" e do §12 do [documento-fonte](re
 
 ---
 
-## 🔴 2026-12-04 — Temporal de 07/11 e ação de fim de ano (pauta de dezembro)
+## 🔴 2026-12-04 (2) — Saídas da reunião de 04/12 ([reunião 04/12](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md))
+
+- ✅ #62 a #65 respondidas: **temporal recusado** pelo Matheus. Prazo real: estoque no mesmo dia, encomenda 10 dias úteis, data-limite 11/12. NI sem oferta de prazo. Unamar sem dado do temporal.
+- **#66** 🔴 Lista de produtos de Araruama (mostruário e estoque) com nome, preço e entrega antes do Natal. Veneza manda no grupo. Destrava os roteiros A e B e as artes com selo.
+- **#67** 🔴 Colchão de solteiro: R$ 169,90 ou R$ 179?
+- **#68** 🔴 Matheus confirma a data-limite de 11/12 antes de ir ao ar.
+- **#69** 🟡 Unamar: endereço/referência, WhatsApp, mix exposto. Inauguração fica pra depois ou abandona?
+- **#70** 🟡 Nova Iguaçu: quem grava depois da saída do Vitor (ele ainda grava criativos?).
+- **#71** 🟡 Data da Gabriela pros 2 vídeos.
+- **#72** 🟢 "Fábrica do Sul": é própria, onde fica? (registro antigo dizia fábrica em NI)
+- **#73** 🟢 Base baú: número de cores; entrega antes do Natal?
+
+## ✅ 2026-12-04 — Temporal de 07/11 e ação de fim de ano (pauta de dezembro)
 
 Ideia de PH: Natal com a família + quem perdeu estofado no temporal de 07/11 ([fato checado](referencias/2026-12-04-temporal-araruama-07-11.md)). Pauta em [reuniao-mensal/PAUTA.md](reuniao-mensal/PAUTA.md).
 - **#62** A loja, a fábrica ou clientes foram atingidos? Chegou procura por causa do temporal?

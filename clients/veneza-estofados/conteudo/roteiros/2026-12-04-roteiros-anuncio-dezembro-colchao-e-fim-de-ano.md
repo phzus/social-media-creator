@@ -2,7 +2,7 @@
 
 **Cliente:** Veneza Estofados · **Unidade:** Araruama (conta de anúncios VENEZA ARARUAMA) · **Formato:** Reels · Meta Ads (mensagem no WhatsApp)
 **Pedido:** PH, 04/12/2026: "criar uma variação [do vídeo de melhor performance] e um roteiro de natal 'Quer receber sua família com mais conforto nesse fim de ano? Então olha esses preços da Veneza'". Os preços vêm depois, porque ainda não se sabe se vai ter condição especial.
-**Status:** v1.1 (validador-copy: 0 bloqueante, ajustes aplicados) · 🔒 preços (PH vai mandar) · vai pro plugin junto com o [briefing](../../estrategia/2026-12-contexto-para-copy-roteiros-anuncio.md)
+**Status:** ⚠️ SUBSTITUÍDO pelo [arquivo pós-reunião](2026-12-04-roteiros-dezembro-pos-reuniao.md) (prazo em Araruama, Unamar, institucional) · era v1.1 (validador-copy: 0 bloqueante, ajustes aplicados) · 🔒 preços (PH vai mandar) · vai pro plugin junto com o [briefing](../../estrategia/2026-12-contexto-para-copy-roteiros-anuncio.md)
 **Base:** [relatório de tráfego de nov](../../referencias/2026-12-01-relatorio-trafego-novembro.md) · [padrão do anúncio de mensagem](../../estrategia/padrao-roteiro-anuncio-whatsapp.md) · [template §2B](../../../../shared/templates/roteiro-institucional.md) · [roteiro de NI, versão de PH](../../referencias/2026-11-19-roteiro-nova-iguacu-versao-ph.md)
 
 > **Preços:** o que está entre colchetes é slot. Os números sugeridos são os que rodam nos anúncios desde setembro (colchão R$ 169,90 / R$ 269,90, base baú R$ 629) ou que saíram no feed (Opala R$ 349 à vista, PH 04/12). Se vier condição especial de fim de ano, ela entra na fala no lugar do preço ("de X por Y à vista" só se o cliente mandar o preço cheio).
