@@ -105,7 +105,7 @@ Rotacionar entre: "Chama no WhatsApp (22) 98811-4216" · "Vem sentir na loja" ·
 | Medidas | 1,50m a 2,90m | Documento-fonte |
 | Tecidos | Suede e veludo, 10 cores | Documento-fonte |
 | Ficha técnica (sofás) | Espuma D28, fibra siliconada, molas bonnel, pillow 18cm, estrutura eucalipto reflorestado | Documento-fonte |
-| Preço — sofás | **Reajuste (04/12): a partir de R$ 899,99 (Master 1,50 m) · Athenas 2,00 m R$ 1.299,99 ou 12x R$ 124,00** · ~~R$ 949,99 a R$ 2.599,90 (site)~~ · **sofá baú a partir de R$ 1.800, o de 3 m ~R$ 3.000** (pode divulgar) | Site · reunião 2026-12-04 |
+| Preço — sofás | **Reajuste (04/12): a partir de R$ 899,99 (Master 1,50 m, ou 12x R$ 85,70, PH 07/12) · Athenas 2,00 m R$ 1.299,99 ou 12x R$ 124,00** · ~~R$ 949,99 a R$ 2.599,90 (site)~~ · **sofá baú a partir de R$ 1.800, o de 3 m ~R$ 3.000** (pode divulgar) | Site · reunião 2026-12-04 |
 | Preço — Poltrona Opala | **R$ 349 à vista** (era R$ 299,99 no site/agosto) | PH, 2026-12-04 |
 | Preço — Sofanete 3 em 1 | R$ 449,90 | Site |
 | Preço — Colchões (04/12) | **Solteiro a partir de R$ 179,99 · casal a partir de R$ 279,99** (os R$ 169,90/269,90 do anúncio estão velhos) | Matheus no grupo, 2026-12-04 |
@@ -272,7 +272,7 @@ Fonte: [reunião 04/12](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md). No
 - **11/12 confirmado por PH (04/12).** Vídeo e arte com prazo saem do ar no fim de 11/12. Se a produção normalizar por volta de 15/12, reavaliar.
 - Produto com prazo: só **estoque/mostruário** e **Master/Ipanema** (fábrica de Araruama). Sofá baú e linhas superiores caem pra janeiro e não entram em peça de prazo.
 - Logística como diferencial ("entrega mais rápido que as lojas da região") é claim do Matheus: só Araruama, redação conferida com ele.
-- Artes unitárias com selo "chega antes do Natal" (pedido da reunião), mesmas regras.
+- Artes unitárias com selo "chega antes do Natal" (pedido da reunião), mesmas regras. **Formato (PH, 07/12): molde de sempre dos produtos (nome + medida + ficha + preço, §8), e o Natal entra só no selo do prazo.** Nada de headline de cena de Natal (visita, ceia) nessas artes.
 - Depois de 11/12, a peça de prazo sai do ar ou muda pra "comprando hoje, você recebe até [data real]".
 
 ## Histórico

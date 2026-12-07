@@ -52,7 +52,7 @@ Pendências herdadas da "Fase 0 — Destravar" e do §12 do [documento-fonte](re
 - **#72** 🟢 "Fábrica do Sul": é própria, onde fica? (registro antigo dizia fábrica em NI)
 - **#73** 🟢 Base baú: número de cores e preço atual (não está na lista de prazo).
 - **#74** 🔴 Ipanema 1,50 m: preço depois do reajuste (destrava a arte 4).
-- **#75** 🟡 Master: tem parcelado no preço novo?
+- **#75** ✅ (PH, 07/12: R$ 899,99 ou 12x de R$ 85,70) ~~Master: tem parcelado no preço novo?~~
 
 ## ✅ 2026-12-04 — Temporal de 07/11 e ação de fim de ano (pauta de dezembro)
 

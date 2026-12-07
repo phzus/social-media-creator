@@ -5,6 +5,10 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 ---
 
 
+## 2026-12-07 — Artes "chega até o Natal" v2: molde padrão + parcelado do Master
+
+PH: Master R$ 899,99 ou 12x de R$ 85,70 (fecha OQ #75), e as artes seguem o molde normal dos produtos, com o Natal só no selo do prazo. [Artes v2](conteudo/posts/2026-12-05-artes-unitarias-chega-ate-o-natal.md): saíram as headlines de cena (visita, ceia), cada arte é nome + medida/ficha + preço. Master, Athenas e colchões prontos pro designer; Ipanema segue 🔒 preço (OQ #74). Regra no PADROES §19.
+
 ## 2026-12-04 (6) — Lista de prazo do Matheus: roteiros A e B v1.2 + artes unitárias
 
 Matheus no grupo: com prazo antes do Natal (10 dias úteis) só **Master, Ipanema, Athenas e colchões pronta entrega**; Athenas 2,00 m R$ 1.299,99 ou 12x R$ 124,00; colchão solteiro a partir de R$ 179,99, casal R$ 279,99; sofás com reajuste, a partir de R$ 899,99 (Master). PH liberou "Comprando hoje, chega até o Natal" até 11/12.

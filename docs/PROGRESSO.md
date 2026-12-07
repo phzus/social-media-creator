@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-07 — Veneza: artes "chega até o Natal" v2
+
+Molde padrão de produto com o selo do prazo como único elemento de Natal; Master com 12x de R$ 85,70. [Detalhes](../clients/veneza-estofados/PROGRESSO.md).
+
 ## 2026-12-04 — Bruno das Tintas: reunião de alinhamento (Carlos + dona)
 
 Primeira reunião registrada. Dezembro sem promoção (10% à vista, 12x, entrega rápida), ênfase em Qualyvinil, Rende Muito e massas, pedido de mais vídeo gravado na loja, site com erros a corrigir e perfil unificado com Iguaba. [Resumo](../clients/bruno-das-tintas/reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md).
