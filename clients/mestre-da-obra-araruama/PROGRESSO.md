@@ -91,6 +91,10 @@ PH pediu peça de autoridade com foco na dor, sem ser muito educativa. [Peça](c
 
 ---
 
+## 2026-12-07 — Carrossel do sapinho (seg 07/12) com artes finais
+
+PH trouxe a copy melhorada pelo plugin (18 textos). Organizada em 5 slides e gerada como na Contele: `apresentacoes/2026-12-planejamento/carrossel-03.mjs` gera os slides 2 a 5 + tira, e a capa sai do `artes.mjs` com a headline nova ("Menos trabalho no braço, mais praticidade na obra"). A pergunta do texto 10 virou afirmação (PADROES §8). Slide 5 sobre a foto real da fachada. Lote .md atualizado.
+
 ## 2026-11-13 (2) — Reunião de onboarding de 06/11 registrada
 
 PH passou a transcrição (Carlos × Ingrid, 06/11). [Resumo](reuniao-mensal/resumos/2026-11-06-resumo-reuniao.md):

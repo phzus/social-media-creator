@@ -61,27 +61,26 @@
 ## 07/12 (seg) · Compactador (sapinho) · Descoberta
 
 **Semana:** Concreto e base · **Objetivo:** Quem vai fazer piso ou calçada aluga o sapinho em vez de bater no soquete.
-**Formato:** carrossel, 5 slides · **Foto final:** Sapinho na frente da loja
+**Formato:** carrossel, 5 slides · **Status:** ✅ artes finais geradas (07/12), copy do plugin de PH reorganizada em 5 slides · **Artes:** [01](../../apresentacoes/2026-12-planejamento/artes/03-carrossel/01.jpg) · [02](../../apresentacoes/2026-12-planejamento/artes/03-carrossel/02.jpg) · [03](../../apresentacoes/2026-12-planejamento/artes/03-carrossel/03.jpg) · [04](../../apresentacoes/2026-12-planejamento/artes/03-carrossel/04.jpg) · [05](../../apresentacoes/2026-12-planejamento/artes/03-carrossel/05.jpg) · [tira](../../apresentacoes/2026-12-planejamento/artes/03-carrossel/tira.jpg) (gerador: `carrossel-03.mjs`)
 
-**Arte:**
-> **BATA O CHÃO / COM O SAPINHO / SEM TANTO ESFORÇO**
-> Alugue o compactador pra preparar a base do piso ou da calçada.
-> **Arraste pro lado**
+**Slides:**
+1. **MENOS TRABALHO NO BRAÇO, MAIS / PRATICIDADE NA OBRA** · O sapinho compacta o solo sem o esforço repetitivo do soquete manual. · Arraste pro lado
+2. **QUEM TRABALHA COM OBRA SABE O QUANTO DÁ TRABALHO BATER O CHÃO NA MÃO.** · É força no braço, movimento repetitivo e muito esforço físico. · **MAS ESSE SERVIÇO PODE SER MAIS SIMPLES.**
+3. Conheça o **COMPACTADOR DE SOLO / O SAPINHO** · A máquina aplica impactos repetidos sobre o terreno pra compactar a terra, com menos esforço braçal. · Uma alternativa prática ao soquete manual.
+4. **ONDE USAR / O SAPINHO** · 01 Na preparação da base pra pisos · 02 Na construção de calçadas · 03 Na compactação do solo em valas
+5. **PRA SERVIÇO PONTUAL, NEM PRECISA / COMPRAR A MÁQUINA** · A locação permite usar o equipamento pelo período necessário pra obra, com menos esforço e mais praticidade na preparação do terreno. · Compactador sapinho disponível pra locação na Mestre da Obra, em Araruama. · Orçamentos pelo WhatsApp (22) 99768-8956 (sobre a foto da fachada)
 
-**Slides (função, sem copy):**
-1. A cena: bater o chão no braço
-2. A máquina e o apelido: sapinho
-3. O que ela faz
-4. Onde usar: base de piso, calçada e vala
-5. Alugar em vez de comprar, com pedido de orçamento
+*Ajustes na copy do plugin:* o texto 10 ("E onde o sapinho pode ser utilizado?") virou "Onde usar o sapinho", porque o cliente vetou gancho em pergunta (PADROES §8). Os textos 8 e 16 foram juntados à frase vizinha pra não repetir "menos esforço" em slide próprio. "Para" virou "pra" no corpo, como no resto do lote.
 
 **Legenda:**
-> Quem já bateu chão no soquete sabe o trabalho que dá preparar o terreno pra fazer um piso ou uma calçada.
-> 
-> Com o compactador de solo, também conhecido como sapinho, você consegue compactar a terra sem precisar fazer todo esse esforço na mão.
-> 
+> Quem trabalha com obra sabe o quanto dá trabalho bater o chão na mão: é força no braço, movimento repetitivo e muito esforço físico.
+>
+> O compactador de solo, conhecido como sapinho, aplica impactos repetidos sobre o terreno pra compactar a terra com menos esforço braçal. Ele serve na base de pisos, em calçadas e na compactação do solo em valas.
+>
+> Pra serviço pontual, nem precisa comprar a máquina: você aluga pelo período da obra.
+>
 > Peça seu orçamento de locação pelo WhatsApp!
-> 
+>
 > 📍 Rod. Amaral Peixoto, 156, perto da Fiat, Araruama
 > 📲 (22) 99768-8956
 >
