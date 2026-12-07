@@ -5,6 +5,11 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 ---
 
 
+## 2026-12-07 — Segunda 07/12: revelação do Natal Body dos Sonhos (laser)
+
+PH: segunda segue o planejamento. [Post](conteudo/posts/2026-12-07-voce-escolhe-uma-area-e-leva-mais-duas.md) com a copy aprovada no documento (peça 02): "Você escolhe uma área. E leva mais 2 áreas pequenas.", R$ 899 por área com 10 sessões, até 24/12, avaliação gratuita pelo link do perfil. Foto do protótipo (ombro/axila, fora das 9 áreas) precisa ser trocada.
+- A toxina "tá brava?" (arquivo com data de 07/12) vai pra **segunda 14/12**, como na tabela v2 do plano. Arquivo mantido com o nome antigo, segue no gate da RT.
+
 ## 2026-12-02 (4) — Identidade: volta a antiga, natalino só na oferta direta (PH)
 
 PH preferiu a identidade antiga (preto, turquesa e laranja) como base. Só as ofertas diretas de 07, 18 e 23/12 ficam em verde, dourado e vermelho, com a fita, e a luva de 04/12 volta ao vermelho. [PDF](apresentacoes/2026-12-02-planejamento-dezembro.pdf) e protótipos refeitos; PADROES §13 atualizado.

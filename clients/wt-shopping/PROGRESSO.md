@@ -4,6 +4,10 @@ Log datado do trabalho feito pra WT Shopping. Topo = mais recente. Entrada por b
 
 ---
 
+## 2026-12-07 — Post de segunda 07/12: castração (Dezembro Verde)
+
+[Post](conteudo/posts/2026-12-07-pensando-em-castrar-seu-pet.md) formalizado a partir da peça 02 do planejamento v3 aprovado (02/12): "Está pensando em castrar seu pet?" + avaliação + agendar pelo WhatsApp. Dezembro Verde conferido em fonte (CRMV-RJ, UENF, Agência Brasil). Falta arte e foto real da clínica.
+
 ## 2026-12-02 (4) — Foto sem moldura (PH)
 
 PH não gostou das margens e do quadrado no centro da arte. A foto agora sangra pra borda na parte de baixo e se dissolve na cor do fundo (máscara radial), como na referência. Protótipos e [PDF](apresentacoes/2026-12-02-planejamento-dezembro.pdf) refeitos. Gerar foto por IA (Figma, pago) aguarda o OK de PH.

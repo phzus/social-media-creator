@@ -1,5 +1,9 @@
 # Progresso — Casa das Telhas Campos
 
+## 2026-12-07 — Post de segunda: telha quebrada antes do Natal
+
+[Peça](conteudo/posts/2026-12-07-telha-quebrada-antes-do-natal.md), slot do planejamento, telha portuguesa vermelha. Conceito A ("Papai Noel não pousa em telhado com telha quebrada!") e B ("Goteira em cima da mesa da ceia, não!"), cada um com e sem preço (R$ 1,87 à vista / R$ 2,20 em 21x). Sem reunião, sai B sem preço. Datas de 07/12 descartadas (fora do segmento).
+
 ## 2026-12-02 (2) — PDF do planejamento pra reunião
 
 [PDF](apresentacoes/2026-12-02-planejamento-dezembro.pdf) com a ideia do mês, os dois conceitos lado a lado, o calendário, a prévia do feed e as 11 peças. As artes estão no conceito A, e a versão B de cada peça vai no card. Fechando o PDF, as 8 perguntas pra reunião. Protótipos na identidade vinho e vermelho da logo, com quadros dos vídeos da loja (Getúlio, fachada, pátio). Gerador em `apresentacoes/2026-12-planejamento/`. Preços da lista de 05/11, marcados como "a confirmar".

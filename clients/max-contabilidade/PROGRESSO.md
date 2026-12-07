@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-07 — Seg 07/12: carrossel "o que muda no imposto em 1º de janeiro", regime por regime (v1.0)
+
+Segue a direção de dezembro (PH, 07/12). [Peça](conteudo/posts/2026-12-07-o-que-muda-no-imposto-em-1-de-janeiro-por-regime.md): capa + Simples (DAS continua, CBS/IBS dentro; cancelamento até 20/12) + Presumido (CBS com crédito; IRPJ/CSLL seguem) + Real (crédito com nota eletrônica e imposto pago; crédito de PIS/Cofins não se perde) + CTA. Sem alíquota (Senado fixa até 15/12). Fontes: Secom 11/2026, Receita 09/2026, Fazenda 06/2026, Senado; Presumido só em fonte secundária. 🔴 escritório confere (OQ AQ) e canal (OQ F); versão B sem o slide do Real. Datas de 07/12 descartadas.
+
 ## 2026-12-02 — Sex 04/12: "Em 2027 o imposto da sua empresa muda" (v1.0)
 
 Pedido de PH (a Max estava sem peça na sexta). [Arte de venda direta](conteudo/posts/2026-12-04-em-2027-o-imposto-muda-confira-o-regime.md) da direção de dezembro: CBS no lugar de PIS/Cofins + prazo de 20/12 (conferido em COAD, Correio da Manhã e Jornal Contábil, cancelamento irretratável) + "manda o regime". Versão B sem prazo. Datas de 04/12 descartadas (sem gancho tributário). 🔴 Escritório valida o conceito e o prazo, 🔴 canal do CTA, 🟡 sem @. Validador-copy não rodado.

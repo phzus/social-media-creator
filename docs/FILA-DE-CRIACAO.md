@@ -70,6 +70,17 @@
 
 ---
 
+### Segunda 07/12 · lote do planejamento (validado 07/12)
+
+| Cliente | Peça | Status | Falta |
+|---|---|---|---|
+| BodySkin | [Laser R$ 899 + 2 áreas de presente](../clients/bodyskin-araruama/conteudo/posts/2026-12-07-voce-escolhe-uma-area-e-leva-mais-duas.md) | ✍️ v1.1 | 🎨 foto de uma das 9 áreas · destino do link da bio · toxina "tá brava" foi pro 14/12 |
+| Bruno das Tintas | [A parede atrás da árvore](../clients/bruno-das-tintas/conteudo/posts/2026-12-07-a-parede-atras-da-arvore.md) | ✍️ v1.1 | WhatsApp/@ (OQ #1) |
+| Casa das Telhas | [Telha portuguesa quebrada? Goteira na mesa da ceia, não!](../clients/casa-das-telhas-campos/conteudo/posts/2026-12-07-telha-quebrada-antes-do-natal.md) | ✍️ v1.1 (B sem preço) | 🔒 preço de dezembro, conceito Papai Noel, nº 99858-4910 |
+| Celmapel | [Lista da confeiteira pro Natal](../clients/celmapel-festas/conteudo/posts/2026-12-07-confeiteira-a-lista-das-encomendas-de-natal.md) | ✍️ v1.1 | 🎨 foto da gôndola (Joyce) · itens extras com Max/Joyce |
+| Max | [O que muda no imposto em 1º/01](../clients/max-contabilidade/conteudo/posts/2026-12-07-o-que-muda-no-imposto-em-1-de-janeiro-por-regime.md) | ✍️ v1.1 (hoje arte única; carrossel na sex 11) | 🔒 OK do escritório (OQ AQ) |
+| WT | [Está pensando em castrar seu pet?](../clients/wt-shopping/conteudo/posts/2026-12-07-pensando-em-castrar-seu-pet.md) | ✍️ v1.1 | 🎨 foto real |
+
 ## 2. Artes de oferta
 
 ### ⏰ Vencem até 30/11

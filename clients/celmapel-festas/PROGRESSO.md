@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Celmapel. Topo = mais recente. Entrada por bloc
 
 ---
 
+## 2026-12-07 — Seg 07/12: Você que é confeiteira, a lista das encomendas de Natal tá aqui! (v1)
+
+[Post](conteudo/posts/2026-12-07-confeiteira-a-lista-das-encomendas-de-natal.md) do plano bimestral (semana "Natal de quem vende", ⓔ). É estático, fora da série ENCARTE, porque na v3.2 o 07/12 voltou a ser estático e o encarte da semana é o de sex 11/12. Duas listas sem preço, "No doce" e "Na entrega", com CTA de visita e legenda no molde do §17. 🔴 OQ #45 (embalagem de panetone) · 🟡 endereço sem confirmação do Max, hashtags oficiais (OQ #62), foto da gôndola (Joyce). Validador pendente.
+
 ## 2026-12-01 (2) — Nome corrigido: Thaysa
 
 PH: a esposa do Max é **Thaysa**. Trocado em todos os docs vivos, conteúdos, estratégia e no HTML do planejamento nov–dez. Os registros literais (BRIEFING, briefing recebido e transcrição) ficam como vieram, com nota no BRIEFING. O PDF da pauta com a Joyce escreve "Thays" e precisa ser corrigido antes de ir.

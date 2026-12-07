@@ -7,6 +7,10 @@ Atualizar assim que PH ou o cliente responderem. Resposta vira registro em [cont
 
 ---
 
+## 🔴 Nova (2026-12-07) — carrossel de seg 07/12 ([peça](conteudo/posts/2026-12-07-o-que-muda-no-imposto-em-1-de-janeiro-por-regime.md))
+
+- **(AQ)** Pro escritório conferir, frase por frase: (a) Simples: a parte do PIS/Cofins no DAS vira CBS e IBS dentro do mesmo DAS em 2027; (b) Presumido: PIS/Cofins hoje cumulativos, sem crédito, e a CBS dá crédito do imposto das compras com nota; IRPJ e CSLL seguem no Presumido; (c) Real: crédito da CBS depende de nota eletrônica e do tributo da operação pago; (d) crédito de PIS/Cofins que sobrar continua valendo. Sem resposta, sai a versão B (sem o slide do Real).
+
 ## 🔴 Novas (2026-11-27) — planejamento de dezembro ([direção](estrategia/2026-12.md) §9)
 
 **Pra PH:** (AA) @ do Instagram e o que foi ao ar · (AB) motion vale como quarta na Max? · (AC) tem feedback do Max mais novo que o de 16/10? · (AD) 6 de 12 em venda direta basta? · (AE) 2 carrosséis + até 5 motions cabem no designer? · (AF) CTA pode ir pro WhatsApp (22) 99856-6220? · (AG) logo e cores no Drive?

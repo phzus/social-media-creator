@@ -1,5 +1,9 @@
 # Progresso — Bruno das Tintas
 
+## 2026-12-07 — Seg 07/12: dor 1 "a parede atrás da árvore"
+
+[Post](conteudo/posts/2026-12-07-a-parede-atras-da-arvore.md) do planejamento (semana da sala, par dor → solução com o Fosco Completo da quarta 09). Ajustado à reunião de 04/12: sem preço nem promoção, selo com as condições de sempre (12x com o mesmo peso), entrega só na legenda e sem prazo. Isolamento com a Araruama Tintas: sem "encardida" nem "lavável" (usados na roleta deles de 02/12). Pendências: WhatsApp (OQ #1), @ depois da unificação.
+
 ## 2026-12-04 — 1ª reunião de alinhamento registrada (Carlos + dona)
 
 [Resumo](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md) e [transcrição](referencias/2026-12-04-transcricao-reuniao-alinhamento.txt). Novembro forte, com mensagem vindo do site e Instagram em queda (perfil caiu e foi unificado com Iguaba). Dezembro sem promoção: 10% à vista, 12x e entrega rápida, com ênfase em Qualyvinil, Rende Muito e massas. A dona quer mais vídeo gravado na loja. Site com nome, imagem e preço errados (João manda prints). Propagado: PAUTA (1, 3, 4 fechadas; 9 e 10 novas), OPEN-QUESTIONS, PADROES §8 e §11, context, nota na [direção de dezembro](estrategia/2026-12.md) (massa acrílica fora do plano, "entrega" pra PH decidir).
