@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-07 — Atlas: carrossel "mãos escondem → revelam"
+
+Pedido de PH com referência da Garin Etiquetas, 2 slides, sugerido pra sex 11/12. [Detalhes](../clients/atlas-corretora/PROGRESSO.md).
+
 ## 2026-12-07 — Lote de segunda 07/12 (6 clientes, do planejamento)
 
 BodySkin (laser Natal), Bruno (parede atrás da árvore), Casa das Telhas (goteira, sem preço), Celmapel (lista da confeiteira), Max (imposto em 1º/01, arte única hoje e carrossel na sexta) e WT (castração). Validador no lote: colisão Bruno × Casa das Telhas (casa em ordem pro Natal) e Bruno × Araruama Tintas (CTA "a gente indica") corrigidas; itens não confirmados da Celmapel e placeholder da Max removidos. Pendências na [fila](FILA-DE-CRIACAO.md).

@@ -56,6 +56,7 @@
 | Contele | "Postagens mecânicas, falta autenticidade"; limpeza, elétrica e wallbox | parcial | Peça de serviço. 🔒 fotos reais. A limpeza saiu de 04/12 e vai pra janeiro (PH, 26/11) |
 | Veneza | Combo base baú + colchão 5% | 🔒 | Regra do 5% com Pix |
 | Celmapel | Vídeo "Fecha Mês" com locução | 🔒 | Produtos e locutor |
+| Atlas | Carrossel 2 slides "Quer mais tranquilidade em todos os lados da sua vida?" (PH 07/12) | ✍️ [v1](../clients/atlas-corretora/conteudo/posts/2026-12-11-mais-tranquilidade-em-todos-os-lados.md) | data (sugerida sex 11/12) · estilo da mão |
 | Atlas | Campanha de dezembro ("o maior presente é a segurança") | ⬜ | Copy, sem trava |
 | Araruama Tintas | Roteiros educativos de aplicação | ⬜ | Roteiros |
 | BodySkin | Campanha 50+ | 🔒 | RT, aberto desde julho |

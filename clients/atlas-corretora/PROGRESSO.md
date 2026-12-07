@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-07 — Carrossel de 2 slides "mãos escondem → mãos revelam" (pedido de PH)
+
+Referência da Garin Etiquetas ([1](referencias/2026-12-07-ref-garin-maos-escondem-slide1.png), [2](referencias/2026-12-07-ref-garin-maos-revelam-slide2.png)). Slide 1 com a pergunta de PH ("Quer mais tranquilidade em todos os lados da sua vida?") e as mãos escondendo o escudo; slide 2 "Pra isso existe a Atlas Corretora" + orientação • coberturas • suporte • acompanhamento + direct. Data sugerida sex 11/12. [Peça](conteudo/posts/2026-12-11-mais-tranquilidade-em-todos-os-lados.md).
+
 ## 2026-11-30 — Black Week refeita com as condições vigentes (pedido de PH)
 
 PH mandou o print da arte que a Atlas publicou ("SEGURO TAMBÉM TEM BLACK FRIDAY!", grade 2×2) e pediu a copy só com o que segue valendo. O Auto venceu em 29/11 e saiu. O Residencial (até 50%, até dom 06/12) virou o bloco principal, e Viagem 60% e Empresarial até 15% ficaram. 🔴 **A arte no ar traz Empresarial "até 50% OFF", mas a Tokio Marine mandou até 15%**: é desconto anunciado acima do real, então a publicada precisa ser corrigida ou arquivada. [Peça](conteudo/posts/2026-11-30-black-week-condicoes-vigentes.md).
