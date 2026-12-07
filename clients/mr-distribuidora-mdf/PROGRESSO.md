@@ -4,6 +4,10 @@ Log datado do trabalho feito pra MR Distribuidora. Topo = mais recente. Entrada 
 
 ---
 
+## 2026-12-07 — Post de segunda: medida da planta × parede fora de esquadro (Do projeto para a lista, v1.0)
+
+- [Peça](conteudo/posts/2026-12-07-medida-da-planta-parede-fora-de-esquadro.md): sem planejamento de dezembro (sai depois da reunião), segue a linha de segunda e a série. Ponte com dezembro (móvel antes do Natal) sem prazo da MR. Sem afirmação técnica de produto; o bullet "a menor medida vale pro corte" cai se a MR não quiser ensinar. Validador-copy não rodou.
+
 ## 2026-11-30 (2) — Avaliação visual e pauta de dezembro (pedido de PH)
 
 [Avaliação](referencias/2026-11-30-analise-perfil-instagram.md) e [PAUTA](reuniao-mensal/PAUTA.md) refeita. Planejamento de dezembro **depois da reunião**.

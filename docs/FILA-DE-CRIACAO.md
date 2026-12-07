@@ -81,6 +81,10 @@
 | Celmapel | [Lista da confeiteira pro Natal](../clients/celmapel-festas/conteudo/posts/2026-12-07-confeiteira-a-lista-das-encomendas-de-natal.md) | ✍️ v1.1 | 🎨 foto da gôndola (Joyce) · itens extras com Max/Joyce |
 | Max | [O que muda no imposto em 1º/01](../clients/max-contabilidade/conteudo/posts/2026-12-07-o-que-muda-no-imposto-em-1-de-janeiro-por-regime.md) | ✍️ v1.1 (hoje arte única; carrossel na sex 11) | 🔒 OK do escritório (OQ AQ) |
 | WT | [Está pensando em castrar seu pet?](../clients/wt-shopping/conteudo/posts/2026-12-07-pensando-em-castrar-seu-pet.md) | ✍️ v1.1 | 🎨 foto real |
+| CIIL | [Nem todo imunobiológico é na veia](../clients/ciil/conteudo/posts/2026-12-07-nem-todo-imunobiologico-e-na-veia.md) | ✍️ v1.1 (versão sem RT) | 🎨 foto real · RT pra "os dois são feitos na CIIL" |
+| Casas Rio Bahia | [Cano de esgoto de 10 m desce 10 cm](../clients/casas-rio-bahia/conteudo/posts/2026-12-07-cano-de-esgoto-de-10-metros-desce-10-cm.md) | ✍️ v1.1 | numeração da série (OQ #66) |
+| Bazar | Torneira com filtro, "a garrafa vai pra pia o dia todo" (conteudo/posts/2026-12-07) | ✍️ v1.1 | Junior: preço R$ 49,90 (senão "a partir de") |
+| MR | [Mede a parede em cima, no meio e embaixo](../clients/mr-distribuidora-mdf/conteudo/posts/2026-12-07-medida-da-planta-parede-fora-de-esquadro.md) | ✍️ v1.1 | WhatsApp (PAUTA #8) |
 
 ## 2. Artes de oferta
 

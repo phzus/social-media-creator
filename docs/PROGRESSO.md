@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-07 — Segunda 07/12, parte 2: CIIL, CRB, Bazar e MR
+
+Sem planejamento de dezembro escrito: cada peça segue a linha vigente (CIIL tratamento subcutâneo × infusão, fora da série travada na PAUTA #4; CRB série de material, caimento do esgoto pela NBR 8160; Bazar torneira com filtro na linha do calor; MR série "Do projeto para a lista"). Validador: tirado o não confirmado da CIIL, a insinuação de água potável do Bazar, a orientação técnica sem aval da MR e a colisão CRB × MR. WT já tinha saído na parte 1.
+
 ## 2026-12-07 — Atlas: carrossel "mãos escondem → revelam"
 
 Pedido de PH com referência da Garin Etiquetas, 2 slides, sugerido pra sex 11/12. [Detalhes](../clients/atlas-corretora/PROGRESSO.md).

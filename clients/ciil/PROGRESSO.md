@@ -4,6 +4,10 @@ Log datado do trabalho feito pra CIIL. Topo = mais recente. Entrada por bloco de
 
 ---
 
+## 2026-12-07 — Seg 07/12: "Nem todo imunobiológico é na veia" (rodada 2, como é o tratamento)
+
+PH pediu a segunda "seguindo o planejamento". Sem estratégia de dezembro, segui a [linha editorial](estrategia/linha-editorial-isso-tem-nome.md): a temporada parou na 08 (09 Crohn e 10 Asma presas na PAUTA #4), então entrou o ângulo que a linha marca como o mais forte da rodada 2, a via subcutânea × infusão (reunião de 26/08, nunca usada). Sem doença nomeada e sem selo da série. [Peça](conteudo/posts/2026-12-07-nem-todo-imunobiologico-e-na-veia.md) v1.0, 🔴 RT com 4 perguntas (a principal: a CIIL aplica o subcutâneo na clínica?). Datas de 07 a 13/12 pesquisadas e descartadas.
+
 ## 2026-12-01 — Sex 04/12: Dezembro Laranja (pedido de PH)
 
 PH perguntou da sexta 04/12, que não tinha peça. Feito o [Dezembro Laranja: pinta que mudou](conteudo/posts/2026-12-04-dezembro-laranja-pinta-que-mudou.md), v1: avaliação de pinta com dermatologista + excisão de lesões, critério ABCDE da SBD na legenda, sem tratar câncer na copy. 🔴 Aguarda RT até qua 02, 15h (plano B no arquivo). Data conferida (SBD, desde 2014); não achei o tema de 2026.

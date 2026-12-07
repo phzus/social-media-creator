@@ -4,6 +4,11 @@ Log datado do trabalho feito pra Casas Rio Bahia. Topo = mais recente. Entrada p
 
 ---
 
+## 2026-12-07 — Post de segunda: cano de esgoto de 10 m desce 10 cm (série 07, v1.0)
+
+- [Peça](conteudo/posts/2026-12-07-cano-de-esgoto-de-10-metros-desce-10-cm.md): sem calendário de dezembro, segue a série numerada de conta. Caimento mínimo de referência (NBR 8160: 1% no 100 mm, 2% no 40 mm), conferido em material da USP e da UFV. Volta ao tubo de esgoto (peça 03, 19/10, só diâmetro) com ângulo novo. Sem preço.
+- 🔴 Numeração depende da 05 e da 06 (OQ #66). Validador-copy não rodou.
+
 ## 2026-11-30 — Post de segunda: 1 m³ de brita enche umas 55 latas (série 06, v1.1)
 
 - [Peça](conteudo/posts/2026-11-30-um-metro-de-brita-enche-55-latas.md): abre a semana da brita, que a sexta 04/12 fecha com a arte de PH (brita 1 a R$ 179,99 o m³, Downloads 23/11). Conversão m³ → latas, com o traço de referência de 26/10 na legenda.

@@ -4,6 +4,10 @@ Log datado do trabalho feito pro Bazar Ribeiro. Topo = mais recente. Entrada por
 
 ---
 
+## 2026-12-07 — Seg 07/12: torneira com filtro no calor (WD-40)
+
+Post de segunda do planejamento (linha do calor + 1 WD-40 por semana, §8). [Torneira de cozinha giratória com filtro Maruja, R$ 49,90](conteudo/posts/2026-12-07-nesse-calor-a-agua-sai-da-pia-o-dia-todo.md): 14º da curva ABC, 14 unidades todas a R$ 49,90. Sem claim sobre o que o filtro retém. 🟡 Junior confirma preço e estoque por loja.
+
 ## 2026-12-01 (2) — Educativo trocado: bomba submersível sapo
 
 PH descartou o aparador ("esse já foi"). Nova [peça de seg 14/12](conteudo/posts/2026-12-14-bomba-sapo-mede-a-altura.md): altura máxima, vazão e voltagem da Foxlux 1 CV. Specs de ficha de loja, sem manual do fabricante.
