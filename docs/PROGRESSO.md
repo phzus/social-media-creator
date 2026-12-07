@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-07 — Veterinária Regional: venda direta de Oncologia (seg 07/12)
+
+Pedido de PH. [Detalhes](../clients/veterinaria-regional/PROGRESSO.md).
+
 ## 2026-12-07 — Mestre da Obra: carrossel do sapinho com artes finais
 
 Copy do plugin de PH em 5 slides, gerada em JPG como na Contele (`carrossel-03.mjs`). [Detalhes](../clients/mestre-da-obra-araruama/PROGRESSO.md).

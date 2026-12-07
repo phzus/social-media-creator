@@ -80,6 +80,7 @@
 | Casa das Telhas | [Telha portuguesa quebrada? Goteira na mesa da ceia, não!](../clients/casa-das-telhas-campos/conteudo/posts/2026-12-07-telha-quebrada-antes-do-natal.md) | ✍️ v1.1 (B sem preço) | 🔒 preço de dezembro, conceito Papai Noel, nº 99858-4910 |
 | Celmapel | [Lista da confeiteira pro Natal](../clients/celmapel-festas/conteudo/posts/2026-12-07-confeiteira-a-lista-das-encomendas-de-natal.md) | ✍️ v1.1 | 🎨 foto da gôndola (Joyce) · itens extras com Max/Joyce |
 | Max | [O que muda no imposto em 1º/01](../clients/max-contabilidade/conteudo/posts/2026-12-07-o-que-muda-no-imposto-em-1-de-janeiro-por-regime.md) | ✍️ v1.1 (hoje arte única; carrossel na sex 11) | 🔒 OK do escritório (OQ AQ) |
+| Veterinária Regional | [Oncologia: casquinha na ponta da orelha](../clients/veterinaria-regional/conteudo/posts/2026-12-07-oncologia-casquinha-na-ponta-da-orelha.md) | ✍️ v1 | Oncologia ou Dermato na lesão de pele · 🎨 foto de gato claro |
 | WT | [Está pensando em castrar seu pet?](../clients/wt-shopping/conteudo/posts/2026-12-07-pensando-em-castrar-seu-pet.md) | ✍️ v1.1 | 🎨 foto real |
 | CIIL | [Nem todo imunobiológico é na veia](../clients/ciil/conteudo/posts/2026-12-07-nem-todo-imunobiologico-e-na-veia.md) | ✍️ v1.1 (versão sem RT) | 🎨 foto real · RT pra "os dois são feitos na CIIL" |
 | Casas Rio Bahia | [Cano de esgoto de 10 m desce 10 cm](../clients/casas-rio-bahia/conteudo/posts/2026-12-07-cano-de-esgoto-de-10-metros-desce-10-cm.md) | ✍️ v1.1 | numeração da série (OQ #66) |

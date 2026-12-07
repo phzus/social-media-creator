@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Veterinária Regional. Topo = mais recente. Ent
 
 ---
 
+## 2026-12-07 — Seg 07/12: venda direta de Oncologia (pedido de PH)
+
+[Post](conteudo/posts/2026-12-07-oncologia-casquinha-na-ponta-da-orelha.md) no modelo Benestar: "Aquela casquinha na ponta da orelha que sai e volta" → "Merece uma avaliação da Oncologia", apoio com o sol como fator de risco (fonte na peça). Escolhida por ser uma das 5 especialidades ainda sem peça própria e a única com gancho de verão. 🟡 Clínica confirma se lesão de pele começa pela Oncologia ou pela Dermato.
+
 ## 2026-11-30 — Seg 30/11: Mito x Verdade "Carrapato é coisa de cachorro sujo" (osso foi pra reserva)
 
 - [Post de 30/11](conteudo/posts/2026-11-30-mito-carrapato-e-coisa-de-cachorro-sujo.md) v1.0, modelo Benestar: "Carrapato é coisa de cachorro sujo." → "Banho não impede carrapato. E ele pode transmitir a doença do carrapato." → âncora "Limpinho também pega". Ângulo novo (higiene), sem repetir o "ELE VOLTOU" de 28/08 nem o "semanas pra dar sinal" da WT de 30/10. Fontes de *E. canis*/carrapato-marrom e sinais na peça; a sazonalidade não entrou como fato (sem fonte). 🔴 Equipe aprova a verdade e os sinais.
