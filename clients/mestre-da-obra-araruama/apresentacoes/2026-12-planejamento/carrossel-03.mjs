@@ -5,7 +5,7 @@ const AQUI=path.dirname(fileURLToPath(import.meta.url)); const ID=path.join(AQUI
 const require=createRequire(path.join(AQUI,'../../../../package.json')); const { chromium }=require('@playwright/test');
 const b64=(f,t)=>`data:${t};base64,`+fs.readFileSync(path.join(ID,f)).toString('base64');
 const logoA=b64('logo-horizontal-azul.svg','image/svg+xml'), logoB=b64('logo-horizontal-branco.svg','image/svg+xml');
-const SAPO=b64('equipamentos/compactador-sapinho.png','image/png'), FACHADA=b64('loja/fotos-16-11/fachada.jpg','image/jpeg');
+const SAPO=b64('equipamentos/compactador-sapinho.png','image/png'), OBRA='data:image/jpeg;base64,'+fs.readFileSync(path.join(AQUI,'ia','sapinho-em-obra.jpg')).toString('base64'), FACHADA=b64('loja/fotos-16-11/fachada.jpg','image/jpeg');
 const fontes=fs.readFileSync(path.join(ID,'fontes/barlow.css'),'utf8');
 const AZ='#284093', ESC='#16245c', LJ='#FAA227', N=5;
 const hexPts=(cx,cy,r)=>[...Array(6)].map((_,i)=>{const t=Math.PI/3*i;return `${(cx+r*Math.cos(t)).toFixed(1)},${(cy+r*Math.sin(t)).toFixed(1)}`}).join(' ');
@@ -44,13 +44,14 @@ const PAG=[
   <div class="t" style="top:250px"><div class="cond" style="font-size:104px">QUEM TRABALHA COM OBRA SABE O QUANTO DÁ TRABALHO <span style="color:${LJ}">BATER O CHÃO NA MÃO.</span></div>
   <p class="ap" style="margin-top:46px;width:640px;opacity:.92">É força no braço, movimento repetitivo e muito esforço físico.</p></div>
   <div class="t" style="top:1080px"><div class="cond hl" style="font-size:76px;margin-left:0">MAS ESSE SERVIÇO PODE</div><br><div class="cond hl" style="font-size:76px;margin-left:0;margin-top:-2px">SER MAIS SIMPLES.</div></div>${prox}`],
- // 3 · a máquina
- ['claro',`${hex(735,1000,330,0)}${topo(3,0)}
+ // 3 · a máquina (foto gerada por IA, PH 07/12; o Pão de Açúcar do fundo fica escondido sob o degradê)
+ ['escuro',`<div style="position:absolute;inset:0;background:url(${OBRA}) 50% 100%/1080px auto no-repeat"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,${ESC} 0%,${ESC} 44%,rgba(22,36,92,.7) 54%,rgba(22,36,92,0) 66%,rgba(22,36,92,0) 84%,rgba(16,26,70,.85) 100%)"></div>${topo(3,1)}
   <div class="t" style="top:206px"><div style="font:700 32px 'Barlow';letter-spacing:.14em;margin-bottom:14px">CONHEÇA O</div>
-  <div class="cond" style="font-size:112px">COMPACTADOR<br>DE SOLO</div><div class="cond hl" style="font-size:82px;margin-top:14px">O SAPINHO</div></div>
-  <div class="t" style="top:700px;width:440px;right:auto"><p class="ap" style="font-size:38px">A máquina aplica impactos repetidos sobre o terreno pra compactar a terra, com menos esforço braçal.</p></div>
-  ${sapo(560,660,400)}
-  <div class="t" style="top:1200px;width:470px;right:auto"><p style="font:600 31px/1.25 'Barlow';border-left:6px solid ${LJ};padding-left:20px">Uma alternativa prática ao soquete manual.</p></div>${prox}`],
+  <div class="cond" style="font-size:104px">COMPACTADOR DE SOLO</div><div class="cond hl" style="font-size:82px;margin-top:14px">O SAPINHO</div>
+  <p class="ap" style="margin-top:30px;font-size:38px;width:900px;opacity:.95">A máquina aplica impactos repetidos sobre o terreno pra compactar a terra, com menos esforço braçal.</p></div>
+  <div class="t" style="top:1200px;width:600px;right:auto"><p style="font:600 31px/1.25 'Barlow';background:rgba(22,36,92,.85);padding:14px 20px;border-left:6px solid ${LJ}">Uma alternativa prática ao soquete manual.</p></div>
+  <div style="position:absolute;right:64px;bottom:20px;font:500 18px 'Barlow';color:#fff;opacity:.7;z-index:9">Imagem ilustrativa</div>${prox}`],
  // 4 · onde usar
  ['claro',`${hex(870,1080,210,0)}${topo(4,0)}
   <div class="t" style="top:206px"><div class="cond" style="font-size:112px">ONDE USAR</div><div class="cond hl" style="font-size:112px;margin-top:6px">O SAPINHO</div></div>

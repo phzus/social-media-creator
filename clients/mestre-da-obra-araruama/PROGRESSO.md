@@ -91,6 +91,10 @@ PH pediu peça de autoridade com foco na dor, sem ser muito educativa. [Peça](c
 
 ---
 
+## 2026-12-07 (2) — Sapinho: slide 3 com foto de obra (IA)
+
+PH achou que o recorte do sapinho se repetia demais e liberou banco de imagem ou IA. Bancos livres (Wikimedia) só tinham militares de camuflado operando o sapinho, então a foto foi gerada no Figma (gpt-image, arquivo "Lone — imagens IA (Mestre da Obra)"): pedreiro de camiseta e jeans compactando terra num quintal com muro de bloco. O fundo saiu com o Pão de Açúcar, que fica escondido sob o degradê do texto. Slide 3 virou azul com foto sangrada e "Imagem ilustrativa" no canto.
+
 ## 2026-12-07 — Carrossel do sapinho (seg 07/12) com artes finais
 
 PH trouxe a copy melhorada pelo plugin (18 textos). Organizada em 5 slides e gerada como na Contele: `apresentacoes/2026-12-planejamento/carrossel-03.mjs` gera os slides 2 a 5 + tira, e a capa sai do `artes.mjs` com a headline nova ("Menos trabalho no braço, mais praticidade na obra"). A pergunta do texto 10 virou afirmação (PADROES §8). Slide 5 sobre a foto real da fachada. Lote .md atualizado.

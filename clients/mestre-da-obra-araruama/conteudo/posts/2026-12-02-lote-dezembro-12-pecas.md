@@ -66,7 +66,7 @@
 **Slides:**
 1. **MENOS TRABALHO NO BRAÇO, MAIS / PRATICIDADE NA OBRA** · O sapinho compacta o solo sem o esforço repetitivo do soquete manual. · Arraste pro lado
 2. **QUEM TRABALHA COM OBRA SABE O QUANTO DÁ TRABALHO BATER O CHÃO NA MÃO.** · É força no braço, movimento repetitivo e muito esforço físico. · **MAS ESSE SERVIÇO PODE SER MAIS SIMPLES.**
-3. Conheça o **COMPACTADOR DE SOLO / O SAPINHO** · A máquina aplica impactos repetidos sobre o terreno pra compactar a terra, com menos esforço braçal. · Uma alternativa prática ao soquete manual.
+3. *(foto de obra gerada por IA, `ia/sapinho-em-obra.jpg`, com "Imagem ilustrativa" no canto; PH, 07/12: o recorte do sapinho repetia demais)* Conheça o **COMPACTADOR DE SOLO / O SAPINHO** · A máquina aplica impactos repetidos sobre o terreno pra compactar a terra, com menos esforço braçal. · Uma alternativa prática ao soquete manual.
 4. **ONDE USAR / O SAPINHO** · 01 Na preparação da base pra pisos · 02 Na construção de calçadas · 03 Na compactação do solo em valas
 5. **PRA SERVIÇO PONTUAL, NEM PRECISA / COMPRAR A MÁQUINA** · A locação permite usar o equipamento pelo período necessário pra obra, com menos esforço e mais praticidade na preparação do terreno. · Compactador sapinho disponível pra locação na Mestre da Obra, em Araruama. · Orçamentos pelo WhatsApp (22) 99768-8956 (sobre a foto da fachada)
 
