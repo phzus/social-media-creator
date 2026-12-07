@@ -8,7 +8,7 @@ export const PECAS=[
   leg:`Banho tomado, pet cheiroso e casa cheia de carinho. 🐾\n\nOs produtos de higiene do seu pet você encontra aqui na WT Shopping. Chama no WhatsApp e fala qual você usa, que a gente confere se tem.\n\n${RODA}`,
   criativo:'Embalagem real de produto de higiene fotografada na loja. Nada que sugira banho e tosa como serviço.'},
  {n:'02',d:'07/12',dia:'seg',sem:2,frente:'Clínica / castração',tipo:'arte',tema:'azul',foto:'gatos.jpg',fpos:'center 0%',fsz:'175% auto',
-  h:'ESTÁ PENSANDO EM <b>CASTRAR SEU PET?</b>',pill:'Comece pela avaliação veterinária na WT',cta:'Agende pelo WhatsApp',
+  h:'ESTÁ PENSANDO EM <b>CASTRAR SEU PET?</b>',pill:'Comece pela avaliação veterinária na WT',cta:'Agende pelo WhatsApp',ress:'Sujeito à avaliação médico-veterinária.',
   eq:'Pensando em castrar?',obj:'Leva quem já pensa em castrar para a avaliação, primeira etapa. Dezembro Verde no texto.',
   leg:`Pensando em castrar seu pet? O primeiro passo é a conversa com a veterinária, que avalia o animal e explica os cuidados de antes e depois da cirurgia.\n\nNeste Dezembro Verde, mês de combate ao abandono de animais, castrar também é cuidado responsável.\n\nA clínica veterinária da WT fica em Itatiquara, Araruama. Chame no WhatsApp (22) 99789-8072 e agende a avaliação.\n\nA indicação e as condições do procedimento dependem de avaliação médico-veterinária.`,
   criativo:'Foto real da clínica ou da veterinária. Sem imagem de cirurgia nem antes e depois. Sem preço de castração.'},

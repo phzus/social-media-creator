@@ -3,7 +3,7 @@
 **Cliente:** wt-shopping · **Data:** segunda 07/12/2026 · **Plataforma:** Instagram, feed 4:5 · **Formato:** estático · **Funil:** BOFU · **Categoria:** clínica ([PADROES §2](../../PADROES.md))
 **Objetivo:** levar quem já pensa em castrar pra avaliação, a primeira etapa
 **Fonte da copy:** [planejamento de dezembro v3](../../estrategia/2026-12.md), aprovado por PH em 02/12, peça 02 de [pecas.mjs](../../apresentacoes/2026-12-planejamento/pecas.mjs). Protótipo: [artes/02.jpg](../../apresentacoes/2026-12-planejamento/artes/02.jpg)
-**Status:** v1.1 (validador 07/12: ressalva também na arte, profissional sem gênero) · ✅ copy aprovada (PH, 02/12) · falta arte
+**Status:** v1.1 (validador 07/12: ressalva também na arte, profissional sem gênero) · ✅ copy aprovada (PH, 02/12) · ✅ arte final: [2026-12-07-pensando-em-castrar-seu-pet.jpg](2026-12-07-pensando-em-castrar-seu-pet.jpg) (protótipo do planejamento + ressalva no rodapé, 07/12)
 
 ## Por que essa peça
 
