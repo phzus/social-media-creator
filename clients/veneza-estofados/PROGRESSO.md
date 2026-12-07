@@ -8,6 +8,7 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 ## 2026-12-07 — Artes "chega até o Natal" v2: molde padrão + parcelado do Master
 
 PH: Master R$ 899,99 ou 12x de R$ 85,70 (fecha OQ #75), e as artes seguem o molde normal dos produtos, com o Natal só no selo do prazo. [Artes v2](conteudo/posts/2026-12-05-artes-unitarias-chega-ate-o-natal.md): saíram as headlines de cena (visita, ceia), cada arte é nome + medida/ficha + preço. Master, Athenas e colchões prontos pro designer; Ipanema segue 🔒 preço (OQ #74). Regra no PADROES §19.
+- v2.1 (mesmo dia): selo enxuto "RECEBA ATÉ O NATAL*" com "*compras até 11/12" no rodapé, pra não poluir a arte (PH). Legendas: "Comprando até 11/12, você recebe até o Natal."
 
 ## 2026-12-04 (6) — Lista de prazo do Matheus: roteiros A e B v1.2 + artes unitárias
 

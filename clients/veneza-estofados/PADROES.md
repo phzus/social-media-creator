@@ -272,7 +272,7 @@ Fonte: [reunião 04/12](reuniao-mensal/resumos/2026-12-04-resumo-reuniao.md). No
 - **11/12 confirmado por PH (04/12).** Vídeo e arte com prazo saem do ar no fim de 11/12. Se a produção normalizar por volta de 15/12, reavaliar.
 - Produto com prazo: só **estoque/mostruário** e **Master/Ipanema** (fábrica de Araruama). Sofá baú e linhas superiores caem pra janeiro e não entram em peça de prazo.
 - Logística como diferencial ("entrega mais rápido que as lojas da região") é claim do Matheus: só Araruama, redação conferida com ele.
-- Artes unitárias com selo "chega antes do Natal" (pedido da reunião), mesmas regras. **Formato (PH, 07/12): molde de sempre dos produtos (nome + medida + ficha + preço, §8), e o Natal entra só no selo do prazo.** Nada de headline de cena de Natal (visita, ceia) nessas artes.
+- Artes unitárias com selo "chega antes do Natal" (pedido da reunião), mesmas regras. **Formato (PH, 07/12): molde de sempre dos produtos (nome + medida + ficha + preço, §8), e o Natal entra só num selo pequeno: "RECEBA ATÉ O NATAL*" + "*compras até 11/12" no rodapé (PH, 07/12: sem poluir a arte).** Nada de headline de cena de Natal (visita, ceia) nessas artes.
 - Depois de 11/12, a peça de prazo sai do ar ou muda pra "comprando hoje, você recebe até [data real]".
 
 ## Histórico
