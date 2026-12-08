@@ -140,6 +140,7 @@
 | WT | Tapete gelado 74,95 · Tutelo 30% · piscina (3 combos) | ✍️ |
 | Dijana | Telha 2,44×0,50 a 24,90 · coluna 1/4 a 45,00 | ✍️ seg 23 e sex 27 |
 | Dijana | Telha 2,44×1,10 a 59,00 · tubo 25 mm a 18,90 · tubo 100 mm a 79,90 · Colonial PVC a 98,90 | 🎨 só no cartaz, ⬜ unitária |
+| Dijana | **Ofertas de Natal (12 produtos, artes da cliente de 08/12)**: telhas 24,90/59,00 · colunas 49,90/75,00 · caixa de gordura 99,90 · caixa-d'água 1.000 L 390,00 · Sikafill 290,00 · batente 49,90 · argamassa 32,00/28,50 · carrinho 160,00/129,00 · tanque 5.000 L 3.200,00 (10x)/2.490,00 · caminhão de pedra 1.350,00 | 🎬 motion pronto (criador de videos, 08/12) · 🔒 validade não informada |
 | Mestre da Obra | **Fim de semana: retira sexta, devolve segunda, paga 1 diária** (sem preço) | ✍️ [04/12 e 18/12](../clients/mestre-da-obra-araruama/conteudo/posts/2026-12-02-lote-dezembro-12-pecas.md), protótipo pronto |
 | CRB | Brita 1, m³ a 179,99 à vista | 🎨 arte de 23/11 na Downloads |
 | MR | Tico-tico Sigma 500 W, 206,40 à vista · 229,42 em até 6x | 🎨 arte de 23/11 na Downloads |

@@ -1,5 +1,9 @@
 # Progresso — Mestre da Obra Araruama
 
+## 2026-12-08 — Andaime vira motion flyer de teste (narração em off)
+
+Sem gravação da Ingrid, o [roteiro do andaime](conteudo/roteiros/2026-12-02-andaime-fachada-pronta-pras-festas.md) virou motion flyer no criador de vídeos: mesma fala, palavra por palavra, em off; só fotos reais da loja (estoque de andaimes, fachada, recorte do catálogo). 28s, mudo, narração e trilha entram por cima. Arquivo e guia de narração em `criador de videos/clients/mestre-da-obra-araruama/PROGRESSO.md`. Dos 38 vídeos de 16/11 no Drive, só 4 baixaram (limite de 10 MB do conector) e nenhum tem andaime. Falta decidir se o motion conta como o vídeo da quarta (§9).
+
 ## 2026-11-30 (3) — Peça do dia trocada: gerador
 
 [Gerador](conteudo/posts/2026-11-30-gerador-obra-sem-luz.md) no lugar da bomba (PH), que fica de reserva.

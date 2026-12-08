@@ -4,6 +4,13 @@ Log datado do trabalho feito pra Dijana. Topo = mais recente. Entrada por bloco 
 
 ---
 
+## 2026-12-08 — Motion de encarte "Ofertas de Natal Dijana" (criador de videos)
+
+PH mandou 4 artes de Natal da cliente (12 produtos, à vista e no cartão) e pediu um motion no estilo do vídeo "Operação Fecha Mês na Reformar", com ofertas individuais e conjuntas. Feito no repo criador de videos (`DijanaNatalOfertas`, 46,2s, sem música): telhas e colunas em dupla, 8 individuais, vitrine com os 12, fecho com WhatsApp e endereço. Preços iguais às artes.
+- 🟡 **Sem validade:** as artes não trazem data (PADROES §1/§2). Pedir à loja; quando vier, entra no fecho.
+- Coluna 1/4 subiu de R$ 45,00 (Black) pra R$ 49,90: confirmar.
+- Caminhão de pedra sem menção a entrega (PADROES §7).
+
 ## 2026-12-01 — Dezembro no formato de varejo com substitutos (v1.1, validada)
 
 PH (01/12): a Dijana muda preço toda semana, então o mês sai num [calendário simples](estrategia/2026-12.md) com post substituto pronto pra quando o preço não chegar. 11 peças no feed (3 vídeos, 8 estáticos), **8 sem depender de preço**; 23 e 30/12 sem feed (véspera, só stories com horário).
