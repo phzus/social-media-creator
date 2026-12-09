@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-09 — Copy de dezembro recebida do plugin + conferência (portão 2)
+
+PH rodou o plugin com o briefing e mandou as 8 peças. Salvas sem alteração em [conteudo/posts/2026-12-copy-dezembro-plugin.md](conteudo/posts/2026-12-copy-dezembro-plugin.md), com a conferência no topo. Nenhuma trava quebrada. Três ajustes sugeridos pra PH decidir: no roteiro de 16/12, a ressalva vem depois do "pode contar com guincho"; a headline A de 25/12 repete a de 11/12; o "comenta CASA" de 23/12 depende de alguém mandar a lista no direct. A sex 11 sai com "condição especial" até a cesta ser confirmada.
+
 ## 2026-12-09 — Direção de dezembro aprovada + briefing pro plugin de copy (portão 2)
 
 PH aprovou a direção (*"gostei bastante desse planejamento"*) e pediu o briefing pras headlines saírem no plugin. Feito em [estrategia/2026-12-contexto-para-copy.md](estrategia/2026-12-contexto-para-copy.md), no formato do template da Fase 4: 8 peças (11, 14, 16, 18, 21, 23 opcional, 25, 28), travas do corretor (cobertura "conforme a apólice", sem número/seguradora/oferta não confirmada), CTA em rodízio, ângulos já usados e de concorrente sem nome. Na sex 11 a cesta entra como versão [SE CONFIRMADO]. Próximo: PH roda o plugin, eu confiro fatos e travas sem reescrever o estilo dele; sex 11 precisa de copy até 10/12.
