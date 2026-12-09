@@ -17,7 +17,7 @@ const CSS=`*{box-sizing:border-box;margin:0}body{width:1080px;height:1440px;over
 .quadro{position:absolute;right:60px;top:84px;background:${COR.tinta};color:#fff;font:600 22px/1 'Avenir Next';letter-spacing:3px;text-transform:uppercase;padding:14px 22px 15px;z-index:9}
 .quadro:before{content:'';display:inline-block;width:12px;height:12px;border-radius:50%;background:${COR.claro};margin-right:12px;vertical-align:1px}
 h1{position:absolute;left:64px;right:64px;top:228px;font-family:'Bodoni 72';font-weight:400;line-height:1.04;letter-spacing:-.5px;z-index:5}
-h1 span{display:block}h1 em{font-family:'Bodoni 72';font-style:italic;color:var(--it)}
+h1 span{display:block}h1 em{font-family:'Didot','Bodoni 72';font-style:italic;color:var(--it)}
 h1.big em{display:block;font-size:330px;line-height:.86;margin-top:-6px}
 .ap{position:absolute;left:66px;width:820px;font:500 33px/1.32 'Avenir Next';z-index:5;opacity:.9}
 .foto{position:absolute;left:0;right:0;bottom:0;height:820px;background-size:cover;z-index:1;

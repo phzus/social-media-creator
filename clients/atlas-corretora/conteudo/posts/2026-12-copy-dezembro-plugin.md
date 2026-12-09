@@ -27,6 +27,8 @@ Copy minha, PH revisa. A fonte é o `pecas.mjs`.
 
 **Rodada 6 de PH (09/12).** No 16/12, o CTA da arte e a última tela da animação viram "Entenda mais na legenda". A legenda não muda.
 
+**Rodada 8 de PH (09/12).** O 28/12 vira "O nosso 2026 *com você.*": retrospectiva emocional do que a Atlas cuidou, com a foto da equipe na capa. Copy minha a partir das frases de PH, sem prometer o que a corretora não faz. A fonte é o `pecas.mjs`.
+
 **Ajustes que eu tinha sugerido (resolvidos acima):**
 1. **16/12, roteiro 03–10s.** "Você pode contar com guincho e outras assistências, conforme a sua apólice" afirma primeiro e ressalva depois. Quem ouvir só o começo entende que tem guincho. Sugestão: "Guincho e outras assistências dependem do que está na sua apólice."
 2. **25/12, headline.** A Headline A repete palavra por palavra a arte de 11/12, duas semanas antes, e no feed as duas viram a mesma peça. Sugestão: 11/12 com a A e 25/12 com a B ("Neste Natal, celebramos o privilégio de *cuidar.*"). O conceito volta na legenda.

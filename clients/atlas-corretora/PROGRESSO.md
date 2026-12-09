@@ -4,6 +4,14 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-09 — Rodada 8: 28/12 vira "O nosso 2026 com você"
+
+PH quer a retrospectiva sobre o que a Atlas fez pelos clientes, mais emocional ("fizemos você ver a família que mora longe sem preocupação", "deixamos a casa segura enquanto você se divertia com seus filhos"). Reescrita mantendo o tom e tirando duas promessas que a corretora não pode fazer:
+- "impedimos você de ficar na estrada": quem presta assistência é a seguradora, conforme a apólice;
+- "protegemos sua casa de roubos": o seguro não impede roubo.
+
+Slides: estrada pra ver a família · casa no seguro no feriado · dúvida respondida no direct · seguro conferido antes da viagem · renovação online · obrigado. A foto da equipe fica na capa. O itálico da headline passou pra Didot, porque a Bodoni itálica deslocava o acento do "ê".
+
 ## 2026-12-09 — Rodada 7: retrospectiva com a foto da equipe
 
 PH pediu na capa do carrossel de 28/12 a foto do fixado ("Retrato corporativo na Atlas Seguros", na Downloads). É o rapaz de camisa da Atlas do vídeo fixado de 22/10/2025, que segue sem nome registrado (OQ #21). Saiu sem nome na peça. É a primeira foto real da Atlas no feed novo, guardada em `identidade/fotos/retrato-equipe.jpg`.
