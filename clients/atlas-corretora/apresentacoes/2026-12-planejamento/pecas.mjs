@@ -37,7 +37,7 @@ export const PECAS=[
   eq:'Vai viajar no Natal? Faça o seguro da casa antes de sair (animação)',obj:'Venda direta do seguro residencial na véspera da viagem de Natal, emendando no aviso da segunda.',
   video:'Animação de 15 a 20 segundos, com texto na tela e trilha, sem locução. Telas: “Vai viajar no Natal?” · “A casa fica fechada por dias.” · “Faça o seguro residencial antes de sair.” · “Cotação online, de qualquer lugar do Brasil. Coberturas conforme a apólice.” · “Chame a Atlas no direct.”',
   leg:`Mala pronta, presente embrulhado, estrada pela frente. E a casa fica fechada por alguns dias.\n\nSe ela ainda não tem seguro, vale resolver antes de sair: a cotação é online e a gente explica o que cada cobertura prevê na sua apólice.\n\nChame a Atlas no direct.\n\n#AtlasCorretora #DezembroSemSusto #SeguroResidencial`},
- {n:'06',d:'25/12',dia:'sex',sem:4,tipo:'arte',tema:'marinho',foto:'natal2',pos:'center 50%',
+ {n:'06',d:'25/12',dia:'sex',sem:4,tipo:'arte',tema:'marinho',foto:'ceia',pos:'center 35%',
   h:['Neste Natal, celebramos','o privilégio de'],a:'cuidar.',
   ap:'Que não faltem bons encontros, carinho e cuidado em sua casa. Feliz Natal! Equipe Atlas.',
   eq:'Neste Natal, celebramos o privilégio de cuidar',obj:'Homenagem de Natal, sem venda e sem chamada.',

@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-09 — Rodada 4: foto do Natal vira banquete
+
+PH achou a foto do Natal (laranja seca e pinha) "muito feia" e pediu um banquete bonito. Trocada por uma ceia vista de cima, com a mesa farta sobre toalha vermelha (CC0, via Openverse). O Commons não tinha ceia boa.
+
 ## 2026-12-09 — Rodada 3: 21/12 vira peça de curiosidade
 
 PH achou a peça do registro "bem ruim" e pediu curiosidade + "leia a legenda". Nova versão: "Antes de viajar, tem uma coisa que muita gente *esquece de fechar.*" / "E não é a porta." Foto de porta como pista falsa, e a legenda revela o registro de água e a lista. Artes, feed e PDF regerados.
