@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-09 (6) — Arte do motion de 16/12 (faltam 4 dias)
+
+PH pediu só a arte do dia 16, no estilo do perfil, com imagens da própria Max. O conector do Drive não estava disponível nesta sessão, então as fotos saíram dos vídeos da Max gravados no escritório (`~/Downloads/(Max) Vídeos/`, frames tirados acima da legenda queimada), e a fachada saiu da arte de localização. Logo e barra de contato foram recortados das artes da Max. São 6 PNGs 1080×1920 (capa + telas 1 a 5 do lote), com texto dentro da área segura e o gerador junto, em [conteudo/artes/2026-12-16-motion-faltam-4-dias/](conteudo/artes/2026-12-16-motion-faltam-4-dias/). Por ser motion, falta animar. O estilo foi registrado em context.md. O 99856-6220 aparece na fachada como número da Max, mas continua sem confirmação de que é WhatsApp (OQ AS).
+
 ## 2026-12-09 (5) — Correção: a Max é só Cabo Frio (não tem Unamar)
 
 PH: *"Em unamar não tem nada na max, max é só cabo frio"*. Saíram de tudo da Max: a "unidade de Unamar", o (22) 98811-2957 e as "duas unidades" (context, BRIEFING, OQ, contatos, direção, lote v1.4, briefing do plugin e PDF). A arte de 14/12 virou "Empresa em Cabo Frio? Confira o imposto de 2027 aqui no São Cristóvão", e todo CTA vai só pro (22) 99856-6220, que ainda não foi confirmado como WhatsApp (OQ AS, e trava as artes). O pedido de "localização nas peças" veio junto com o número que não é da Max: o endereço de Cabo Frio fica nas peças, e PH confirma se o pedido era mesmo da Max. A direção de janeiro foi marcada com a correção.

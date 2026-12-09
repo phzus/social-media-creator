@@ -77,7 +77,9 @@ Observação: público B2B, LinkedIn pode fazer sentido. Não assumir — pergun
 
 ## Direção de arte
 
-Ainda sem identidade visual recebida (logo, paleta, tipografia). Nota de direção a validar: o risco estético dessa conta é virar **slide de PowerPoint corporativo** — azul chapado, ícone de prédio, foto de aperto de mão de banco de imagem. Tradicional-sem-ser-ultrapassado pede foto real do escritório e da equipe, não stock corporativo.
+**Estilo no ar (lido das artes da Max na Downloads, 09/12/2026):** foto real em cima (equipe, escritório ou fachada; algumas artes antigas usam stock), degradê azul `#1880E6` → marinho `#00385F`, título branco em caixa alta pesada centralizado com a palavra-chave numa tarja azul-clara `#00A7FF` (ou tarja marinho em cada linha quando o texto fica sobre a foto), apoio em branco em caixa normal, logo MAX branco no topo central e **barra de contato em pílula azul-clara no rodapé** (pin + endereço · telefone). Na fachada, os números são 2645-2410, 2648-0186 e **99856-6220**. Os vídeos da Max gravados no escritório ficam em `~/Downloads/(Max) Vídeos/` (legenda queimada no meio do quadro: foto tirada deles só da parte de cima). Primeira arte da Lone nesse molde: 16/12 ([conteudo/artes/2026-12-16-motion-faltam-4-dias/](conteudo/artes/2026-12-16-motion-faltam-4-dias/)).
+
+Antes de 09/12: sem identidade visual recebida (logo, paleta, tipografia). Nota de direção a validar: o risco estético dessa conta é virar **slide de PowerPoint corporativo** — azul chapado, ícone de prédio, foto de aperto de mão de banco de imagem. Tradicional-sem-ser-ultrapassado pede foto real do escritório e da equipe, não stock corporativo.
 
 ## Constraints
 

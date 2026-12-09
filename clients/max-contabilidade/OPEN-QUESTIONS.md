@@ -26,7 +26,7 @@ Atualizar assim que PH ou o cliente responderem. Resposta vira registro em [cont
 
 ~~Unidade de Unamar~~ ✅ **a Max é só Cabo Frio, não tem nada em Unamar** (PH, 09/12). O (22) 98811-2957 e o endereço da Av. Independência não são da Max. AT cai.
 - **(AR)** Horário de atendimento e recesso de fim de ano.
-- **(AS)** O (22) 99856-6220 é o WhatsApp que pode ir nas publicações?
+- **(AS)** O (22) 99856-6220 é o WhatsApp que pode ir nas publicações? *(09/12: está na fachada e na arte de localização da Max como "Central de Atendimento"; falta só confirmar que atende WhatsApp)*
 
 Texto pra mandar: *"Pessoal, pra eu colocar o contato nos posts: o 99856-6220 é o WhatsApp de vocês? E qual o horário de atendimento, e o de fim de ano?"*
 
