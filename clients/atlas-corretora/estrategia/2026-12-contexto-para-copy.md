@@ -53,7 +53,7 @@ O conceito da própria corretora abre o mês e volta no Natal: "O maior presente
   - humor numa frase só, em situação que todo mundo viveu;
   - a dor dita com as palavras de quem sente.
 - **CTA em rodízio** (um por peça):
-  - "chama no direct" (venda);
+  - "Chame a Atlas no direct", "Fale com a Atlas pelo direct" ou "Clique no link da bio" (venda);
   - "salva pra conferir antes de viajar" ou "manda pra quem…" (alcance).
   - Nunca "comenta [algo]": ninguém responde comentário.
   Sem hashtag regional: atende o Brasil todo.

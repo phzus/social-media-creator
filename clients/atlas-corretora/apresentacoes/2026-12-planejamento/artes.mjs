@@ -49,7 +49,7 @@ if(process.argv[1]===fileURLToPath(import.meta.url)){
  for(const p of PECAS){ if(so.length&&!so.includes(p.n))continue; await pg.setContent(html(p)); await pg.evaluate(()=>document.fonts.ready); await pg.waitForTimeout(150);
   const over=await pg.evaluate(()=>[...document.querySelectorAll('h1 span,h1 em,.ap')].filter(e=>{const r=e.getBoundingClientRect();return r.right>1030||r.bottom>1250}).map(e=>e.tagName+':'+e.textContent.slice(0,30)+' '+Math.round(e.getBoundingClientRect().right)+'x'+Math.round(e.getBoundingClientRect().bottom)));
   if(over.length)console.log(p.n,'ESTOURA:',over.join(' | ')); await pg.screenshot({path:`${AQUI}/artes/${p.n}.jpg`,type:'jpeg',quality:88}); }
- const g=[...[...PECAS].reverse().map(p=>p.n),'antigo-1','antigo-2'].map(n=>`<img src="data:image/jpeg;base64,${fs.readFileSync(`${AQUI}/artes/${n}.jpg`).toString('base64')}" style="width:100%;display:block;${n.startsWith('antigo')?'opacity:.55':''}">`).join('');
+ const g=[...[...PECAS].reverse().map(p=>p.n),'antigo-1'].map(n=>`<img src="data:image/jpeg;base64,${fs.readFileSync(`${AQUI}/artes/${n}.jpg`).toString('base64')}" style="width:100%;display:block;${n.startsWith('antigo')?'opacity:.55':''}">`).join('');
  await pg.setViewportSize({width:1200,height:1610}); await pg.setContent(`<body style="margin:0;background:#fff;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;align-content:start">${g}`); await pg.waitForTimeout(400); await pg.screenshot({path:`${AQUI}/artes/feed.jpg`,type:'jpeg',quality:85});
  await b.close();
 }

@@ -6,7 +6,7 @@ const require=createRequire(process.env.PW_DIR?path.join(process.env.PW_DIR,'pac
 const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'at-'));
 const b64=(f,t)=>`data:${t};base64,`+fs.readFileSync(f).toString('base64');
 const mini=(src,w,q=78)=>{const o=path.join(tmp,path.basename(src)+w+'.jpg');try{execFileSync('sips',['-s','format','jpeg','-s','formatOptions',String(q),'--resampleWidth',String(w),src,'--out',o],{stdio:'ignore'});return b64(o,'image/jpeg')}catch{return b64(src,'image/jpeg')}};
-const ANT=['antigo-1','antigo-2'];
+const ANT=['antigo-1'];
 const vars=[...PECAS.map(p=>p.n),...ANT].map(n=>`--i${n}:url(${mini(`${AQUI}/artes/${n}.jpg`,640)})`).join(';');
 const capaFoto=mini(`${ID}/fotos/conversivel.jpg`,1600,74);
 const lone=b64(path.join(AQUI,'../../../../shared/identidade-lone/lone-midia-logo-branco-azul.png'),'image/png');
@@ -15,7 +15,7 @@ const P=Object.fromEntries(PECAS.map(p=>[p.n,p]));
 const art=(n,c='')=>P[n]?`<div class="art ${c}" role="img" aria-label="Arte de ${P[n].d}: ${[...P[n].h,P[n].a].join(' ')}" style="background-image:var(--i${n})">${c==='g'?`<i>${IC[P[n].tipo]}</i>`:''}</div>`:`<div class="art ${c} ant" role="img" aria-label="Post que já está no ar" style="background-image:var(--i${n})"></div>`;
 const FT={arte:'Arte única',carrossel:'Carrossel, 6 slides',video:'Animação'};
 const DIA={seg:'segunda',qua:'quarta',sex:'sexta'};
-const VAZIO={'2seg':'07/12 · já no ar','2qua':'','4qua':'23/12 · sem post','5qua':'30/12 · Réveillon, só stories','5sex':''};
+const VAZIO={'2seg':'07/12 · já no ar','2qua':'','5qua':'30/12 · Réveillon, só stories','5sex':''};
 const linhas=[2,3,4,5].map(s=>{const ps=PECAS.filter(p=>p.sem===s);const cel=d=>{const p=ps.find(p=>p.dia===d);return p?`<div class="cel">${art(p.n)}<div><b>${p.d}</b><span>${p.eq}</span></div></div>`:`<div class="cel vazio"><span class="nat">${VAZIO[s+d]||''}</span></div>`};return `<div class="sem"><div class="semt"><b>${SEM[s][1]}</b><span>${SEM[s][0]}</span></div>${cel('seg')}${cel('qua')}${cel('sex')}</div>`}).join('');
 const par=t=>t.split('\n\n').map(x=>`<p>${x.replace(/\n/g,'<br>')}</p>`).join('');
 const cards=PECAS.map(p=>{const dois=p.slides||p.video;return `<article class="card">${art(p.n)}<div class="ct"><div class="cab"><b>${p.d}</b><span>${DIA[p.dia]}</span><em>${FT[p.tipo]}</em>${p.selo?`<em class="q">Quadro: ${p.selo}</em>`:''}</div><h3>${p.eq}</h3><p class="obj">${p.obj}</p><div class="leg ${dois?'duas':''}">${dois?`<div><b>${p.slides?'Slides':'Animação'}</b>${p.slides?`<ol class="sl">${p.slides.map(x=>`<li>${x}</li>`).join('')}</ol>`:`<p>${p.video}</p>`}</div><div><b>Legenda</b>${par(p.leg)}</div>`:par(p.leg)}</div></div></article>`}).join('');
@@ -60,24 +60,24 @@ h2{font-size:clamp(36px,4.6vw,54px);margin-bottom:10px}.sub{font-size:18px;color
  .card:nth-child(2n){break-after:page;page-break-after:always;margin-bottom:0}.card:last-child{break-after:auto}.card:nth-child(2n+1):not(:first-child){margin-top:12mm}.pecas .head{display:none}
  .lista{font-size:12.5pt;gap:4mm;max-width:none}.nota{font-size:10.5pt}}
 </style>
-<div class="capa"><div class="in"><img class="lg" src="${LOGO}" alt="Atlas Corretora de Seguros"><div class="selo">Dezembro sem susto</div><h1>Planejamento de <em>dezembro</em></h1><p>7 publicações: 4 artes, 2 carrosséis e 1 animação. O carro na estrada, a casa vazia nas férias e o ano que passou, com a Atlas conferindo o seguro antes.</p><img class="lone" src="${lone}" alt="Lone Mídia"></div></div>
-<section><div class="in"><h2>Como o mês <em>funciona</em></h2><p class="sub">Abre no dia 11 com a frase de vocês, “O maior presente que você pode dar é a segurança”, e volta a ela no Natal. As chamadas levam pro direct.</p>
-<div class="tres"><div><h3>14 a 18/12: <em>estrada</em></h3><p>Quem vai viajar de carro nas férias. Um carrossel leve com os “D” de dezembro, uma animação sobre guincho e assistência e, na sexta, o convite pra cotar ou revisar o seguro auto.</p></div><div><h3>21 a 25/12: <em>casa vazia</em></h3><p>No começo do verão, estreia o quadro fixo “Aviso antes do prejuízo”, com um cuidado simples antes de viajar. No dia 25, a homenagem de Natal, sem venda.</p></div><div><h3>28/12: <em>o ano que passou</em></h3><p>As frases que todo motorista falou em 2026, num carrossel bem-humorado pra mandar pra quem estava no carro junto.</p></div></div>
+<div class="capa"><div class="in"><img class="lg" src="${LOGO}" alt="Atlas Corretora de Seguros"><div class="selo">Dezembro sem susto</div><h1>Planejamento de <em>dezembro</em></h1><p>8 publicações: 4 artes, 2 carrosséis e 2 animações. O carro na estrada, a casa vazia nas férias e o ano que passou, com a Atlas conferindo o seguro antes.</p><img class="lone" src="${lone}" alt="Lone Mídia"></div></div>
+<section><div class="in"><h2>Como o mês <em>funciona</em></h2><p class="sub">Abre no dia 11 com a frase de vocês, “O maior presente que você pode dar é a segurança”, e volta a ela no Natal. As chamadas levam pro direct e pro link da bio.</p>
+<div class="tres"><div><h3>14 a 18/12: <em>estrada</em></h3><p>Quem vai viajar de carro nas férias. Um carrossel leve com os “D” de dezembro, uma animação sobre guincho e assistência e, na sexta, o convite pra cotar ou revisar o seguro auto.</p></div><div><h3>21 a 25/12: <em>casa vazia</em></h3><p>No começo do verão, estreia o quadro fixo “Aviso antes do prejuízo”, com a lista de cuidados na legenda. Na quarta, a venda direta do seguro residencial antes da viagem. No dia 25, a homenagem de Natal, sem venda.</p></div><div><h3>28/12: <em>o ano que passou</em></h3><p>As frases que todo motorista falou em 2026, num carrossel bem-humorado pra mandar pra quem estava no carro junto.</p></div></div>
 <div style="margin-top:32px"><div class="sem th"><div>Semana</div><div>Segunda</div><div>Quarta</div><div>Sexta</div></div>${linhas}</div></div></section>
 <section><div class="in"><div class="prev"><div class="fone"><div class="ig"><div class="av"><img src="${LOGO}" alt=""></div><div><b>__atlas.corretora</b><span>Atlas Corretora de Seguros<br>O seu mundo em segurança!</span></div></div><div class="grid">${[...PECAS].reverse().map(p=>art(p.n,'g')).join('')}${ANT.map(n=>art(n,'g')).join('')}</div></div>
 <div><h2>Prévia do <em>feed</em></h2><p class="sub">O perfil no fim do mês, do mais novo pro mais antigo. Em cinza, o que já está no ar.</p><div class="regras">
 <div><b>A marca continua, o feed se organiza</b><p>O azul, o branco, a letra serifada e o selo da Atlas ficam. O que muda é a ordem: cada dia da semana tem a sua cara.</p></div>
-<div><b>Segunda clara, sexta azul</b><p>Segunda é dia de conteúdo leve, em fundo claro. Sexta é dia de chamar pra cotar, em azul profundo. A quarta usa foto de estrada.</p></div>
+<div><b>Segunda clara, sexta azul</b><p>Segunda é dia de conteúdo leve, em fundo claro. Sexta é dia de chamar pra cotar, em azul profundo. A quarta é animação sobre foto real.</p></div>
 <div><b>O fim da frase em itálico azul</b><p>No lugar da tarja em todas as artes. A frase fica mais leve e o perfil, mais reconhecível de longe.</p></div>
 <div><b>Selo e rodapé sempre no mesmo lugar</b><p>Selo da Atlas no alto à esquerda, o tema do mês à direita e, embaixo, a chamada e o @.</p></div>
 <div><b>Fotos de situação real</b><p>Estrada, presente, registro de água: a cena de quem está lendo, sem ícone 3D.</p></div></div>
 <p class="nota">As imagens são protótipos com fotos de banco. O designer finaliza cada arte.</p></div></div></div></section>
-<section class="pecas"><div class="in"><div class="head"><h2>As 7 <em>publicações</em></h2><p class="sub">Arte, objetivo e texto de cada uma.</p></div><div class="cards">${cards}</div></div></section>
+<section class="pecas"><div class="in"><div class="head"><h2>As 8 <em>publicações</em></h2><p class="sub">Arte, objetivo e texto de cada uma.</p></div><div class="cards">${cards}</div></div></section>
 <section><div class="in"><h2>O que precisamos <em>de vocês</em></h2><p class="sub">A primeira publicação é na sexta, 11/12.</p><ul class="lista">
 <li><span>Aprovação do visual e dos textos. A arte do dia 11 precisa do OK até quinta, 10/12.</span></li>
 <li><span>A condição especial de dezembro. Se a cesta de Natal pra quem fechar o seguro em dezembro vale de novo este ano, ela entra na arte do dia 11.</span></li>
 <li><span>O logo em arquivo grande (PDF, SVG ou PNG em alta). O que temos é pequeno pro feed novo.</span></li>
-<li><span>Quem responde o direct de 24/12 a 01/01, já que todas as chamadas levam pra lá.</span></li>
+<li><span>Quem responde o direct de 24/12 a 01/01, e se o link da bio (linktr.ee/atlascorretora) leva direto pra cotação.</span></li>
 <li><span>Se podemos arquivar a arte da Black Week que saiu com “até 50%” no seguro empresarial. A condição era de até 15%.</span></li></ul>
 <p class="nota">No dia 30/12, véspera do Réveillon, a mensagem de fim de ano vai nos stories.</p></div></section>`;
 const base='2026-12-09-planejamento-dezembro';

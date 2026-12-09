@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-09 — Rodada 2 de PH no planejamento
+
+Três ajustes de PH. "Leia a legenda" liberado na casa vazia (21/12), com a lista de cuidados na legenda. Mais venda direta: o 23/12 volta como animação do seguro residencial antes da viagem, e o feed vai a 8 peças (vendas: 11, 16, 18, 23). CTAs novos: "Chame a Atlas no direct", "Fale com a Atlas pelo direct" e "Clique no link da bio". PADROES, context, briefing do plugin, copy e PDF atualizados.
+
 ## 2026-12-09 — Documento de dezembro com prévia do feed (portão 3)
 
 PH: *"bora fazer o planejamento deles"*. Feito o [PDF](apresentacoes/2026-12-09-planejamento-dezembro.pdf) (8 páginas, A4 deitado): capa, como o mês funciona, prévia do feed (7 peças novas + 2 já no ar em cinza), peças 2 por página e o que precisamos. A identidade "papel e marinho" saiu desenhada: segunda papel frio (#ECEFF1) com Bodoni, sexta marinho (#06263F) com azul-claro (#4FA3FF), quarta foto de estrada, fim da headline em itálico azul, selo e rodapé fixos, sem âmbar (é da Mestre). Fotos de banco CC0/CC BY do Wikimedia Commons ([créditos](identidade/CREDITOS.md)). O logo é o JPG de 225 px da Downloads, por isso o vetor entrou no "o que precisamos". Gerador em `apresentacoes/2026-12-planejamento/` (pecas.mjs + artes.mjs + doc.mjs).

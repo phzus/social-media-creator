@@ -11,6 +11,11 @@
 - **25/12 usa a Headline B.** A Headline A fica só no 11/12.
 - **Nenhum CTA "comenta [algo]".** A Atlas não tem ManyChat pra responder no direct. O CTA é "chama no direct" ou "salva/manda pra alguém". No 28/12, o "Comenta qual foi a sua de 2026" virou "Manda pra quem estava no carro com você".
 
+**Rodada 2 de PH (09/12).** A fonte atual da copy é o `apresentacoes/2026-12-planejamento/pecas.mjs`.
+- CTAs: 11/12 "Chame a Atlas no direct" · 16/12 "Fale com a Atlas pelo direct" · 18/12 "Clique no link da bio" (legenda: "Clique no link da bio e faça sua cotação.") · 23/12 "Chame a Atlas no direct".
+- 21/12: o CTA da arte vira "Leia a legenda", e a legenda traz a lista (registro, tomada, fogão e forno, portas e janelas, lixo, alarme).
+- 23/12 volta como **animação de venda direta do residencial** (copy minha, PH revisa). Headline: "Vai viajar no Natal? Faça o seguro da casa *antes de sair.*" · apoio: "Cotação online, de qualquer lugar do Brasil." · telas: "Vai viajar no Natal?" / "A casa fica fechada por dias." / "Faça o seguro residencial antes de sair." / "Cotação online, de qualquer lugar do Brasil. Coberturas conforme a apólice." / "Chame a Atlas no direct." · legenda: "Mala pronta, presente embrulhado, estrada pela frente. E a casa fica fechada por alguns dias. Se ela ainda não tem seguro, vale resolver antes de sair: a cotação é online e a gente explica o que cada cobertura prevê na sua apólice. Chame a Atlas no direct."
+
 **Ajustes que eu tinha sugerido (resolvidos acima):**
 1. **16/12, roteiro 03–10s.** "Você pode contar com guincho e outras assistências, conforme a sua apólice" afirma primeiro e ressalva depois. Quem ouvir só o começo entende que tem guincho. Sugestão: "Guincho e outras assistências dependem do que está na sua apólice."
 2. **25/12, headline.** A Headline A repete palavra por palavra a arte de 11/12, duas semanas antes, e no feed as duas viram a mesma peça. Sugestão: 11/12 com a A e 25/12 com a B ("Neste Natal, celebramos o privilégio de *cuidar.*"). O conceito volta na legenda.
