@@ -164,6 +164,6 @@
 
 | Cliente | Calendário | Status |
 |---|---|---|
-| Araruama Tintas | [2026-12](../clients/araruama-tintas/estrategia/2026-12.md) | v1.1 validada. 🟡 sex 04 espera massa F-E e selador até qua 02, 15h; Bri-Lux até qui 03 pro vídeo de 09 |
+| Araruama Tintas | [2026-12](../clients/araruama-tintas/estrategia/2026-12.md) | v1.1 validada. 🟡 sex 04 espera massa F-E e selador até qua 02, 15h; Bri-Lux até qui 03 pro vídeo de 09 · 🎨 sex 18 arte feita (09/12, [arte](../clients/araruama-tintas/conteudo/artes/2026-12-18-parede-de-fora-desbotando-no-sol/)), PH revisa · imagens de IA de 09/12 reprovadas |
 | Maicom | [2026-12](../clients/maicom-minerais-unamar/estrategia/2026-12.md) | v1.1 validada. 🟡 preço do piso até qua 02, 15h (sex 04) |
 | Dijana | [2026-12](../clients/dijana-materiais-construcao/estrategia/2026-12.md) | v1.1 validada. 🟡 telha até qua 02, 15h (sex 04); 07 depende do Igor conferir a frase técnica |

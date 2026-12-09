@@ -1,5 +1,7 @@
 # Imagens geradas por IA pra Araruama Tintas (PH, 09/12/2026)
 
+> ❌ **PH reprovou todas** (09/12): *"estão todos desaprovados então"*. Não usar.
+
 PH: *"Algumas imagens foram geradas para araruama tintas, a gente pode provavelmente tacar umas artes pra ele, oq acha?"* Arquivos em [2026-12-09-imagens-ia/](2026-12-09-imagens-ia/).
 
 | # | Imagem | Leitura da Lone |

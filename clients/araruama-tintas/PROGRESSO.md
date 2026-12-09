@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Araruama Tintas. Topo = mais recente. Entrada p
 
 ---
 
+## 2026-12-09 — Arte da sex 18/12 (parede de fora no sol)
+
+PH reprovou as 4 imagens de IA (*"estão todos desaprovados então, me dá uma arte de sexta"*). A arte de 18/12 foi feita no molde das artes da conta: fundo azul, catavento nos cantos, tarjas de título, cards com preço em pílula rosa, etiqueta bege e a barra de endereço + WhatsApp recortada da arte do Lava Fácil. As latas são as mesmas das artes da loja de abril (Emborrachada 6 em 1 18L e Sol & Chuva Acrílico Total 18L). A copy é a v1.1 validada: R$ 530,00 / R$ 590,00 em 12x e R$ 600,00 / R$ 670,00 em 12x, preço do site, com "Valores sujeitos a confirmação na loja". Arquivo em [conteudo/artes/2026-12-18-parede-de-fora-desbotando-no-sol/](conteudo/artes/2026-12-18-parede-de-fora-desbotando-no-sol/). O Wanderson confere antes de publicar.
+
 ## 2026-12-09 — Imagens de IA recebidas (avaliação)
 
 PH mandou 4 imagens de IA com rascunhos de arte (Sol & Chuva e Decora). A leitura, imagem por imagem, está em [referencias/2026-12-09-imagens-ia.md](referencias/2026-12-09-imagens-ia.md). A nº 1 serve pra sex 18/12, com ressalva: é galão, e a oferta é o balde de 18L. As outras vão pro descarte ou pro banco de substitutos.
