@@ -56,7 +56,7 @@ A marca já existe e é boa: **azul-marinho + branco, serifada, monograma "A" e 
 
 **Nomenclatura da casa:** a Atlas chama **seguro de vida** de **planejamento familiar** (PH, 2026-08-24). O termo da casa manda na copy; "seguro de vida" entra uma vez por peça, como ponte pra quem procura pelo nome do produto. Detalhe e o alerta de hashtag em [PADROES §9](PADROES.md).
 
-**CTA:** um por peça, alternando entre **chama no direct**, **comenta [PALAVRA]** e **salva esse vídeo**. Numa conta de 172 seguidores, salvamento e comentário valem mais que clique — eles alimentam o alcance que a conta ainda não tem.
+**CTA:** um por peça, alternando entre **chama no direct** e **salva / manda pra alguém**. 🚫 Desde 09/12/2026, nada de "comenta [PALAVRA]" (sem ManyChat, ninguém responde). ⚠️ **A Atlas não grava vídeo (PH, 09/12/2026)**: quarta = motion flyer ou sem post; o pilar P1 abaixo depende de alguém gravar. Numa conta de 172 seguidores, salvamento e comentário valem mais que clique — eles alimentam o alcance que a conta ainda não tem.
 
 ---
 

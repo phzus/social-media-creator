@@ -58,7 +58,7 @@
 | Veneza | Combo base baú + colchão 5% | 🔒 | Regra do 5% com Pix |
 | Celmapel | Vídeo "Fecha Mês" com locução | 🔒 | Produtos e locutor |
 | Atlas | Carrossel 2 slides "Quer mais tranquilidade em todos os lados da sua vida?" (PH 07/12) | ✍️ [v1](../clients/atlas-corretora/conteudo/posts/2026-12-11-mais-tranquilidade-em-todos-os-lados.md) | data (sugerida sex 11/12) · estilo da mão |
-| Atlas | **360 de dezembro** (PH 09/12): campanha "o maior presente é a segurança" + estrada + casa vazia + "Assim soou o seu 2026" | ✅ [direção](../clients/atlas-corretora/estrategia/2026-12.md) aprovada por PH 09/12 · ✍️ [briefing pro plugin](../clients/atlas-corretora/estrategia/2026-12-contexto-para-copy.md) | ✍️ [copy do plugin](../clients/atlas-corretora/conteudo/posts/2026-12-copy-dezembro-plugin.md) conferida 09/12, 3 ajustes pra PH decidir · sex 11 precisa de copy até qui 10 · OQ #21–24 · portão 3 (feed papel e marinho) |
+| Atlas | **360 de dezembro** (PH 09/12): campanha "o maior presente é a segurança" + estrada + casa vazia + "Assim soou o seu 2026" | ✅ [direção](../clients/atlas-corretora/estrategia/2026-12.md) aprovada por PH 09/12 · ✍️ [briefing pro plugin](../clients/atlas-corretora/estrategia/2026-12-contexto-para-copy.md) | ✍️ [copy do plugin](../clients/atlas-corretora/conteudo/posts/2026-12-copy-dezembro-plugin.md) conferida e ajustada 09/12 (sem vídeo: 16 em motion, 23 fora; sem "comenta") · sex 11 precisa de copy até qui 10 · OQ #21–24 · portão 3 (feed papel e marinho) |
 | Araruama Tintas | Roteiros educativos de aplicação | ⬜ | Roteiros |
 | BodySkin | Campanha 50+ | 🔒 | RT, aberto desde julho |
 | CRB | Slogan com 3 ou 4 opções | ⬜ | Escrever |

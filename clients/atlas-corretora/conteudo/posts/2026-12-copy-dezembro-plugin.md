@@ -6,7 +6,12 @@
 
 **Passou:** nenhuma cobertura afirmada seca, nenhum número, seguradora, desconto ou prazo inventado. A cesta só aparece na versão [SE CONFIRMADO]. Não há hashtag regional, criança, acidente ou "a Atlas oferece". Os 25/12 vão sem CTA. Os CTAs estão em rodízio, um por peça, e a acentuação está correta, sem PT-PT.
 
-**Ajustes sugeridos (decisão de PH):**
+**Decisões de PH (09/12):**
+- **A Atlas não grava vídeo.** O 16/12 sai como motion com o TEXTO NA TELA (a fala do roteiro não é usada) e o 23/12 sai do feed.
+- **25/12 usa a Headline B.** A Headline A fica só no 11/12.
+- **Nenhum CTA "comenta [algo]".** A Atlas não tem ManyChat pra responder no direct. O CTA é "chama no direct" ou "salva/manda pra alguém". No 28/12, o "Comenta qual foi a sua de 2026" virou "Manda pra quem estava no carro com você".
+
+**Ajustes que eu tinha sugerido (resolvidos acima):**
 1. **16/12, roteiro 03–10s.** "Você pode contar com guincho e outras assistências, conforme a sua apólice" afirma primeiro e ressalva depois. Quem ouvir só o começo entende que tem guincho. Sugestão: "Guincho e outras assistências dependem do que está na sua apólice."
 2. **25/12, headline.** A Headline A repete palavra por palavra a arte de 11/12, duas semanas antes, e no feed as duas viram a mesma peça. Sugestão: 11/12 com a A e 25/12 com a B ("Neste Natal, celebramos o privilégio de *cuidar.*"). O conceito volta na legenda.
 3. **23/12, operação.** "Comenta CASA" só funciona se alguém da Atlas mandar a lista no direct entre 23 e 24/12. Isso entra na pergunta de quem grava.
@@ -219,7 +224,7 @@ Antes de sair, chama a gente no direct que a gente confere a sua apólice.
 
 #AtlasCorretora #DezembroSemSusto #SeguroAuto #ViagemDeCarro
 
-**Observação interna:** caso não haja gravação, utilizar os textos na tela em formato de motion. Manter a ressalva sobre a apólice.
+**✅ DECIDIDO (PH 09/12): sai como motion com o TEXTO NA TELA, porque a Atlas não grava.** Observação interna original: caso não haja gravação, utilizar os textos na tela em formato de motion. Manter a ressalva sobre a apólice.
 
 ---
 
@@ -310,7 +315,7 @@ Salva pra conferir antes de viajar.
 ## 23/12 — QUARTA-FEIRA
 ### Vídeo curto | Casa nas férias
 
-**PUBLICAÇÃO OPCIONAL**
+**🚫 FORA DO FEED (PH 09/12): a Atlas não grava vídeo e não tem como responder o "comenta CASA". A lista pode virar stories se PH quiser.**
 
 **HEADLINE A**
 
@@ -400,7 +405,7 @@ Uma ótima viagem e boas festas! 💙
 O maior presente que você
 pode dar é *a segurança.*
 
-**HEADLINE B**
+**HEADLINE B ✅ (escolhida, PH 09/12)**
 
 Neste Natal, celebramos
 o privilégio de *cuidar.*
@@ -489,7 +494,9 @@ O caminho alternativo
 
 Que 2027 seja de estrada tranquila.
 
-Comenta qual foi a sua de 2026.
+Manda pra quem estava no carro com você.
+
+*(ajustado 09/12: era "Comenta qual foi a sua de 2026"; a Atlas não tem como responder comentário)*
 
 **LEGENDA**
 
@@ -499,7 +506,7 @@ Faz parte da vida de quem dirige.
 
 Para quem vai pegar a estrada no Réveillon, desejamos uma boa viagem. E que em 2027 não faltem bons destinos e boas histórias para contar.
 
-Comenta qual foi a sua de 2026.
+Manda pra quem estava no carro com você.
 
 #AtlasCorretora #Retrospectiva2026 #VidaDeMotorista #DezembroSemSusto
 
@@ -509,12 +516,12 @@ Comenta qual foi a sua de 2026.
 
 ## OBSERVAÇÕES PARA PRODUÇÃO
 
-- Priorizar as headlines A.
+- Priorizar as headlines A (exceto 25/12, que usa a B).
 - Aprovar a peça de abertura até 10/12.
 - Validar a condição especial de dezembro antes da publicação.
 - Utilizar a versão com cesta de Natal somente se confirmada.
 - Manter as ressalvas de cobertura e assistência conforme a apólice.
-- Confirmar a gravação opcional de 23/12.
+- 23/12 fora do feed; 16/12 em motion (a Atlas não grava).
 - Não acrescentar promessas comerciais, descontos ou prazos não confirmados.
 - Não utilizar hashtags regionais.
 

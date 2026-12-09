@@ -54,8 +54,8 @@ O conceito da própria corretora abre o mês e volta no Natal: "O maior presente
   - a dor dita com as palavras de quem sente.
 - **CTA em rodízio** (um por peça):
   - "chama no direct" (venda);
-  - "comenta [PALAVRA]" (alcance);
-  - "salva pra conferir antes de viajar" (alcance).
+  - "salva pra conferir antes de viajar" ou "manda pra quem…" (alcance).
+  - Nunca "comenta [algo]": ninguém responde comentário.
   Sem hashtag regional: atende o Brasil todo.
 - **Já usado pela conta** (não repetir o ângulo):
   - franquia (31/08);

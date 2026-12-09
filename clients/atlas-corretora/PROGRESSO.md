@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-09 — Decisões de PH na copy de dezembro
+
+A Atlas não grava vídeo: o 16/12 vira motion com o texto na tela e o 23/12 sai do feed. O 25/12 usa a headline B. Sem ManyChat, fica proibido CTA "comenta [algo]" (PADROES §CTA e context atualizados); no 28/12, "comenta qual foi a sua" virou "manda pra quem estava no carro com você". Feed de dezembro: 7 peças.
+
 ## 2026-12-09 — Copy de dezembro recebida do plugin + conferência (portão 2)
 
 PH rodou o plugin com o briefing e mandou as 8 peças. Salvas sem alteração em [conteudo/posts/2026-12-copy-dezembro-plugin.md](conteudo/posts/2026-12-copy-dezembro-plugin.md), com a conferência no topo. Nenhuma trava quebrada. Três ajustes sugeridos pra PH decidir: no roteiro de 16/12, a ressalva vem depois do "pode contar com guincho"; a headline A de 25/12 repete a de 11/12; o "comenta CASA" de 23/12 depende de alguém mandar a lista no direct. A sex 11 sai com "condição especial" até a cesta ser confirmada.

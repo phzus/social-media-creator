@@ -83,7 +83,9 @@ Seguro se vende por confiança, então P3 é o pilar que mais converte. Também 
 
 ## 5. CTA — um por peça, em rodízio
 
-- ✅ **Chama no direct** (conversão) · **comenta [PALAVRA]** (alcance) · **salva esse vídeo** (alcance + utilidade).
+- ✅ **Chama no direct** (conversão) · **salva** / **manda pra alguém** (alcance + utilidade).
+- 🚫 **"Comenta [PALAVRA]" e qualquer CTA de comentário (PH, 2026-12-09):** a Atlas não tem ManyChat pra responder no direct, e o comentário fica sem resposta.
+- ⚠️ **A Atlas não grava vídeo (PH, 2026-12-09):** *"eles não fazem"*. A quarta vai de motion flyer, ou fica sem post. Roteiro com fala de pessoa só se a Atlas voltar a gravar.
 - ✅ Numa conta de 172 seguidores, **comentário e salvamento valem mais que clique** — eles compram o alcance que a conta ainda não tem. Peça de topo pede interação; peça de fundo pede conversa.
 - 🚫 Dois CTAs concorrendo na mesma peça.
 - 🚫 "Saiba mais", "entre em contato", "consulte-nos".
