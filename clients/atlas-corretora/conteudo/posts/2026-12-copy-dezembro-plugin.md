@@ -16,6 +16,15 @@
 - 21/12: o CTA da arte vira "Leia a legenda", e a legenda traz a lista (registro, tomada, fogão e forno, portas e janelas, lixo, alarme).
 - 23/12 volta como **animação de venda direta do residencial** (copy minha, PH revisa). Headline: "Vai viajar no Natal? Faça o seguro da casa *antes de sair.*" · apoio: "Cotação online, de qualquer lugar do Brasil." · telas: "Vai viajar no Natal?" / "A casa fica fechada por dias." / "Faça o seguro residencial antes de sair." / "Cotação online, de qualquer lugar do Brasil. Coberturas conforme a apólice." / "Chame a Atlas no direct." · legenda: "Mala pronta, presente embrulhado, estrada pela frente. E a casa fica fechada por alguns dias. Se ela ainda não tem seguro, vale resolver antes de sair: a cotação é online e a gente explica o que cada cobertura prevê na sua apólice. Chame a Atlas no direct."
 
+**Rodada 3 de PH (09/12): a peça do registro ficou "bem ruim".** O 21/12 vira peça de curiosidade:
+- headline: "Antes de viajar, tem uma coisa que muita gente *esquece de fechar.*"
+- apoio: "E não é a porta."
+- CTA: "Leia a legenda"
+- foto de porta, como pista falsa
+- a legenda abre com a revelação ("É o registro de água."), depois o porquê e a lista de cuidados.
+
+Copy minha, PH revisa. A fonte é o `pecas.mjs`.
+
 **Ajustes que eu tinha sugerido (resolvidos acima):**
 1. **16/12, roteiro 03–10s.** "Você pode contar com guincho e outras assistências, conforme a sua apólice" afirma primeiro e ressalva depois. Quem ouvir só o começo entende que tem guincho. Sugestão: "Guincho e outras assistências dependem do que está na sua apólice."
 2. **25/12, headline.** A Headline A repete palavra por palavra a arte de 11/12, duas semanas antes, e no feed as duas viram a mesma peça. Sugestão: 11/12 com a A e 25/12 com a B ("Neste Natal, celebramos o privilégio de *cuidar.*"). O conceito volta na legenda.

@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-09 — Rodada 3: 21/12 vira peça de curiosidade
+
+PH achou a peça do registro "bem ruim" e pediu curiosidade + "leia a legenda". Nova versão: "Antes de viajar, tem uma coisa que muita gente *esquece de fechar.*" / "E não é a porta." Foto de porta como pista falsa, e a legenda revela o registro de água e a lista. Artes, feed e PDF regerados.
+
 ## 2026-12-09 — Rodada 2 de PH no planejamento
 
 Três ajustes de PH. "Leia a legenda" liberado na casa vazia (21/12), com a lista de cuidados na legenda. Mais venda direta: o 23/12 volta como animação do seguro residencial antes da viagem, e o feed vai a 8 peças (vendas: 11, 16, 18, 23). CTAs novos: "Chame a Atlas no direct", "Fale com a Atlas pelo direct" e "Clique no link da bio". PADROES, context, briefing do plugin, copy e PDF atualizados.

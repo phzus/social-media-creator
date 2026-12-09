@@ -14,3 +14,4 @@ Usadas só nos protótipos do planejamento; o designer troca pela foto final.
 
 Logo: `logo-selo.png`, feito do `(Atlas logo)images.jpeg` da Downloads (225 px, ampliado; pedir o vetor à Atlas).
 | saindo.jpg | "Embarking on an adventure (Unsplash)" — Mantas Hesthaven | CC0 |
+| porta.jpg | "Wooden door (Unsplash)" — Daniel von Appen | CC0 |

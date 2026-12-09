@@ -70,7 +70,7 @@ h2{font-size:clamp(36px,4.6vw,54px);margin-bottom:10px}.sub{font-size:18px;color
 <div><b>Segunda clara, sexta azul</b><p>Segunda é dia de conteúdo leve, em fundo claro. Sexta é dia de chamar pra cotar, em azul profundo. A quarta é animação sobre foto real.</p></div>
 <div><b>O fim da frase em itálico azul</b><p>No lugar da tarja em todas as artes. A frase fica mais leve e o perfil, mais reconhecível de longe.</p></div>
 <div><b>Selo e rodapé sempre no mesmo lugar</b><p>Selo da Atlas no alto à esquerda, o tema do mês à direita e, embaixo, a chamada e o @.</p></div>
-<div><b>Fotos de situação real</b><p>Estrada, presente, registro de água: a cena de quem está lendo, sem ícone 3D.</p></div></div>
+<div><b>Fotos de situação real</b><p>Estrada, presente, a porta de casa: a cena de quem está lendo, sem ícone 3D.</p></div></div>
 <p class="nota">As imagens são protótipos com fotos de banco. O designer finaliza cada arte.</p></div></div></div></section>
 <section class="pecas"><div class="in"><div class="head"><h2>As 8 <em>publicações</em></h2><p class="sub">Arte, objetivo e texto de cada uma.</p></div><div class="cards">${cards}</div></div></section>
 <section><div class="in"><h2>O que precisamos <em>de vocês</em></h2><p class="sub">A primeira publicação é na sexta, 11/12.</p><ul class="lista">
