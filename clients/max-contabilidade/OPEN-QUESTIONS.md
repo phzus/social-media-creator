@@ -7,7 +7,12 @@ Atualizar assim que PH ou o cliente responderem. Resposta vira registro em [cont
 
 ---
 
-## 🔴 Novas (2026-12-09) — planejamento de janeiro ([direção](estrategia/2027-01.md) §9)
+## 🔴 Nova (2026-12-09) — planejamento de dezembro v2
+
+**(AX)** A Max atende pessoa física que aluga vários imóveis (21 e 23/12)? E MEI (28/12), bar, restaurante e pousada (30/12)? Se não atender PF, 21 e 23 trocam pela versão B. — *trava 21/12.* Retoma a OQ 16.
+**(AY)** Escritório confere, até 11/12: slides 2 a 4 de 11/12 (=AQ), critérios do aluguel (LC 214 × LC 227), slides 3 e 4 do MEI.
+
+## ⏸️ (2026-12-09) — planejamento de janeiro, pausado ([direção](estrategia/2027-01.md) §9)
 
 **Pra PH:** (AU) 01/01 (feriado) leva post? · (AV) os 4 ramos de janeiro fazem sentido? · (AW) a arte de localização de 04/01 vira fixado? · AB (motion na quarta) segue aberta.
 **Pro cliente:** quais ramos atendem (MEI, PF com imóveis de temporada, bar/restaurante/pousada, comércio, retoma a OQ 16) · conversa/conferência pra quem não é cliente · quem confere a regra (OQ 7). Horário de Unamar e número = AR/AS.

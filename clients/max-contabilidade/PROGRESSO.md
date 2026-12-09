@@ -4,6 +4,15 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-09 (2) — Planejamento de dezembro v2: "360", subnichos + localização, sem prévia e sem artes
+
+PH: *"o planejamento tem que ser de dezembro mesmo, bem 360, mas sem prévia de feed e sem fazer as artes"*. Janeiro ([2027-01](estrategia/2027-01.md)) fica pausado como base.
+
+- **[Direção v2](estrategia/2026-12.md):** 11 a 30/12, 8 peças (25/12 sem post). 14 a 18/12: desistência do Simples até 20/12 + arte de localização das duas unidades (14). 21 e 23/12: aluguel de temporada (Receita: PF só com mais de 3 imóveis E mais de R$ 240 mil/ano). 28/12: MEI (81 mil / 97.200 / acima, proporcional R$ 6.750). 30/12: bar, restaurante, quiosque e pousada (alíquota pelos 12 meses). 2 carrosséis, 3 motions, 3 artes, 5 de venda direta. CTA vai pro WhatsApp com as duas unidades.
+- **[Lote de copy v1.1](conteudo/2026-12-planejamento-dezembro-lote.md)** + [briefing do plugin](estrategia/2026-12-contexto-para-copy.md). Validador-copy aplicado: "imposto"→"alíquota" (30), "pessoa física" (23), "as duas coisas juntas" (21), "se resolve"→"confira" (14), datas absolutas, siglas traduzidas, fechos variados.
+- **[Documento do cliente](apresentacoes/2026-12-09-planejamento-dezembro.pdf)** (11 páginas, A4 deitado, sem prévia e sem arte): capa com as duas unidades, como o mês funciona, uma página por peça, o que precisamos. Gerador: `apresentacoes/2026-12-planejamento/gerar-doc.py` (Chrome headless, sem Playwright).
+- 🔒 Escritório confere regras (11, 21, 23, 28), ramos atendidos (OQ AX), horário/recesso (AR), número de Cabo Frio (AS, trava as artes), motion (AB).
+
 ## 2026-12-09 — Planejamento de janeiro/2027: direção v1 (portão 1), subnichos + localização
 
 Pedido de PH: "planejamento 360" atacando subnichos; WhatsApp de Unamar (22) 98811-2957; cliente quer localização nas peças.
