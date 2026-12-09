@@ -9,7 +9,7 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 lone = base64.b64encode((RAIZ / "shared/identidade-lone/lone-midia-logo-azul-preto.png").read_bytes()).decode()
 
 FECHO = ("Cabo Frio: R. Visconde do Rio Branco, 350, São Cristóvão · WhatsApp (22) 99856-6220\n"
-         "Unamar: Av. Independência, 6368, próx. à Madeireira Marbel · WhatsApp (22) 98811-2957\n"
+         "Unamar · WhatsApp (22) 98811-2957\n"
          "Max Contabilidade · desde 1996")
 
 SEMANAS = [
@@ -80,7 +80,7 @@ ul.l{{list-style:none;padding:0;margin:0;display:grid;gap:4mm;font-size:12pt;max
 </style></head><body>
 <section class="capa"><span class="k">Max Contabilidade · Cabo Frio e Unamar</span><h1>Planejamento de <i>dezembro</i></h1>
 <p>{len(pecas)} publicações de 11 a 30 de dezembro: {n_art} artes, {n_car} carrosséis e {n_vid} vídeos animados. Todas sobre imposto, e todas terminando numa conversa no WhatsApp.</p>
-<div class="uni"><div><b>Cabo Frio</b>R. Visconde do Rio Branco, 350, São Cristóvão<br>(22) 99856-6220</div><div><b>Unamar</b>Av. Independência, 6368, próx. à Madeireira Marbel<br>(22) 98811-2957</div></div>
+<div class="uni"><div><b>Cabo Frio</b>R. Visconde do Rio Branco, 350, São Cristóvão<br>(22) 99856-6220</div><div><b>Unamar</b>Cabo Frio<br>(22) 98811-2957</div></div>
 <img class="lone" src="data:image/png;base64,{lone}" alt="Lone Mídia"><span class="ver">Material para aprovação · 09/12/2026</span></section>
 <section><h2>Como o mês funciona</h2><p class="sub">Até o dia 18, o último prazo do ano: a desistência das escolhas do Simples de 2027, que termina no domingo, 20 de dezembro. Depois, os negócios que Cabo Frio tem de sobra: sorveteria, restaurante e bar, pousada e franquia. Toda peça leva as duas unidades, com endereço e WhatsApp.</p>
 <div class="tres"><div><b>Segunda</b><h3>Descobre</h3><p>Uma regra de imposto que o empresário precisa saber, dita de forma simples.</p></div><div><b>Quarta</b><h3>Vê</h3><p>Vídeo animado de 20 segundos, com texto e trilha, sem precisar gravar.</p></div><div><b>Sexta</b><h3>Fecha</h3><p>Um motivo pra chamar no WhatsApp agora: o prazo, o ramo, a unidade mais perto.</p></div></div>

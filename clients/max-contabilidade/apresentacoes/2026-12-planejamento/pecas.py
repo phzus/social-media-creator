@@ -4,10 +4,10 @@ PECAS = [
   "Mostrar as duas unidades e levar o empresário a chamar a mais perto.",
   "Texto da arte", [
    "<b>EMPRESA EM UNAMAR OU CABO FRIO? CONFIRA O IMPOSTO DE 2027 AQUI PERTO</b>",
-   "CABO FRIO · R. Visconde do Rio Branco, 350, São Cristóvão · (22) 99856-6220<br>UNAMAR · Av. Independência, 6368, próx. à Madeireira Marbel · (22) 98811-2957",
+   "CABO FRIO · R. Visconde do Rio Branco, 350, São Cristóvão · (22) 99856-6220<br>UNAMAR · (22) 98811-2957",
    "Chama no WhatsApp da unidade mais perto e conta o regime da sua empresa.",
    "Esta arte também pode ficar fixada no perfil, com o horário das duas unidades."],
-  "A Max atende em duas unidades, pra quem quer conferir o imposto da empresa antes da primeira nota de 2027:\n\n• Cabo Frio, no São Cristóvão\n• Unamar, na Av. Independência, perto da Madeireira Marbel\n\nEm 1º de janeiro, a CBS (contribuição federal nova) entra no lugar do PIS e da Cofins, e o efeito na guia depende do regime de cada empresa.\n\nChama no WhatsApp da unidade mais perto e conta o regime da sua empresa e o que ela vende."),
+  "A Max atende em duas unidades, pra quem quer conferir o imposto da empresa antes da primeira nota de 2027:\n\n• Cabo Frio, no São Cristóvão\n• Unamar, em Tamoios\n\nEm 1º de janeiro, a CBS (contribuição federal nova) entra no lugar do PIS e da Cofins, e o efeito na guia depende do regime de cada empresa.\n\nChama no WhatsApp da unidade mais perto e conta o regime da sua empresa e o que ela vende."),
  ("16/12", "quarta", "Vídeo animado", "Faltam 4 dias pra desistir da escolha do Simples",
   "Contagem até 20/12 pra quem pediu entrada no Simples ou escolheu pagar IBS e CBS fora do DAS.",
   "Telas do vídeo (20 segundos)", [
@@ -65,6 +65,7 @@ PECAS = [
 ]
 PRECISA = [
  ("Aprovação dos textos das 8 publicações.", "11/12"),
+ ("Endereço completo da unidade de Unamar, com um ponto de referência.", "11/12"),
  ("Horário de atendimento das duas unidades, e o horário de fim de ano (recesso e volta em janeiro).", "11/12"),
  ("Confirmar se o (22) 99856-6220 é o WhatsApp de Cabo Frio, e se cada número atende a sua região ou qualquer uma.", "11/12"),
  ("Quem confere a regra de cada publicação antes de ir ao ar, e em quanto tempo. As de 11, 21, 23, 28 e 30/12 precisam desse olhar.", "11/12"),

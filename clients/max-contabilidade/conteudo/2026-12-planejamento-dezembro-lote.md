@@ -7,7 +7,7 @@
 
 **Fecho de toda legenda (localização, pedido do cliente):**
 > Cabo Frio: R. Visconde do Rio Branco, 350, São Cristóvão · WhatsApp (22) 99856-6220
-> Unamar: Av. Independência, 6368, próx. à Madeireira Marbel · WhatsApp (22) 98811-2957
+> Unamar, Cabo Frio · WhatsApp (22) 98811-2957 🔒 endereço
 > Max Contabilidade · desde 1996
 
 🔴 **Cabo Frio (22) 99856-6220** aparece nas artes de 11, 14, 16, 21, 23, 28 e 30/12, e não só no fecho. Se não for WhatsApp público (OQ AS), **as artes travam**: sai só Unamar + "Cabo Frio, São Cristóvão". 🔒 O horário entra no fecho quando o cliente passar.
@@ -40,7 +40,7 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 
 **Apoio (um bloco por unidade):**
 > **CABO FRIO** · R. Visconde do Rio Branco, 350, São Cristóvão · (22) 99856-6220
-> **UNAMAR** · Av. Independência, 6368, próx. à Madeireira Marbel · (22) 98811-2957
+> **UNAMAR** · Cabo Frio · (22) 98811-2957 🔒 endereço
 
 **CTA:** Chama no WhatsApp da unidade mais perto e conta o regime da sua empresa.
 
@@ -48,7 +48,7 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 > A Max atende em duas unidades, pra quem quer conferir o imposto da empresa antes da primeira nota de 2027:
 >
 > • **Cabo Frio**, no São Cristóvão
-> • **Unamar**, na Av. Independência, perto da Madeireira Marbel
+> • **Unamar**, em Tamoios
 >
 > Em 1º de janeiro, a CBS (contribuição federal nova) entra no lugar do PIS e da Cofins, e o efeito na guia depende do regime de cada empresa.
 >

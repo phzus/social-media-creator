@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-09 — Correção: endereço de Unamar da Max era da Veneza
+
+Tirado de todos os arquivos da Max e do PDF; registrado na Veneza. [Detalhes](../clients/max-contabilidade/PROGRESSO.md).
+
 ## 2026-12-09 — Max: subnichos de dezembro trocados por PH (sorveteria, restaurante/gorjeta, pousada, franquia)
 
 Peças de 21 a 30/12 reescritas com regra e fonte do ramo, validadas, PDF refeito. [Detalhes](../clients/max-contabilidade/PROGRESSO.md).

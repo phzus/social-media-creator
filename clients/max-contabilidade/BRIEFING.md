@@ -21,7 +21,7 @@ Também não há diagnóstico de perfil — ninguém olhou ainda como a Max se c
 | Fundação | 1996 |
 | Cidade | Cabo Frio / RJ |
 | Instagram | ❓ não informado |
-| WhatsApp | ❓ não informado no briefing · Unamar: (22) 98811-2957, Av. Independência, 6368, próx. à Madeireira Marbel (PH, 09/12/2026) |
+| WhatsApp | ❓ não informado no briefing · Unamar: (22) 98811-2957 (PH, 09/12/2026), endereço a confirmar |
 | Endereço completo | ❓ não informado |
 | Responsável técnico (CRC) | ❓ não informado |
 

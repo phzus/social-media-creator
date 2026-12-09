@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-09 (4) — Correção: o endereço de Unamar era da Veneza
+
+PH: *"esse endereço em unamar é da veneza"*. A Av. Independência, 6368 (próx. à Madeireira Marbel) saiu de todos os arquivos da Max (context, BRIEFING, contatos, direções de dez e jan, lote, briefing do plugin e PDF) e foi pra Veneza (context + contatos). O telefone de Unamar (22) 98811-2957 fica. A OQ AR foi reaberta, e o PDF agora pede o endereço de Unamar. Nas peças, Unamar sai como "Unamar, Cabo Frio" + WhatsApp até o cliente passar o endereço.
+
 ## 2026-12-09 (3) — Dezembro v2.1: subnichos de PH (sorveteria, restaurante, pousada, franquia)
 
 PH: *"subnichos podem ser sobre restaurantes, donos de franquias, donos de açaiteria, sorveteria, essas paradas que tem muito em Cabo Frio, pode ser a parte de hotelaria tbm"*. Saíram o aluguel de temporada (21, 23) e o MEI (28).
@@ -43,7 +47,7 @@ Pedido de PH: "planejamento 360" atacando subnichos; WhatsApp de Unamar (22) 988
 - **[Direção](estrategia/2027-01.md):** 13 peças (01/01 depende de PH), uma semana por ramo: comércio e a primeira nota com CBS (+ arte de localização das duas unidades em 04/01), MEI que passou de R$ 81 mil, aluguel de temporada (Receita: PF só vira contribuinte com mais de 3 imóveis e mais de R$ 240 mil/ano), bar/restaurante/quiosque/pousada no faturamento do verão. 5 de venda direta, 1 carrossel, 4 quartas em motion (OQ AB).
 - **Correção:** a opção pelo Simples de 2027 fechou em 15/10/2026. Janeiro não tem "último prazo do Simples" pra empresa, só o efeito da escolha. Janela do SIMEI em janeiro sem fonte oficial.
 - **Fora:** clínica/estética (fevereiro, se atender saúde), nanoempreendedor, salão parceiro, passeio de barco, teto novo do MEI, qualquer "redução de X%".
-- **Unamar** registrada em context, BRIEFING e contatos; endereço chegou no mesmo dia (Av. Independência, 6368, próx. à Madeireira Marbel). 🔒 Horário, segmentos atendidos (OQ 16) e validação técnica (OQ 7). Perguntas novas: OQ AU a AW.
+- **Unamar** registrada em context, BRIEFING e contatos; endereço que chegou no mesmo dia era da Veneza (corrigido, ver entrada de 09/12 (4)). 🔒 Horário, segmentos atendidos (OQ 16) e validação técnica (OQ 7). Perguntas novas: OQ AU a AW.
 
 ## 2026-12-07 — Seg 07/12: carrossel "o que muda no imposto em 1º de janeiro", regime por regime (v1.0)
 

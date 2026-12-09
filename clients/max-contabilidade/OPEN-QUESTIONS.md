@@ -25,7 +25,7 @@ Atualizar assim que PH ou o cliente responderem. Resposta vira registro em [cont
 ## 🔴 Nova (2026-12-09) — unidade de Unamar e localização
 
 PH: WhatsApp de Unamar é **(22) 98811-2957** e o cliente quer a localização nas peças.
-- **(AR)** ~~Endereço~~ ✅ **2026-12-09 (PH):** Av. Independência, 6368, Unamar, Cabo Frio/RJ (próx. à Madeireira Marbel). Falta só o **horário** de Unamar.
+- **(AR)** 🔴 **Endereço e horário de Unamar.** O endereço que entrou em 09/12 (Av. Independência, 6368, próx. à Madeireira Marbel) **é da Veneza**, não da Max (PH, 09/12). Reaberto.
 - **(AS)** O (22) 99856-6220 é o WhatsApp da sede em Cabo Frio? Os dois números atendem qualquer empresa, ou cada um a sua região?
 - **(AT)** As duas unidades fazem os mesmos serviços?
 
