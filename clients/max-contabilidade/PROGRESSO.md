@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-09 (7) — Arte de 16/12 refeita no molde do último post
+
+PH reprovou a 1ª versão e mandou o print do último post da Max: carrossel "Sua empresa pode sentir as mudanças tributárias em 2027!", com o dono recortado na frente da estante azulada, linha de gráfico luminosa, logo no canto superior direito, névoa azul-clara embaixo, título branco em tarja marinho, apoio em tarja azul média e pílula de CTA translúcida. A v2 segue esse molde. O dono saiu de um frame sem legenda do vídeo 1 (40,5 s; é o único trecho limpo), recortado com o Vision do macOS. O rembg compilava OpenCV e travava. São 6 telas 9:16 com o mesmo fundo (no motion, só o texto troca), na mesma pasta.
+
 ## 2026-12-09 (6) — Arte do motion de 16/12 (faltam 4 dias) — ❌ REPROVADA por PH ("ficou uma merda")
 
 PH pediu só a arte do dia 16, no estilo do perfil, com imagens da própria Max. O conector do Drive não estava disponível nesta sessão, então as fotos saíram dos vídeos da Max gravados no escritório (`~/Downloads/(Max) Vídeos/`, frames tirados acima da legenda queimada), e a fachada saiu da arte de localização. Logo e barra de contato foram recortados das artes da Max. São 6 PNGs 1080×1920 (capa + telas 1 a 5 do lote), com texto dentro da área segura e o gerador junto, em [conteudo/artes/2026-12-16-motion-faltam-4-dias/](conteudo/artes/2026-12-16-motion-faltam-4-dias/). Por ser motion, falta animar. O estilo foi registrado em context.md. O 99856-6220 aparece na fachada como número da Max, mas continua sem confirmação de que é WhatsApp (OQ AS).
