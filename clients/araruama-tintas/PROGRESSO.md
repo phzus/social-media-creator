@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Araruama Tintas. Topo = mais recente. Entrada p
 
 ---
 
+## 2026-12-09 — Imagens de IA recebidas (avaliação)
+
+PH mandou 4 imagens de IA com rascunhos de arte (Sol & Chuva e Decora). A leitura, imagem por imagem, está em [referencias/2026-12-09-imagens-ia.md](referencias/2026-12-09-imagens-ia.md). A nº 1 serve pra sex 18/12, com ressalva: é galão, e a oferta é o balde de 18L. As outras vão pro descarte ou pro banco de substitutos.
+
 ## 2026-12-01 — Dezembro no formato varejo com substitutos (11 peças + 6 substitutos + 2 roteiros)
 
 Pedido de PH (prazo sex 04/12): calendário simples pra cliente com preço que varia, com post substituto pronto pra quando o preço não chega ([formato](../../shared/templates/calendario-varejo-com-substitutos.md)). [Plano](estrategia/2026-12.md):
