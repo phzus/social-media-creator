@@ -1,0 +1,15 @@
+# Fotos dos protótipos (Wikimedia Commons, baixadas em 09/12/2026)
+
+Usadas só nos protótipos do planejamento; o designer troca pela foto final.
+
+| Arquivo | Origem | Licença |
+|---|---|---|
+| presente.jpg | "Holiday Paper Gift Wrapping (Unsplash)" — Nathan Lemon | CC0 |
+| conversivel.jpg | "Red Mazda convertible driving on empty highway (Unsplash)" | CC0 |
+| estrada.jpg | "Evening car trip (Unsplash)" — Patrick Tomasso | CC0 |
+| volante.jpg | "Woman hand steering wheel (Unsplash)" — Daniela Cuevas | CC0 |
+| registro.jpg | "Water Pipe Shutoff Valve (54273678839)" — Flickr | CC BY 2.0 (atribuição) |
+| natal2.jpg | "It's beginning to feel a lot like christmas- (Unsplash)" — Anna Popović | CC0 |
+| congest.jpg | "Congestionamento em Taubaté 1" | CC0 |
+
+Logo: `logo-selo.png`, feito do `(Atlas logo)images.jpeg` da Downloads (225 px, ampliado; pedir o vetor à Atlas).

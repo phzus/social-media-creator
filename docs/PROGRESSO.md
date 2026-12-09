@@ -5,6 +5,11 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 ---
 
 
+
+## 2026-12-09 — Atlas: documento de dezembro com prévia do feed
+
+PDF de 8 páginas com a identidade "papel e marinho" em [clients/atlas-corretora/apresentacoes/2026-12-09-planejamento-dezembro.pdf](../clients/atlas-corretora/apresentacoes/2026-12-09-planejamento-dezembro.pdf). Gerador próprio em `apresentacoes/2026-12-planejamento/`.
+
 ## 2026-12-09 — Atlas: briefing de copy de dezembro pro plugin
 
 Direção de dezembro aprovada por PH; briefing das 8 peças em [clients/atlas-corretora/estrategia/2026-12-contexto-para-copy.md](../clients/atlas-corretora/estrategia/2026-12-contexto-para-copy.md). Aguardando as copies do plugin.
