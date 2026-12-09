@@ -4,6 +4,11 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+
+## 2026-12-09 — Atlas: briefing de copy de dezembro pro plugin
+
+Direção de dezembro aprovada por PH; briefing das 8 peças em [clients/atlas-corretora/estrategia/2026-12-contexto-para-copy.md](../clients/atlas-corretora/estrategia/2026-12-contexto-para-copy.md). Aguardando as copies do plugin.
+
 ## 2026-12-09 — Max: arte do motion de 16/12
 
 6 telas 9:16 (capa + telas 1 a 5) no estilo do perfil da Max, com fotos tiradas dos vídeos do escritório e da fachada, logo e barra de contato recortados das artes da Max. Ficam em clients/max-contabilidade/conteudo/artes/2026-12-16-motion-faltam-4-dias/, e falta animar.
