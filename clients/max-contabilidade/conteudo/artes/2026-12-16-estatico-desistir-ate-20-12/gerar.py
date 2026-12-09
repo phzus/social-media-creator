@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops, ImageEnhan
 
 S = '/private/tmp/claude-501/s/616165800280/scratchpad/max16'
 OUT = sys.argv[1]
-W, H = 1080, 1920
+W, H = 1080, 1350
 AV = '/System/Library/Fonts/Avenir Next.ttc'
 def F(size, w='bold'):
     return ImageFont.truetype(AV, size, index={'heavy': 8, 'bold': 0, 'demi': 2, 'medium': 5, 'regular': 7}[w])
@@ -14,12 +14,9 @@ FRAME = f'{S}/own/o_40.50.jpg'
 CUT = f'{S}/own/dono_recorte.png'
 ZOOM, DX, DY = 1.12, 40, -150   # dono um pouco maior e mais alto
 
+BOX = (190, 880, 190 + 1760, 880 + 2200)
 def place(im):
-    w, h = int(W * ZOOM), int(H * ZOOM)
-    im = im.resize((w, h), Image.LANCZOS)
-    c = Image.new(im.mode, (W, H), (0, 0, 0, 0) if im.mode == 'RGBA' else (0, 0, 0))
-    c.paste(im, ((W - w) // 2 + DX, DY), im if im.mode == 'RGBA' else None)
-    return c
+    return im.crop(BOX).resize((W, H), Image.LANCZOS)
 
 def grade(im, amount=1.0):
     """tom azul-petróleo do post de referência"""
@@ -31,7 +28,7 @@ def grade(im, amount=1.0):
 def chart_line(size):
     lay = Image.new('RGBA', size, (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
-    pts = [(-20, 1040), (90, 990), (170, 1010), (240, 880), (300, 930), (360, 640), (420, 760), (480, 540), (560, 600), (640, 300), (720, 470), (800, 420), (900, 520), (1100, 380)]
+    pts = [(-20, 700), (80, 660), (150, 675), (215, 560), (270, 600), (330, 380), (390, 470), (450, 300), (520, 340), (600, 150), (680, 300), (770, 260), (880, 340), (1100, 220)]
     glow = Image.new('RGBA', size, (0, 0, 0, 0))
     ImageDraw.Draw(glow).line(pts, fill=(120, 210, 255, 200), width=18, joint='curve')
     glow = glow.filter(ImageFilter.GaussianBlur(16))
@@ -43,9 +40,9 @@ def chart_line(size):
 def fog(c):
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
-    y0 = 960
+    y0 = 640
     for y in range(y0, H):
-        t = min((y - y0) / 600, 1)
+        t = min((y - y0) / 480, 1)
         a = int(250 * (t ** 1.15))
         d.line([(0, y), (W, y)], fill=(126, 178, 214, a))
     c.alpha_composite(lay)
@@ -53,12 +50,12 @@ def fog(c):
     L = Image.open(f'{S}/logo.png')
     L = L.resize((980, int(L.height * 980 / L.width)), Image.LANCZOS)
     L.putalpha(L.split()[3].point(lambda v: int(v * 0.10)))
-    c.alpha_composite(L, ((W - 980) // 2, 1420))
+    c.alpha_composite(L, ((W - 980) // 2, 1010))
 
 def logo(c):
     L = Image.open(f'{S}/logo.png')
     L = L.resize((250, int(L.height * 250 / L.width)), Image.LANCZOS)
-    c.alpha_composite(L, (W - 250 - 70, 255))
+    c.alpha_composite(L, (W - 250 - 60, 60))
 
 def box_text(c, y, lines, size, weight, fill, padx=34, pady=14, upper=True, tw=None):
     d = ImageDraw.Draw(c)
@@ -82,16 +79,16 @@ def box_text(c, y, lines, size, weight, fill, padx=34, pady=14, upper=True, tw=N
 
 def pill(c, y, text):
     d = ImageDraw.Draw(c)
-    f = F(50, 'heavy')
+    f = F(40, 'heavy')
     tw = d.textlength(text, font=f)
-    bw, bh = tw + 200, 104
+    bw, bh = tw + 180, 92
     x0 = (W - bw) / 2
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     ld = ImageDraw.Draw(lay)
     ld.rounded_rectangle((x0, y, x0 + bw, y + bh), radius=bh // 2, fill=(160, 200, 232, 215))
     c.alpha_composite(lay)
     d = ImageDraw.Draw(c)
-    d.text((x0 + 60, y + 18), text, font=f, fill='white')
+    d.text((x0 + 56, y + 18), text, font=f, fill='white')
     cx, cy, r = x0 + bw - 80, y + bh / 2, 30
     d.ellipse((cx - r, cy - r, cx + r, cy + r), outline='white', width=5)
     d.line((cx - 14, cy, cx + 13, cy), fill='white', width=6)
@@ -114,29 +111,26 @@ def base():
 
 BASE = base()
 
-def tela(name, kicker=None, head=None, sub=None, cta=None, head_size=104):
+def contato(c, y):
+    d = ImageDraw.Draw(c)
+    f = F(30, 'demi')
+    t = '(22) 99856-6220  ·  R. Visc. do Rio Branco, 350  ·  São Cristóvão, Cabo Frio'
+    d.text(((W - d.textlength(t, font=f)) / 2, y), t, font=f, fill=(255, 255, 255, 235))
+
+def estatico(name, kicker, head, sub, cta, head_size):
     c = BASE.copy()
-    blocks = []
-    y = 1060
-    # altura total pra ancorar o bloco antes de y 1490 (área segura)
-    def run(c, y, draw=True):
-        if kicker:
-            y = box_text(c if draw else c.copy(), y, kicker, 56, 'demi', None, pady=6) + 8
-        if head:
-            y = box_text(c if draw else c.copy(), y, head, head_size, 'bold', (30, 78, 122, 225)) + 30
-        if sub:
-            y = box_text(c if draw else c.copy(), y, sub, 46, 'regular', (62, 128, 186, 225), pady=10, padx=26) + 34
-        if cta:
-            pill(c if draw else c.copy(), y, cta); y += 104
-        return y
-    end = run(c.copy(), 0, draw=False)
-    y = max(990, 1490 - end)
-    run(c, y)
+    def run(c, y):
+        y = box_text(c, y, kicker, 50, 'demi', None, pady=6) + 6
+        y = box_text(c, y, head, head_size, 'bold', (30, 78, 122, 230)) + 24
+        y = box_text(c, y, sub, 36, 'regular', (62, 128, 186, 230), pady=10, padx=26) + 34
+        pill(c, y, cta); y += 104 + 26
+        contato(c, y); return y + 40
+    end = run(c.copy(), 0)
+    run(c, H - 60 - end)
     c.convert('RGB').save(f'{OUT}/{name}.png')
 
-tela('00-capa', kicker=['ESCOLHA DO SIMPLES DE 2027'], head=['FALTAM 4 DIAS'], head_size=124)
-tela('01-tela-1', head=['FALTAM 4 DIAS'], sub=['PRA DESISTIR DA ESCOLHA', 'DO SIMPLES DE 2027'], head_size=124)
-tela('02-tela-2', kicker=['PEDIU ENTRADA NO', 'SIMPLES PRA 2027?'], head=['OU ESCOLHEU PAGAR', 'IBS E CBS FORA DO DAS?'], sub=['OS IMPOSTOS NOVOS'], head_size=78)
-tela('03-tela-3', kicker=['DÁ PRA DESISTIR ATÉ'], head=['DOMINGO,', '20 DE DEZEMBRO'], head_size=100)
-tela('04-tela-4', kicker=['DEPOIS DESSA DATA,'], head=['A ESCOLHA', 'VALE PRA 2027'], sub=['CONFIRA A CONTA ATÉ DOMINGO, 20'], head_size=100)
-tela('05-tela-5', head=['MANDA "REVER"', 'NO WHATSAPP'], cta='(22) 99856-6220', head_size=100)
+estatico('2026-12-16-estatico-desistir-ate-20-12',
+    ['PEDIU ENTRADA NO SIMPLES PRA 2027?'],
+    ['DÁ PRA DESISTIR', 'ATÉ DOMINGO, 20/12!'],
+    ['DEPOIS DISSO, A ESCOLHA VALE PRA 2027 INTEIRO'],
+    'MANDA "REVER" NO WHATSAPP', 82)

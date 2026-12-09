@@ -58,6 +58,8 @@ WhatsApp (22) 99856-6220
 
 ## 16/12 (qua) · Motion 20 s · venda · faltam 4 dias
 
+> ⚠️ **09/12: virou arte estática 4:5 (PH, sem motion).** Na arte: "PEDIU ENTRADA NO SIMPLES PRA 2027?" / **DÁ PRA DESISTIR ATÉ DOMINGO, 20/12!** / "Depois disso, a escolha vale pra 2027 inteiro" / pílula MANDA "REVER" NO WHATSAPP / (22) 99856-6220 · R. Visc. do Rio Branco, 350 · São Cristóvão, Cabo Frio. A legenda abaixo continua valendo. Arquivo em [artes/2026-12-16-estatico-desistir-ate-20-12/](artes/2026-12-16-estatico-desistir-ate-20-12/). As telas abaixo ficam só como histórico.
+
 **Tela 1 (0 a 3 s):** **FALTAM 4 DIAS** / pra desistir da escolha do Simples de 2027
 **Tela 2 (3 a 7 s):** Pediu entrada no Simples pra 2027? Ou escolheu pagar IBS e CBS, os impostos novos, fora do DAS?
 **Tela 3 (7 a 11 s):** Dá pra desistir até **domingo, 20 de dezembro.**

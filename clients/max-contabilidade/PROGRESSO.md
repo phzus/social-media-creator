@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-09 (8) — Max sem motion; 16/12 virou arte estática de exemplo
+
+PH: *"eu não sabia que era motion, acho que pode ser sem eles. quero um exemplo de peça com uma peça pra semana que vem"*. A Max fica sem motion (OQ AB fechada) e as quartas 16, 23 e 30/12 viram arte estática. Fiz a de 16/12 em 4:5 no molde do último post: dono recortado, título "DÁ PRA DESISTIR ATÉ DOMINGO, 20/12!", pílula "MANDA REVER NO WHATSAPP" e linha de contato. A pasta do motion (v1 e v2) foi apagada e fica no git. As de 23 e 30 ainda precisam ser condensadas.
+
 ## 2026-12-09 (7) — Arte de 16/12 refeita no molde do último post
 
 PH reprovou a 1ª versão e mandou o print do último post da Max: carrossel "Sua empresa pode sentir as mudanças tributárias em 2027!", com o dono recortado na frente da estante azulada, linha de gráfico luminosa, logo no canto superior direito, névoa azul-clara embaixo, título branco em tarja marinho, apoio em tarja azul média e pílula de CTA translúcida. A v2 segue esse molde. O dono saiu de um frame sem legenda do vídeo 1 (40,5 s; é o único trecho limpo), recortado com o Vision do macOS. O rembg compilava OpenCV e travava. São 6 telas 9:16 com o mesmo fundo (no motion, só o texto troca), na mesma pasta.
