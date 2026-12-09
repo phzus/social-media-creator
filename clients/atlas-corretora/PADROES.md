@@ -84,7 +84,7 @@ Seguro se vende por confiança, então P3 é o pilar que mais converte. Também 
 ## 5. CTA — um por peça, em rodízio
 
 - ✅ **CTAs de conversão (PH, 2026-12-09):** "Chame a Atlas no direct" · "Fale com a Atlas pelo direct" · "Clique no link da bio" (o link é linktr.ee/atlascorretora, "faça sua cotação"). Alcance: "salva" / "manda pra alguém".
-- ✅ **"Leia a legenda" liberado em peça de aviso/educativa** (PH, 2026-12-09, casa vazia): a arte dá o gancho e a legenda traz a lista. Em peça de venda, a arte continua fechando sozinha.
+- ✅ **"Leia a legenda" / "Entenda mais na legenda" liberado em peça de aviso, dúvida ou educativa** (PH, 2026-12-09, casa vazia e carro quebrado na estrada): a arte dá o gancho e a legenda traz a lista. Em peça de venda, a arte continua fechando sozinha.
 - ⚠️ **Foto de carro não repete ângulo no mesmo feed (PH, 2026-12-09):** três fotos de dentro do carro pareciam a mesma peça. Alternar de dentro / de fora / do alto / detalhe (motor, pneu, porta-malas).
 - ⚠️ **Mais venda direta (PH, 2026-12-09):** *"sinto falta de peças com venda direta"*. Mês com só 2 vendas é pouco; mirar 3 ou mais, com quarta em animação de venda quando der.
 - 🚫 **"Comenta [PALAVRA]" e qualquer CTA de comentário (PH, 2026-12-09):** a Atlas não tem ManyChat pra responder no direct, e o comentário fica sem resposta.

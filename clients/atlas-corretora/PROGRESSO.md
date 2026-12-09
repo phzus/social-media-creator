@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-09 — Rodada 6: 16/12 com "Entenda mais na legenda"
+
+PH: o "carro no meio da estrada" (16/12) pode levar "entenda mais na legenda". O CTA da arte e a última tela da animação foram trocados. A legenda segue explicando a assistência e fecha com "fale com a Atlas pelo direct". A venda direta na arte fica em 11, 18 e 23.
+
 ## 2026-12-09 — Rodada 5: fotos de carro variadas
 
 PH: as fotos de carro estavam "muito iguais" e pareciam a mesma peça, porque 16, 18 e 28 eram todas de dentro do carro. Trocadas por ângulos diferentes: 16 = estrada no mato vista de cima, 18 = motor de capô aberto, 28 = rodovia engarrafada do alto. O 14 segue com o conversível. Regra pra próximos lotes: no mesmo feed, foto de carro com ângulo e enquadramento diferentes (de dentro, de fora, do alto, detalhe).
