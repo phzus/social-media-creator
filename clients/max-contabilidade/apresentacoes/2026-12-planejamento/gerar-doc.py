@@ -9,12 +9,11 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 lone = base64.b64encode((RAIZ / "shared/identidade-lone/lone-midia-logo-azul-preto.png").read_bytes()).decode()
 
 FECHO = ("Cabo Frio: R. Visconde do Rio Branco, 350, São Cristóvão · WhatsApp (22) 99856-6220\n"
-         "Unamar · WhatsApp (22) 98811-2957\n"
-         "Max Contabilidade · desde 1996")
+                  "Max Contabilidade · desde 1996")
 
 SEMANAS = [
     ("07 a 11/12", "O imposto novo, regime por regime", "07 · Arte: o que muda em 1º de janeiro", "09 · sem post", "11 · Carrossel"),
-    ("14 a 18/12", "Últimos dias pra rever a escolha do Simples", "14 · Arte: Cabo Frio e Unamar", "16 · Vídeo animado: faltam 4 dias", "18 · Arte: até domingo, 20/12"),
+    ("14 a 18/12", "Últimos dias pra rever a escolha do Simples", "14 · Arte: a Max no São Cristóvão", "16 · Vídeo animado: faltam 4 dias", "18 · Arte: até domingo, 20/12"),
     ("21 a 25/12", "Sorveteria e restaurante na temporada", "21 · Arte: sorvete saiu da substituição tributária", "23 · Vídeo animado: a gorjeta muda em 1º/01", "25 · sem post (Natal)"),
     ("28 a 30/12", "Pousada e franquia: a conta de 2027", "28 · Carrossel: pousada no Simples", "30 · Vídeo animado: franquia, o royalty não abate", "—"),
 ]
@@ -78,12 +77,12 @@ td{{width:23%;border-top:1px solid #ddd3c4;padding:3mm 3mm 3mm 0;vertical-align:
 .cols>div:last-child{{font-size:9.6pt;color:#333}}
 ul.l{{list-style:none;padding:0;margin:0;display:grid;gap:4mm;font-size:12pt;max-width:60em}}ul.l li{{padding-left:8mm;position:relative}}ul.l li:before{{content:"";position:absolute;left:0;top:1.2mm;width:3.5mm;height:3.5mm;border:1.5px solid #7a5a2e}}ul.l em{{font-style:normal;font-weight:600;color:#7a5a2e;white-space:nowrap}}
 </style></head><body>
-<section class="capa"><span class="k">Max Contabilidade · Cabo Frio e Unamar</span><h1>Planejamento de <i>dezembro</i></h1>
+<section class="capa"><span class="k">Max Contabilidade · Cabo Frio</span><h1>Planejamento de <i>dezembro</i></h1>
 <p>{len(pecas)} publicações de 11 a 30 de dezembro: {n_art} artes, {n_car} carrosséis e {n_vid} vídeos animados. Todas sobre imposto, e todas terminando numa conversa no WhatsApp.</p>
-<div class="uni"><div><b>Cabo Frio</b>R. Visconde do Rio Branco, 350, São Cristóvão<br>(22) 99856-6220</div><div><b>Unamar</b>Cabo Frio<br>(22) 98811-2957</div></div>
+<div class="uni"><div><b>Cabo Frio</b>R. Visconde do Rio Branco, 350, São Cristóvão<br>WhatsApp (22) 99856-6220</div></div>
 <img class="lone" src="data:image/png;base64,{lone}" alt="Lone Mídia"><span class="ver">Material para aprovação · 09/12/2026</span></section>
-<section><h2>Como o mês funciona</h2><p class="sub">Até o dia 18, o último prazo do ano: a desistência das escolhas do Simples de 2027, que termina no domingo, 20 de dezembro. Depois, os negócios que Cabo Frio tem de sobra: sorveteria, restaurante e bar, pousada e franquia. Toda peça leva as duas unidades, com endereço e WhatsApp.</p>
-<div class="tres"><div><b>Segunda</b><h3>Descobre</h3><p>Uma regra de imposto que o empresário precisa saber, dita de forma simples.</p></div><div><b>Quarta</b><h3>Vê</h3><p>Vídeo animado de 20 segundos, com texto e trilha, sem precisar gravar.</p></div><div><b>Sexta</b><h3>Fecha</h3><p>Um motivo pra chamar no WhatsApp agora: o prazo, o ramo, a unidade mais perto.</p></div></div>
+<section><h2>Como o mês funciona</h2><p class="sub">Até o dia 18, o último prazo do ano: a desistência das escolhas do Simples de 2027, que termina no domingo, 20 de dezembro. Depois, os negócios que Cabo Frio tem de sobra: sorveteria, restaurante e bar, pousada e franquia. Toda peça leva o endereço e o WhatsApp do escritório.</p>
+<div class="tres"><div><b>Segunda</b><h3>Descobre</h3><p>Uma regra de imposto que o empresário precisa saber, dita de forma simples.</p></div><div><b>Quarta</b><h3>Vê</h3><p>Vídeo animado de 20 segundos, com texto e trilha, sem precisar gravar.</p></div><div><b>Sexta</b><h3>Fecha</h3><p>Um motivo pra chamar no WhatsApp agora: o prazo ou a regra do seu ramo.</p></div></div>
 <table><tr><th>Tema da semana</th><th>Segunda</th><th>Quarta</th><th>Sexta</th></tr>{sem}</table></section>
 {''.join(pagina_peca(p) for p in pecas)}
 <section><h2>O que precisamos de vocês</h2><p class="sub">Com isso, as publicações saem nas datas.</p><ul class="l">{lista}</ul></section>

@@ -1,16 +1,15 @@
 # Lote de dezembro/2026 (11 a 30/12) — Max Contabilidade
 
-**Direção:** [estrategia/2026-12.md](../estrategia/2026-12.md) v2 · **Data:** 09/12/2026 · **Status:** v1.3 (subnichos de PH em 09/12: sorveteria, restaurante, pousada, franquia; validador-copy rodado duas vezes e aplicado), pra revisão de PH, **sem arte** (PH, 09/12).
+**Direção:** [estrategia/2026-12.md](../estrategia/2026-12.md) v2 · **Data:** 09/12/2026 · **Status:** v1.4 (09/12: a Max é **só Cabo Frio**, sem unidade em Unamar, PH) · antes v1.3 (subnichos de PH em 09/12: sorveteria, restaurante, pousada, franquia; validador-copy rodado duas vezes e aplicado), pra revisão de PH, **sem arte** (PH, 09/12).
 **Formato:** feed 4:5 (1080×1350). Motion em 9:16, 20 segundos, texto animado com trilha e sem locução.
 
-**Rodapé de toda arte:** Max Contabilidade · Cabo Frio · Unamar · desde 1996
+**Rodapé de toda arte:** Max Contabilidade · Cabo Frio · desde 1996
 
-**Fecho de toda legenda (localização, pedido do cliente):**
+**Fecho de toda legenda (localização):**
 > Cabo Frio: R. Visconde do Rio Branco, 350, São Cristóvão · WhatsApp (22) 99856-6220
-> Unamar, Cabo Frio · WhatsApp (22) 98811-2957 🔒 endereço
 > Max Contabilidade · desde 1996
 
-🔴 **Cabo Frio (22) 99856-6220** aparece nas artes de 11, 14, 16, 21, 23, 28 e 30/12, e não só no fecho. Se não for WhatsApp público (OQ AS), **as artes travam**: sai só Unamar + "Cabo Frio, São Cristóvão". 🔒 O horário entra no fecho quando o cliente passar.
+🔴 **(22) 99856-6220** aparece nas artes de 11, 14, 16, 21, 23, 28 e 30/12, e não só no fecho. É o único número da Max (PH, 09/12: a Max é só Cabo Frio), mas nunca foi confirmado como WhatsApp (OQ AS). Se não for, **as artes travam**. 🔒 O horário entra no fecho quando o cliente passar.
 
 ---
 
@@ -22,7 +21,7 @@
 > **CADA REGIME PEDE UMA CONFERÊNCIA DIFERENTE ANTES DA PRIMEIRA NOTA DE 2027.**
 
 Chama no WhatsApp com o regime da sua empresa e o que ela vende, e a gente mostra o que muda no seu caso.
-Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
+WhatsApp (22) 99856-6220
 
 **Legenda:** a do arquivo de 07/12, com a penúltima linha trocada pelo CTA acima e o fecho pelo fecho de localização.
 
@@ -33,32 +32,27 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 ## 14/12 (seg) · Arte · venda + localização
 
 **Headline A:**
-> **EMPRESA EM UNAMAR OU CABO FRIO? CONFIRA O IMPOSTO DE 2027 AQUI PERTO**
+> **EMPRESA EM CABO FRIO? CONFIRA O IMPOSTO DE 2027 AQUI NO SÃO CRISTÓVÃO**
 
 **Headline B:**
-> **O IMPOSTO DE MUITA EMPRESA MUDA EM JANEIRO. A MAX ESTÁ EM CABO FRIO E EM UNAMAR**
+> **O IMPOSTO DE MUITA EMPRESA MUDA EM JANEIRO. A MAX FICA NO SÃO CRISTÓVÃO, EM CABO FRIO**
 
-**Apoio (um bloco por unidade):**
-> **CABO FRIO** · R. Visconde do Rio Branco, 350, São Cristóvão · (22) 99856-6220
-> **UNAMAR** · Cabo Frio · (22) 98811-2957 🔒 endereço
+**Apoio:** R. Visconde do Rio Branco, 350, São Cristóvão, Cabo Frio · WhatsApp (22) 99856-6220
 
-**CTA:** Chama no WhatsApp da unidade mais perto e conta o regime da sua empresa.
+**CTA:** Chama no WhatsApp e conta o regime da sua empresa.
 
 **Legenda:**
-> A Max atende em duas unidades, pra quem quer conferir o imposto da empresa antes da primeira nota de 2027:
->
-> • **Cabo Frio**, no São Cristóvão
-> • **Unamar**, em Tamoios
->
 > Em 1º de janeiro, a CBS (contribuição federal nova) entra no lugar do PIS e da Cofins, e o efeito na guia depende do regime de cada empresa.
 >
-> Chama no WhatsApp da unidade mais perto e conta o regime da sua empresa e o que ela vende.
+> Pra conferir o seu caso antes da primeira nota de 2027, a Max fica no São Cristóvão, na R. Visconde do Rio Branco, 350, em Cabo Frio.
+>
+> Chama no WhatsApp e conta o regime da sua empresa e o que ela vende.
 >
 > [fecho de localização]
 >
-> #CaboFrio #Unamar #Tamoios #ReformaTributária #Contabilidade
+> #CaboFrio #ReformaTributária #Contabilidade
 
-**Brief:** arte única que serve de **fixado** (venda + localização + horário). As duas unidades com o mesmo peso, e o nome do bairro como elemento mais forte de cada bloco. Foto real das fachadas, se o cliente mandar. Senão, só tipografia, sem mapa de banco de imagem. Espaço reservado pro horário 🔒.
+**Brief:** arte única que serve de **fixado** (venda + localização + horário). O bairro, SÃO CRISTÓVÃO, é o elemento mais forte depois da headline. Foto real da fachada, se o cliente mandar. Senão, só tipografia, sem mapa de banco de imagem. Espaço reservado pro horário 🔒.
 
 ---
 
@@ -68,7 +62,7 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 **Tela 2 (3 a 7 s):** Pediu entrada no Simples pra 2027? Ou escolheu pagar IBS e CBS, os impostos novos, fora do DAS?
 **Tela 3 (7 a 11 s):** Dá pra desistir até **domingo, 20 de dezembro.**
 **Tela 4 (11 a 15 s):** Depois dessa data, a escolha vale pra 2027. Confira a conta até domingo, 20.
-**Tela 5 (15 a 20 s):** Manda **REVER** no WhatsApp · Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
+**Tela 5 (15 a 20 s):** Manda **REVER** no WhatsApp · WhatsApp (22) 99856-6220
 
 **Capa:** FALTAM 4 DIAS · ESCOLHA DO SIMPLES DE 2027
 
@@ -82,7 +76,7 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 >
 > [fecho de localização]
 >
-> #SimplesNacional #ReformaTributária #CaboFrio #Unamar
+> #SimplesNacional #ReformaTributária #CaboFrio
 
 **Direção do motion:** a data é o elemento grande das telas 1 a 3, com o número de dias entrando primeiro. Trilha neutra, sem relógio nem bomba. Área segura do Reels.
 
@@ -105,13 +99,13 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 **Legenda:**
 > Se a sua empresa pediu entrada no Simples pra 2027, ou escolheu pagar IBS e CBS (os impostos novos sobre consumo) fora do DAS, sem comparar com os próprios números, as duas escolhas ainda podem ser desfeitas até domingo, 20 de dezembro. Como o dia 20 cai num domingo, chama a Max ainda nesta sexta, 18.
 >
-> Conta pra gente no WhatsApp da unidade mais perto o que a empresa vende e quanto faturou em 2026.
+> Conta pra gente no WhatsApp o que a empresa vende e quanto faturou em 2026.
 >
 > [fecho de localização]
 >
-> #SimplesNacional #ReformaTributária #CaboFrio #Unamar
+> #SimplesNacional #ReformaTributária #CaboFrio
 
-**Brief:** a data, 20 DE DEZEMBRO, em destaque na mesma posição da arte de 04/12. Sem ilustração. Rodapé com as duas unidades.
+**Brief:** a data, 20 DE DEZEMBRO, em destaque na mesma posição da arte de 04/12. Sem ilustração. Rodapé com endereço e WhatsApp.
 🔒 Se a Max atende no sábado, 19, ajustar "nesta sexta, 18".
 
 ---
@@ -128,7 +122,7 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 
 **CTA:** Revende sorvete? Chama no WhatsApp que a gente confere como essa venda está lançada.
 
-**Rodapé da arte:** Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
+**Rodapé da arte:** WhatsApp (22) 99856-6220
 
 **Aviso:** Regra do ICMS do RJ para sorvete. Açaí e preparados podem ter regra própria.
 
@@ -143,7 +137,7 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 >
 > [fecho de localização]
 >
-> #Sorveteria #Sorvete #SimplesNacional #CaboFrio #Unamar
+> #Sorveteria #Sorvete #SimplesNacional #CaboFrio
 
 **Brief:** arte tipográfica, "SORVETERIA" como selo do ramo no topo, números no rodapé. Sem foto de banco de imagem. Se tiver, foto real de balcão de sorveteria da região.
 **Alvo:** a regra é do sorvete. A açaiteria só entra quando também revende sorvete. Açaí puro fica pra outra peça, que depende de conferir o NCM da polpa.
@@ -157,7 +151,7 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 **Tela 2 (3 a 8 s):** No Simples Nacional, a gorjeta repassada **por inteiro** à equipe deixa de contar como faturamento da empresa.
 **Tela 3 (8 a 14 s):** As condições: gorjeta lançada na nota de consumo · registrada na carteira e no contracheque · repasse comprovado
 **Tela 4 (14 a 16 s):** Sem isso, ela continua no faturamento.
-**Tela 5 (16 a 20 s):** Manda **GORJETA** no WhatsApp · Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
+**Tela 5 (16 a 20 s):** Manda **GORJETA** no WhatsApp · WhatsApp (22) 99856-6220
 
 **Capa:** A GORJETA MUDA EM 1º DE JANEIRO DE 2027
 
@@ -220,7 +214,7 @@ Pousada que paga IBS e CBS (os impostos novos sobre consumo) dentro do DAS não 
 > **SEM SABER O QUE ENTRA NA DIÁRIA, A CONTA DA POUSADA NÃO FECHA.**
 
 Chama no WhatsApp com o número de quartos e o que vem incluído na sua diária.
-Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
+WhatsApp (22) 99856-6220
 
 **Legenda:**
 > Pra pousada e hotel no Simples Nacional, quatro regras pesam no imposto de 2027:
@@ -236,7 +230,7 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 >
 > [fecho de localização]
 >
-> #Pousada #Hotelaria #SimplesNacional #CaboFrio #Unamar
+> #Pousada #Hotelaria #SimplesNacional #CaboFrio
 
 **Brief:** slides 2 a 5 com o mesmo esqueleto (regra grande no topo, explicação embaixo). Sem foto de quarto de banco de imagem; se tiver, foto real de pousada da região. Nada de "40%".
 **Ângulo × 23/12:** o 23 fala da gorjeta no restaurante. Aqui ela é uma das quatro regras da diária.
@@ -250,7 +244,7 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 **Tela 2 (3 a 7 s):** Ser franqueado não impede o Simples Nacional. O que pesa é a atividade e o faturamento da unidade.
 **Tela 3 (7 a 11 s):** No Simples, a guia é calculada sobre o faturamento da unidade. **Royalty e taxa de franquia não abatem.**
 **Tela 4 (11 a 16 s):** Em **março de 2027** abre a janela pra escolher como pagar IBS e CBS, os impostos novos, a partir de julho.
-**Tela 5 (16 a 20 s):** Manda **FRANQUIA** no WhatsApp · Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
+**Tela 5 (16 a 20 s):** Manda **FRANQUIA** no WhatsApp · WhatsApp (22) 99856-6220
 
 **Capa:** FRANQUIA NO SIMPLES: O ROYALTY NÃO ABATE
 
@@ -267,7 +261,7 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 >
 > [fecho de localização]
 >
-> #Franquia #Franqueado #SimplesNacional #CaboFrio #Unamar
+> #Franquia #Franqueado #SimplesNacional #CaboFrio
 
 **Direção do motion:** tela 3 com "ROYALTY" riscado da conta. Sem número de carga e sem "paga menos por fora".
 **Base:** LC 123, art. 17 (sem vedação a franquia) e art. 18 (base = receita bruta) · [Res. CGSN 190/2026, art. 40-D](https://www.normaslegais.com.br/legislacao/Resolucao-cgsn-190-2026.htm) (janelas de setembro e março). 🔒 O escritório confere o fundo de propaganda e a janela de março.
@@ -297,5 +291,5 @@ Mantido: "no 1º semestre de 2027" (16/12) é a regra da opção de IBS e CBS fo
 - 🔴 OK do escritório: slides 2 a 4 de 11/12 (OQ AQ), sorvete fora da ST e o reflexo no PGDAS (21), leitura da CGSN 190 sobre gorjeta (23 e 28), Anexo III e slide 5 da pousada (28), royalty/fundo de propaganda e janela de março (30).
 - 🔒 A Max atende sorveteria/açaiteria, restaurante, pousada e franquia? (OQ AX)
 - ℹ️ **v1.1 → v1.2:** aluguel de temporada (21, 23) e MEI (28) saíram por pedido de PH. Correção da pesquisa: o teto do MEI de R$ 110 mil em 2027 **foi sancionado** (gov.br/MEMP, 21/10/2026). A v1.1 dizia que era projeto de lei.
-- 🔒 Horário das duas unidades e recesso (OQ AR). Número de Cabo Frio (OQ AS), que trava as artes.
+- 🔒 Horário e recesso (OQ AR). Número de Cabo Frio (OQ AS), que trava as artes.
 - 🔴 Motion nas quartas (OQ AB).

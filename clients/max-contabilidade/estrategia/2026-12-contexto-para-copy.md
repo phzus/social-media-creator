@@ -3,9 +3,7 @@ Você vai escrever a copy de dezembro (11 a 30/12) do Instagram de um escritóri
 Use o meu estilo de copy. O que está em INEGOCIÁVEL não muda. Ângulo, ritmo e gancho são livres.
 
 # O NEGÓCIO
-Max Contabilidade, desde 1996. Duas unidades:
-- Cabo Frio: R. Visconde do Rio Branco, 350, São Cristóvão · WhatsApp (22) 99856-6220
-- Unamar (Cabo Frio) · WhatsApp (22) 98811-2957 · endereço a confirmar, não inventar
+Max Contabilidade, desde 1996. Só uma unidade, em Cabo Frio: R. Visconde do Rio Branco, 350, São Cristóvão · WhatsApp (22) 99856-6220. Não tem unidade em Unamar.
 O cliente quer a localização nas peças.
 
 # PRA QUEM (e equilíbrio entre públicos)
@@ -34,7 +32,7 @@ Headline até cerca de 70 caracteres, em caixa alta. Apoio até 2 linhas ou 3 bu
 
 # AS PEÇAS
 11/12 sex · carrossel · todas · o que muda em 1º/01 no Simples, Presumido e Real (já escrito, só o CTA vai pro WhatsApp)
-14/12 seg · arte venda · região · as duas unidades, confira o imposto de 2027 perto
+14/12 seg · arte venda · região · a Max no São Cristóvão, confira o imposto de 2027 antes da primeira nota
 16/12 qua · motion venda · Simples · faltam 4 dias pra desistir da entrada no Simples ou do IBS e CBS fora do DAS (até 20/12)
 18/12 sex · arte venda · Simples · até domingo, 20/12, depois a escolha fica valendo
 21/12 seg · arte · açaiteria e sorveteria · no RJ o sorvete saiu da substituição tributária do ICMS em 03/2025 (Lei RJ 10.688/2025); no Simples muda como a venda é lançada; produzir na loja muda o enquadramento conforme a venda (balcão x embalado pra revenda)
@@ -43,7 +41,7 @@ Headline até cerca de 70 caracteres, em caixa alta. Apoio até 2 linhas ou 3 bu
 30/12 qua · motion venda · dono de franquia · franqueado pode ser do Simples (decide a atividade), no Simples o imposto sai do faturamento e royalty não abate, janela de março/2027 pra escolher IBS e CBS fora do DAS a partir de julho
 
 # ANTES DE ESCREVER
-Por que a pessoa para, o que ganha e por que age agora. Argumentos que precisam aparecer no lote: prazo real com data, a regra do ramo com fonte, o ramo do leitor no título, a unidade mais perto.
+Por que a pessoa para, o que ganha e por que age agora. Argumentos que precisam aparecer no lote: prazo real com data, a regra do ramo com fonte, o ramo do leitor no título, o endereço em Cabo Frio.
 
 # FORMATO DA RESPOSTA
 [data] HEADLINE A / HEADLINE B / APOIO / CTA / AVISO / SLIDES / TELAS DO MOTION / LEGENDA

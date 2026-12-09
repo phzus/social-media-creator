@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-09 (5) — Correção: a Max é só Cabo Frio (não tem Unamar)
+
+PH: *"Em unamar não tem nada na max, max é só cabo frio"*. Saíram de tudo da Max: a "unidade de Unamar", o (22) 98811-2957 e as "duas unidades" (context, BRIEFING, OQ, contatos, direção, lote v1.4, briefing do plugin e PDF). A arte de 14/12 virou "Empresa em Cabo Frio? Confira o imposto de 2027 aqui no São Cristóvão", e todo CTA vai só pro (22) 99856-6220, que ainda não foi confirmado como WhatsApp (OQ AS, e trava as artes). O pedido de "localização nas peças" veio junto com o número que não é da Max: o endereço de Cabo Frio fica nas peças, e PH confirma se o pedido era mesmo da Max. A direção de janeiro foi marcada com a correção.
+
 ## 2026-12-09 (4) — Correção: o endereço de Unamar era da Veneza
 
 PH: *"esse endereço em unamar é da veneza"*. A Av. Independência, 6368 (próx. à Madeireira Marbel) saiu de todos os arquivos da Max (context, BRIEFING, contatos, direções de dez e jan, lote, briefing do plugin e PDF) e foi pra Veneza (context + contatos). O telefone de Unamar (22) 98811-2957 fica. A OQ AR foi reaberta, e o PDF agora pede o endereço de Unamar. Nas peças, Unamar sai como "Unamar, Cabo Frio" + WhatsApp até o cliente passar o endereço.

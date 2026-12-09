@@ -20,16 +20,15 @@ Atualizar assim que PH ou o cliente responderem. Resposta vira registro em [cont
 ## ⏸️ (2026-12-09) — planejamento de janeiro, pausado ([direção](estrategia/2027-01.md) §9)
 
 **Pra PH:** (AU) 01/01 (feriado) leva post? · (AV) os 4 ramos de janeiro fazem sentido? · (AW) a arte de localização de 04/01 vira fixado? · AB (motion na quarta) segue aberta.
-**Pro cliente:** quais ramos atendem (MEI, PF com imóveis de temporada, bar/restaurante/pousada, comércio, retoma a OQ 16) · conversa/conferência pra quem não é cliente · quem confere a regra (OQ 7). Horário de Unamar e número = AR/AS.
+**Pro cliente:** quais ramos atendem (MEI, PF com imóveis de temporada, bar/restaurante/pousada, comércio, retoma a OQ 16) · conversa/conferência pra quem não é cliente · quem confere a regra (OQ 7). Horário e número = AR/AS.
 
-## 🔴 Nova (2026-12-09) — unidade de Unamar e localização
+## 🔴 Nova (2026-12-09) — contato e localização
 
-PH: WhatsApp de Unamar é **(22) 98811-2957** e o cliente quer a localização nas peças.
-- **(AR)** 🔴 **Endereço e horário de Unamar.** O endereço que entrou em 09/12 (Av. Independência, 6368, próx. à Madeireira Marbel) **é da Veneza**, não da Max (PH, 09/12). Reaberto.
-- **(AS)** O (22) 99856-6220 é o WhatsApp da sede em Cabo Frio? Os dois números atendem qualquer empresa, ou cada um a sua região?
-- **(AT)** As duas unidades fazem os mesmos serviços?
+~~Unidade de Unamar~~ ✅ **a Max é só Cabo Frio, não tem nada em Unamar** (PH, 09/12). O (22) 98811-2957 e o endereço da Av. Independência não são da Max. AT cai.
+- **(AR)** Horário de atendimento e recesso de fim de ano.
+- **(AS)** O (22) 99856-6220 é o WhatsApp que pode ir nas publicações?
 
-Texto pra mandar: *"Pessoal, pra eu colocar a localização nos posts: qual o endereço completo da unidade de Unamar, com um ponto de referência? E o 99856-6220 é o WhatsApp de Cabo Frio?"*
+Texto pra mandar: *"Pessoal, pra eu colocar o contato nos posts: o 99856-6220 é o WhatsApp de vocês? E qual o horário de atendimento, e o de fim de ano?"*
 
 ## 🔴 Nova (2026-12-07) — carrossel de seg 07/12 ([peça](conteudo/posts/2026-12-07-o-que-muda-no-imposto-em-1-de-janeiro-por-regime.md))
 

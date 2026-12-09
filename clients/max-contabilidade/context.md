@@ -90,10 +90,9 @@ Ainda sem identidade visual recebida (logo, paleta, tipografia). Nota de direç�
 
 | Unidade | Endereço | WhatsApp |
 |---|---|---|
-| Sede, Cabo Frio | R. Visc. do Rio Branco, 350, São Cristóvão · CEP 28909-540 ([contatos-clientes](../../shared/contatos-clientes.md)) | (22) 99856-6220 (nunca confirmado como número público, OQ AF) |
-| **Unamar** (Tamoios) | 🔒 endereço a confirmar (o de 09/12, Av. Independência 6368, era da Veneza: PH, 09/12) · horário 🔒 | **(22) 98811-2957** (PH, 09/12/2026) |
+| **Única unidade**, Cabo Frio | R. Visc. do Rio Branco, 350, São Cristóvão · CEP 28909-540 ([contatos-clientes](../../shared/contatos-clientes.md)) | (22) 99856-6220 (nunca confirmado como número público, OQ AF) |
 
-**O cliente quer a localização nas peças** (PH, 09/12/2026). Com duas unidades, CTA e legenda dizem de qual unidade é o número, ou trazem os dois.
+⚠️ **A Max é só Cabo Frio, não tem nada em Unamar** (PH, 09/12/2026). O "WhatsApp de Unamar (22) 98811-2957" e o endereço da Av. Independência que entraram no mesmo dia não são da Max (o endereço é da Veneza). Localização nas peças = o endereço do São Cristóvão.
 
 Resto a confirmar: ver [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
 

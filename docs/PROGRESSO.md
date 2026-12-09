@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-09 — Correção: a Max é só Cabo Frio
+
+Unamar (endereço e o 98811-2957) saiu de tudo da Max; PDF refeito. [Detalhes](../clients/max-contabilidade/PROGRESSO.md).
+
 ## 2026-12-09 — Correção: endereço de Unamar da Max era da Veneza
 
 Tirado de todos os arquivos da Max e do PDF; registrado na Veneza. [Detalhes](../clients/max-contabilidade/PROGRESSO.md).
