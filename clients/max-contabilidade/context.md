@@ -54,6 +54,10 @@ O cliente reprovou as peças que estavam na mesa e disse que a única semana com
 
 **Métrica que o cliente usa:** mensagem de lead (gente chamando o escritório querendo serviço). Curtida e comentário não contam. Toda peça precisa ter motivo pra mandar mensagem.
 
+### Subnichos (PH, 09/12/2026)
+
+PH quer o tributário atacando **negócios que tem muito em Cabo Frio**: restaurante e bar, açaiteria e sorveteria, dono de franquia e hotelaria/pousada. Cada peça entra pelo imposto **do ramo** (regra concreta do setor), nunca por tema fora do §0. Aluguel de temporada por pessoa física e MEI ficam como reserva, não como prioridade. Ramo atendido ainda não confirmado pelo escritório (OQ 16/AX).
+
 ## Pilares de conteúdo (proposta v1, ⏸️ SUSPENSA desde 2026-10-16, ver foco acima)
 
 | Pilar | Peso | O que é |

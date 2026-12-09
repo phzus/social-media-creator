@@ -9,8 +9,13 @@ Atualizar assim que PH ou o cliente responderem. Resposta vira registro em [cont
 
 ## 🔴 Nova (2026-12-09) — planejamento de dezembro v2
 
-**(AX)** A Max atende pessoa física que aluga vários imóveis (21 e 23/12)? E MEI (28/12), bar, restaurante e pousada (30/12)? Se não atender PF, 21 e 23 trocam pela versão B. — *trava 21/12.* Retoma a OQ 16.
-**(AY)** Escritório confere, até 11/12: slides 2 a 4 de 11/12 (=AQ), critérios do aluguel (LC 214 × LC 227), slides 3 e 4 do MEI.
+**(AX)** ~~PF com imóveis / MEI~~ (v2.1, PH 09/12): a Max atende **sorveteria/açaiteria (21/12), restaurante e bar (23/12), pousada e hotel (28/12) e franquia (30/12)**? Retoma a OQ 16.
+**(AY)** O escritório confere, até 11/12:
+- slides 2 a 4 de 11/12 (=AQ);
+- sorvete fora da ST e como a venda vai pro PGDAS-D (21);
+- leitura da CGSN 190 sobre gorjeta e a retenção de até 20% por convenção (23, 28);
+- Anexo III, regime de hotelaria e a gorjeta cobrada na diária × base do ISS (28);
+- fundo de propaganda e janela de março/2027 (30).
 
 ## ⏸️ (2026-12-09) — planejamento de janeiro, pausado ([direção](estrategia/2027-01.md) §9)
 

@@ -4,6 +4,29 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-09 (3) — Dezembro v2.1: subnichos de PH (sorveteria, restaurante, pousada, franquia)
+
+PH: *"subnichos podem ser sobre restaurantes, donos de franquias, donos de açaiteria, sorveteria, essas paradas que tem muito em Cabo Frio, pode ser a parte de hotelaria tbm"*. Saíram o aluguel de temporada (21, 23) e o MEI (28).
+
+- **21/12 arte:** o sorvete saiu da substituição tributária do ICMS no RJ (Lei RJ 10.688/2025, 19/03/2025). O alvo é quem vende sorvete, e o açaí puro fica de fora (NCM da polpa a conferir).
+- **23/12 motion:** a gorjeta repassada por inteiro sai do faturamento do Simples em 01/01/2027 (Res. CGSN 190/2026), com nota, carteira/contracheque e repasse comprovado. "Recuperar gorjeta passada" (STJ Tema 1.473) ficou fora.
+- **28/12 carrossel de 6 slides, pousada:**
+  - ISS no DAS (Anexo III);
+  - café da manhã na diária = base do ISS;
+  - gorjeta em 2027;
+  - o regime de hotelaria da reforma não vale no DAS.
+- **30/12 motion, franquia:**
+  - o franqueado pode ser do Simples;
+  - o royalty não abate;
+  - janela de março/2027.
+- **Pesquisa (09/12):** o teto do MEI de R$ 110 mil em 2027 **foi sancionado** (21/10/2026). A v1.1 e a direção de janeiro diziam "projeto de lei", e o erro foi corrigido nas duas.
+- **Validador (2ª rodada):**
+  - contradição da gorjeta no slide 3 × slide 4 da pousada;
+  - "o imposto sai do faturamento" → "a guia é calculada sobre o faturamento";
+  - alvo do sorvete estreitado;
+  - siglas traduzidas.
+- O PDF do cliente foi refeito. Contexto + memória: subnichos preferidos de PH.
+
 ## 2026-12-09 (2) — Planejamento de dezembro v2: "360", subnichos + localização, sem prévia e sem artes
 
 PH: *"o planejamento tem que ser de dezembro mesmo, bem 360, mas sem prévia de feed e sem fazer as artes"*. Janeiro ([2027-01](estrategia/2027-01.md)) fica pausado como base.

@@ -1,6 +1,6 @@
 # Lote de dezembro/2026 (11 a 30/12) — Max Contabilidade
 
-**Direção:** [estrategia/2026-12.md](../estrategia/2026-12.md) v2 · **Data:** 09/12/2026 · **Status:** v1.1 (validador-copy aplicado), pra revisão de PH, **sem arte** (PH, 09/12).
+**Direção:** [estrategia/2026-12.md](../estrategia/2026-12.md) v2 · **Data:** 09/12/2026 · **Status:** v1.3 (subnichos de PH em 09/12: sorveteria, restaurante, pousada, franquia; validador-copy rodado duas vezes e aplicado), pra revisão de PH, **sem arte** (PH, 09/12).
 **Formato:** feed 4:5 (1080×1350). Motion em 9:16, 20 segundos, texto animado com trilha e sem locução.
 
 **Rodapé de toda arte:** Max Contabilidade · Cabo Frio · Unamar · desde 1996
@@ -10,7 +10,7 @@
 > Unamar: Av. Independência, 6368, próx. à Madeireira Marbel · WhatsApp (22) 98811-2957
 > Max Contabilidade · desde 1996
 
-🔴 **Cabo Frio (22) 99856-6220** aparece nas artes de 11, 14, 16, 23, 28 e 30/12, e não só no fecho. Se não for WhatsApp público (OQ AS), **as artes travam**: sai só Unamar + "Cabo Frio, São Cristóvão". 🔒 O horário entra no fecho quando o cliente passar.
+🔴 **Cabo Frio (22) 99856-6220** aparece nas artes de 11, 14, 16, 21, 23, 28 e 30/12, e não só no fecho. Se não for WhatsApp público (OQ AS), **as artes travam**: sai só Unamar + "Cabo Frio, São Cristóvão". 🔒 O horário entra no fecho quando o cliente passar.
 
 ---
 
@@ -116,67 +116,69 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 
 ---
 
-## 21/12 (seg) · Arte · descobre · aluguel de temporada
+## 21/12 (seg) · Arte · descobre · sorveteria (e açaiteria que revende sorvete)
 
 **Headline A:**
-> **ALUGA CASA POR TEMPORADA? O IMPOSTO NOVO NÃO CHEGA PRA TODO DONO**
+> **SORVETERIA: O SORVETE SAIU DA SUBSTITUIÇÃO TRIBUTÁRIA DO ICMS NO RJ**
 
 **Headline B:**
-> **IMPOSTO NOVO NO ALUGUEL DE TEMPORADA: NEM TODO DONO VAI PAGAR**
+> **VENDE SORVETE NO RIO DE JANEIRO? A REGRA DO ICMS MUDOU EM 19 DE MARÇO DE 2025**
 
-**Apoio:**
-> Pela Receita Federal, quem aluga como pessoa física só passa a pagar IBS e CBS (os impostos novos sobre consumo) quando tem, ao mesmo tempo:
-> • mais de 3 imóveis
-> • mais de R$ 240 mil de aluguel no ano
->
-> Quem não tem as duas coisas juntas continua declarando o aluguel só no imposto de renda.
+**Apoio:** Desde 19 de março de 2025, o sorvete revendido no estado não chega mais com o ICMS (imposto estadual sobre a venda) pago antes pela fábrica. Pra quem está no Simples, vale conferir como essa venda está lançada.
 
-**CTA:** Tem vários imóveis na temporada? Passa no WhatsApp quantos são e quanto alugam no ano.
+**CTA:** Revende sorvete? Chama no WhatsApp que a gente confere como essa venda está lançada.
 
-**Aviso:** Regra geral para pessoa física. Confira o seu caso.
+**Rodapé da arte:** Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
+
+**Aviso:** Regra do ICMS do RJ para sorvete. Açaí e preparados podem ter regra própria.
 
 **Legenda:**
-> Com a temporada começando, circula a história de que todo dono de casa alugada vai pagar imposto novo. A Receita Federal explicou que não é assim: a pessoa física só vira contribuinte de IBS e CBS no aluguel quando tem as duas coisas juntas:
+> Pra quem vende sorvete, seja sorveteria ou açaiteria que também revende sorvete: no Rio de Janeiro, o sorvete saiu da substituição tributária do ICMS (imposto estadual sobre a venda) em 19 de março de 2025 (Lei estadual 10.688/2025).
 >
-> • mais de 3 imóveis
-> • mais de R$ 240 mil de aluguel por ano
+> Na substituição tributária, o imposto vinha pago pela fábrica, e a loja do Simples Nacional informava essa venda separada na guia. Com a mudança, vale conferir se a venda de sorvete revendido está lançada do jeito certo antes da temporada.
 >
-> Quem aluga a casa de praia no Réveillon e no Carnaval e não tem as duas coisas juntas continua declarando o aluguel só no imposto de renda.
+> Açaí e preparados pra máquina de sorvete podem ter regra própria, conforme o produto.
 >
-> Se você tem vários imóveis na temporada, passa no WhatsApp quantos são e quanto alugam no ano.
+> Revende sorvete? Chama no WhatsApp que a gente confere como essa venda está lançada.
 >
-> [fecho de localização, com Unamar primeiro]
+> [fecho de localização]
 >
-> #AluguelDeTemporada #Unamar #Tamoios #CaboFrio #ReformaTributária
+> #Sorveteria #Sorvete #SimplesNacional #CaboFrio #Unamar
 
-**Brief:** os dois critérios no centro da arte, com o "e" entre eles bem visível: é o que desmente o boato. Sem foto de casa de praia de banco de imagem. Rodapé com Unamar primeiro.
-
-**Versão B (se a Max não atender pessoa física, OQ AX):** entra a peça de bar, restaurante e pousada (a de 30/12, como arte), e 30/12 vira o MEI em motion.
-**Base:** [Receita via Agência Gov, 29/01/2026](https://agenciagov.ebc.com.br/noticias/202601/receita-federal-alerta-e-falso-que-201ctodo-proprietario-que-aluga-por-temporada-pagara-novo-imposto-imediato-sobre-o-aluguel-em-2026). ⚠️ A nota se contradiz sobre a LC 227: o escritório confere no texto da LC 214 antes de publicar.
+**Brief:** arte tipográfica, "SORVETERIA" como selo do ramo no topo, números no rodapé. Sem foto de banco de imagem. Se tiver, foto real de balcão de sorveteria da região.
+**Alvo:** a regra é do sorvete. A açaiteria só entra quando também revende sorvete. Açaí puro fica pra outra peça, que depende de conferir o NCM da polpa.
+**Base:** [Lei RJ 10.688/2025](https://www.legisweb.com.br/legislacao/?id=475248) (DOE 19/03/2025) e [Decreto RJ 50.524/2026](https://www.legisweb.com.br/legislacao/?id=502900), item 12.1 · LC 123, art. 18, §4º-A, I. 🔒 O escritório confere como a venda é lançada no PGDAS-D depois da saída da ST.
 
 ---
 
-## 23/12 (qua) · Motion 20 s · venda · aluguel de temporada
+## 23/12 (qua) · Motion 20 s · venda · restaurante e bar
 
-**Tela 1 (0 a 3 s):** **CASA ALUGADA NO RÉVEILLON?**
-**Tela 2 (3 a 7 s):** Pra dono de imóvel pessoa física, o imposto novo no aluguel só chega com as duas coisas:
-**Tela 3 (7 a 12 s):** mais de **3 imóveis** + mais de **R$ 240 mil** de aluguel no ano
-**Tela 4 (12 a 16 s):** Bateu as duas? Em 2027, a conta do aluguel muda pra você.
-**Tela 5 (16 a 20 s):** Chama a Max em Unamar (22) 98811-2957 ou em Cabo Frio (22) 99856-6220
+**Tela 1 (0 a 3 s):** **RESTAURANTE E BAR:** a gorjeta muda em 1º de janeiro de 2027
+**Tela 2 (3 a 8 s):** No Simples Nacional, a gorjeta repassada **por inteiro** à equipe deixa de contar como faturamento da empresa.
+**Tela 3 (8 a 14 s):** As condições: gorjeta lançada na nota de consumo · registrada na carteira e no contracheque · repasse comprovado
+**Tela 4 (14 a 16 s):** Sem isso, ela continua no faturamento.
+**Tela 5 (16 a 20 s):** Manda **GORJETA** no WhatsApp · Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 
-**Capa:** CASA ALUGADA NO RÉVEILLON? · O IMPOSTO NOVO TEM REGRA
+**Capa:** A GORJETA MUDA EM 1º DE JANEIRO DE 2027
 
 **Legenda:**
-> Réveillon e Carnaval são as datas em que o aluguel de temporada mais rende, e é aí que dá pra ver se você chegou perto da regra do imposto novo. Pra pessoa física, ele só chega com mais de 3 imóveis e mais de R$ 240 mil de aluguel no ano, as duas coisas juntas.
+> A partir de 1º de janeiro de 2027, a gorjeta repassada por inteiro aos trabalhadores deixa de contar como faturamento no Simples Nacional (Resolução 190/2026 do Comitê Gestor do Simples Nacional). Pra valer, o restaurante ou bar precisa:
 >
-> Se você está perto disso, chama a Max em Unamar ou em Cabo Frio.
+> • lançar a gorjeta na nota de consumo
+> • registrar o percentual na carteira de trabalho e no contracheque
+> • comprovar que o valor foi repassado por inteiro
 >
-> [fecho de localização, com Unamar primeiro]
+> Gorjeta que não vai inteira pra equipe continua no faturamento. Se o restaurante retém parte dela (por convenção coletiva, por exemplo), o caso é outro: chama pra conferir.
 >
-> #AluguelDeTemporada #Réveillon #Unamar #CaboFrio
+> Manda GORJETA no WhatsApp que a gente olha como o seu restaurante ou bar lança hoje.
+>
+> [fecho de localização]
+>
+> #Restaurante #Bar #Gorjeta #SimplesNacional #CaboFrio
 
-**Direção do motion:** a tela 3 é a principal: os dois critérios entram um de cada vez, com um "+" grande entre eles.
-**Versão B:** a mesma de 21/12.
+**Direção do motion:** a tela 3 é a principal, com as três condições entrando uma de cada vez. Sem número de economia e sem "pague menos".
+**Fora:** recuperar gorjeta de anos anteriores (STJ, Tema 1.473), que é "recupere imposto" (PADROES §1).
+**Base:** [Res. CGSN 190/2026](https://www.normaslegais.com.br/legislacao/Resolucao-cgsn-190-2026.htm) (DOU 10/08/2026, efeitos em 01/01/2027) · [Lei 13.419/2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13419.htm). 🔒 O escritório confere a leitura da CGSN 190 e a retenção de até 20% por convenção.
 
 ---
 
@@ -186,81 +188,89 @@ O Natal não tem gancho tributário (PADROES §0).
 
 ---
 
-## 28/12 (seg) · Carrossel 5 slides · descobre · MEI
+## 28/12 (seg) · Carrossel 6 slides · descobre · pousada e hotel
 
 **Slide 1 · capa**
-> **SEU MEI PASSOU DE R$ 81 MIL EM 2026?**
+> **POUSADA NO SIMPLES: O QUE PESA NO IMPOSTO EM 2027**
 
-Apoio: O ano fecha na quinta, 31 de dezembro. O que acontece depende de quanto passou.
-Rodapé: arraste pro seu caso →
+Apoio: Quatro regras pra conferir com a temporada começando.
+Rodapé: arraste →
 
 **Slide 2**
-> **ATÉ R$ 81 MIL**
+> **O ISS VAI DENTRO DO DAS**
 
-A empresa continua MEI em 2027.
+Hospedagem é serviço e, em regra, entra no Anexo III (a tabela de alíquotas de serviços), com o ISS, o imposto da prefeitura, dentro do DAS, a guia única do Simples.
 
 **Slide 3**
-> **ACIMA DE R$ 81 MIL, ATÉ R$ 97.200**
+> **CAFÉ DA MANHÃ NA DIÁRIA TAMBÉM É HOSPEDAGEM**
 
-Você paga a diferença de imposto sobre o que passou (DAS complementar, na guia do MEI) e, em 2027, a empresa vira microempresa.
+Café da manhã e alimentação incluídos no preço da diária entram na base do ISS da hospedagem, o valor sobre o qual o imposto é calculado.
 
 **Slide 4**
-> **ACIMA DE R$ 97.200**
+> **GORJETA REPASSADA POR INTEIRO SAI DO FATURAMENTO**
 
-A empresa sai do MEI desde 1º de janeiro de 2026 (ou desde a abertura), e o imposto do ano é recalculado como microempresa.
+A partir de 1º de janeiro de 2027, no Simples Nacional, com a gorjeta lançada na nota, registrada na carteira e no contracheque e repassada por inteiro à equipe.
 
-**Slide 5 · CTA**
-> **ABRIU O MEI EM 2026? O LIMITE É PROPORCIONAL: R$ 6.750 POR MÊS ABERTO.**
+**Slide 5**
+> **O REGIME DE HOTELARIA DA REFORMA NÃO VALE NO DAS**
 
-Chama no WhatsApp com o total que o MEI vendeu em 2026, e a gente confere em qual caso ele está.
+Pousada que paga IBS e CBS (os impostos novos sobre consumo) dentro do DAS não usa o regime próprio de hotelaria da reforma tributária.
+
+**Slide 6 · CTA**
+> **SEM SABER O QUE ENTRA NA DIÁRIA, A CONTA DA POUSADA NÃO FECHA.**
+
+Chama no WhatsApp com o número de quartos e o que vem incluído na sua diária.
 Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 
 **Legenda:**
-> O limite do MEI é de R$ 81 mil por ano, e 2026 fecha na quinta, 31 de dezembro. O que acontece com quem passou depende de quanto:
+> Pra pousada e hotel no Simples Nacional, quatro regras pesam no imposto de 2027:
 >
-> • **até R$ 81 mil:** continua MEI
-> • **acima de R$ 81 mil, até R$ 97.200 (20% acima):** paga o DAS (a guia do MEI) complementar sobre o excesso e vira microempresa em 2027
-> • **acima de R$ 97.200:** sai do MEI desde janeiro de 2026, e o imposto do ano é recalculado como microempresa
+> • a hospedagem entra, em regra, no Anexo III (a tabela de serviços), com o ISS, o imposto da prefeitura, dentro do DAS, a guia única do Simples
+> • café da manhã e alimentação incluídos no preço da diária entram na base do ISS
+> • a partir de 1º de janeiro, a gorjeta lançada na nota, registrada na carteira e no contracheque e repassada por inteiro à equipe sai do faturamento
+> • o regime próprio de hotelaria da reforma tributária não vale pra quem paga IBS e CBS (os impostos novos sobre consumo) dentro do DAS
 >
-> Quem abriu o MEI durante 2026 tem limite proporcional, de R$ 6.750 por mês.
->
-> Some tudo o que o MEI vendeu no ano, incluindo Pix e venda pelo Instagram, e chama no WhatsApp com o total.
+> Chama no WhatsApp com o número de quartos e o que vem incluído na sua diária.
 >
 > 🔒 [Horário de fim de ano: a Max volta em __/01.]
 >
 > [fecho de localização]
 >
-> #MEI #Microempreendedor #CaboFrio #Unamar
+> #Pousada #Hotelaria #SimplesNacional #CaboFrio #Unamar
 
-**Brief:** slides 2 a 4 com o mesmo esqueleto (valor grande no topo, consequência embaixo) e o tom subindo do 2 pro 4, no peso ou na cor, sem vermelho de alarme. Sem cifrão como ícone.
-**Fora:** teto novo do MEI (projeto de lei) e prazo da DASN (sem comunicado de 2027).
-**Base:** [gov.br/MEMP, Teto do MEI](https://www.gov.br/memp/pt-br/teto-do-mei) (modificado 16/09/2026). ⚠️ Escritório confere os slides 3 e 4.
+**Brief:** slides 2 a 5 com o mesmo esqueleto (regra grande no topo, explicação embaixo). Sem foto de quarto de banco de imagem; se tiver, foto real de pousada da região. Nada de "40%".
+**Ângulo × 23/12:** o 23 fala da gorjeta no restaurante. Aqui ela é uma das quatro regras da diária.
+**Base:** LC 123, art. 17, §2º e art. 18, §5º-F · [LC 116/2003, subitem 9.01](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm) · Res. CGSN 190/2026 · LC 214/2025, arts. 277 a 283 (fonte secundária). 🔒 O escritório confere o Anexo III, o slide 5 e como a gorjeta cobrada na diária convive com a base do ISS (a LC 116 inclui gorjeta na base, e por isso ela saiu do slide 3).
 
 ---
 
-## 30/12 (qua) · Motion 20 s · venda · bar, restaurante, quiosque e pousada
+## 30/12 (qua) · Motion 20 s · venda · dono de franquia
 
-**Tela 1 (0 a 3 s):** **BAR, RESTAURANTE, QUIOSQUE, POUSADA:** a temporada começou
-**Tela 2 (3 a 8 s):** No Simples, a **alíquota** de cada mês sai do faturamento dos **últimos 12 meses**.
-**Tela 3 (8 a 12 s):** Janeiro e fevereiro cheios ficam nessa conta até o começo de 2028.
-**Tela 4 (12 a 16 s):** Quem sabe disso no verão chega ao inverno com a conta já feita.
-**Tela 5 (16 a 20 s):** Manda no WhatsApp o seu ramo e quanto faturou no último verão · Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
+**Tela 1 (0 a 3 s):** **TEM UMA FRANQUIA EM CABO FRIO?**
+**Tela 2 (3 a 7 s):** Ser franqueado não impede o Simples Nacional. O que pesa é a atividade e o faturamento da unidade.
+**Tela 3 (7 a 11 s):** No Simples, a guia é calculada sobre o faturamento da unidade. **Royalty e taxa de franquia não abatem.**
+**Tela 4 (11 a 16 s):** Em **março de 2027** abre a janela pra escolher como pagar IBS e CBS, os impostos novos, a partir de julho.
+**Tela 5 (16 a 20 s):** Manda **FRANQUIA** no WhatsApp · Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 
-**Capa:** A TEMPORADA ENTRA NA CONTA DO IMPOSTO
+**Capa:** FRANQUIA NO SIMPLES: O ROYALTY NÃO ABATE
 
 **Legenda:**
-> Pra quem tem bar, restaurante, quiosque ou pousada no Simples, o verão pesa no imposto do ano inteiro. A alíquota de cada mês sai do faturamento dos 12 meses anteriores, então janeiro e fevereiro cheios continuam na conta até o começo de 2028, inclusive nos meses fracos do inverno.
+> Abriu uma franquia de açaí ou de farmácia? Ser franqueado não impede o Simples Nacional. O que pesa é a atividade e o faturamento da unidade.
 >
-> Manda no WhatsApp o seu ramo e quanto faturou no último verão, que a gente mostra como fica a sua alíquota em 2027.
+> O detalhe que pesa na conta: no Simples, a guia é calculada sobre o faturamento da unidade. Royalty, taxa de franquia e fundo de propaganda não abatem nada dela.
+>
+> E em março de 2027 abre a janela pra escolher se a unidade paga IBS e CBS (os impostos novos sobre consumo) dentro do DAS, a guia única do Simples, ou por fora, a partir de julho. Quem chega em março com a conta feita decide melhor.
+>
+> Franqueado? Chama no WhatsApp com o ramo da rede.
 >
 > 🔒 [Horário de fim de ano: a Max volta em __/01.]
 >
 > [fecho de localização]
 >
-> #Restaurante #Pousada #SimplesNacional #CaboFrio #Unamar
+> #Franquia #Franqueado #SimplesNacional #CaboFrio #Unamar
 
-**Direção do motion:** tela 3 com uma linha do tempo simples (jan, fev… dez) e o verão aceso. Sem número de alíquota e sem gráfico subindo.
-**Não repete 26/10** (comércio, fim de ano forte): aqui o ramo é outro e o mês forte é o verão, que pesa na baixa temporada.
+**Direção do motion:** tela 3 com "ROYALTY" riscado da conta. Sem número de carga e sem "paga menos por fora".
+**Base:** LC 123, art. 17 (sem vedação a franquia) e art. 18 (base = receita bruta) · [Res. CGSN 190/2026, art. 40-D](https://www.normaslegais.com.br/legislacao/Resolucao-cgsn-190-2026.htm) (janelas de setembro e março). 🔒 O escritório confere o fundo de propaganda e a janela de março.
 
 ---
 
@@ -274,11 +284,18 @@ Cabo Frio (22) 99856-6220 · Unamar (22) 98811-2957
 - **Siglas traduzidas** na primeira menção (IBS, CBS, DAS). MEI: "um DAS a mais" → "DAS complementar"; a fronteira de R$ 81 mil não se repete mais; "tudo o que entrou" → "tudo o que o MEI vendeu".
 - **Repetição:** 18/12 virou última chamada com caso ("entrou sem comparar"), e os fechos variam (chama / manda / conta pra gente / passa).
 
+**2ª rodada (peças de 21 a 30, subnichos novos):**
+- 28/12: a gorjeta saiu do slide 3 (base do ISS), porque contradizia o slide 4 (fora do faturamento). As condições completas (nota, carteira, contracheque, repasse) foram pro slide 4 e pro 23/12.
+- 30/12: "o imposto sai do faturamento" → "a guia é calculada sobre o faturamento". "O que decide é a atividade" → "a atividade e o faturamento".
+- 21/12: alvo estreitado pra quem **vende sorvete** (a regra não vale pro açaí puro). Saiu "a nota precisa acompanhar", e o lançamento na guia virou "vale conferir". Data exata (19/03/2025). Números no rodapé da arte.
+- Siglas traduzidas (ICMS, DAS, Anexo III, IBS e CBS, CGSN). Saíram "os 10%" e "quase todas as franquias estão no Simples" (sem fonte local). O CTA de 28/12 deixou o molde "CADA X" de 11/12.
+
 Mantido: "no 1º semestre de 2027" (16/12) é a regra da opção de IBS e CBS fora do DAS (Receita 09/2026, OQ T). O escritório confere junto.
 
 ## Pendências
 
-- 🔴 OK do escritório: slides 2 a 4 de 11/12 (OQ AQ), critérios do aluguel com LC 214 × LC 227 (21 e 23), slides 3 e 4 do MEI (28).
-- 🔒 A Max atende pessoa física com imóveis? E MEI, bar, restaurante e pousada? (OQ AX)
+- 🔴 OK do escritório: slides 2 a 4 de 11/12 (OQ AQ), sorvete fora da ST e o reflexo no PGDAS (21), leitura da CGSN 190 sobre gorjeta (23 e 28), Anexo III e slide 5 da pousada (28), royalty/fundo de propaganda e janela de março (30).
+- 🔒 A Max atende sorveteria/açaiteria, restaurante, pousada e franquia? (OQ AX)
+- ℹ️ **v1.1 → v1.2:** aluguel de temporada (21, 23) e MEI (28) saíram por pedido de PH. Correção da pesquisa: o teto do MEI de R$ 110 mil em 2027 **foi sancionado** (gov.br/MEMP, 21/10/2026). A v1.1 dizia que era projeto de lei.
 - 🔒 Horário das duas unidades e recesso (OQ AR). Número de Cabo Frio (OQ AS), que trava as artes.
 - 🔴 Motion nas quartas (OQ AB).

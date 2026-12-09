@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-09 — Max: subnichos de dezembro trocados por PH (sorveteria, restaurante/gorjeta, pousada, franquia)
+
+Peças de 21 a 30/12 reescritas com regra e fonte do ramo, validadas, PDF refeito. [Detalhes](../clients/max-contabilidade/PROGRESSO.md).
+
 ## 2026-12-09 — Max: planejamento de dezembro v2 ("360", sem prévia e sem artes)
 
 Direção + lote de copy validado + PDF do cliente pra 11 a 30/12, com subnichos (temporada, MEI, bar/restaurante/pousada) e as duas unidades (Cabo Frio e Unamar). Janeiro pausado. [Detalhes](../clients/max-contabilidade/PROGRESSO.md).
