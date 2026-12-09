@@ -272,6 +272,14 @@ PH confirmou: pode citar "BYD" nominalmente (a Atlas é parceira), dá pra grava
 
 **20. Número "1.400–1.500 abordagens/mês dos consultores"** — dado grande citado pela cliente na reunião de 08/09. Pode virar prova/autoridade em peça institucional (P4) se o cliente autorizar citar publicamente — confirmar antes de usar em copy.
 
+**21. 🆕 (09/12, raio-x) Quem é o rapaz do vídeo fixado de 22/10/2025?** É o post com mais conversa do perfil (19 curtidas e 10 comentários). Ele grava? Muda o plano B de motion das quartas.
+
+**22. 🆕 (09/12) Grupo Automotive.** A bio diz "corretora oficial do @grupoautomotive", e a Atlas nasceu da Automotive Seguros (fixado de 02/2025). Que relação é essa, e dá pra citar?
+
+**23. 🆕 (09/12) Benefício de dezembro.** A cesta natalina do calendário de 2025 vale em 2026, e com qual regra? Sem resposta, a peça de 11/12 sai com "condição especial".
+
+**24. 🆕 (09/12) A arte da Black com Empresarial "até 50%" segue no ar** (a Tokio mandou até 15%). Corrigir ou arquivar?
+
 ---
 
 ## 🟢 Calibrações

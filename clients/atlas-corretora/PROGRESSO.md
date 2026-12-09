@@ -4,6 +4,16 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-09 — 360 de dezembro: leitura, benchmark, raio-x e direção (portão 1)
+
+PH: *"um 360 completo do mês de dezembro"*, com leitura dos feedbacks e do calendário de 2025, benchmark (Porto, Allianz, Loovi, Yelum, Zurich), feed equilibrado como o da Mestre e estética nova. Entregue até o portão 1, sem copy:
+- [leitura consolidada](referencias/2026-12-09-leitura-feedbacks-e-calendario.md);
+- [raio-x do perfil](referencias/2026-12-09-raio-x-instagram.md): grade quase toda azul, 0 a 2 curtidas, vídeo fixado de 2025 com um rapaz não registrado, bio "oficial do @grupoautomotive", o "até 50%" ainda no ar;
+- [benchmark](referencias/2026-12-09-benchmark-instagram-seguradoras.md): o "Así sonó nuestro 2026" da Zurich foi achado; o "Diciembre con D de…" não;
+- [direção](estrategia/2026-12.md): 8 peças de 11 a 30/12, com estrada (auto) na semana de 14, casa vazia + Natal na de 21 e "Assim soou o seu 2026" em 28. Carrosséis em 14 e 28. Identidade "papel e marinho".
+
+Espera o OK de PH pra seguir pra copy.
+
 ## 2026-12-07 — Carrossel de 2 slides "mãos escondem → mãos revelam" (pedido de PH)
 
 Referência da Garin Etiquetas ([1](referencias/2026-12-07-ref-garin-maos-escondem-slide1.png), [2](referencias/2026-12-07-ref-garin-maos-revelam-slide2.png)). Slide 1 com a pergunta de PH ("Quer mais tranquilidade em todos os lados da sua vida?") e as mãos escondendo o escudo; slide 2 "Pra isso existe a Atlas Corretora" + orientação • coberturas • suporte • acompanhamento + direct. Data sugerida sex 11/12. [Peça](conteudo/posts/2026-12-11-mais-tranquilidade-em-todos-os-lados.md).

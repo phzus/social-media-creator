@@ -121,6 +121,7 @@ A marca já existe e é boa: **azul-marinho + branco, serifada, monograma "A" e 
 - **@danibarbizan** — referência de vídeo dada pelo cliente. Corretor, 68,8 mil seguidores.
 - **@chammah.seguralta** — referência de copy dada pelo cliente. Franquia Seguralta.
 - Perfil do cliente: **@__atlas.corretora** (dois underscores) · linktr.ee/atlascorretora.
+- 🆕 **Raio-x de 09/12/2026:** [referencias/2026-12-09-raio-x-instagram.md](referencias/2026-12-09-raio-x-instagram.md). A bio diz "Corretora de seguros oficial do @grupoautomotive", e a marca nasceu da **Automotive Seguros** (fixado de 07/02/2025: "A Automotive Seguros agora é Atlas!"). O vídeo fixado de 22/10/2025 tem um rapaz da Atlas que não está registrado (OQ #21).
 
 ---
 
