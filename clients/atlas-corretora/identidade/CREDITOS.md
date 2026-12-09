@@ -16,3 +16,6 @@ Logo: `logo-selo.png`, feito do `(Atlas logo)images.jpeg` da Downloads (225 px, 
 | saindo.jpg | "Embarking on an adventure (Unsplash)" — Mantas Hesthaven | CC0 |
 | porta.jpg | "Wooden door (Unsplash)" — Daniel von Appen | CC0 |
 | ceia.jpg | "Christmas dinner spread" — diretório de fotos do WordPress (pd.w.org), via Openverse | CC0 |
+| estrada-mato.jpg | "Road Above" — StockSnap, via Openverse | CC0 |
+| motor.jpg | "Car engine close photo" — rawpixel, via Openverse | CC0 |
+| rodovia.jpg | "Highway Traffic jam highway" — rawpixel, via Openverse | CC0 |
