@@ -10,12 +10,12 @@ Atualizar assim que PH ou o cliente responderem. Resposta vira registro em [cont
 ## 🔴 Novas (2026-12-09) — planejamento de janeiro ([direção](estrategia/2027-01.md) §9)
 
 **Pra PH:** (AU) 01/01 (feriado) leva post? · (AV) os 4 ramos de janeiro fazem sentido? · (AW) a arte de localização de 04/01 vira fixado? · AB (motion na quarta) segue aberta.
-**Pro cliente:** quais ramos atendem (MEI, PF com imóveis de temporada, bar/restaurante/pousada, comércio, retoma a OQ 16) · conversa/conferência pra quem não é cliente · quem confere a regra (OQ 7). Endereço de Unamar e número = AR/AS.
+**Pro cliente:** quais ramos atendem (MEI, PF com imóveis de temporada, bar/restaurante/pousada, comércio, retoma a OQ 16) · conversa/conferência pra quem não é cliente · quem confere a regra (OQ 7). Horário de Unamar e número = AR/AS.
 
 ## 🔴 Nova (2026-12-09) — unidade de Unamar e localização
 
 PH: WhatsApp de Unamar é **(22) 98811-2957** e o cliente quer a localização nas peças.
-- **(AR)** Endereço completo da unidade de Unamar (rua, número, ponto de referência) e horário. A busca na web não achou.
+- **(AR)** ~~Endereço~~ ✅ **2026-12-09 (PH):** Av. Independência, 6368, Unamar, Cabo Frio/RJ (próx. à Madeireira Marbel). Falta só o **horário** de Unamar.
 - **(AS)** O (22) 99856-6220 é o WhatsApp da sede em Cabo Frio? Os dois números atendem qualquer empresa, ou cada um a sua região?
 - **(AT)** As duas unidades fazem os mesmos serviços?
 

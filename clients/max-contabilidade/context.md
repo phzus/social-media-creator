@@ -87,7 +87,7 @@ Ainda sem identidade visual recebida (logo, paleta, tipografia). Nota de direç�
 | Unidade | Endereço | WhatsApp |
 |---|---|---|
 | Sede, Cabo Frio | R. Visc. do Rio Branco, 350, São Cristóvão · CEP 28909-540 ([contatos-clientes](../../shared/contatos-clientes.md)) | (22) 99856-6220 (nunca confirmado como número público, OQ AF) |
-| **Unamar** (Tamoios) | 🔒 a confirmar (busca na web em 09/12 não achou) | **(22) 98811-2957** (PH, 09/12/2026) |
+| **Unamar** (Tamoios) | Av. Independência, 6368, Unamar, Cabo Frio/RJ (próx. à Madeireira Marbel) (PH, 09/12/2026) · horário 🔒 | **(22) 98811-2957** (PH, 09/12/2026) |
 
 **O cliente quer a localização nas peças** (PH, 09/12/2026). Com duas unidades, CTA e legenda dizem de qual unidade é o número, ou trazem os dois.
 

@@ -11,7 +11,7 @@ Pedido de PH: "planejamento 360" atacando subnichos; WhatsApp de Unamar (22) 988
 - **[Direção](estrategia/2027-01.md):** 13 peças (01/01 depende de PH), uma semana por ramo: comércio e a primeira nota com CBS (+ arte de localização das duas unidades em 04/01), MEI que passou de R$ 81 mil, aluguel de temporada (Receita: PF só vira contribuinte com mais de 3 imóveis e mais de R$ 240 mil/ano), bar/restaurante/quiosque/pousada no faturamento do verão. 5 de venda direta, 1 carrossel, 4 quartas em motion (OQ AB).
 - **Correção:** a opção pelo Simples de 2027 fechou em 15/10/2026. Janeiro não tem "último prazo do Simples" pra empresa, só o efeito da escolha. Janela do SIMEI em janeiro sem fonte oficial.
 - **Fora:** clínica/estética (fevereiro, se atender saúde), nanoempreendedor, salão parceiro, passeio de barco, teto novo do MEI, qualquer "redução de X%".
-- **Unamar** registrada em context, BRIEFING e contatos. 🔒 Endereço/horário de Unamar, segmentos atendidos (OQ 16) e validação técnica (OQ 7). Perguntas novas: OQ AU a AW.
+- **Unamar** registrada em context, BRIEFING e contatos; endereço chegou no mesmo dia (Av. Independência, 6368, próx. à Madeireira Marbel). 🔒 Horário, segmentos atendidos (OQ 16) e validação técnica (OQ 7). Perguntas novas: OQ AU a AW.
 
 ## 2026-12-07 — Seg 07/12: carrossel "o que muda no imposto em 1º de janeiro", regime por regime (v1.0)
 

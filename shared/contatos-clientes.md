@@ -38,7 +38,7 @@ Estes têm contato, mas nenhum contexto, PADROES ou histórico aqui dentro. Se a
 | **WT** | Estrada do Morro Grande, s/n (R. Salomão, fundos) — Itatiquara, Araruama/RJ | (22) 99789-8072 |
 | **Dijana** | Av. Saquarema, 3156 — Porto da Roça | (22) 99752-1356 |
 | **Max** (contabilidade) | R. Visc. do Rio Branco, 350 — São Cristóvão, Cabo Frio/RJ · CEP 28909-540 | (22) 99856-6220 |
-| **Max — unidade Unamar** (PH, 09/12/2026) | Unamar (Tamoios), Cabo Frio/RJ · endereço a confirmar | (22) 98811-2957 |
+| **Max — unidade Unamar** (PH, 09/12/2026) | Av. Independência, 6368, Unamar, Cabo Frio/RJ (próx. à Madeireira Marbel) · horário a confirmar | (22) 98811-2957 |
 | **Armazém do Ferro** | Rodovia Rio Bonito, 1813 — Rio do Limão, Araruama/RJ | (22) 2665-1417 · (22) 2665-7106 (fixos) |
 | **MR Distribuidora** | Rod. Amaral Peixoto, km 80 — Outeiro, Araruama/RJ | (22) 97405-9854 |
 | **Araruama Tintas** | Rod. Araruama–Rio Bonito, nº 1.815, km 3 — Rio do Limão, Araruama/RJ (ao lado do Armazém do Ferro) | (22) 99245-8813 |
