@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-09 (9) — 16/12: teste sem o dono
+
+PH: *"faz um teste sem o max, pode pensar em um layout melhor"*. Layout novo: a contagem da semana vira a imagem, com cartões QUA 16 (HOJE), QUI 17, SEX 18 e SÁB 19, e o cartão grande azul-claro DOMINGO 20 DE DEZEMBRO. O título "DÁ PRA DESISTIR ATÉ DOMINGO!" vai em tarja marinho, e o fundo é a estante do escritório desfocada e afundada no azul. Apoio, pílula de CTA e contato são os mesmos da versão com o dono. As duas versões estão na pasta da arte, pra PH escolher.
+
 ## 2026-12-09 (8) — Max sem motion; 16/12 virou arte estática de exemplo
 
 PH: *"eu não sabia que era motion, acho que pode ser sem eles. quero um exemplo de peça com uma peça pra semana que vem"*. A Max fica sem motion (OQ AB fechada) e as quartas 16, 23 e 30/12 viram arte estática. Fiz a de 16/12 em 4:5 no molde do último post: dono recortado, título "DÁ PRA DESISTIR ATÉ DOMINGO, 20/12!", pílula "MANDA REVER NO WHATSAPP" e linha de contato. A pasta do motion (v1 e v2) foi apagada e fica no git. As de 23 e 30 ainda precisam ser condensadas.
