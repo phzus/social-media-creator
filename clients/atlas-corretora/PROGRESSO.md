@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-09 — Rodada 7: retrospectiva com a foto da equipe
+
+PH pediu na capa do carrossel de 28/12 a foto do fixado ("Retrato corporativo na Atlas Seguros", na Downloads). É o rapaz de camisa da Atlas do vídeo fixado de 22/10/2025, que segue sem nome registrado (OQ #21). Saiu sem nome na peça. É a primeira foto real da Atlas no feed novo, guardada em `identidade/fotos/retrato-equipe.jpg`.
+
 ## 2026-12-09 — Rodada 6: 16/12 com "Entenda mais na legenda"
 
 PH: o "carro no meio da estrada" (16/12) pode levar "entenda mais na legenda". O CTA da arte e a última tela da animação foram trocados. A legenda segue explicando a assistência e fecha com "fale com a Atlas pelo direct". A venda direta na arte fica em 11, 18 e 23.

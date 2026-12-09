@@ -19,3 +19,4 @@ Logo: `logo-selo.png`, feito do `(Atlas logo)images.jpeg` da Downloads (225 px, 
 | estrada-mato.jpg | "Road Above" — StockSnap, via Openverse | CC0 |
 | motor.jpg | "Car engine close photo" — rawpixel, via Openverse | CC0 |
 | rodovia.jpg | "Highway Traffic jam highway" — rawpixel, via Openverse | CC0 |
+| retrato-equipe.jpg | "Retrato corporativo na Atlas Seguros" (Downloads de PH) — foto da própria Atlas, a mesma do fixado de 22/10/2025 | da cliente |

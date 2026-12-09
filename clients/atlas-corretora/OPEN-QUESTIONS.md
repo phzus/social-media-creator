@@ -272,7 +272,7 @@ PH confirmou: pode citar "BYD" nominalmente (a Atlas é parceira), dá pra grava
 
 **20. Número "1.400–1.500 abordagens/mês dos consultores"** — dado grande citado pela cliente na reunião de 08/09. Pode virar prova/autoridade em peça institucional (P4) se o cliente autorizar citar publicamente — confirmar antes de usar em copy.
 
-**21. 🆕 (09/12, raio-x) Quem é o rapaz do vídeo fixado de 22/10/2025?** É o post com mais conversa do perfil (19 curtidas e 10 comentários). Ele grava? Muda o plano B de motion das quartas.
+**21. 🆕 (09/12, raio-x) Quem é o rapaz do vídeo fixado de 22/10/2025?** É o post com mais conversa do perfil (19 curtidas e 10 comentários). Ele grava? Muda o plano B de motion das quartas. **Atualização 09/12:** PH avisou que a Atlas não grava vídeo. A foto dele ("Retrato corporativo na Atlas Seguros") entrou na capa da retrospectiva de 28/12, sem nome. Falta só o nome e o cargo, se um dia forem citados.
 
 **22. 🆕 (09/12) Grupo Automotive.** A bio diz "corretora oficial do @grupoautomotive", e a Atlas nasceu da Automotive Seguros (fixado de 02/2025). Que relação é essa, e dá pra citar?
 

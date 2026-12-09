@@ -42,7 +42,7 @@ export const PECAS=[
   ap:'Que não faltem bons encontros, carinho e cuidado em sua casa. Feliz Natal! Equipe Atlas.',
   eq:'Neste Natal, celebramos o privilégio de cuidar',obj:'Homenagem de Natal, sem venda e sem chamada.',
   leg:`Tem coisas que não precisam de papel de presente.\n\nO cuidado, a companhia, o carinho e a alegria de estar perto de quem importa.\n\nNeste Natal, desejamos que tudo isso esteja presente em sua casa.\n\nCom carinho, de toda a equipe Atlas.\n\nFeliz Natal! 💙\n\n#AtlasCorretora #FelizNatal`},
- {n:'07',d:'28/12',dia:'seg',sem:5,tipo:'carrossel',tema:'papel',foto:'rodovia',pos:'center 50%',
+ {n:'07',d:'28/12',dia:'seg',sem:5,tipo:'carrossel',tema:'papel',foto:'retrato-equipe',pos:'62% 25%',
   h:['Assim soou o seu 2026'],a:'atrás do volante.',
   ap:'As frases de quem passou o ano dirigindo.',
   eq:'Assim soou o seu 2026 atrás do volante',obj:'Retrospectiva bem-humorada do ano de quem dirige, com as frases que todo mundo já falou no carro.',
