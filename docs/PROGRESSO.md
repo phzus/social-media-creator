@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-09 — Max: direção de janeiro/2027 com subnichos e localização (portão 1)
+
+Uma semana por ramo (comércio, MEI, temporada, bar/restaurante/pousada), unidade de Unamar nos CTAs. [Detalhes](../clients/max-contabilidade/PROGRESSO.md).
+
 ## 2026-12-07 — Veterinária Regional: venda direta de Oncologia (seg 07/12)
 
 Pedido de PH. [Detalhes](../clients/veterinaria-regional/PROGRESSO.md).

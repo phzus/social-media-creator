@@ -7,6 +7,20 @@ Atualizar assim que PH ou o cliente responderem. Resposta vira registro em [cont
 
 ---
 
+## 🔴 Novas (2026-12-09) — planejamento de janeiro ([direção](estrategia/2027-01.md) §9)
+
+**Pra PH:** (AU) 01/01 (feriado) leva post? · (AV) os 4 ramos de janeiro fazem sentido? · (AW) a arte de localização de 04/01 vira fixado? · AB (motion na quarta) segue aberta.
+**Pro cliente:** quais ramos atendem (MEI, PF com imóveis de temporada, bar/restaurante/pousada, comércio, retoma a OQ 16) · conversa/conferência pra quem não é cliente · quem confere a regra (OQ 7). Endereço de Unamar e número = AR/AS.
+
+## 🔴 Nova (2026-12-09) — unidade de Unamar e localização
+
+PH: WhatsApp de Unamar é **(22) 98811-2957** e o cliente quer a localização nas peças.
+- **(AR)** Endereço completo da unidade de Unamar (rua, número, ponto de referência) e horário. A busca na web não achou.
+- **(AS)** O (22) 99856-6220 é o WhatsApp da sede em Cabo Frio? Os dois números atendem qualquer empresa, ou cada um a sua região?
+- **(AT)** As duas unidades fazem os mesmos serviços?
+
+Texto pra mandar: *"Pessoal, pra eu colocar a localização nos posts: qual o endereço completo da unidade de Unamar, com um ponto de referência? E o 99856-6220 é o WhatsApp de Cabo Frio?"*
+
 ## 🔴 Nova (2026-12-07) — carrossel de seg 07/12 ([peça](conteudo/posts/2026-12-07-o-que-muda-no-imposto-em-1-de-janeiro-por-regime.md))
 
 - **(AQ)** Pro escritório conferir, frase por frase: (a) Simples: a parte do PIS/Cofins no DAS vira CBS e IBS dentro do mesmo DAS em 2027; (b) Presumido: PIS/Cofins hoje cumulativos, sem crédito, e a CBS dá crédito do imposto das compras com nota; IRPJ e CSLL seguem no Presumido; (c) Real: crédito da CBS depende de nota eletrônica e do tributo da operação pago; (d) crédito de PIS/Cofins que sobrar continua valendo. Sem resposta, sai a versão B (sem o slide do Real).

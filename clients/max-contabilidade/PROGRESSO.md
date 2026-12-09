@@ -4,6 +4,15 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-09 — Planejamento de janeiro/2027: direção v1 (portão 1), subnichos + localização
+
+Pedido de PH: "planejamento 360" atacando subnichos; WhatsApp de Unamar (22) 98811-2957; cliente quer localização nas peças.
+
+- **[Direção](estrategia/2027-01.md):** 13 peças (01/01 depende de PH), uma semana por ramo: comércio e a primeira nota com CBS (+ arte de localização das duas unidades em 04/01), MEI que passou de R$ 81 mil, aluguel de temporada (Receita: PF só vira contribuinte com mais de 3 imóveis e mais de R$ 240 mil/ano), bar/restaurante/quiosque/pousada no faturamento do verão. 5 de venda direta, 1 carrossel, 4 quartas em motion (OQ AB).
+- **Correção:** a opção pelo Simples de 2027 fechou em 15/10/2026. Janeiro não tem "último prazo do Simples" pra empresa, só o efeito da escolha. Janela do SIMEI em janeiro sem fonte oficial.
+- **Fora:** clínica/estética (fevereiro, se atender saúde), nanoempreendedor, salão parceiro, passeio de barco, teto novo do MEI, qualquer "redução de X%".
+- **Unamar** registrada em context, BRIEFING e contatos. 🔒 Endereço/horário de Unamar, segmentos atendidos (OQ 16) e validação técnica (OQ 7). Perguntas novas: OQ AU a AW.
+
 ## 2026-12-07 — Seg 07/12: carrossel "o que muda no imposto em 1º de janeiro", regime por regime (v1.0)
 
 Segue a direção de dezembro (PH, 07/12). [Peça](conteudo/posts/2026-12-07-o-que-muda-no-imposto-em-1-de-janeiro-por-regime.md): capa + Simples (DAS continua, CBS/IBS dentro; cancelamento até 20/12) + Presumido (CBS com crédito; IRPJ/CSLL seguem) + Real (crédito com nota eletrônica e imposto pago; crédito de PIS/Cofins não se perde) + CTA. Sem alíquota (Senado fixa até 15/12). Fontes: Secom 11/2026, Receita 09/2026, Fazenda 06/2026, Senado; Presumido só em fonte secundária. 🔴 escritório confere (OQ AQ) e canal (OQ F); versão B sem o slide do Real. Datas de 07/12 descartadas.
