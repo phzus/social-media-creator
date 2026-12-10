@@ -121,11 +121,14 @@
 **Ideia:** PH, 10/12. **Referência:** [lata-enfeite pendurada na árvore](../../../../shared/referencias-pinterest/natal-2026/lata-enfeite-de-arvore.png). Só o formato: lata pequena com açúcar/glitter pendurada num galho de pinheiro, luzinhas desfocadas atrás. A marca da referência não entra.
 **Por quê:** o enfeite já diz "Natal" e "tinta" sem precisar de cena de casa, o que separa a peça da Bruno das Tintas (que vende o Natal pela sala com árvore). É chamada de venda leve, então só entra até sex 18/12 (janela de compra do plano).
 
-**Arte:**
-> **SEU MAIOR PRESENTE É UMA CASA PINTADA!**
+**Arte feita (10/12):** [S7-lata-enfeite-de-natal.png](../artes/S7-lata-enfeite-de-natal/S7-lata-enfeite-de-natal.png), gerador em `gerar.py` na mesma pasta. Galho, luzes e lata desenhados no gerador, sem foto e sem IA.
 
-**Apoio:** Pinta antes do Natal: chama no WhatsApp que a gente te diz o que levar.
-**CTA:** pill do WhatsApp (22) 99245-8813
+**Arte:**
+> Kicker: NESTE NATAL:
+> **SEU MAIOR PRESENTE / É UMA CASA PINTADA!**
+
+**Apoio:** Quer pintar antes do Natal? A gente te diz o que levar.
+**CTA:** CHAMA NO WHATSAPP: (22) 99245-8813! + barra de endereço da loja
 
 **Legenda:**
 > Esse ano, o presente pode ser a parede que ficou pra depois. Chama no WhatsApp (22) 99245-8813, conta qual parede você quer pintar e a gente te diz a tinta, a massa e quanto levar, a tempo de pintar antes do Natal.

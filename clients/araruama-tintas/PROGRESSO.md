@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Araruama Tintas. Topo = mais recente. Entrada p
 
 ---
 
+## 2026-12-10 — Arte do S7 (lata-enfeite de Natal)
+
+Arte gerada no molde da conta (fundo azul, luzes desfocadas nas cores do catavento, tarjas, barra de endereço recortada da arte do Lava Fácil). Galho de pinheiro e galão com alça, rótulo da loja e glitter foram desenhados no gerador, sem IA. O apoio virou "Quer pintar antes do Natal? A gente te diz o que levar." porque a tarja do WhatsApp já faz o chamado. Arquivo em [conteudo/artes/S7-lata-enfeite-de-natal/](conteudo/artes/S7-lata-enfeite-de-natal/). Usar até sex 18/12; o Wanderson confere antes de publicar.
+
 ## 2026-12-10 — S7 no banco: lata de tinta como enfeite de árvore
 
 Ideia de PH a partir de uma referência de lata-enfeite pendurada na árvore: lata pequena com o rótulo da própria loja e a headline "SEU MAIOR PRESENTE É UMA CASA PINTADA!". Entrou como substituto S7 no [banco de dezembro](conteudo/posts/2026-12-banco-substitutos.md), usar até sex 18/12 (janela de compra). Referência em `shared/referencias-pinterest/natal-2026/lata-enfeite-de-arvore.png`. Ponto de atenção: a promessa "casa pintada pro Natal" encosta no Natal de Casa Nova da Bruno; o que separa é o enfeite no lugar da cena de sala.
