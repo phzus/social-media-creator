@@ -6,6 +6,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 
 
+## 2026-12-10 — Araruama Tintas: substituto S7 (lata-enfeite de Natal)
+
+Ideia de PH (lata de tinta como enfeite de árvore, "Seu maior presente é uma casa pintada") virou o S7 do [banco de dezembro](../clients/araruama-tintas/conteudo/posts/2026-12-banco-substitutos.md), válido até 18/12.
+
 ## 2026-12-09 — Atlas: documento de dezembro com prévia do feed
 
 PDF de 8 páginas com a identidade "papel e marinho" em [clients/atlas-corretora/apresentacoes/2026-12-09-planejamento-dezembro.pdf](../clients/atlas-corretora/apresentacoes/2026-12-09-planejamento-dezembro.pdf). Gerador próprio em `apresentacoes/2026-12-planejamento/`.

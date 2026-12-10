@@ -13,6 +13,7 @@
 | S4 | Antes de comprar, chama no WhatsApp | qualquer dia | — |
 | S5 | Sem selador, a parede bebe a tinta | qualquer dia | — |
 | S6 | Sabe a loja ao lado do Armazém do Ferro? | qualquer dia | — |
+| S7 | Lata de tinta como enfeite da árvore (ideia de PH, 10/12) | 18/12 (última sexta de venda) | — |
 
 ---
 
@@ -113,3 +114,27 @@
 > Quem vai pra Rio Bonito passa na porta: a Araruama Tintas fica no km 3 da rodovia, no Rio do Limão, ao lado do Armazém do Ferro. Tinta, massa, selador e impermeabilizante, com orientação pra levar o certo. Chama no WhatsApp (22) 99245-8813 antes de vir.
 
 **Brief:** foto real da fachada da loja (`(araruama tintas fachada)1783356837457_0.png` na Downloads, conferir se é a atual) com seta indicando a entrada.
+
+---
+
+## S7 · Lata de tinta como enfeite da árvore
+**Ideia:** PH, 10/12. **Referência:** [lata-enfeite pendurada na árvore](../../../../shared/referencias-pinterest/natal-2026/lata-enfeite-de-arvore.png). Só o formato: lata pequena com açúcar/glitter pendurada num galho de pinheiro, luzinhas desfocadas atrás. A marca da referência não entra.
+**Por quê:** o enfeite já diz "Natal" e "tinta" sem precisar de cena de casa, o que separa a peça da Bruno das Tintas (que vende o Natal pela sala com árvore). É chamada de venda leve, então só entra até sex 18/12 (janela de compra do plano).
+
+**Arte:**
+> **SEU MAIOR PRESENTE É UMA CASA PINTADA!**
+
+**Apoio:** Pinta antes do Natal: chama no WhatsApp que a gente te diz o que levar.
+**CTA:** pill do WhatsApp (22) 99245-8813
+
+**Legenda:**
+> Esse ano, o presente pode ser a parede que ficou pra depois. Chama no WhatsApp (22) 99245-8813, conta qual parede você quer pintar e a gente te diz a tinta, a massa e quanto levar, a tempo de pintar antes do Natal.
+>
+> 📍 Rod. Araruama–Rio Bonito, 1.815, km 3, Rio do Limão (ao lado do Armazém do Ferro)
+
+**Brief:**
+- Close vertical 4:5 de um galho de pinheiro real com luzinhas desfocadas atrás (bokeh), como na referência. Fundo nas cores do template (azul e rosa do catavento) puxado no desfoque, não verde e vermelho de festa.
+- O enfeite é uma **lata de tinta pequena (tipo galão de 900 ml, com alça)** pendurada pelo cordão, com glitter/"açúcar" na superfície. **Rótulo da própria Araruama Tintas** (catavento + nome), não Coral, Qualyvinil nem Suvinil: a loja vende as marcas lado a lado e não elege uma (PADROES §7).
+- Composição a partir de foto real (árvore e lata de stock), com o rótulo aplicado. Nada de imagem gerada por IA (as de 09/12 foram reprovadas).
+- Headline em caixa alta no terço de cima, sem cobrir a lata; pill do WhatsApp embaixo. Logo pequena no canto.
+

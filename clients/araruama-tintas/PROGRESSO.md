@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Araruama Tintas. Topo = mais recente. Entrada p
 
 ---
 
+## 2026-12-10 — S7 no banco: lata de tinta como enfeite de árvore
+
+Ideia de PH a partir de uma referência de lata-enfeite pendurada na árvore: lata pequena com o rótulo da própria loja e a headline "SEU MAIOR PRESENTE É UMA CASA PINTADA!". Entrou como substituto S7 no [banco de dezembro](conteudo/posts/2026-12-banco-substitutos.md), usar até sex 18/12 (janela de compra). Referência em `shared/referencias-pinterest/natal-2026/lata-enfeite-de-arvore.png`. Ponto de atenção: a promessa "casa pintada pro Natal" encosta no Natal de Casa Nova da Bruno; o que separa é o enfeite no lugar da cena de sala.
+
 ## 2026-12-09 — Arte da sex 18/12 (parede de fora no sol)
 
 PH reprovou as 4 imagens de IA (*"estão todos desaprovados então, me dá uma arte de sexta"*). A arte de 18/12 foi feita no molde das artes da conta: fundo azul, catavento nos cantos, tarjas de título, cards com preço em pílula rosa, etiqueta bege e a barra de endereço + WhatsApp recortada da arte do Lava Fácil. As latas são as mesmas das artes da loja de abril (Emborrachada 6 em 1 18L e Sol & Chuva Acrílico Total 18L). A copy é a v1.1 validada: R$ 530,00 / R$ 590,00 em 12x e R$ 600,00 / R$ 670,00 em 12x, preço do site, com "Valores sujeitos a confirmação na loja". Arquivo em [conteudo/artes/2026-12-18-parede-de-fora-desbotando-no-sol/](conteudo/artes/2026-12-18-parede-de-fora-desbotando-no-sol/). O Wanderson confere antes de publicar.
