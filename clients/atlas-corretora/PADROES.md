@@ -88,7 +88,8 @@ Seguro se vende por confiança, então P3 é o pilar que mais converte. Também 
 - ⚠️ **Foto de carro não repete ângulo no mesmo feed (PH, 2026-12-09):** três fotos de dentro do carro pareciam a mesma peça. Alternar de dentro / de fora / do alto / detalhe (motor, pneu, porta-malas).
 - ⚠️ **Mais venda direta (PH, 2026-12-09):** *"sinto falta de peças com venda direta"*. Mês com só 2 vendas é pouco; mirar 3 ou mais, com quarta em animação de venda quando der.
 - 🚫 **"Comenta [PALAVRA]" e qualquer CTA de comentário (PH, 2026-12-09):** a Atlas não tem ManyChat pra responder no direct, e o comentário fica sem resposta.
-- ⚠️ **A Atlas não grava vídeo (PH, 2026-12-09):** *"eles não fazem"*. A quarta vai de motion flyer, ou fica sem post. Roteiro com fala de pessoa só se a Atlas voltar a gravar.
+- 🔄 **Gravação voltou (reunião de 2026-12-10):** a Bharbara disse que as meninas gravam (com a Mayara) e que compraram câmera com microfone. Roteiro vai antes, com instrução de take (§11). **Plano B em motion em toda quarta gravada** até o primeiro material chegar. *Histórico: em 09/12 PH tinha registrado "a Atlas não grava vídeo".*
+- ✅ **Formato pedido pela cliente (10/12):** B-roll do dia a dia + narração contínua, sem respiro entre as frases (estilo vlog). A narração é gravada frase por frase com pausa, e a Lone corta as pausas na edição.
 - ✅ Numa conta de 172 seguidores, **comentário e salvamento valem mais que clique** — eles compram o alcance que a conta ainda não tem. Peça de topo pede interação; peça de fundo pede conversa.
 - 🚫 Dois CTAs concorrendo na mesma peça.
 - 🚫 "Saiba mais", "entre em contato", "consulte-nos".
@@ -199,6 +200,8 @@ Peça: [2026-10-12-dia-das-criancas-mesma-brincadeira-nomes-diferentes.md](conte
 ---
 
 ## Histórico
+
+- **2026-12-10** — Reunião com a Bharbara: a Atlas volta a gravar (§4) e a cesta de Natal de dezembro foi confirmada. Promessa de indenização ("garantir que a indenização aconteça") segue proibida: na copy, "a gente abre o sinistro com você e acompanha cada etapa".
 
 - **2026-10-07** — Registrada a §12 (datas de mera saudação: sem CTA de conversão, saudação vai pros stories quando a peça da casa ocupa o feed, criança nunca como alavanca de proteção).
 - **2026-09-16** — Registrada a §11 (roteiro leva instrução de take na Atlas, exceção ao padrão da carteira, porque quem grava é a própria consultora sem produção da Lone junto).

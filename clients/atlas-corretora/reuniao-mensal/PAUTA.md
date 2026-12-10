@@ -3,7 +3,9 @@
 > Documento vivo e **curado** — é o que PH abre minutos antes da reunião de alinhamento.
 > O log completo e técnico de pendências continua em [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md); aqui entra só o que vale ocupar o tempo da reunião.
 
-**Última atualização:** 2026-10-13 · **Próxima reunião:** ❓ a marcar · **Última reunião:** 2026-09-08
+**Última atualização:** 2026-12-10 · **Próxima reunião:** ❓ janeiro, a marcar · **Última reunião:** 2026-12-10 (Bharbara)
+
+> **Respondido em 10/12:** quem grava (#2: as meninas + Mayara, câmera nova) e o benefício de dezembro (#7, em parte: cesta de Natal confirmada). Seguem abertas a regra da cesta, o aniversário da Atlas e o resto da tabela.
 
 ---
 
@@ -46,6 +48,7 @@ Sem métrica consolidada pra esse ciclo — se o cliente cobrar número, dizer q
 | Data | Resumo |
 |---|---|
 | 2026-09-08 | [Reunião Lone × Atlas](resumos/2026-09-08-resumo-reuniao.md) |
+| 2026-12-10 | [Reunião Lone × Atlas (Bharbara)](resumos/2026-12-10-resumo-reuniao.md): plano de dezembro aprovado, cesta confirmada, pedido de humanização, Atlas volta a gravar |
 
 ---
 

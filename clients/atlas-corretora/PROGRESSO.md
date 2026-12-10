@@ -4,6 +4,18 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-10 — Reunião com a Bharbara + peças pedidas por ela
+
+Reunião mensal (Carlos e Bharbara, 17 min). [Resumo](reuniao-mensal/resumos/2026-12-10-resumo-reuniao.md). O plano de dezembro foi aprovado, e a cesta de Natal foi confirmada, mas sem regra. Ela pediu um perfil mais humano e orgânico, e a Atlas volta a gravar (as meninas e a Mayara, com câmera nova).
+- **11/12:** a arte e a legenda saem com a cesta no lugar de "condição especial". O texto ficou condicional ("conforme as condições da campanha"), porque a regra não foi dita. Arte `apresentacoes/2026-12-planejamento/artes/01.jpg` regerada.
+- **Peças novas (proposta, PH decide o encaixe):**
+  - sex 18: [Ele é um 10, mas…](conteudo/posts/2026-12-18-ele-e-um-10-mas.md);
+  - seg 21: [Conheça a nossa equipe](conteudo/posts/2026-12-21-conheca-a-nossa-equipe.md), dependendo das fotos até 16/12;
+  - qua 23: [roteiro de gravação do atendimento do início ao fim](conteudo/roteiros/2026-12-23-do-primeiro-oi-a-apolice.md), dependendo do material até 18/12.
+- Cada peça tem um plano B no [plano do mês](estrategia/2026-12.md).
+- O validador-copy pegou a cesta prometida sem condição no 11 e no 18, e a correção já foi feita: no 18 a cesta saiu. Também mexi no fecho do carrossel e nas frases 1 e 2 do roteiro, e incluí a ressalva da apólice na legenda do 23.
+- Context, PADROES, OQ (#2, #23, #25 e #26), PAUTA e memória atualizados.
+
 ## 2026-12-09 — Rodada 8: 28/12 vira "O nosso 2026 com você"
 
 PH quer a retrospectiva sobre o que a Atlas fez pelos clientes, mais emocional ("fizemos você ver a família que mora longe sem preocupação", "deixamos a casa segura enquanto você se divertia com seus filhos"). Reescrita mantendo o tom e tirando duas promessas que a corretora não pode fazer:

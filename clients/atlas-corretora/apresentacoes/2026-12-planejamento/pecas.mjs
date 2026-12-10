@@ -1,14 +1,15 @@
 // Fonte única das 7 peças de dezembro da Atlas (arte + textos do documento).
 // Copy: plugin de PH (09/12/2026), com as decisões dele: 16/12 em motion, 25/12 com a headline B, sem "comenta".
 // Rodada 2 (PH 09/12): CTAs "Chame a Atlas no direct" / "Fale com a Atlas pelo direct" / "Clique no link da bio"; 21/12 com "Leia a legenda"; 23/12 volta como animação de venda direta do residencial (copy minha, PH revisa).
+// Reunião de 10/12 (Bharbara): cesta de Natal confirmada → 11/12 sai com ela no lugar de "condição especial".
 // tema: papel (segunda) · foto (quarta) · marinho (sexta) ; h = linhas retas da headline ; a = trecho final em itálico
 export const SEM={2:['07 a 11/12','Abertura'],3:['14 a 18/12','Estrada'],4:['21 a 25/12','Casa vazia e Natal'],5:['28 a 31/12','Fecho do ano']};
 export const PECAS=[
  {n:'01',d:'11/12',dia:'sex',sem:2,tipo:'arte',tema:'marinho',foto:'presente',pos:'center 55%',
   h:['O maior presente que você','pode dar é'],a:'a segurança.',
-  ap:'Proteja seu carro, sua casa e quem depende de você. Condição especial de dezembro.',cta:'Chame a Atlas no direct',
-  eq:'O maior presente que você pode dar é a segurança',obj:'Abre a campanha de dezembro com o conceito da Atlas e chama pra cotar, com a condição especial do mês.',
-  leg:`Dezembro é o mês em que a gente pensa no que dar de presente para quem importa.\n\nMas também é um bom momento para cuidar daquilo que já faz parte da nossa vida: a casa, o carro e as pessoas que contam com a gente.\n\nAqui na Atlas, ajudamos você a escolher seu seguro, entender o que está contratando e seguimos ao seu lado depois da contratação.\n\nTudo online, de qualquer lugar do Brasil.\n\nCondição especial de dezembro.\n\nChame a Atlas no direct.\n\n#AtlasCorretora #DezembroSemSusto #Seguros`},
+  ap:'Em dezembro, tem cesta de Natal pra quem fechar o seguro com a Atlas.',cta:'Chame a Atlas no direct',
+  eq:'O maior presente que você pode dar é a segurança',obj:'Abre a campanha de dezembro com o conceito da Atlas e chama pra cotar, com a cesta de Natal pra quem fechar no mês (confirmada pela Bharbara em 10/12).',
+  leg:`Dezembro é o mês em que a gente pensa no que dar de presente para quem importa.\n\nMas também é um bom momento para cuidar daquilo que já faz parte da nossa vida: a casa, o carro e as pessoas que contam com a gente.\n\nAqui na Atlas, ajudamos você a escolher seu seguro, entender o que está contratando e seguimos ao seu lado depois da contratação.\n\nTudo online, de qualquer lugar do Brasil.\n\nE neste mês tem presente: a Atlas tem uma cesta de Natal pra quem fechar o seguro em dezembro, conforme as condições da campanha.\n\nChame a Atlas no direct e a gente explica como participar.\n\n#AtlasCorretora #DezembroSemSusto #Seguros`},
  {n:'02',d:'14/12',dia:'seg',sem:3,tipo:'carrossel',tema:'papel',foto:'conversivel',pos:'center 60%',
   h:['Dezembro com'],a:'D',big:true,
   ap:'de dirigir por horas para reencontrar quem você não vê há meses.',

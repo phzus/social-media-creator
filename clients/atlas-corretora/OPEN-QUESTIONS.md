@@ -210,6 +210,9 @@ Ele é o rosto da conta e a autoridade técnica de tudo que for ao ar. Precisamo
 > 🟡 **Atualização (reunião Lone×Atlas, 2026-09-08):** candidata surgiu — **Mayara**, consultora recém-chegada à Atlas, descrita como tendo boa desenvoltura em câmera e experiência na área. Laís (Atlas) vai alinhar com ela a disponibilidade pra gravar e ser rosto dos vídeos, e retorna à Lone. **Ainda não confirmado** — não tratar a Mayara como rosto definitivo até essa resposta chegar. Detalhe em [reuniao-mensal/resumos/2026-09-08-resumo-reuniao.md](reuniao-mensal/resumos/2026-09-08-resumo-reuniao.md).
 
 **2. Quem grava, quando e com que equipamento.**
+
+> 🟢 **Atualização (reunião de 10/12/2026, Bharbara):** as meninas gravam, combinado com a Mayara, com câmera e microfone novos. Pedem o roteiro antes. Primeiro teste: [vídeo do atendimento](conteudo/roteiros/2026-12-23-do-primeiro-oi-a-apolice.md), material até 18/12. Fecha de vez quando o primeiro material chegar.
+
 A estratégia inteira depende do corretor na frente da câmera. Sete Reels em agosto significam pelo menos **duas sessões de gravação em lote**. Sem data marcada, o mês não sai.
 
 > 🔓 **Alívio parcial (PH, 2026-08-24): motion flyer liberado.** Arte animada sem rosto e sem locução obrigatória é **vídeo que não depende de gravação** — ocupa o slot de quarta e alimenta a métrica de alcance enquanto a agenda do corretor não fecha. Primeira peça: [conteudo/roteiros/2026-08-26-motion-flyer-quem-esta-na-sua-apolice.md](conteudo/roteiros/2026-08-26-motion-flyer-quem-esta-na-sua-apolice.md). Isso **não resolve** esta pendência: o corretor na câmera continua sendo o ativo de autoridade da conta, e P3 (prova/conexão) e a apresentação dele não têm substituto em motion. Mas o calendário deixa de ficar refém dela. Ver [PADROES §4](PADROES.md).
@@ -276,7 +279,11 @@ PH confirmou: pode citar "BYD" nominalmente (a Atlas é parceira), dá pra grava
 
 **22. 🆕 (09/12) Grupo Automotive.** A bio diz "corretora oficial do @grupoautomotive", e a Atlas nasceu da Automotive Seguros (fixado de 02/2025). Que relação é essa, e dá pra citar?
 
-**23. 🆕 (09/12) Benefício de dezembro.** A cesta natalina do calendário de 2025 vale em 2026, e com qual regra? Sem resposta, a peça de 11/12 sai com "condição especial".
+**23. ✅ (resolvida 10/12, Bharbara) Benefício de dezembro.** Cesta de Natal confirmada pra quem fechar seguro em dezembro. **Falta só a regra** (todo ramo? até 31/12? como entrega?); a copy diz "veja como participar" no direct. *Pergunta original:* A cesta natalina do calendário de 2025 vale em 2026, e com qual regra? Sem resposta, a peça de 11/12 sai com "condição especial".
+
+**25. 🆕 (10/12) Equipe pro carrossel "Conheça a nossa equipe".** Foto, nome, função e uma frase de cada pessoa, até qua 16/12 (Bharbara pediu). Quem tem registro SUSEP pra aparecer como "corretor(a)"?
+
+**26. 🆕 (10/12) Referência do áudio "sem respiração".** A Bharbara vai mandar o vídeo de TikTok que mostra o estilo de narração.
 
 **24. 🆕 (09/12) A arte da Black com Empresarial "até 50%" segue no ar** (a Tokio mandou até 15%). Corrigir ou arquivar?
 

@@ -56,7 +56,7 @@ A marca já existe e é boa: **azul-marinho + branco, serifada, monograma "A" e 
 
 **Nomenclatura da casa:** a Atlas chama **seguro de vida** de **planejamento familiar** (PH, 2026-08-24). O termo da casa manda na copy; "seguro de vida" entra uma vez por peça, como ponte pra quem procura pelo nome do produto. Detalhe e o alerta de hashtag em [PADROES §9](PADROES.md).
 
-**CTA:** um por peça. Conversão: **Chame a Atlas no direct**, **Fale com a Atlas pelo direct** ou **Clique no link da bio** (PH, 09/12/2026). Alcance: **salva / manda pra alguém**. Em peça de aviso, "leia a legenda" passa. 🚫 Desde 09/12/2026, nada de "comenta [PALAVRA]" (sem ManyChat, ninguém responde). ⚠️ **A Atlas não grava vídeo (PH, 09/12/2026)**: quarta = motion flyer ou sem post; o pilar P1 abaixo depende de alguém gravar. Numa conta de 172 seguidores, salvamento e comentário valem mais que clique — eles alimentam o alcance que a conta ainda não tem.
+**CTA:** um por peça. Conversão: **Chame a Atlas no direct**, **Fale com a Atlas pelo direct** ou **Clique no link da bio** (PH, 09/12/2026). Alcance: **salva / manda pra alguém**. Em peça de aviso, "leia a legenda" passa. 🚫 Desde 09/12/2026, nada de "comenta [PALAVRA]" (sem ManyChat, ninguém responde). 🔄 **Gravação (reunião de 10/12/2026, Bharbara):** a Atlas **vai gravar**. As meninas gravam, combinado com a Mayara, e compraram câmera com microfone. Pedem o roteiro antes. Até o primeiro material chegar, toda quarta com vídeo gravado mantém plano B em motion (o histórico é de roteiro enviado e não gravado). *Antes (09/12, PH): "a Atlas não grava vídeo".* Numa conta de 172 seguidores, salvamento e comentário valem mais que clique — eles alimentam o alcance que a conta ainda não tem.
 
 ---
 
@@ -110,6 +110,8 @@ A marca já existe e é boa: **azul-marinho + branco, serifada, monograma "A" e 
 
 - **Laís** — Administrativo, contato direto de rotina com a Lone (recebe pedidos, alinha gravação).
 - **Roberto** — participa das reuniões mais aprofundadas/construtivas (aviso prévio), pra além do alinhamento mensal rápido.
+- **Bharbara** — pela Atlas na reunião de 10/12/2026 com o Carlos. Aprovou o plano de dezembro, confirmou a cesta e pediu humanização (ver abaixo).
+- **Direção pedida pela cliente (10/12/2026):** perfil **mais orgânico e humano**, menos "tudo azulzinho" e menos panfleto. Quer: pessoas reais e foto com pouca edição, equipe aparecendo ("o CPF por trás do CNPJ"), bastidor do atendimento (o diferencial é abrir o sinistro junto com o cliente), mais vídeo gravado por eles, motion de vez em quando, trend e meme adaptados ao seguro ("ele é um 10, mas…"), frase pra começar o dia. Áudio de vídeo no estilo contínuo, sem respiro entre frases (ela manda a referência). [Resumo](reuniao-mensal/resumos/2026-12-10-resumo-reuniao.md).
 - **Mayara** — consultora recém-chegada, candidata a ser o rosto dos vídeos/Reels (boa desenvoltura em câmera). **Ainda não confirmada** ([OQ #1](OPEN-QUESTIONS.md)).
 - **Cadência de reuniões (confirmado 08/09/2026):** mensal, rápida, conduzida por Carlos (Lone). Reunião mais completa entra com Roberto quando necessário. Lone manda aviso prévio + lembrete.
 - **Mecanismo do "destaque do mês":** a partir de setembro/2026, o cliente indica o tema principal de seguro do mês, estruturado com a Mayara — substitui/formaliza a pergunta obrigatória #1 do briefing mensal da Lone.

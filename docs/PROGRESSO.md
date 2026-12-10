@@ -6,6 +6,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 
 
+## 2026-12-10 — Atlas: reunião com a Bharbara e três peças novas
+
+O plano de dezembro foi aprovado e a cesta foi confirmada, com a arte do 11/12 já regerada. A Atlas pediu um perfil mais humano e volta a gravar. As peças novas (trend "ele é um 10" em 18/12, equipe em 21/12 e vídeo do atendimento em 23/12) estão no [plano](../clients/atlas-corretora/estrategia/2026-12.md) e aguardam o OK de PH. [Resumo da reunião](../clients/atlas-corretora/reuniao-mensal/resumos/2026-12-10-resumo-reuniao.md).
+
 ## 2026-12-10 — Araruama Tintas: substituto S7 (lata-enfeite de Natal)
 
 Ideia de PH (lata de tinta como enfeite de árvore, "Seu maior presente é uma casa pintada") virou o S7 do [banco de dezembro](../clients/araruama-tintas/conteudo/posts/2026-12-banco-substitutos.md), válido até 18/12.
