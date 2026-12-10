@@ -4,6 +4,12 @@ Log datado do trabalho feito pra MR Distribuidora. Topo = mais recente. Entrada 
 
 ---
 
+## 2026-12-10 — Post de sexta 11/12: "Foi buscar a dobradiça e esqueceu o puxador?" (v1.1)
+
+- [Peça](conteudo/posts/2026-12-11-esqueceu-o-puxador.md): venda de ferragem sem preço, com o CTA de ferragem do §5. Ainda sem planejamento de dezembro (reunião não marcada).
+- O validador reprovou o v1 ("ferragem da obra numa lista só"): repetia a lista de 30/10 e 27/11 com os mesmos bullets e CTA, e dizia "dezembro é o mês com mais móvel" sem fonte. No v1.1 o assunto é o item esquecido, conferido antes de sair.
+
+
 ## 2026-12-07 — Post de segunda: medida da planta × parede fora de esquadro (Do projeto para a lista, v1.0)
 
 - [Peça](conteudo/posts/2026-12-07-medida-da-planta-parede-fora-de-esquadro.md): sem planejamento de dezembro (sai depois da reunião), segue a linha de segunda e a série. Ponte com dezembro (móvel antes do Natal) sem prazo da MR. Sem afirmação técnica de produto; o bullet "a menor medida vale pro corte" cai se a MR não quiser ensinar. Validador-copy não rodou.

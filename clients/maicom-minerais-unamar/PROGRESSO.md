@@ -4,6 +4,12 @@ Log datado do trabalho feito pra Maicom. Topo = mais recente. Entrada por bloco 
 
 ---
 
+## 2026-12-10 — Sexta 11/12: sai o substituto S2 "Assim ó" (v1.1)
+
+- O preço do piso de área externa não chegou até qua 09, 15h. [A churrasqueira](conteudo/posts/2026-12-11-piso-pra-area-da-churrasqueira.md) volta pro banco e sai o [S2](conteudo/posts/2026-12-11-assim-o-de-passar-o-natal-com-piso-quebrado.md).
+- Validador 10/12: saiu #Porcelanato (PADROES §1). A arte diz "dá tempo de escolher", não de trocar. CTA "Passa na loja com a medida!", diferente do de 13/11.
+
+
 ## 2026-12-01 — Dezembro no formato novo: calendário de varejo com substitutos (v1)
 
 Pedido de PH: planejamento de dezembro pronto até sex 04/12, no [formato de varejo com posts substitutos](../../shared/templates/calendario-varejo-com-substitutos.md), porque o preço da loja muda e chega em cima da hora.

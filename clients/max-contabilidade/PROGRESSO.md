@@ -4,6 +4,11 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-10 — Sexta 11/12: carrossel com OK ou troca com 14/12
+
+- A versão B (arte única) já saiu em 07/12, então não se repete na sexta. Com o OK do escritório (OQ AQ/AY) hoje, sai o carrossel. Sem o OK, a arte de 14/12 (venda + localização) sobe pra 11 e o carrossel vai pra seg 14 ou janeiro. Detalhe no [lote](conteudo/2026-12-planejamento-dezembro-lote.md).
+
+
 ## 2026-12-09 (9) — 16/12: teste sem o dono
 
 PH: *"faz um teste sem o max, pode pensar em um layout melhor"*. Layout novo: a contagem da semana vira a imagem, com cartões QUA 16 (HOJE), QUI 17, SEX 18 e SÁB 19, e o cartão grande azul-claro DOMINGO 20 DE DEZEMBRO. O título "DÁ PRA DESISTIR ATÉ DOMINGO!" vai em tarja marinho, e o fundo é a estante do escritório desfocada e afundada no azul. Apoio, pílula de CTA e contato são os mesmos da versão com o dono. As duas versões estão na pasta da arte, pra PH escolher.

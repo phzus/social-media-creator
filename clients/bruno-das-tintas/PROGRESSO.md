@@ -66,6 +66,13 @@ PH pediu o roteiro da Black no padrão da casa. A [v2.1](conteudo/roteiros/2026-
 
 ---
 
+## 2026-12-10 — Post de sexta 11/12: a tinta e a massa da sala por R$ 456,03 (v1.1)
+
+- [Peça](conteudo/posts/2026-12-11-quanto-custa-pintar-a-sala.md): slot planejado que fecha a semana da sala (dor 07, solução 09, conta 11). Sala 3 × 4 m, paredes e teto, 2 demãos: 1 Fosco Completo 18 L (R$ 441,00) + massa corrida 900 ml (R$ 15,03) = **R$ 456,03 à vista**, ou R$ 506,70 em 12x. A conta (≈ 96 m² com 2 demãos) cabe nos 120 m² da ficha nas duas leituras.
+- Validador 10/12: o site não diz a cor do preço, então a arte fala em "base" e a cor sai por orçamento. A headline virou "a tinta e a massa" (não cobre rolo nem mão de obra). Saiu "a gente faz a conta", que cruzava com a Araruama Tintas.
+- ⚠️ A Araruama Tintas posta no mesmo dia o Fosco Completo 18 L a R$ 440,00 (vitrine de baldes). Produto igual, mecanismo diferente. Cada loja segue o próprio site.
+
+
 ## 2026-11-16 — Black Friday: anúncio + condições em real (2 estáticos de 16/11) · v1
 
 PH pediu pra segunda 16/11 o anúncio da Black e o anúncio das condições, com a lente da Equação de Valor (Hormozi). O período segue sem resposta, então as duas peças anunciam data e condição sem afirmar que o desconto já vale, e cada uma tem a versão "COMEÇOU!" pronta, sem data de fim.

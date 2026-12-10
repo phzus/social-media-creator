@@ -27,6 +27,10 @@ WhatsApp (22) 99856-6220
 
 **Trava:** 🔴 o escritório confere os slides 2 a 4 (OQ AQ). Sem o OK, sai de novo como arte única (versão B de 07/12) ou passa pra janeiro.
 
+**Decisão de 10/12 (PH pediu o post de sexta):** a versão B já saiu em 07/12, então repetir a arte única em 11/12 seria o mesmo post duas vezes na mesma semana. Por isso:
+- **Com o OK do escritório hoje (10/12):** sai o carrossel, como está acima.
+- **Sem o OK:** a arte de **14/12 (venda + localização) sobe pra sexta 11**, sem mudar a copy, porque ela não depende de conferência técnica: a troca da PIS/Cofins pela CBS em 2027 é texto da LC 214/2025. O carrossel vai pra seg 14 se o OK chegar até sexta; se não chegar, vai pra janeiro.
+
 ---
 
 ## 14/12 (seg) · Arte · venda + localização

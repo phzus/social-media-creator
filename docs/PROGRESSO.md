@@ -4,6 +4,15 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-10 — Sexta 11/12: Bruno, Maicom, Max e MR
+
+- **Bruno:** [a tinta e a massa da sala, R$ 456,03](../clients/bruno-das-tintas/conteudo/posts/2026-12-11-quanto-custa-pintar-a-sala.md).
+- **Maicom:** o preço não veio, sai o [S2 "Assim ó"](../clients/maicom-minerais-unamar/conteudo/posts/2026-12-11-assim-o-de-passar-o-natal-com-piso-quebrado.md).
+- **Max:** carrossel se o escritório der o OK hoje. Se não der, sobe a arte de 14/12.
+- **MR:** ["Foi buscar a dobradiça e esqueceu o puxador?"](../clients/mr-distribuidora-mdf/conteudo/posts/2026-12-11-esqueceu-o-puxador.md).
+- validador-copy no lote: 4 bloqueantes (cor sem fonte, #Porcelanato, dado de dezembro inventado e repetição na MR), todos corrigidos.
+
+
 
 
 ## 2026-12-10 — Atlas: planejamento de dezembro v2
