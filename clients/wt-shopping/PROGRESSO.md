@@ -4,6 +4,10 @@ Log datado do trabalho feito pra WT Shopping. Topo = mais recente. Entrada por b
 
 ---
 
+## 2026-12-10 — Post de sexta 11/12: a ração que seu pet já conhece
+
+[Post](conteudo/posts/2026-12-11-a-racao-que-seu-pet-ja-conhece.md) com a arte final, formalizado a partir da peça 04 do plano v3. A etiqueta com espaços vazios virou "Zuppy · Lótus · Silver Dog e outras marcas", marcas tiradas de artes já publicadas pela WT, sem os preços antigos. A faixa "Consulte pelo WhatsApp" virou "Manda a foto da embalagem no WhatsApp". A foto foi recortada sem o aviso de oferta da arte de junho. A legenda ganhou o motivo: nas festas, a ração acaba sem ninguém ver.
+
 ## 2026-12-07 — Post de segunda 07/12: castração (Dezembro Verde)
 
 [Post](conteudo/posts/2026-12-07-pensando-em-castrar-seu-pet.md) formalizado a partir da peça 02 do planejamento v3 aprovado (02/12): "Está pensando em castrar seu pet?" + avaliação + agendar pelo WhatsApp. Dezembro Verde conferido em fonte (CRMV-RJ, UENF, Agência Brasil). Falta arte e foto real da clínica.

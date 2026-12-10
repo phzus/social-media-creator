@@ -2,7 +2,7 @@
 import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
 import { html } from './identidade-proposta.mjs'; import { PECAS } from './pecas.mjs';
 const AQUI=path.dirname(fileURLToPath(import.meta.url));
-const require=createRequire(path.join(AQUI,'../../../../package.json')); const { chromium }=require('@playwright/test');
+const require=createRequire(process.env.PW_DIR?path.join(process.env.PW_DIR,'package.json'):path.join(AQUI,'../../../../package.json')); const { chromium }=require('@playwright/test');
 const so=process.argv.slice(2); const b=await chromium.launch({channel:'chrome'}); const pg=await b.newPage({viewport:{width:1080,height:1350}});
 for(const p of PECAS){ if(so.length&&!so.includes(p.n))continue; await pg.setContent(html(p)); await pg.evaluate(()=>document.fonts.ready); await pg.waitForTimeout(150);
  const over=await pg.evaluate(()=>{const h=document.querySelector('h1').getBoundingClientRect();return h.height>360?'headline alta '+Math.round(h.height):''}); if(over)console.log(p.n,over);

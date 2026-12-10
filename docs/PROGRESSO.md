@@ -6,6 +6,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 
 
+## 2026-12-10 — WT: post de sexta 11/12 (ração)
+
+[A ração que seu pet já conhece está aqui](../clients/wt-shopping/conteudo/posts/2026-12-11-a-racao-que-seu-pet-ja-conhece.md), com arte final, sem preço e com as marcas que a WT já anunciou.
+
 ## 2026-12-10 — Atlas: reunião com a Bharbara e três peças novas
 
 O plano de dezembro foi aprovado e a cesta foi confirmada, com a arte do 11/12 já regerada. A Atlas pediu um perfil mais humano e volta a gravar. As peças novas (trend "ele é um 10" em 18/12, equipe em 21/12 e vídeo do atendimento em 23/12) estão no [plano](../clients/atlas-corretora/estrategia/2026-12.md) e aguardam o OK de PH. [Resumo da reunião](../clients/atlas-corretora/reuniao-mensal/resumos/2026-12-10-resumo-reuniao.md).

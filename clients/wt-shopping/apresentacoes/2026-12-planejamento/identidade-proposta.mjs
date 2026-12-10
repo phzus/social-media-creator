@@ -1,7 +1,7 @@
 // Proposta de identidade de dezembro (referência de PH, 02/12) com a paleta da WT. Uso: node identidade-proposta.mjs
 import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
 const AQUI=path.dirname(fileURLToPath(import.meta.url)); const ID=path.join(AQUI,'../../identidade');
-const require=createRequire(path.join(AQUI,'../../../../package.json')); const { chromium }=require('@playwright/test');
+const require=createRequire(process.env.PW_DIR?path.join(process.env.PW_DIR,'package.json'):path.join(AQUI,'../../../../package.json')); const { chromium }=require('@playwright/test');
 const b64=(f,t)=>`data:${t};base64,`+fs.readFileSync(path.join(ID,f)).toString('base64');
 export const LOGO=b64('logo-wt-shopping.png','image/png');
 const FONTES=`@font-face{font-family:Lilita;src:url(${b64('fontes/LilitaOne.ttf','font/ttf')})}@font-face{font-family:Nunito;src:url(${b64('fontes/Nunito.ttf','font/ttf')});font-weight:200 1000}`;
