@@ -2,7 +2,7 @@
 
 > 🟡 **Depende das fotos e das informações da equipe** (Bharbara pediu em 10/12). Prazo: **qua 16/12, 15h**. Se não chegar, a seg 21/12 volta pro "Aviso antes do prejuízo" (registro de água) e este carrossel vai pra primeira segunda de janeiro.
 
-**Cliente:** atlas-corretora · **Data proposta:** seg 21/12/2026 · **Formato:** carrossel 3:4 (1 capa + 1 slide por pessoa + fecho) · **Objetivo:** conexão (P3) · **Funil:** MOFU
+**Cliente:** atlas-corretora · **Data:** seg 21/12/2026 (planejamento v2) · **Formato:** carrossel 3:4 (1 capa + 1 slide por pessoa + fecho) · **Objetivo:** conexão (P3) · **Funil:** MOFU
 **Origem:** pedido da Bharbara na reunião de 10/12 (*"o CPF por trás do CNPJ"*). Vira fixado (ver nota no fim).
 
 ## Por que essa peça

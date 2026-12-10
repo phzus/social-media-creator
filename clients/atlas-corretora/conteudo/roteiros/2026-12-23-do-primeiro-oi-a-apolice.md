@@ -3,7 +3,7 @@
 > 🟡 **Depende da Atlas gravar.** Material bruto até **sex 18/12** pra sair na **qua 23/12**. Se não chegar, a quarta sai com a animação já pronta ("Vai viajar no Natal? Faça o seguro da casa antes de sair").
 > 🎧 A Bharbara vai mandar a referência do áudio "sem respiração". Se chegar antes da gravação, a narração se ajusta a ela.
 
-**Cliente:** atlas-corretora · **Data proposta:** qua 23/12/2026 · **Formato:** Reels 30–40s · **Objetivo:** venda (residencial) + bastidor · **Funil:** MOFU→BOFU
+**Cliente:** atlas-corretora · **Data:** qua 23/12/2026 (planejamento v2) · **PDF pra Atlas:** [apresentacoes/2026-12-23-roteiro-atendimento.pdf](../../apresentacoes/2026-12-23-roteiro-atendimento.pdf) · **Formato:** Reels 30–40s · **Objetivo:** venda (residencial) + bastidor · **Funil:** MOFU→BOFU
 **Origem:** pedido da Bharbara na reunião de 10/12: mostrar o atendimento do início ao fim, simulando um residencial, com o diferencial do sinistro.
 
 ## Como o vídeo funciona

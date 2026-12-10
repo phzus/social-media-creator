@@ -4,6 +4,16 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-10 — Planejamento de dezembro v2 (readaptado pós-reunião)
+
+PH: *"acho que você não adaptou o planejamento da Atlas"*. Antes tinha ficado só uma tabela de proposta. Agora as três peças estão no [PDF v2](apresentacoes/2026-12-10-planejamento-dezembro-v2.pdf), pro Carlos reenviar à Bharbara:
+- **18/12, trend "Ele é um 10, mas…":** arte tipográfica com o 10 riscado e o 2 em itálico. As fotos livres de carro batido eram de cena de polícia, pesadas pra humor.
+- **21/12, "Conheça a nossa equipe":** a capa é um mosaico provisório, com a foto do retrato e três espaços pras fotos que chegam até 16/12 (`identidade/fotos/equipe-fotos.jpg`).
+- **23/12, vídeo gravado do atendimento:** o [roteiro de gravação](apresentacoes/2026-12-23-roteiro-atendimento.pdf) saiu no gerador padrão, com página de "como gravar".
+- **Texto do documento:** capa (3 artes, 3 carrosséis, 1 animação e 1 vídeo), semana "Equipe e Natal" e "O que precisamos" (regra da cesta, fotos até 16/12 e material até 18/12).
+- Saíram "Carro revisado" e o "registro de água", que vão pro banco de janeiro.
+- O gerador ganhou o campo `nota` (artes.mjs) e os rótulos `ft`/`vlabel` (doc.mjs).
+
 ## 2026-12-10 — Reunião com a Bharbara + peças pedidas por ela
 
 Reunião mensal (Carlos e Bharbara, 17 min). [Resumo](reuniao-mensal/resumos/2026-12-10-resumo-reuniao.md). O plano de dezembro foi aprovado, e a cesta de Natal foi confirmada, mas sem regra. Ela pediu um perfil mais humano e orgânico, e a Atlas volta a gravar (as meninas e a Mayara, com câmera nova).

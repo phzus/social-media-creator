@@ -1,0 +1,33 @@
+{
+  "cliente": "ATLAS CORRETORA DE SEGUROS",
+  "rodape": "ATLAS · DO PRIMEIRO OI À APÓLICE",
+  "rotulo_acao": "Imagem",
+  "capa": {"linha1": "Do primeiro oi", "linha2": "à apólice", "lede": "Vídeo do atendimento da Atlas do início ao fim, num seguro residencial pra quem vai viajar no Natal. Imagens do dia a dia de vocês, com uma narração contínua por cima. Publicação na quarta, 23/12. O material precisa chegar até sexta, 18/12."},
+  "como_gravar": [
+    "<b>Duas gravações separadas:</b> as imagens (sem ninguém falando pra câmera) e a narração (só o áudio, com o microfone da câmera, num lugar quieto).",
+    "<b>Narração frase por frase:</b> grave cada frase 3 vezes, com 2 segundos de silêncio entre uma e outra. Na edição, a gente corta as pausas, e uma frase emenda na outra sem respiro, como no vídeo de referência que vocês comentaram.",
+    "<b>Imagens na vertical,</b> de 5 a 8 segundos cada, com a câmera parada ou andando devagar. Luz natural de janela sempre que der.",
+    "<b>Na tela, só dados de teste:</b> perfil de teste no direct e cotação com \"Cliente Teste\". Nada de nome, CPF, placa, endereço, conversa de cliente real ou preço de seguradora de verdade.",
+    "<b>Extras ajudam:</b> café sendo servido, a porta da Atlas, a equipe rindo entre si. Quanto mais imagem, melhor fica a montagem."
+  ],
+  "roteiros": [
+    {
+      "eyebrow": "ROTEIRO 01 · SEGURO RESIDENCIAL · NARRAÇÃO + IMAGENS",
+      "titulo": "Do primeiro oi à apólice",
+      "meta": [["Frases", "09"], ["Duração", "30 a 40s"], ["Formato", "Reels"], ["CTA", "Chame a Atlas no direct"]],
+      "cenas": [
+        {"titulo": "GANCHO", "acao": "Alguém chegando na mesa da Atlas e ligando o computador ou abrindo o notebook.", "fala": "Vai viajar no Natal e a casa ainda não tem seguro? Vem ver como é fazer o seguro com a gente."},
+        {"titulo": "DOR", "acao": "A mesma pessoa se ajeitando na cadeira, ou um plano da janela da sala.", "fala": "A casa vai ficar fechada uns dias, e o seguro ainda não está resolvido."},
+        {"titulo": "SOLUÇÃO", "acao": "Celular na mão abrindo o direct da Atlas, chegando uma mensagem (perfil de teste).", "fala": "Você chama a Atlas no direct."},
+        {"acao": "Close da mão digitando a resposta no celular ou no computador.", "fala": "A gente pergunta o básico: se é casa ou apartamento, onde fica e o que você quer proteger."},
+        {"acao": "Tela do computador com a cotação sendo preenchida, com dados de teste.", "fala": "Cota nas seguradoras que fazem sentido pro seu caso."},
+        {"acao": "Duas pessoas da equipe olhando a tela juntas, uma apontando.", "fala": "E te mostra lado a lado o que cada uma cobre e quanto custa."},
+        {"titulo": "BENEFÍCIO", "acao": "Alguém sorrindo ao telefone ou mandando um áudio.", "fala": "Você escolhe, e a apólice chega com a gente explicando o que está nela."},
+        {"acao": "Close de mãos com um papel ou formulário na tela, com alguém explicando ao lado.", "fala": "E se um dia acontecer alguma coisa, você não preenche nada sozinho: a gente abre o sinistro com você e acompanha cada etapa."},
+        {"titulo": "CTA", "acao": "A equipe dando tchau pra câmera, ou o logo da Atlas na parede ou na porta.", "fala": "Tudo online, de qualquer lugar do Brasil. Chame a Atlas no direct."}
+      ],
+      "quebra_apos": 5,
+      "notas": [{"titulo": "Na edição (Lone)", "paragrafos": ["Texto na tela: \"Como é fazer o seguro da casa com a Atlas\" na abertura e \"Chame a Atlas no direct\" no fim, com o rodapé \"Coberturas conforme a apólice.\"", "Se o material não chegar até 18/12, a quarta 23/12 sai com a animação do seguro residencial, e este vídeo vai pra janeiro."]}]
+    }
+  ]
+}

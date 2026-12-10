@@ -6,6 +6,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 
 
+## 2026-12-10 — Atlas: planejamento de dezembro v2
+
+As peças pedidas na reunião entraram no documento: [PDF v2](../clients/atlas-corretora/apresentacoes/2026-12-10-planejamento-dezembro-v2.pdf) + [roteiro de gravação](../clients/atlas-corretora/apresentacoes/2026-12-23-roteiro-atendimento.pdf).
+
 ## 2026-12-10 — WT: post de sexta 11/12 (ração)
 
 [A ração que seu pet já conhece está aqui](../clients/wt-shopping/conteudo/posts/2026-12-11-a-racao-que-seu-pet-ja-conhece.md), com arte final, sem preço e com as marcas que a WT já anunciou.

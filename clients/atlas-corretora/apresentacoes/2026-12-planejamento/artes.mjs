@@ -29,6 +29,11 @@ h1.big em{display:block;font-size:330px;line-height:.86;margin-top:-6px}
 .arr{font:600 26px/1 'Avenir Next';letter-spacing:1px;opacity:.85}
 .ic{width:80px;height:80px;border-radius:50%;border:3px solid currentColor;display:grid;place-items:center;flex:none}
 .user{margin-left:auto;font:600 22px/1 'Avenir Next';opacity:.8;letter-spacing:.5px}
+
+.nota{position:absolute;left:0;right:0;bottom:170px;height:560px;z-index:2;display:flex;align-items:center;justify-content:center;gap:70px;padding-right:40px}
+.nota .dez{position:relative;font:400 470px/1 'Bodoni 72';color:rgba(255,255,255,.92);letter-spacing:-10px}
+.nota .dez svg{position:absolute;left:-30px;top:40%;width:115%;height:160px;overflow:visible}
+.nota .dois{font:italic 400 330px/1 'Didot','Bodoni 72';color:var(--it);transform:rotate(-8deg) translate(36px,40px)}
 .papel .pe{color:${COR.tinta}}.papel .user,.papel .arr{color:${COR.tinta}}
 .papel .pe:before{content:'';position:absolute;left:-60px;right:-60px;bottom:-58px;height:200px;background:linear-gradient(180deg,rgba(236,239,241,0),rgba(236,239,241,.92) 55%);z-index:-1}`;
 const IC={video:`<svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>`,carrossel:`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"/></svg>`};
@@ -38,7 +43,7 @@ export function html(p){
  const tema=p.tema==='foto'?'foto-t':p.tema;
  const pe=`<div class="pe">${p.tipo!=='arte'?`<div class="ic">${IC[p.tipo]}</div>`:''}${p.cta?`<div class="cta">${p.cta}</div>`:p.tipo==='carrossel'?'<div class="arr">ARRASTA PRO LADO</div>':''}<div class="user">@__atlas.corretora</div></div>`;
  return `<!doctype html><meta charset="utf-8"><style>${CSS}</style><body class="${tema}">
- <div class="foto" style="background-image:url(${foto(p.foto)});background-position:${p.pos||'center'}"></div>
+ ${p.nota?`<div class="nota"><div class="dez">10<svg viewBox="0 0 300 60" preserveAspectRatio="none"><path d="M4 44 C 80 20, 190 34, 296 8" stroke="${COR.claro}" stroke-width="14" fill="none" stroke-linecap="round"/></svg></div><div class="dois">2</div></div>`:`<div class="foto" style="background-image:url(${foto(p.foto)});background-position:${p.pos||'center'}"></div>`}
  <img class="logo" src="${LOGO}">${p.selo?`<div class="quadro">${p.selo}</div>`:'<div class="tag">Dezembro sem susto</div>'}
  <h1 class="${p.big?'big':''}" style="font-size:${sz}px">${p.h.map(x=>`<span>${x}</span>`).join('')}<em>${p.a}</em></h1>
  ${p.ap?`<div class="ap" style="top:${base}px">${p.ap}</div>`:''}${pe}</body>`;

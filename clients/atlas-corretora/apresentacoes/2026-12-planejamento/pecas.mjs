@@ -2,8 +2,9 @@
 // Copy: plugin de PH (09/12/2026), com as decisões dele: 16/12 em motion, 25/12 com a headline B, sem "comenta".
 // Rodada 2 (PH 09/12): CTAs "Chame a Atlas no direct" / "Fale com a Atlas pelo direct" / "Clique no link da bio"; 21/12 com "Leia a legenda"; 23/12 volta como animação de venda direta do residencial (copy minha, PH revisa).
 // Reunião de 10/12 (Bharbara): cesta de Natal confirmada → 11/12 sai com ela no lugar de "condição especial".
+// Readaptação pós-reunião (10/12): 18 = trend "ele é um 10", 21 = equipe, 23 = vídeo gravado do atendimento. Saíram "Carro revisado" e o registro de água (banco de janeiro).
 // tema: papel (segunda) · foto (quarta) · marinho (sexta) ; h = linhas retas da headline ; a = trecho final em itálico
-export const SEM={2:['07 a 11/12','Abertura'],3:['14 a 18/12','Estrada'],4:['21 a 25/12','Casa vazia e Natal'],5:['28 a 31/12','Fecho do ano']};
+export const SEM={2:['07 a 11/12','Abertura'],3:['14 a 18/12','Estrada'],4:['21 a 25/12','Equipe e Natal'],5:['28 a 31/12','Fecho do ano']};
 export const PECAS=[
  {n:'01',d:'11/12',dia:'sex',sem:2,tipo:'arte',tema:'marinho',foto:'presente',pos:'center 55%',
   h:['O maior presente que você','pode dar é'],a:'a segurança.',
@@ -22,22 +23,23 @@ export const PECAS=[
   eq:'O carro quebrou na estrada. E agora? (animação)',obj:'Animação de texto, sem gravação: a dúvida de quem vai viajar e a Atlas como quem confere a apólice antes.',
   video:'Animação de 20 a 25 segundos, com texto na tela e trilha, sem locução. Telas: “O carro quebrou na estrada. E agora?” · “Seu seguro tem guincho?” · “A assistência depende da sua apólice.” · “A Atlas confere sua apólice com você.” · “Entenda mais na legenda.”',
   leg:`Você sabe se o seu seguro tem guincho? E sabe como solicitar a assistência?\n\nSão perguntas simples que vale a pena responder antes de colocar as malas no carro.\n\nAs assistências disponíveis dependem do que você contratou. E nosso trabalho também é ajudar você a entender isso.\n\nAntes de sair, fale com a Atlas pelo direct que a gente confere a sua apólice.\n\n#AtlasCorretora #DezembroSemSusto #SeguroAuto #ViagemDeCarro`},
- {n:'04',d:'18/12',dia:'sex',sem:3,tipo:'arte',tema:'marinho',foto:'motor',pos:'center 50%',
-  h:['Carro revisado.','E o seguro,'],a:'está em dia?',
-  ap:'Antes das férias, a gente ajuda você a cotar ou revisar seu seguro auto.',cta:'Clique no link da bio',
-  eq:'Carro revisado. E o seguro, está em dia?',obj:'Venda direta do seguro auto antes da viagem de férias: cotar ou revisar.',
-  leg:`Pneus conferidos, óleo trocado, malas prontas.\n\nMas quando vence o seguro do seu carro? E o que, de fato, você contratou?\n\nSe você precisou pensar para responder, vale resolver isso antes da viagem.\n\nA gente confere sua apólice, explica o que você tem contratado e ajuda na escolha de um novo seguro, caso precise.\n\nSem precisar sair de casa. De qualquer lugar do Brasil.\n\nClique no link da bio e faça sua cotação.\n\n#AtlasCorretora #DezembroSemSusto #SeguroAuto #RenovacaoDeSeguro`},
- {n:'05',d:'21/12',dia:'seg',sem:4,tipo:'arte',tema:'papel',foto:'porta',pos:'center 45%',selo:'Aviso antes do prejuízo',
-  h:['Antes de viajar, tem uma','coisa que muita gente'],a:'esquece de fechar.',
-  ap:'E não é a porta.',cta:'Leia a legenda',
-  eq:'Aviso antes do prejuízo: o que muita gente esquece de fechar',obj:'Estreia o quadro fixo “Aviso antes do prejuízo”. A arte abre a curiosidade e a legenda revela: o registro de água, com a lista de cuidados da casa vazia.',
-  leg:`É o registro de água.\n\nCom a casa fechada por dias nas férias, um vazamento pequeno tem tempo de virar um prejuízo grande. Se as instalações permitirem, feche o registro antes de sair.\n\nE já que você vai conferir a casa:\n\n• Aparelhos que não precisam ficar ligados fora da tomada.\n• Fogão e forno desligados.\n• Portas e janelas fechadas.\n• Lixo retirado.\n• Alarme ativado, caso tenha.\n\nE, por falar em cuidar da casa, também vale conhecer o que está previsto no seu seguro residencial.\n\nSalva pra conferir antes de viajar.\n\n#AtlasCorretora #AvisoAntesDoPrejuizo #DezembroSemSusto #SeguroResidencial`},
- {n:'05b',d:'23/12',dia:'qua',sem:4,tipo:'video',tema:'foto',foto:'saindo',pos:'center 45%',
-  h:['Vai viajar no Natal?','Faça o seguro da casa'],a:'antes de sair.',
-  ap:'Cotação online, de qualquer lugar do Brasil.',cta:'Chame a Atlas no direct',
-  eq:'Vai viajar no Natal? Faça o seguro da casa antes de sair (animação)',obj:'Venda direta do seguro residencial na véspera da viagem de Natal, emendando no aviso da segunda.',
-  video:'Animação de 15 a 20 segundos, com texto na tela e trilha, sem locução. Telas: “Vai viajar no Natal?” · “A casa fica fechada por dias.” · “Faça o seguro residencial antes de sair.” · “Cotação online, de qualquer lugar do Brasil. Coberturas conforme a apólice.” · “Chame a Atlas no direct.”',
-  leg:`Mala pronta, presente embrulhado, estrada pela frente. E a casa fica fechada por alguns dias.\n\nSe ela ainda não tem seguro, vale resolver antes de sair: a cotação é online e a gente explica o que cada cobertura prevê na sua apólice.\n\nChame a Atlas no direct.\n\n#AtlasCorretora #DezembroSemSusto #SeguroResidencial`},
+ {n:'04',d:'18/12',dia:'sex',sem:3,tipo:'arte',tema:'marinho',nota:true,
+  h:['Ele é um 10, mas bateu','o carro e'],a:'não tinha seguro.',sz:80,
+  ap:'Na nota final, ficou 2.',cta:'Cote seu seguro auto: clique no link da bio',
+  eq:'Ele é um 10, mas… (trend)',obj:'A trend “ele é um 10, mas…” que vocês sugeriram, adaptada pro seguro auto. A nota cai, e a dor vem dita direto: bateu e não tinha seguro pra acionar. Segue sendo a venda de sexta.',
+  leg:`Bonito, simpático, pontual, carro sempre lavado. Um 10.\n\nAté a primeira batida, quando descobriu que o conserto ia sair do bolso dele, porque não tinha seguro pra acionar.\n\nNão deixa a sua nota cair nas férias. A cotação do seguro auto é online, de qualquer lugar do Brasil, e a gente te explica o que cada cobertura prevê na apólice.\n\nClique no link da bio e faça sua cotação.\n\n#AtlasCorretora #DezembroSemSusto #SeguroAuto`},
+ {n:'05',d:'21/12',dia:'seg',sem:4,tipo:'carrossel',tema:'papel',foto:'equipe-fotos',pos:'center 30%',ft:'Carrossel, 1 slide por pessoa',
+  h:['Conheça quem atende você'],a:'na Atlas.',sz:76,
+  ap:'Quem responde o seu direct, faz a sua cotação e abre o sinistro com você.',
+  eq:'Conheça a nossa equipe',obj:'O pedido de vocês na reunião: o CPF por trás do CNPJ. Capa com a foto do grupo, um slide por pessoa e o fecho. Depois vira fixado do perfil. Precisa das fotos e das informações de cada um até quarta, 16/12.',
+  slides:['Capa: “Conheça quem atende você na Atlas.” Quem responde o seu direct, faz a sua cotação e abre o sinistro com você.','Um slide por pessoa: foto, nome, função na Atlas e uma frase de quem fala sobre o que faz no dia a dia com o cliente.','Fecho: “Essa é a equipe que atende você.” Chame a Atlas no direct.'],
+  leg:`Seguro é contrato, mas quem cuida dele é gente.\n\nAqui na Atlas, quem responde o seu direct, faz a sua cotação e te ajuda a entender o que está na apólice tem nome e rosto. E se um dia você precisar abrir um sinistro, não vai preencher nada sozinho: a gente abre com você e acompanha cada etapa.\n\nArrasta pra conhecer a equipe.\n\nChame a Atlas no direct.\n\n#AtlasCorretora #ConhecaAEquipe`},
+ {n:'05b',d:'23/12',dia:'qua',sem:4,tipo:'video',tema:'foto',foto:'saindo',pos:'center 45%',ft:'Vídeo gravado por vocês',vlabel:'Roteiro',
+  h:['Como é fazer o','seguro da casa'],a:'com a Atlas.',
+  ap:'Do primeiro oi no direct até a apólice, e o sinistro aberto junto com você.',cta:'Chame a Atlas no direct',
+  eq:'Do primeiro oi à apólice: o atendimento da Atlas',obj:'O vídeo que vocês sugeriram: o atendimento do início ao fim, simulando um seguro residencial. Imagens do dia a dia da Atlas com uma narração contínua por cima. O roteiro de gravação vai junto. O material precisa chegar até sexta, 18/12. Se não der, entra a animação do residencial.',
+  video:'Imagens do dia a dia da Atlas com uma narração contínua por cima, em 9 frases curtas: a viagem de Natal com a casa sem seguro, o direct, as perguntas básicas, a cotação nas seguradoras que fazem sentido pro caso, a comparação lado a lado, a apólice explicada e o sinistro aberto junto com o cliente. O roteiro completo, com o que gravar pra cada frase, vai em anexo.',
+  leg:`Vai viajar no Natal e a casa vai ficar fechada por uns dias? Dá pra resolver o seguro residencial antes de sair, sem sair do sofá.\n\nVocê chama no direct, a gente pergunta o básico, cota nas seguradoras que fazem sentido pro seu caso e mostra lado a lado o que cada uma cobre. Você escolhe, e a gente explica o que está na sua apólice.\n\nE se um dia precisar, você não abre o sinistro sozinho: a gente faz com você e acompanha cada etapa. Coberturas e condições variam conforme a apólice.\n\nChame a Atlas no direct.\n\n#AtlasCorretora #SeguroResidencial #DezembroSemSusto`},
  {n:'06',d:'25/12',dia:'sex',sem:4,tipo:'arte',tema:'marinho',foto:'ceia',pos:'center 35%',
   h:['Neste Natal, celebramos','o privilégio de'],a:'cuidar.',
   ap:'Que não faltem bons encontros, carinho e cuidado em sua casa. Feliz Natal! Equipe Atlas.',
