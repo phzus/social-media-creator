@@ -33,8 +33,6 @@ IMG = {k: b64img(os.path.join(AQUI, 'img', k + '.jpg'), 1000) for k in
 IMG['logo'] = b64img(os.path.join(AQUI, 'img', 'logo.jpg'), 400, 88)
 COLETA = os.path.join(RAIZ, 'clients/mr-distribuidora-mdf/referencias/2026-11-30-coleta-instagram')
 HOJE = [b64img(os.path.join(COLETA, f'mr.distribuidoramdf-post-0{i}.jpg'), 420, 72) for i in range(1, 10)]
-MESTRE = [b64img(os.path.join(RAIZ, f'clients/mestre-da-obra-araruama/apresentacoes/2026-12-planejamento/artes/{n}.jpg'), 420, 72)
-          for n in ['02', '05', '08']]
 
 # peças na ordem do grid (mais nova em cima, à esquerda). Copy da versão de PH.
 PECAS = [
@@ -66,6 +64,6 @@ PECAS = [
 
 HTML = open(os.path.join(AQUI, 'molde.html'), encoding='utf-8').read()
 HTML = (HTML.replace('/*FONTES*/', fontes)
-        .replace('__DADOS__', json.dumps(dict(img=IMG, pecas=PECAS, hoje=HOJE, mestre=MESTRE), ensure_ascii=False)))
+        .replace('__DADOS__', json.dumps(dict(img=IMG, pecas=PECAS, hoje=HOJE), ensure_ascii=False)))
 open(os.path.join(AQUI, 'index.html'), 'w', encoding='utf-8').write(HTML)
 print('ok', round(len(HTML) / 1e6, 2), 'MB')

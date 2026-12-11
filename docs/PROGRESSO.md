@@ -4,6 +4,11 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-11 (6) — MR: 360: estética fechada (opção A + rodapé azul)
+
+- PH escolheu a **opção A "feita de chapa"** e pediu **faixa azul no rodapé de todos os posts**, como já aparecia na venda. A faixa tem a mesma altura em tudo: na venda leva endereço + WhatsApp, nos outros dias nome, bairro e @.
+- Sistema registrado em [PADROES §7](../clients/mr-distribuidora-mdf/PADROES.md); direção §0 e PAUTA atualizadas. A opção B saiu da [prévia](https://claude.ai/artifact/5beqaePoxygrbuk3X2kNmU) (republicada).
+
 ## 2026-12-11 (5) — MR: 360: prévia visual do feed novo + perguntas da reunião
 
 - Página com a grade de hoje (coleta de 30/11) ao lado de duas estéticas, com os 9 posts mais novos do plano (14/12 a 11/01) já com a copy de PH:

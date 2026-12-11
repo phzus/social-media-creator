@@ -54,6 +54,13 @@ Cada campanha tem intenção e público únicos: captação de profissional, cat
 🚫 Fundo de madeira genérico repetido em toda peça · banco de imagem sem relação com o estoque real · produto pequeno cercado de efeito · selo/explosão/sombra de encarte.
 ✅ Textura real de MDF, ferragem fotografada com aplicação, equipe/mãos reais, etiqueta técnica discreta (medida/aplicação/compatibilidade).
 
+**Sistema visual do feed (PH, 11/12/2026, opção A "feita de chapa"; ref. [prévia](apresentacoes/2026-12-11-previa-feed/)):**
+- **Fixos em todo post:** logo da serra no alto à esquerda (aba azul), nome da série no alto à direita e **faixa azul no rodapé, sempre da mesma altura**. Venda: endereço + WhatsApp. Demais dias: "MR Distribuidora · Outeiro, Araruama" + @.
+- **Segunda (educativo):** fundo papel claro, amostra real de MDF e etiqueta técnica branca.
+- **Quarta (vídeo):** foto ou vídeo da loja em tela cheia, título branco/ocre embaixo, acima da faixa.
+- **Sexta (venda):** textura de MDF em tela cheia + cartão branco com a oferta (caixa alta, "!").
+- **Fontes:** Schibsted Grotesk (títulos) + IBM Plex Mono (etiquetas). Azul só no logo e no rodapé, nunca de fundo cheio (colide com a Mestre da Obra, mesma agência e cidade). Sem tarja ocre atrás de texto.
+
 ## 8. Prova social depende de autorização
 
 Projeto de cliente, depoimento ou imagem de marceneiro parceiro só entra com autorização confirmada — pendência aberta em [OPEN-QUESTIONS #22](OPEN-QUESTIONS.md).
@@ -72,6 +79,7 @@ Projeto de cliente, depoimento ou imagem de marceneiro parceiro só entra com au
 
 ## Histórico
 
+- **2026-12-11** — §7: sistema visual do feed (opção A com faixa azul no rodapé de todos os posts), decisão de PH.
 - **2026-10-20** — §5: linha "Educativo (sem produto)", CTA de salvar (peça da corrediça, 23/10).
 - **2026-10-20** — §5: CTA de ferramenta pneumática sai sem "voltagem" (peça do pinador, 23/10).
 - **2026-10-07** — peça de Dia das Crianças (12/10). Criada a §9 (peça de data comemorativa).

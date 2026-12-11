@@ -16,7 +16,7 @@
 5. **Gravação (5 min):** quem fala, em que dia grava e até quando. A Lone manda os roteiros prontos depois da reunião.
 6. **Fechar:** quem manda o quê e até quando (fotos das chapas, preço, horário).
 
-⚠️ A estética nova ainda está em decisão interna. Só levar o feed novo na tela depois que PH fechar o §10 da [direção](../estrategia/2026-12-360.md).
+✅ Estética fechada (PH, 11/12): opção A "feita de chapa" com faixa azul no rodapé de todos os posts. Mostrar a grade da [prévia](https://claude.ai/artifact/5beqaePoxygrbuk3X2kNmU) na pergunta 9.
 
 ## 1. 🗓️ Calendário pra mostrar (dez/jan)
 
@@ -92,7 +92,7 @@
 ## 5. 📋 Falta fazer do nosso lado
 
 - [ ] Conduzir a reunião de onboarding — briefing veio pronto da Lone, sem validação do cliente.
-- [ ] PH fechar a estética (direção §10) antes de mostrar o feed novo.
+- [x] PH fechar a estética (direção §10) antes de mostrar o feed novo. Opção A + rodapé azul, 11/12.
 - [ ] Depois da reunião: roteiros dos 4 vídeos de janeiro pra MR gravar (gravação até ~30/12).
 
 ## 6. 📊 O que levar de resultado
