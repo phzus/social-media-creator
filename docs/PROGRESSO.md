@@ -4,6 +4,11 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-11 (8) — MR: brief do 14/12 (Dia do Arquiteto) no sistema novo
+
+- [Brief de design](../clients/mr-distribuidora-mdf/conteudo/posts/2026-12-14-dia-do-arquiteto-brief-design.md) com a copy de PH (peça [01]) e protótipo 1080×1440 em [apresentacoes/2026-12-11-previa-feed/artes/](../clients/mr-distribuidora-mdf/apresentacoes/2026-12-11-previa-feed/artes/prototipo-1412-dia-do-arquiteto.png). Variante de data com fundo azul.
+- A prévia ganhou o modo `index.html#arte-DDMM`: abre só a peça em 1080×1440, pra exportar protótipo de qualquer peça com Chrome headless.
+
 ## 2026-12-11 (7) — MR: 360: mais azul na opção A
 
 - PH achou que faltava azul. A 1ª linha do título, a série, o botão, as etiquetas e o CTA foram pro azul (o ocre ficou só na 2ª linha); o degradê do vídeo virou azul e emenda na faixa; as datas (14/12 e 25/12) ganharam fundo azul inteiro, como ritmo na grade.
