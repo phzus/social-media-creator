@@ -7,6 +7,15 @@ As 30 perguntas abaixo vieram do próprio Briefing Estratégico (§17), organiza
 
 ---
 
+## 📅 2026-12-11 — 360 (direção, portão 1)
+
+- 🔴 **Padrões em estoque por marca.** Sem essa lista, a "Ficha do padrão" (04/01) e a "Combinação pronta" (11/01) não nomeiam padrão (plano B na [direção §7](estrategia/2026-12-360.md)).
+- 🟡 **A MR atende arquiteto/designer?** (amostra, lista, catálogo, arquiteto que já compra) → CTA das peças pra arquiteto.
+- 🟡 **Vende MDF pra área úmida?** (peças de 25 e 29/01, gate §1)
+- 🟡 **Pra quem vende mais?** (marceneiro × cliente final × arquiteto) → calibra o % de público.
+- 🟡 **Vídeos de 20/03/2026 no Drive podem ser usados?** Fachada e equipe ainda são as mesmas?
+- Mensagem pronta: *"Pessoal, pra gente montar o planejamento de janeiro: quais padrões de MDF vocês têm em estoque hoje (por marca)? Se puderem, manda uma foto das chapas na estante. E vocês atendem arquiteto e designer, mandam amostra ou lista de padrões pra eles?"*
+
 ## 📅 2026-11-16 — Segunda 16/11 (Do projeto para a lista, padrão aprovado no 3D)
 
 - 🟡 **Vocês mandam pro marceneiro a lista ou o catálogo dos padrões de MDF que têm em estoque?** A [peça de 16/11](conteudo/posts/2026-11-16-padrao-aprovado-no-3d.md) usa o CTA "Peça o catálogo de padrões disponíveis". Mensagem pronta: *"Pessoal, pra arte de segunda (16/11): quando o marceneiro pede, vocês mandam pelo WhatsApp a lista ou o catálogo dos padrões de MDF que têm pra pronta entrega? Se tiverem foto das chapas no estoque, manda pra gente usar na arte."* Até a resposta, a peça sai com "Pergunte no WhatsApp quais padrões a MR tem em estoque"; confirmado, troca por "Peça o catálogo de padrões disponíveis".

@@ -4,6 +4,24 @@ Log datado do trabalho feito pra MR Distribuidora. Topo = mais recente. Entrada 
 
 ---
 
+## 2026-12-11 — 360: direção (portão 1), pesquisa e material
+
+PH: *"Precisamos de um planejamento 360 para a MR"*. Pediu estética nova ("muito poluído, cada post tem um layout diferente") e educativo segmentado, com foco em arquiteto.
+
+- **[Direção](estrategia/2026-12-360.md):**
+  - Foco: "a MR é onde o projeto vira chapa".
+  - Público contado: arquiteto 31%, cliente reformando 23%, marceneiro 38%.
+  - Ponte em dezembro (14, 18, 21, 25 e 28) e janeiro de 04 a 29/01, com 2 carrosséis, quartas em vídeo e 3 fixados.
+  - Séries novas: Ficha do padrão, Combinação pronta, Antes de especificar e Antes de chamar o marceneiro.
+  - Identidade "feita de chapa": papel claro, foto real e madeira, com a amostra com etiqueta técnica como elemento fixo.
+- **[Pesquisa](referencias/2026-12-11-datas-e-benchmark-arquiteto.md):**
+  - Datas: Dia do Arquiteto em 15/12 (Lei 13.627/2018), 13º até 18/12, Pantone 2027 Aqua Splash.
+  - Benchmark de fabricante: o padrão aparece sempre com ficha e combinação. Não achamos distribuidora falando com arquiteto, por isso o espaço parece vago.
+- **Achados:**
+  - O azul e o ocre da MR (~#1E3A92 e #B88838) quase repetem a Mestre (#284093 e #FAA227).
+  - No Drive há fotos e takes de jun/2025 e ~70 MOV de 20/03/2026.
+- **Status:** aguarda PH no portão 1 (§10 da direção). Nada de copy nem arte.
+
 ## 2026-12-10 — Post de sexta 11/12: "Foi buscar a dobradiça e esqueceu o puxador?" (v1.1)
 
 - [Peça](conteudo/posts/2026-12-11-esqueceu-o-puxador.md): venda de ferragem sem preço, com o CTA de ferragem do §5. Ainda sem planejamento de dezembro (reunião não marcada).

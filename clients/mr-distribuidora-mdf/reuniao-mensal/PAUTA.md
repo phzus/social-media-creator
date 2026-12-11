@@ -3,11 +3,11 @@
 > Documento vivo e **curado** — é o que PH abre minutos antes da reunião de alinhamento.
 > O log completo e técnico de pendências continua em [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md); aqui entra só o que vale ocupar o tempo da reunião.
 
-**Última atualização:** 2026-11-30 (avaliação visual + pauta de dezembro) · **Próxima reunião:** ❓ a marcar · **Última reunião:** — (nenhuma registrada)
+**Última atualização:** 2026-12-11 (360: perguntas 9 e 10) · **Próxima reunião:** ❓ a marcar · **Última reunião:** — (nenhuma registrada)
 
 ---
 
-## 1. 🔴 Perguntar nesta reunião (objetivo: fechar dezembro)
+## 1. 🔴 Perguntar nesta reunião (objetivo: fechar o 360 de dez/jan)
 
 | # | Pergunta | O que destrava |
 |---|---|---|
@@ -19,6 +19,8 @@
 | 6 | **Quem grava e quem aparece?** Dá pra filmar um corte e as chapas toda semana? | Reels de quarta e fim das fotos genéricas |
 | 7 | **Quais perguntas e reclamações mais chegam no balcão?** E têm marceneiro que autoriza mostrar um móvel pronto? | Série educativa e prova social |
 | 8 | **Qual WhatsApp divulgar: 97405-9854 ou 99909-1993?** Quem responde e em quanto tempo? | CTA de toda peça |
+| 9 | **Quais padrões de MDF vocês têm em estoque hoje, por marca?** E vocês atendem arquiteto e designer: mandam amostra, lista ou catálogo? | Séries novas pra arquiteto do [360](../estrategia/2026-12-360.md) (Ficha do padrão, Combinação pronta) |
+| 10 | **Podemos mostrar o feed novo?** Ele usa fotos reais de chapa e da loja no lugar de gente de banco. E podemos usar os vídeos de março (Drive)? | Virada do perfil em 04/01 e quartas com vídeo |
 
 **Se der tempo:** quais marcas destacar (Guararapes, Duratex, Rede Pró) · vendem dobradiça com amortecimento e fita de LED (peças paradas) · folga da corrediça.
 

@@ -23,6 +23,8 @@ Ordem de prioridade (ver [BRIEFING §4](BRIEFING.md)):
 3. **Profissional de móveis planejados / instalador** — solução completa, agilidade, compatibilidade. Dor: medida errada, componente inadequado.
 4. **Consumidor final / DIY (~15%)** — orientação simples, "leve a foto e a gente ajuda". Dor: não saber o nome da peça, medo de comprar errado.
 
+> **Direção de PH (11/12/2026, pedido do 360):** o educativo fica *"mais segmentado e diversificado para outros públicos além de marceneiro"*, com foco maior em **arquiteto e designer**. O marceneiro continua sendo quem compra mais, mas deixa de ser o único destinatário do educativo. A divisão por peça sai na [direção do 360](estrategia/2026-12-360.md).
+
 ## Voice & Tone
 
 **O norte:** autoridade técnica sem soar institucional vazio. Fala de aplicação e consequência, não de adjetivo.
@@ -90,4 +92,5 @@ Perfil do cliente: @mr.distribuidoramdf · Linktree: linktr.ee/mrdistribuidoramd
 
 ## Histórico
 
+- **2026-12-11 (PH)** — pedido de planejamento 360: estética do perfil nova ("muito poluído, cada post com um layout diferente") e educativo segmentado pra arquiteto/designer e outros públicos além do marceneiro.
 - **v1.0 (2026-09-16)** — criado no onboarding, a partir do Briefing Estratégico da Lone (pesquisa + diagnóstico + benchmark, consolidado em 16/09/2026).

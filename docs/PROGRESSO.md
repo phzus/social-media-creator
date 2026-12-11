@@ -4,6 +4,14 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-11 — MR: 360, direção (portão 1)
+
+Pedido de PH: estética nova e educativo segmentado, com foco em arquiteto. Entregues a [direção](../clients/mr-distribuidora-mdf/estrategia/2026-12-360.md) e a pesquisa de [datas, benchmark e material](../clients/mr-distribuidora-mdf/referencias/2026-12-11-datas-e-benchmark-arquiteto.md).
+- Proposta de ponte em dezembro com 5 peças, mais janeiro com a virada do perfil em 04/01.
+- Identidade "feita de chapa", sem fundo azul cheio. O azul da MR colide com o da Mestre.
+- No Drive há cerca de 70 vídeos brutos de 20/03, que ainda não foram revisados.
+- Falta PH aprovar o portão 1.
+
 ## 2026-12-10 — Sexta 11/12: Bruno, Maicom, Max e MR
 
 - **Bruno:** [a tinta e a massa da sala, R$ 456,03](../clients/bruno-das-tintas/conteudo/posts/2026-12-11-quanto-custa-pintar-a-sala.md).
