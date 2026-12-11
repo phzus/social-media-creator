@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MR · prévia do feed novo e perguntas da reunião</title>
+<meta name="claude:search" content="Prévia interna de um redesenho de feed do Instagram para uma distribuidora de MDF: a grade atual ao lado de duas propostas de estética, com 9 posts simulados em formato 3:4. Fecha com a lista de perguntas para a reunião de alinhamento com o cliente. Lembra um moodboard ou mockup de grade de Instagram.">
+<style>
+/*FONTES*/
+:root{--papel:#F2EEE6;--graf:#23221F;--ocre:#B88838;--ocreT:#8E6420;--azul:#1E3A92;--azulE:#12245E;--ouro:#E3AE4A}
+*{box-sizing:border-box}
+body{margin:0;background:#E9E5DC;color:var(--graf);font-family:'Schibsted Grotesk',sans-serif}
+.pag{max-width:1240px;margin:0 auto;padding:56px 40px 80px}
+.topo{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--graf);padding-bottom:22px}
+.topo h1{font-size:54px;line-height:1;margin:0;letter-spacing:-1.5px;font-weight:800}
+.topo h1 span{color:var(--ocreT)}
+.mono{font-family:'IBM Plex Mono',monospace;font-weight:500;letter-spacing:.04em}
+.topo .mono{font-size:14px;text-align:right;text-transform:uppercase;line-height:1.6}
+section{margin-top:64px}
+.cab{display:flex;gap:18px;align-items:baseline;margin-bottom:22px}
+.cab .n{font-family:'IBM Plex Mono';font-size:15px;color:#fff;background:var(--graf);padding:4px 10px}
+.cab h2{font-size:34px;margin:0;letter-spacing:-.8px;font-weight:800}
+.cab h2 em{font-style:normal;color:var(--ocreT)}
+.cab .tag{font-family:'IBM Plex Mono';font-size:13px;text-transform:uppercase;border:1.5px solid var(--ocreT);color:var(--ocreT);padding:3px 8px}
+.duas{display:grid;grid-template-columns:600px 1fr;gap:44px;align-items:start}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;width:600px;background:#fff;padding:3px}
+.tile{aspect-ratio:3/4;overflow:hidden;position:relative;background:#ddd}
+.tile>img{width:100%;height:100%;object-fit:cover;display:block}
+.tile .post{transform-origin:0 0;position:absolute;left:0;top:0}
+.leg{font:500 12px 'IBM Plex Mono';color:#6b6256;margin:10px 0 0;max-width:600px}
+.tile .num{display:none;position:absolute;left:6px;bottom:6px;font:500 11px 'IBM Plex Mono';background:rgba(20,20,20,.78);color:#fff;padding:2px 6px;z-index:50}
+.txt p{font-size:18px;line-height:1.5;margin:0 0 14px}
+.txt ul{margin:0 0 16px;padding-left:20px;font-size:17px;line-height:1.5}
+.txt li{margin-bottom:6px}
+.leg{font-size:14px;line-height:1.45;margin:18px 0 0;padding:0;list-style:none;counter-reset:l}
+.leg li{display:grid;grid-template-columns:28px 92px 1fr;gap:6px;padding:6px 0;border-top:1px solid rgba(0,0,0,.12)}
+.leg li b{font-family:'IBM Plex Mono';font-weight:500;font-size:13px}
+.perto{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.perto .tile{aspect-ratio:3/4}
+.perto .rot{font-family:'IBM Plex Mono';font-size:14px;text-transform:uppercase;margin-top:10px}
+.mestre{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:10px;width:420px}
+.mestre img{width:100%;display:block}
+.aviso{background:#fff;border-left:5px solid var(--ocre);padding:16px 20px;font-size:16px;line-height:1.5;margin-top:18px}
+/* perguntas */
+.bloco{margin-bottom:30px}
+.bloco h3{font-family:'IBM Plex Mono';font-weight:500;font-size:15px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px;color:var(--ocreT)}
+.q{display:grid;grid-template-columns:54px 1fr 330px;gap:18px;padding:18px 0;border-top:1.5px solid rgba(0,0,0,.18);align-items:start}
+.q .k{font:800 34px 'Schibsted Grotesk';line-height:1;color:var(--ocreT)}
+.q .p{font-size:20px;line-height:1.4;font-weight:700}
+.q .p small{display:block;font-weight:500;font-size:16px;color:#555;margin-top:6px}
+.q .d{font-size:14px;line-height:1.45;color:#333}
+.q .d b{font-family:'IBM Plex Mono';font-weight:500;font-size:12px;text-transform:uppercase;display:block;color:#777;margin-bottom:3px}
+.extra{font-size:16px;line-height:1.6;columns:2;column-gap:40px;padding-left:20px}
+.roteiro{counter-reset:r;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.roteiro li{background:#fff;padding:14px;font-size:14px;line-height:1.4}
+.roteiro li b{display:block;font:500 12px 'IBM Plex Mono';color:var(--ocreT);margin-bottom:4px}
+
+/* ===== POST 1080x1440 ===== */
+.post{width:1080px;height:1440px;overflow:hidden;position:relative;background:var(--papel);color:var(--graf);font-family:'Schibsted Grotesk'}
+.post .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.post .logo{position:absolute;left:64px;top:0;width:168px;border-radius:0 0 24px 24px;z-index:9}
+.post .selo{position:absolute;right:64px;top:64px;font:500 25px 'IBM Plex Mono';letter-spacing:.07em;text-transform:uppercase;text-align:right;padding-top:14px;border-top:5px solid var(--ocre);max-width:560px;z-index:9}
+.post h1{position:absolute;left:64px;right:64px;top:252px;font-weight:800;font-size:96px;line-height:1.0;letter-spacing:-2.5px;margin:0;z-index:8}
+.post h1 span{display:block}
+.post h1 em{font-style:normal;color:var(--ocreT)}
+.post .pe{position:absolute;left:64px;right:64px;bottom:52px;border-top:2px solid rgba(35,34,31,.2);padding-top:20px;display:flex;justify-content:space-between;font:500 24px 'IBM Plex Mono';letter-spacing:.04em;z-index:9}
+.post .cta{position:absolute;left:64px;bottom:146px;font:500 27px 'IBM Plex Mono';letter-spacing:.05em;text-transform:uppercase;color:var(--ocreT);z-index:9}
+.post .cta:before{content:'→ '}
+.post .amostra{position:absolute;border-radius:28px;overflow:hidden;box-shadow:0 24px 50px rgba(40,30,15,.28);z-index:3}
+.post .amostra img{width:100%;height:100%;object-fit:cover;display:block}
+.post .etq{position:absolute;background:#fff;padding:20px 28px 20px 52px;font:500 27px/1.45 'IBM Plex Mono';letter-spacing:.03em;box-shadow:0 10px 24px rgba(0,0,0,.18);z-index:6}
+.post .etq:before{content:'';position:absolute;left:18px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;border:3px solid #bbb}
+/* ficha */
+.ficha .amostra{left:64px;top:520px;width:952px;height:620px}
+.ficha .etq{left:110px;top:1075px}
+/* amostra (21/12) */
+.amostra-l .amostra{left:404px;top:560px;width:612px;height:600px;transform:rotate(-2.5deg)}
+.amostra-l .etq{left:64px;top:930px}
+/* lista */
+.lista ol{position:absolute;left:64px;top:560px;width:560px;margin:0;padding:0;list-style:none;z-index:5}
+.lista li{display:flex;gap:22px;align-items:baseline;font-weight:700;font-size:50px;letter-spacing:-1px;padding:20px 0;border-top:2px solid rgba(35,34,31,.18)}
+.lista li i{font:500 26px 'IBM Plex Mono';font-style:normal;color:var(--ocreT)}
+.lista .amostra{left:670px;top:560px;width:346px;height:560px}
+/* planta */
+.planta:after{content:'';position:absolute;left:0;right:0;top:520px;bottom:0;background:repeating-linear-gradient(0deg,rgba(30,58,146,.10) 0 2px,transparent 2px 60px),repeating-linear-gradient(90deg,rgba(30,58,146,.10) 0 2px,transparent 2px 60px);z-index:1}
+.planta .lin{position:absolute;left:120px;top:620px;width:520px;height:420px;border:5px solid rgba(30,58,146,.35);z-index:2}
+.planta .lin:after{content:'';position:absolute;left:0;top:140px;width:260px;height:0;border-top:5px solid rgba(30,58,146,.35)}
+.planta .ch{position:absolute;width:250px;height:330px;border-radius:22px;background-size:auto 150%;box-shadow:0 18px 36px rgba(40,30,15,.3);z-index:4}
+.planta .etq{left:64px;top:1105px}
+/* combo */
+.combo .pares{position:absolute;left:64px;right:64px;top:650px;display:grid;grid-template-columns:1fr 1fr;gap:30px 36px;z-index:4}
+.combo .par .sw{display:flex;height:220px;border-radius:22px;overflow:hidden;box-shadow:0 14px 30px rgba(40,30,15,.22)}
+.combo .par .sw div{flex:1}
+.combo .par p{font:500 22px 'IBM Plex Mono';text-transform:uppercase;letter-spacing:.04em;margin:14px 0 0}
+.post .canto{position:absolute;right:64px;top:170px;font:500 24px 'IBM Plex Mono';background:var(--graf);color:#fff;padding:6px 14px;z-index:9}
+/* venda */
+.venda .bg{filter:saturate(.95) brightness(.97)}
+.venda .card{position:absolute;left:64px;right:64px;top:232px;background:#fff;padding:54px 58px 50px;z-index:7;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.venda .card:before{content:'';position:absolute;right:34px;top:34px;width:26px;height:26px;border-radius:50%;border:4px solid #c9c2b5}
+.venda .card .mini{font:500 24px 'IBM Plex Mono';letter-spacing:.08em;color:var(--ocreT);text-transform:uppercase}
+.venda .card h1{position:static;font-size:80px;letter-spacing:-1.5px;line-height:1.02;margin-top:20px}
+.venda .card .ap{font-size:36px;line-height:1.3;font-weight:500;margin-top:30px;color:#3b3a36}
+.venda .card .bt{display:inline-block;margin-top:38px;font:500 27px 'IBM Plex Mono';letter-spacing:.05em;text-transform:uppercase;background:var(--graf);color:#fff;padding:18px 26px}
+.venda .faixa{position:absolute;left:0;right:0;bottom:0;height:176px;background:var(--azul);color:#fff;padding:38px 64px;z-index:8;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.venda .faixa b{font-size:36px;letter-spacing:-.5px}
+.venda .faixa span{font:500 27px 'IBM Plex Mono'}
+.venda .fotoB{display:none}
+/* vídeo */
+.video:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(10,8,5,.82) 100%);z-index:2}
+.video h1{top:auto;bottom:190px;color:#fff;font-size:100px}
+.video h1 em{color:var(--ouro)}
+.video .canto{top:72px;background:rgba(255,255,255,.92);color:var(--graf)}
+.video .canto:before{content:'● ';color:#c0392b}
+.video .pe{color:#fff;border-color:rgba(255,255,255,.35)}
+/* natal */
+.natal{background:#EEE6D8}
+.natal .quente{position:absolute;left:64px;right:64px;top:680px;height:500px;border-radius:28px;background:radial-gradient(60% 70% at 50% 45%,#F6CF83 0%,#C9813C 45%,#5B3218 100%);z-index:3;display:flex;align-items:flex-end;padding:30px}
+.natal .quente span{font:500 24px 'IBM Plex Mono';color:#fff;background:rgba(0,0,0,.35);padding:6px 12px;text-transform:uppercase}
+.natal .ap{position:absolute;left:64px;bottom:146px;font-size:38px;font-weight:700;z-index:9}
+
+/* ===== OPÇÃO B: azul organizado ===== */
+.b .post{background:radial-gradient(900px 800px at 70% 62%,#2C50B8 0%,#1E3A92 48%,#12245E 100%);color:#fff}
+.b .post h1 em{color:var(--ouro)}
+.b .post .selo{color:#fff;border-color:var(--ouro)}
+.b .post .pe{color:#fff;border-color:rgba(255,255,255,.28)}
+.b .post .cta{color:var(--ouro)}
+.b .post .lista li{border-color:rgba(255,255,255,.25)}
+.b .post .lista li i{color:var(--ouro)}
+.b .planta:after{background:repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 2px,transparent 2px 60px),repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 2px,transparent 2px 60px)}
+.b .planta .lin,.b .planta .lin:after{border-color:rgba(255,255,255,.25)}
+.b .etq{color:var(--graf)}
+.b .venda .bg{display:none}
+.b .venda .card{background:none;box-shadow:none;padding:0;top:236px;color:#fff}
+.b .venda .card:before{display:none}
+.b .venda .card .mini{color:var(--ouro)}
+.b .venda .card h1{font-size:84px}
+.b .venda .card .ap{color:rgba(255,255,255,.85);width:520px}
+.b .venda .card .bt{background:var(--ouro);color:var(--azulE)}
+.b .venda .fotoB{display:block;position:absolute;right:64px;top:760px;width:420px;height:420px;border-radius:28px;overflow:hidden;z-index:5;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.b .venda .fotoB img{width:100%;height:100%;object-fit:cover}
+.b .venda .faixa{background:#0D1B4A}
+.b .natal .ap{color:#fff}
+.b .video{background:#000}
+</style>
+</head>
+<body>
+<div class="pag">
+  <div class="topo">
+    <h1>MR · <span>feed novo</span> e perguntas da reunião</h1>
+    <div class="mono">Prévia interna da Lone · 11/12/2026<br>Copy: versão de PH · não vai pro cliente</div>
+  </div>
+
+  <section>
+    <div class="cab"><span class="n">01</span><h2>Como o feed está hoje</h2></div>
+    <div class="duas">
+      <div class="grade" id="hoje"></div>
+      <div class="txt">
+        <p>Os 9 posts mais recentes da coleta de 30/11. Cada um tem um layout, e o azul cheio está em quase todos.</p>
+        <ul>
+          <li>tarja ocre atrás de cada linha de texto;</li>
+          <li>texto demais na arte;</li>
+          <li>pessoa de banco de imagem;</li>
+          <li>quase nenhuma chapa de verdade aparecendo.</li>
+        </ul>
+        <p>O que funciona e fica: o logo da serra, o azul e o ocre como cores da marca, e o preço legível.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cab"><span class="n">02</span><h2>Opção A · <em>feita de chapa</em></h2><span class="tag">recomendada</span></div>
+    <div class="duas">
+      <div><div class="grade" id="gradeA"></div><p class="leg">Ordem da grade: da esquerda pra direita, de cima pra baixo (1 a 9, o mais novo primeiro).</p></div>
+      <div class="txt">
+        <p>A marca continua (logo, azul e ocre). O que muda é que <b>o material vira o fundo</b>:</p>
+        <ul>
+          <li><b>Segunda (educativo):</b> papel claro, com a amostra de MDF real e uma etiqueta técnica, sempre no mesmo lugar.</li>
+          <li><b>Quarta (vídeo):</b> foto ou vídeo da loja em tela cheia.</li>
+          <li><b>Sexta (venda):</b> textura de MDF em tela cheia, etiqueta branca com a oferta e o azul só no rodapé de contato.</li>
+          <li><b>Fixos:</b> logo no alto à esquerda, série no alto à direita, um rodapé só. Duas fontes: uma grotesca nos títulos e uma mono nas etiquetas.</li>
+        </ul>
+        <ol class="leg" id="legA"></ol>
+      </div>
+    </div>
+    <div class="aviso">As fotos desta prévia são recortes das artes antigas da MR, só pra mostrar o sistema. Na produção entram fotos das chapas da própria loja (pedido na pergunta 5). Onde está [PADRÃO], o nome vem da MR.</div>
+  </section>
+
+  <section>
+    <div class="cab"><span class="n">03</span><h2>De perto · uma semana de janeiro</h2></div>
+    <div class="perto" id="perto"></div>
+  </section>
+
+  <section>
+    <div class="cab"><span class="n">04</span><h2>Opção B · <em>azul organizado</em></h2></div>
+    <div class="duas b">
+      <div class="grade" id="gradeB"></div>
+      <div class="txt" style="color:var(--graf)">
+        <p>Mesmo sistema (posições fixas, uma fonte, sem tarja), mas com o fundo azul que a MR já usa. Fica limpo e continua com cara de MR.</p>
+        <p><b>Por que não é a recomendada:</b> o azul da MR (#1E3A92) é quase o da Mestre da Obra (#284093), e o ocre é primo do âmbar dela. Abaixo, 3 artes de dezembro da Mestre. Com o feed todo azul, as duas contas ficam parecidas, e as duas são da Lone, em Araruama.</p>
+        <div class="mestre" id="mestre"></div>
+        <p class="mono" style="font-size:12px;margin-top:6px">ARTES DE DEZEMBRO DA MESTRE DA OBRA</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cab"><span class="n">05</span><h2>Perguntas pra reunião com a MR</h2></div>
+    <div class="txt"><p>Em ordem de urgência. O bloco A trava dezembro: se a reunião só der tempo dele, já dá pra produzir até o Natal.</p></div>
+
+    <div class="bloco"><h3>Bloco A · trava dezembro</h3>
+      <div class="q"><div class="k">1</div><div class="p">Até que dia vocês pegam pedido em dezembro? Como fica o horário de fim de ano e quando voltam?</div><div class="d"><b>Destrava</b>18/12, aviso de recesso e fixado de horário</div></div>
+      <div class="q"><div class="k">2</div><div class="p">Qual WhatsApp a gente divulga, 97405-9854 ou 99909-1993? Quem responde?<small>Vai em todas as peças e no link da bio.</small></div><div class="d"><b>Destrava</b>CTA de todas as peças e a bio</div></div>
+      <div class="q"><div class="k">3</div><div class="p">O que vocês querem vender mais em dezembro e janeiro? Tem preço ou condição?<small>Chapa, ferragem e ferramenta, à vista e no cartão. O tico-tico Sigma ainda sai por aquele preço? Orçamento feito em dezembro vale em janeiro?</small></div><div class="d"><b>Destrava</b>sextas de venda (18/12 e 29/01) e o tico-tico</div></div>
+    </div>
+
+    <div class="bloco"><h3>Bloco B · trava janeiro</h3>
+      <div class="q"><div class="k">4</div><div class="p">Corte e fitagem continuam? O que o cliente precisa mandar pra orçar? Tem limite de medida ou prazo médio?</div><div class="d"><b>Destrava</b>08/01, fixado de corte e fitagem e a bio</div></div>
+      <div class="q"><div class="k">5</div><div class="p">Quais padrões de MDF vocês têm em estoque hoje, por marca? Atendem arquiteto e designer (amostra, lista, catálogo)?<small>Dá pra fotografar as chapas inteiras? É isso que monta o feed novo.</small></div><div class="d"><b>Destrava</b>04, 06, 11, 13 e 15/01 (as peças pra arquiteto) e as fotos do feed</div></div>
+      <div class="q"><div class="k">6</div><div class="p">Vendem MDF pra área úmida? E dobradiça e corrediça com amortecimento?</div><div class="d"><b>Destrava</b>18, 20, 25 e 29/01</div></div>
+    </div>
+
+    <div class="bloco"><h3>Bloco C · gravação, feed e resultado</h3>
+      <div class="q"><div class="k">7</div><div class="p">Quem pode falar nos vídeos, e em que dia grava? Podemos usar os vídeos de março? A equipe autoriza aparecer?<small>São 4 vídeos curtos (30 s), com roteiro pronto da Lone, gravados até ~30/12.</small></div><div class="d"><b>Destrava</b>as 4 quartas de janeiro</div></div>
+      <div class="q"><div class="k">8</div><div class="p">Dá pra anotar de onde veio cada cliente que chama no WhatsApp (Instagram, indicação, passou na frente)?</div><div class="d"><b>Destrava</b>mostrar resultado sem depender de curtida</div></div>
+      <div class="q"><div class="k">9</div><div class="p">O que acham do feed novo?<small>Mostrar a opção escolhida, a bio nova e os 3 fixados (o que a MR faz, corte e fitagem, onde fica). E avisar do erro "uma uma" no fixado e do destaque "Guarapes".</small></div><div class="d"><b>Destrava</b>virada do perfil em 04/01</div></div>
+    </div>
+
+    <div class="bloco"><h3>Se der tempo</h3>
+      <ul class="extra">
+        <li>Fazem entrega? Onde, com que custo e mínimo?</li>
+        <li>Pra quem vendem mais: marceneiro, cliente final ou arquiteto?</li>
+        <li>Que pergunta mais chega no balcão?</li>
+        <li>Tem marceneiro que autoriza mostrar móvel pronto?</li>
+        <li>Alguém posta stories?</li>
+        <li>Têm verba pra anúncio?</li>
+        <li>Quais marcas destacar? Quais formas de pagamento?</li>
+        <li>Tem produto parado que precisa girar?</li>
+      </ul>
+    </div>
+
+    <div class="bloco"><h3>Roteiro da reunião (~40 min)</h3>
+      <ol class="roteiro">
+        <li><b>5 MIN</b>Abrir: feed organizado e falar também com arquiteto e quem reforma, sem largar o marceneiro</li>
+        <li><b>5 MIN</b>Perfil hoje na tela: layouts diferentes, bio genérica, "uma uma", "Guarapes"</li>
+        <li><b>10 MIN</b>Feed novo e calendário de dez/jan: o que eles trocariam?</li>
+        <li><b>15 MIN</b>Perguntas 1 a 8, na ordem</li>
+        <li><b>5 MIN</b>Gravação: quem fala, que dia, até quando</li>
+        <li><b>FECHO</b>Quem manda o quê e até quando: fotos das chapas, preço, horário</li>
+      </ol>
+    </div>
+  </section>
+</div>
+
+<script>
+const D=__DADOS__;
+function H(a){return '<h1>'+a.map(s=>s.startsWith('*')?`<span><em>${s.slice(1)}</em></span>`:`<span>${s}</span>`).join('')+'</h1>'}
+function post(p){
+  const I=D.img, logo=`<img class="logo" src="${I.logo}">`;
+  const selo=p.selo?`<div class="selo">${p.selo}</div>`:'';
+  const canto=p.canto?`<div class="canto">${p.canto}</div>`:'';
+  const pe=`<div class="pe"><span>@mr.distribuidoramdf</span><span>Outeiro · Araruama</span></div>`;
+  const cta=p.cta?`<div class="cta">${p.cta}</div>`:'';
+  const etq=p.etq?`<div class="etq">${p.etq.join('<br>')}</div>`:'';
+  if(p.t==='venda') return `<div class="post venda"><img class="bg" src="${I[p.foto]}">${logo}
+    <div class="card"><div class="mini">${p.selo}</div>${H(p.hl)}<div class="ap">${p.ap}</div><div class="bt">${p.cta}</div></div>
+    <div class="fotoB"><img src="${I[p.foto]}"></div>
+    <div class="faixa"><b>Rod. Amaral Peixoto, km 80 · Outeiro, Araruama</b><span>WhatsApp (22) 97405-9854</span></div></div>`;
+  if(p.t==='video') return `<div class="post video"><img class="bg" src="${I[p.foto]}">${logo}${canto}${H(p.hl)}${pe}</div>`;
+  if(p.t==='natal') return `<div class="post natal">${logo}<div class="selo">25 de dezembro</div>${H(p.hl)}<div class="quente"><span>foto: mesa de madeira posta pra ceia</span></div><div class="ap">${p.ap}</div>${pe}</div>`;
+  if(p.t==='combo'){
+    const pares=[['Madeira clara + verde oliva','#6E7A50'],['Madeira clara + bege','#D6C9B0'],['Madeira clara + grafite','#3A3A39'],['Madeira clara + terracota','#B4623E']]
+      .map(([n,c])=>`<div class="par"><div class="sw"><div style="background:url(${I.fan}) 70% 40%/240% auto"></div><div style="background:${c}"></div></div><p>${n}</p></div>`).join('');
+    return `<div class="post claro combo">${logo}${selo}${canto}${H(p.hl)}<div class="pares">${pares}</div>${pe}</div>`;
+  }
+  if(p.layout==='lista') return `<div class="post claro lista">${logo}${selo}${H(p.hl)}<ol>${p.lista.map((t,i)=>`<li><i>0${i+1}</i>${t}</li>`).join('')}</ol><div class="amostra"><img src="${I[p.foto]}"></div>${cta}${pe}</div>`;
+  if(p.layout==='planta') return `<div class="post claro planta">${logo}${selo}${H(p.hl)}<div class="lin"></div>
+    <div class="ch" style="left:560px;top:600px;transform:rotate(-6deg);background:url(${I.fan}) 20% 50%/auto 160%"></div>
+    <div class="ch" style="left:720px;top:650px;transform:rotate(4deg);background:url(${I.fan}) 85% 50%/auto 160%"></div>
+    <div class="ch" style="left:640px;top:760px;transform:rotate(-1deg);background:url(${I.stack}) 50% 60%/auto 140%"></div>
+    ${etq}${cta}${pe}</div>`;
+  const cls=p.layout==='ficha'?'ficha':'amostra-l';
+  return `<div class="post claro ${cls}">${logo}${selo}${H(p.hl)}<div class="amostra"><img src="${I[p.foto]}"></div>${etq}${cta}${pe}</div>`;
+}
+function tile(html,n){return `<div class="tile">${html}${n?`<span class="num">${n}</span>`:''}</div>`}
+function escala(){document.querySelectorAll('.tile').forEach(t=>{const p=t.querySelector('.post');if(p)p.style.transform=`scale(${t.clientWidth/1080})`})}
+document.getElementById('hoje').innerHTML=D.hoje.map(s=>tile(`<img src="${s}">`)).join('');
+document.getElementById('gradeA').innerHTML=D.pecas.map((p,i)=>tile(post(p),i+1)).join('');
+document.getElementById('gradeB').innerHTML=D.pecas.map((p,i)=>tile(post(p),i+1)).join('');
+document.getElementById('legA').innerHTML=D.pecas.map((p,i)=>`<li><b>${i+1}</b><b>${p.d}</b><span>${p.nota}</span></li>`).join('');
+document.getElementById('mestre').innerHTML=D.mestre.map(s=>`<img src="${s}">`).join('');
+const perto=[3,2,1].map(i=>D.pecas[i]);
+const rot=['Segunda · educativo claro','Quarta · vídeo','Sexta · venda'];
+document.getElementById('perto').innerHTML=perto.map((p,i)=>`<div>${tile(post(p))}<div class="rot">${p.d} · ${rot[i]}</div></div>`).join('');
+escala();addEventListener('resize',escala);document.fonts&&document.fonts.ready.then(escala);
+</script>
+</body>
+</html>

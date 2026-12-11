@@ -4,6 +4,16 @@ Log datado do trabalho feito pra MR Distribuidora. Topo = mais recente. Entrada 
 
 ---
 
+## 2026-12-11 (5) — 360: prévia visual do feed novo + perguntas da reunião
+
+- Página com a grade de hoje (coleta de 30/11) ao lado de duas estéticas, com os 9 posts mais novos do plano (14/12 a 11/01) já com a copy de PH:
+  - **A · feita de chapa (recomendada):** papel claro e amostra real na segunda, foto/vídeo em tela cheia na quarta, textura com etiqueta branca e rodapé azul na sexta; logo, série e rodapé sempre no mesmo lugar; Schibsted Grotesk + IBM Plex Mono.
+  - **B · azul organizado:** mesmo sistema no fundo azul que a MR já usa. Mostrada ao lado de 3 artes de dezembro da Mestre da Obra pra deixar visível a colisão de paleta (#1E3A92 × #284093).
+- Fotos da prévia são recortes das artes antigas da MR (só pra mostrar o sistema); produção pede fotos das chapas da loja (pergunta 5).
+- Fecha com as perguntas da reunião (blocos A/B/C da PAUTA + #9 "o que acham do feed novo?"), "se der tempo" e roteiro de ~40 min.
+- Página: https://claude.ai/artifact/5beqaePoxygrbuk3X2kNmU (privada). Fonte: [apresentacoes/2026-12-11-previa-feed/](apresentacoes/2026-12-11-previa-feed/) (`python3 gerar.py` refaz o index.html).
+- Pendente: PH escolhe A ou B; arte do 14/12 pro designer; reunião antes de 18/12.
+
 ## 2026-12-11 (4) — 360: versão de PH (copy final) conferida
 
 - PH passou a copy no plugin e mandou a versão final. Ela foi guardada como veio, em [referencias/2026-12-11-copies-360-versao-ph.md](referencias/2026-12-11-copies-360-versao-ph.md).
