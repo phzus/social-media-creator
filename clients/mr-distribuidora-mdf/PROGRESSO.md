@@ -4,6 +4,39 @@ Log datado do trabalho feito pra MR Distribuidora. Topo = mais recente. Entrada 
 
 ---
 
+## 2026-12-11 (2) — 360 v2: decisões de PH, resposta do plugin e pauta da reunião
+
+PH decidiu o portão 1:
+- dezembro + janeiro;
+- 2 carrosséis;
+- Natal no feed;
+- revisar as takes de março e escrever roteiros pra MR gravar;
+- reunião sim, mas com direção de perguntas e calendário antes.
+
+Na estética ele respondeu "n", e ficou em aberto. Ele também colou a resposta do plugin, uma campanha inteira chamada "A matéria-prima de grandes projetos".
+
+- **[Resumo do plugin](referencias/2026-12-11-resposta-plugin-360.md).**
+  - **Entrou:**
+    - a premissa "entrar na decisão de compra mais cedo";
+    - o 18/12 sem 13º na arte;
+    - a sequência seg → qua → sex como uma conversa só;
+    - modelos fixos de venda (ficha de MDF, ferragem e ferramenta);
+    - perguntas novas e o registro de origem do cliente.
+  - **Saiu:**
+    - a assinatura, que repete a arte da MR de 12/06/2026 ("Bons projetos começam com boas escolhas") e é genérica;
+    - o manifesto (fatiado, com tricolon);
+    - a copy defensiva ("consulte disponibilidade" em toda peça);
+    - Reels só com texto.
+- **[Direção v2](estrategia/2026-12-360.md):**
+  - §0 com as decisões;
+  - quartas com roteiro falado pra MR gravar (até ~30/12), takes de março como reforço;
+  - §10 em aberto: estética, revisão dos vídeos (o conector do Drive só mostra o nome IMG_xxxx e não tem ffmpeg), assinatura e stories.
+- **[PAUTA](reuniao-mensal/PAUTA.md):**
+  - roteiro de 40 min;
+  - calendário dez/jan pra mostrar, sem bastidor;
+  - 8 perguntas em 3 blocos (A trava dezembro, B trava janeiro, C gravação e resultado).
+- **OPEN-QUESTIONS:** perguntas novas do plugin (amostra, catálogo, limite e prazo do corte, ticket por público, stories, verba, preço do tico-tico).
+
 ## 2026-12-11 — 360: direção (portão 1), pesquisa e material
 
 PH: *"Precisamos de um planejamento 360 para a MR"*. Pediu estética nova ("muito poluído, cada post tem um layout diferente") e educativo segmentado, com foco em arquiteto.

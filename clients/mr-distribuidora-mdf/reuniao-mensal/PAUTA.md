@@ -3,50 +3,103 @@
 > Documento vivo e **curado** — é o que PH abre minutos antes da reunião de alinhamento.
 > O log completo e técnico de pendências continua em [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md); aqui entra só o que vale ocupar o tempo da reunião.
 
-**Última atualização:** 2026-12-11 (360: perguntas 9 e 10) · **Próxima reunião:** ❓ a marcar · **Última reunião:** — (nenhuma registrada)
+**Última atualização:** 2026-12-11 (360 v2: roteiro da reunião, calendário e perguntas por urgência) · **Próxima reunião:** ❓ a marcar (antes de 18/12 pra dezembro sair com dado confirmado) · **Última reunião:** — (nenhuma registrada)
 
 ---
 
-## 1. 🔴 Perguntar nesta reunião (objetivo: fechar o 360 de dez/jan)
+## 0. Roteiro da reunião (~40 min)
+
+1. **Abrir (5 min):** o plano de dez/jan tem duas mudanças. O feed fica organizado, com a chapa de verdade aparecendo. E a MR passa a falar também com arquiteto e com quem está reformando, sem deixar de falar com o marceneiro, que segue sendo o principal.
+2. **Perfil hoje, na tela (5 min):** cada post com um layout, a bio "Soluções completas", o fixado com "uma uma" e o destaque "Guarapes". Mostrar sem culpar ninguém.
+3. **Calendário (10 min):** a tabela do §1, abaixo. Perguntar o que eles trocariam.
+4. **Perguntas (15 min):** §2, na ordem. Bloco A primeiro, porque trava dezembro.
+5. **Gravação (5 min):** quem fala, em que dia grava e até quando. A Lone manda os roteiros prontos depois da reunião.
+6. **Fechar:** quem manda o quê e até quando (fotos das chapas, preço, horário).
+
+⚠️ A estética nova ainda está em decisão interna. Só levar o feed novo na tela depois que PH fechar o §10 da [direção](../estrategia/2026-12-360.md).
+
+## 1. 🗓️ Calendário pra mostrar (dez/jan)
+
+| Data | Formato | Pra quem | Assunto |
+|---|---|---|---|
+| seg 14/12 | post | arquitetos | Homenagem ao Dia do Arquiteto e Urbanista (15/12) |
+| sex 18/12 | post de venda | marceneiro e quem vai reformar | O móvel que ficou pro ano que vem: a lista de material sai agora |
+| seg 21/12 | post | marceneiro | Fechar o orçamento de janeiro antes do recesso |
+| sex 25/12 | post | todos | Feliz Natal |
+| seg 28/12 | post | quem vai reformar | O que decidir antes de chamar o marceneiro |
+| seg 04/01 | post + perfil novo | arquitetos | Ficha do padrão: um MDF em estoque, com nome, marca e medida. No mesmo dia entram bio e fixados novos |
+| qua 06/01 | vídeo | todos | A chapa de perto, na loja |
+| sex 08/01 | post de venda | marceneiro | MDF cortado e fitado na medida (se o serviço estiver ativo) |
+| seg 11/01 | carrossel | arquitetos | Combinações de padrões que a MR tem |
+| qua 13/01 | vídeo | arquitetos | Combinação montada na bancada |
+| sex 15/01 | post de venda | arquitetos | Peça a lista de padrões antes de fechar o projeto |
+| seg 18/01 | post | quem vai reformar | Que ferragem pedir pro marceneiro |
+| qua 20/01 | vídeo | todos | Ferragem funcionando |
+| sex 22/01 | post de venda | marceneiro | Ferragem certa pra cada porta e gaveta |
+| seg 25/01 | carrossel | quem vai reformar e projetista | MDF na cozinha e no banheiro: o que perguntar |
+| qua 27/01 | vídeo | todos | Corte e fitagem: a borda bem fechada |
+| sex 29/01 | post de venda | marceneiro | Produto da vez (definido com a MR) |
+
+## 2. 🔴 Perguntas (em ordem de urgência)
+
+**Bloco A — trava dezembro**
 
 | # | Pergunta | O que destrava |
 |---|---|---|
-| 1 | **O que vocês querem vender mais em dezembro?** MDF, ferragem, ferramenta ou serviço? Tem produto parado ou lançamento? | Linha de cada semana e as sextas de venda |
-| 2 | **Corte e fitagem seguem ativos?** Fazem plano de corte, furação ou usinagem? Pra quem, e o que o marceneiro precisa mandar? E o que é "Terceirização" no destaque? | Eixo do mês; destrava a peça parada de corte e fitagem |
-| 3 | **Até que dia pegam pedido de corte pra entregar antes do Natal? Como fica o horário e o recesso de fim de ano?** | Peça de prazo, aviso de recesso e fixado de horário |
-| 4 | **Tem preço ou condição de dezembro?** Chapa, ferragem e ferramenta, à vista e no cartão | Ofertas com preço, inclusive de MDF |
-| 5 | **Fazem entrega?** Onde, em quanto tempo, custo e mínimo? Atendem a Região dos Lagos toda? | Bio, fixado e uso de "Região dos Lagos" |
-| 6 | **Quem grava e quem aparece?** Dá pra filmar um corte e as chapas toda semana? | Reels de quarta e fim das fotos genéricas |
-| 7 | **Quais perguntas e reclamações mais chegam no balcão?** E têm marceneiro que autoriza mostrar um móvel pronto? | Série educativa e prova social |
-| 8 | **Qual WhatsApp divulgar: 97405-9854 ou 99909-1993?** Quem responde e em quanto tempo? | CTA de toda peça |
-| 9 | **Quais padrões de MDF vocês têm em estoque hoje, por marca?** E vocês atendem arquiteto e designer: mandam amostra, lista ou catálogo? | Séries novas pra arquiteto do [360](../estrategia/2026-12-360.md) (Ficha do padrão, Combinação pronta) |
-| 10 | **Podemos mostrar o feed novo?** Ele usa fotos reais de chapa e da loja no lugar de gente de banco. E podemos usar os vídeos de março (Drive)? | Virada do perfil em 04/01 e quartas com vídeo |
+| 1 | **Até que dia pegam pedido em dezembro? Como fica o horário de fim de ano e quando voltam?** | 18/12, 21/12, aviso de recesso e fixado de horário |
+| 2 | **Qual WhatsApp a gente divulga, 97405-9854 ou 99909-1993? Quem responde?** | CTA de toda peça |
+| 3 | **O que vocês querem vender mais em dezembro e janeiro? Tem preço ou condição** (chapa, ferragem, ferramenta; à vista e no cartão)? **O tico-tico Sigma ainda sai por aquele preço?** | Sextas de venda (18/12 e 29/01) |
 
-**Se der tempo:** quais marcas destacar (Guararapes, Duratex, Rede Pró) · vendem dobradiça com amortecimento e fita de LED (peças paradas) · folga da corrediça.
+**Bloco B — trava janeiro**
+
+| # | Pergunta | O que destrava |
+|---|---|---|
+| 4 | **Corte e fitagem continuam? O que o cliente precisa mandar pra orçar? Tem limite de medida ou prazo médio?** | 08/01, 27/01, fixado e bio |
+| 5 | **Quais padrões de MDF vocês têm em estoque hoje, por marca? Atendem arquiteto e designer** (amostra, lista de padrões, catálogo)? Dá pra fotografar as chapas? | 04, 11 e 15/01 (as peças pra arquiteto) |
+| 6 | **Vendem MDF pra área úmida? E dobradiça e corrediça com amortecimento?** | 18, 25 e 29/01 |
+
+**Bloco C — gravação e resultado**
+
+| # | Pergunta | O que destrava |
+|---|---|---|
+| 7 | **Quem pode falar nos vídeos, e em que dia grava?** Podemos usar os vídeos de março? A equipe autoriza aparecer? | 4 vídeos de quarta em janeiro (roteiros da Lone) |
+| 8 | **Dá pra anotar de onde veio cada cliente que chama no WhatsApp** (Instagram, indicação, passou na frente)? | Mostrar resultado sem depender de curtida |
+
+**Se der tempo:**
+- Fazem entrega? Onde, com que custo e mínimo? (Trava "Região dos Lagos".)
+- Pra quem vendem mais: marceneiro, cliente final ou arquiteto?
+- Que pergunta mais chega no balcão?
+- Tem marceneiro que autoriza mostrar móvel pronto?
+- Alguém posta stories?
+- Têm verba pra anúncio?
+- Quais marcas destacar? Quais formas de pagamento aceitam?
+- Tem produto parado que precisa girar?
 
 ---
 
-## 2. 💡 Insights e oportunidades que a Lone observou
+## 3. 💡 Insights e oportunidades que a Lone observou
 
 - [Avaliação visual de 30/11](../referencias/2026-11-30-analise-perfil-instagram.md): identidade boa, mas fixados de 2025, sem vídeo, pouca loja real e pouco MDF.
 - **Levar na tela:** o erro "uma uma" no fixado, o destaque "Guarapes" e a bio genérica.
 - "Parceira operacional do marceneiro" é mais forte que "distribuidora", se o corte e a usinagem existirem.
 
-## 3. ⚠️ Riscos e alertas
+## 4. ⚠️ Riscos e alertas
 
 - ⚠️ **Gate técnico:** medida, aplicação e especificação só com confirmação da MR.
 - ⚠️ Não prometer alcance nem resultado: não temos Insights.
 - ⚠️ Não falar em prazo de Natal antes da resposta 3.
 
-## 4. 📋 Falta fazer do nosso lado
+## 5. 📋 Falta fazer do nosso lado
 
 - [ ] Conduzir a reunião de onboarding — briefing veio pronto da Lone, sem validação do cliente.
+- [ ] PH fechar a estética (direção §10) antes de mostrar o feed novo.
+- [ ] Depois da reunião: roteiros dos 4 vídeos de janeiro pra MR gravar (gravação até ~30/12).
 
-## 5. 📊 O que levar de resultado
+## 6. 📊 O que levar de resultado
 
 Sem métrica consolidada pra esse ciclo — se o cliente cobrar número, dizer que não temos acesso/dado ainda em vez de estimar.
 
-## 6. 🗓️ Histórico de reuniões
+## 7. 🗓️ Histórico de reuniões
 
 | Data | Resumo |
 |---|---|

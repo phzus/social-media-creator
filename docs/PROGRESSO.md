@@ -4,6 +4,12 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-11 (2) — MR: 360 v2 e pauta da reunião
+
+- **Decisões de PH:** dez+jan, 2 carrosséis, Natal no feed, roteiros pra MR gravar, reunião com pauta e calendário antes. A estética ficou em aberto, porque PH respondeu "n".
+- **Resposta do plugin** resumida em [referência](../clients/mr-distribuidora-mdf/referencias/2026-12-11-resposta-plugin-360.md). A assinatura dele, "A matéria-prima de grandes projetos", ficou de fora: repete a arte da MR de 12/06 ("Bons projetos começam com boas escolhas").
+- **[PAUTA](../clients/mr-distribuidora-mdf/reuniao-mensal/PAUTA.md):** roteiro de 40 min, calendário pra mostrar e 8 perguntas em 3 blocos.
+
 ## 2026-12-11 — MR: 360, direção (portão 1)
 
 Pedido de PH: estética nova e educativo segmentado, com foco em arquiteto. Entregues a [direção](../clients/mr-distribuidora-mdf/estrategia/2026-12-360.md) e a pesquisa de [datas, benchmark e material](../clients/mr-distribuidora-mdf/referencias/2026-12-11-datas-e-benchmark-arquiteto.md).

@@ -16,6 +16,18 @@ As 30 perguntas abaixo vieram do próprio Briefing Estratégico (§17), organiza
 - 🟡 **Vídeos de 20/03/2026 no Drive podem ser usados?** Fachada e equipe ainda são as mesmas?
 - Mensagem pronta: *"Pessoal, pra gente montar o planejamento de janeiro: quais padrões de MDF vocês têm em estoque hoje (por marca)? Se puderem, manda uma foto das chapas na estante. E vocês atendem arquiteto e designer, mandam amostra ou lista de padrões pra eles?"*
 
+## 📅 2026-12-11 — 360 v2 (perguntas novas da resposta do plugin)
+
+Perguntas que o plugin de PH levantou e que ainda não estavam no log (margem, giro, pagamento e PF/PJ já estavam, #13 a #19):
+- Arquiteto pode pedir **amostra**? Existe **catálogo ou lista de padrões** atualizada?
+- No **corte**, tem limite de medida ou de material? Qual o **prazo médio**?
+- Qual público tem o **maior ticket médio**? Querem crescer com o **cliente final**?
+- Dá pra **anotar a origem** de cada contato do WhatsApp (Instagram, indicação, balcão)? Na PAUTA, #8.
+- Alguém **posta stories**? Têm **verba pra anúncio**?
+- O **tico-tico Sigma** ainda sai pelo preço da arte de 23/11?
+
+As mais urgentes entraram na [PAUTA](reuniao-mensal/PAUTA.md) §2 (blocos A, B e C).
+
 ## 📅 2026-11-16 — Segunda 16/11 (Do projeto para a lista, padrão aprovado no 3D)
 
 - 🟡 **Vocês mandam pro marceneiro a lista ou o catálogo dos padrões de MDF que têm em estoque?** A [peça de 16/11](conteudo/posts/2026-11-16-padrao-aprovado-no-3d.md) usa o CTA "Peça o catálogo de padrões disponíveis". Mensagem pronta: *"Pessoal, pra arte de segunda (16/11): quando o marceneiro pede, vocês mandam pelo WhatsApp a lista ou o catálogo dos padrões de MDF que têm pra pronta entrega? Se tiverem foto das chapas no estoque, manda pra gente usar na arte."* Até a resposta, a peça sai com "Pergunte no WhatsApp quais padrões a MR tem em estoque"; confirmado, troca por "Peça o catálogo de padrões disponíveis".
