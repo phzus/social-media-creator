@@ -7,6 +7,12 @@ As 30 perguntas abaixo vieram do próprio Briefing Estratégico (§17), organiza
 
 ---
 
+## 📅 2026-12-11 — Roteiros de vídeo das máquinas (4 × 40 s)
+
+- 🔴 **Os preços das máquinas ainda valem?** Os roteiros falam os preços de jul/ago: parafusadeira 12 V R$ 196,90 · furadeira 21 V R$ 498,00 · pinador F50 R$ 377,50 · lixadeira R$ 282,00 · pistola de ar R$ 52,50 · motoesmeril R$ 340,00 · serra mármore R$ 293,50 · tico-tico R$ 206,40, todos à vista. Confirmar também o estoque de cada uma.
+- 🔴 **Furadeira parafusadeira de impacto 21 V (SGT-7102):** o encarte "Mega Descontão" traz R$ 293,50 / R$ 326,12, os mesmos valores da serra mármore e provável erro de cópia. A arte solo traz R$ 498,00 / R$ 554,40, e existe ainda uma SGT-7120 a R$ 498,90. Qual é o preço certo?
+- 🟡 **Balcão:** pistola de ar direto é pra pintura? Serra mármore serve pra quais materiais? Tico-tico pra recorte de tomada e curva no painel está certo? (gate §1; a fala atual não afirma os dois primeiros)
+
 ## 📅 2026-12-11 — 360 (direção, portão 1)
 
 - 🔴 **Padrões em estoque por marca.** Sem essa lista, a "Ficha do padrão" (04/01) e a "Combinação pronta" (11/01) não nomeiam padrão (plano B na [direção §7](estrategia/2026-12-360.md)).

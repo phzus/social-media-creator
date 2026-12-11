@@ -4,6 +4,14 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-11 (9) — MR: Roteiros de vídeo: máquinas da MR (4 × 40 s)
+
+PH pediu roteiro das máquinas da MR no modelo do PDF da Dijana (Ofertas de Natal). [Roteiros](../clients/mr-distribuidora-mdf/conteudo/roteiros/2026-12-11-maquinas-da-mr.md) · [PDF](../clients/mr-distribuidora-mdf/apresentacoes/2026-12-11-roteiros-maquinas/) gerado por `gerar.py` (6 páginas: capa, resumo, 4 roteiros).
+- **01 Montagem** (parafusadeira 12 V, furadeira 21 V, pinador F50) · **02 Acabamento e bancada** (lixadeira, pistola de ar, motoesmeril, serra mármore) · **03 Tico-tico** (produto único) · **04 Campanha** sem preço ("tem máquina na MR").
+- Preços e especificações vêm dos encartes "Mega Descontão" e "Mês dos Pais" (jul/ago, na Downloads). 🔴 Confirmar a vigência antes de gravar, porque preço falado não se corrige na edição. A furadeira 21 V aparece com dois preços nas artes (OPEN-QUESTIONS da MR).
+- validador-copy: 14 apontamentos. Aplicados o CTA de ferramenta completo, a pistola e a serra mármore sem o "pra quê" não confirmado, a saída da cuba e do "preço bom", e a pistola na lista falada. As medidas dos encartes ficaram.
+- Sem data no calendário. Quando ganhar data, pesquisar as datas do dia.
+
 ## 2026-12-11 (8) — MR: brief do 14/12 (Dia do Arquiteto) no sistema novo
 
 - [Brief de design](../clients/mr-distribuidora-mdf/conteudo/posts/2026-12-14-dia-do-arquiteto-brief-design.md) com a copy de PH (peça [01]) e protótipo 1080×1440 em [apresentacoes/2026-12-11-previa-feed/artes/](../clients/mr-distribuidora-mdf/apresentacoes/2026-12-11-previa-feed/artes/prototipo-1412-dia-do-arquiteto.png). Variante de data com fundo azul.

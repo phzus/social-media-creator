@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Roteiros de Vídeo · Lone Mídia × MR · Máquinas da MR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #02031a; }
+body { font-family: 'Inter', sans-serif; color: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.mono { font-family: 'JetBrains Mono', monospace; letter-spacing: .32em; text-transform: uppercase; }
+.display { font-family: 'Anton', sans-serif; font-weight: 400; }
+.page { width: 210mm; height: 297mm; position: relative; overflow: hidden; padding: 20mm 18.5mm 0;
+  background: radial-gradient(120% 60% at 80% 0%, #0b1a8f 0%, rgba(11,26,143,0) 55%),
+              radial-gradient(90% 50% at 0% 40%, rgba(16,40,190,.55) 0%, rgba(16,40,190,0) 60%), #02031a;
+  break-after: page; page-break-after: always; }
+.page.alt { background: radial-gradient(120% 55% at 50% 105%, #0c1fa8 0%, rgba(12,31,168,0) 60%), #02031a; }
+.page:last-child { break-after: auto; page-break-after: auto; }
+.top { display: flex; justify-content: space-between; align-items: center; position: relative; z-index: 2; }
+.top img { height: 9.5mm; }
+.top .mono { font-size: 7.5pt; color: #8b93c9; }
+.foot { position: absolute; left: 18.5mm; right: 18.5mm; bottom: 11mm; border-top: 1px solid rgba(255,255,255,.12);
+  padding-top: 4mm; display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace;
+  font-size: 7pt; letter-spacing: .08em; color: #8088b8; z-index: 2; }
+.foot b { color: #fff; }
+/* capa */
+.capa .slab { position: absolute; inset: 0; background: linear-gradient(160deg, #2846ff 0%, #1a33e6 60%, #1428c8 100%);
+  clip-path: polygon(72% 0, 100% 0, 100% 100%, 63% 100%, 50% 72%); z-index: 1; }
+.capa-corpo { position: relative; z-index: 2; margin-top: 36mm; }
+.pill { display: inline-block; border: 1px solid rgba(120,140,255,.45); border-radius: 30px; padding: 2.6mm 5mm;
+  font-size: 7.5pt; color: #c9cff7; background: rgba(20,30,110,.35); }
+.capa h1 { margin-top: 6mm; font-size: 64pt; line-height: 1.02; }
+.capa h1 span { display: block; }
+.capa h1 .hl { display: inline-block; background: #2340ff; padding: 0 3.5mm; margin-top: 1mm; }
+.capa-lede { margin-top: 9mm; width: 118mm; font-size: 12pt; line-height: 1.5; color: #c9cdeb; }
+.lista { margin-top: 15mm; width: 120mm; border: 1px solid rgba(255,255,255,.12); border-radius: 5mm;
+  background: rgba(3,4,30,.92); padding: 6mm 6mm 2mm; }
+.lista > p { font-size: 6.8pt; color: #8b93c9; margin-bottom: 2mm; }
+.lista ol { list-style: none; }
+.lista li { display: flex; gap: 10mm; align-items: center; border-top: 1px solid rgba(255,255,255,.1); padding: 4mm 0; }
+.lista .num { font-family: 'Anton', sans-serif; font-size: 19pt; width: 9mm; }
+.lista b { display: block; font-size: 11pt; }
+.lista small { color: #a8aed6; font-size: 8.5pt; }
+/* miolo */
+.eyebrow { margin-top: 15mm; font-size: 7.5pt; color: #7f8cff; }
+h2 { font-size: 24pt; font-weight: 800; letter-spacing: -.02em; margin-top: 3mm; }
+.lede { margin-top: 2mm; color: #a9afd8; font-size: 10.5pt; line-height: 1.45; max-width: 160mm; }
+.resumo { width: 100%; border-collapse: collapse; margin-top: 10mm; font-size: 11pt; }
+.resumo th { text-align: left; font-size: 6.8pt; color: #8b93c9; font-weight: 400; padding: 0 3mm 4mm 0; border-bottom: 1px solid rgba(255,255,255,.14); }
+.resumo td { padding: 6mm 3mm 6mm 0; border-bottom: 1px solid rgba(255,255,255,.12); vertical-align: top; color: #c6cbec; line-height: 1.4; }
+.resumo td b { color: #fff; }
+.resumo td.num { font-family: 'Anton', sans-serif; font-size: 20pt; color: #8f9bff; width: 15mm; line-height: 1; }
+.grid { display: grid; grid-template-columns: 1fr 66mm; gap: 8mm; margin-top: 7mm; border-top: 1px solid rgba(255,255,255,.12); }
+.cena { padding: 4.5mm 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+.cena-tit { font-size: 7.3pt; color: #7f8cff; font-weight: 700; }
+.cena-tit span { color: #8088b8; font-weight: 400; letter-spacing: .1em; }
+.acao { font-style: italic; font-size: 8.8pt; color: #8a90b8; margin-top: 2mm; }
+.fala { font-size: 12pt; line-height: 1.42; margin-top: 2.4mm; }
+.preco { color: #ffc61a; font-weight: 700; white-space: nowrap; }
+aside { padding-top: 3mm; }
+.meta-row { display: grid; grid-template-columns: 21mm 1fr; gap: 3mm; padding: 2.2mm 0; border-bottom: 1px solid rgba(255,255,255,.12); font-size: 8.6pt; }
+.meta-row .mono { font-size: 6.2pt; letter-spacing: .2em; color: #8088b8; padding-top: .6mm; }
+.box { margin-top: 4mm; border: 1px solid rgba(130,145,255,.25); border-radius: 4mm; background: rgba(16,22,80,.55); padding: 4mm 4.5mm; }
+.box-tit { font-size: 6.5pt; color: #8f9bff; font-weight: 700; margin-bottom: 2mm; }
+.of { padding: 1.8mm 0; border-bottom: 1px solid rgba(255,255,255,.1); }
+.of:last-child { border-bottom: 0; }
+.of span { display: block; font-size: 8.8pt; color: #c6cbec; }
+.of b { display: block; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 13pt; color: #ffc61a; margin-top: .5mm; }
+.of small { font-size: 7.5pt; color: #8a90b8; }
+.box ul { list-style: none; }
+.box li { position: relative; padding-left: 5mm; font-size: 8.4pt; color: #c6cbec; line-height: 1.35; margin-top: 1.8mm; }
+.box li::before { content: ""; position: absolute; left: 0; top: 1.6mm; width: 1.8mm; height: 1.8mm; border-radius: 50%; background: #7f8cff; }
+</style></head><body>
+<section class="page capa">
+  <div class="slab"></div>
+  <header class="top"><img src="../../../../shared/identidade-lone/lone-midia-logo-azul-branco.png" alt="Lone Mídia"><span class="mono">ROTEIROS DE VÍDEO · DEZ/2026</span></header>
+  <div class="capa-corpo">
+    <span class="pill mono">MR DISTRIBUIDORA · ARARUAMA</span>
+    <h1 class="display"><span>MÁQUINAS</span><span class="hl">DA MR</span></h1>
+    <p class="capa-lede">Quatro vídeos de 40 segundos: dois com as ofertas de máquinas, um só da serra tico-tico e um que apresenta as máquinas da loja. Todos terminam no WhatsApp da MR.</p>
+    <div class="lista"><p class="mono">OS 4 ROTEIROS</p><ol><li><span class="num">01</span><div><b>Parafusadeiras e pinador</b><small>Ofertas · montagem · 40 segundos</small></div></li><li><span class="num">02</span><div><b>Acabamento e bancada</b><small>Ofertas · lixar, pintar e afiar · 40 segundos</small></div></li><li><span class="num">03</span><div><b>Serra tico-tico Sigma</b><small>Oferta · corte · 40 segundos</small></div></li><li><span class="num">04</span><div><b>Tem máquina na MR</b><small>Campanha · variedade de máquinas · 40 segundos</small></div></li></ol></div>
+  </div>
+  <footer class="foot"><span><b>Lone Mídia</b> × MR Distribuidora MDF</span><span>Assessoria de marketing e vendas · lonemidia.com</span></footer>
+</section>
+<section class="page ">
+  <header class="top"><img src="../../../../shared/identidade-lone/lone-midia-logo-azul-branco.png" alt="Lone Mídia"><span class="mono">RESUMO DA CAMPANHA</span></header>
+  
+  <p class="eyebrow mono">OS 4 CRIATIVOS</p>
+  <h2>Resumo dos 4 criativos</h2>
+  <p class="lede">Dois vídeos levam as ofertas de máquinas por etapa do serviço, um fala só da serra tico-tico e um apresenta as máquinas da loja.</p>
+  <table class="resumo"><thead><tr><th></th><th class="mono">VÍDEO</th><th class="mono">PRINCIPAL ARGUMENTO</th><th class="mono">OBJETIVO</th></tr></thead>
+  <tbody><tr><td class="num">01</td><td><b>Parafusadeiras e pinador</b></td><td>Parafusadeiras e pinador com preço</td><td>Gerar orçamentos</td></tr><tr><td class="num">02</td><td><b>Acabamento e bancada</b></td><td>Máquinas pra terminar o móvel e cuidar da oficina</td><td>Gerar consultas</td></tr><tr><td class="num">03</td><td><b>Serra tico-tico Sigma</b></td><td>Tico-tico por R$ 206,40 à vista</td><td>Vender a tico-tico</td></tr><tr><td class="num">04</td><td><b>Tem máquina na MR</b></td><td>Chapa, ferragem e máquina no mesmo lugar</td><td>Atrair novos compradores</td></tr></tbody></table>
+  <footer class="foot"><span><b>Lone Mídia</b> × MR Distribuidora · Máquinas da MR · Dez/2026</span><span>02 / 06</span></footer>
+</section>
+<section class="page ">
+  <header class="top"><img src="../../../../shared/identidade-lone/lone-midia-logo-azul-branco.png" alt="Lone Mídia"><span class="mono">ROTEIRO 01</span></header>
+  
+  <p class="eyebrow mono">ROTEIRO 01 · OFERTAS · MONTAGEM</p>
+  <h2>Parafusadeiras e pinador</h2>
+  <p class="lede">Fala com quem monta móvel: duas parafusadeiras e o pinador, com o preço de cada um.</p>
+  <div class="grid">
+    <div class="cenas">
+    <div class="cena"><p class="cena-tit mono">CENA 01 · HOOK <span>0–6s</span></p>
+      <p class="acao">[Apresentador no setor de ferramentas, segurando a parafusadeira 12 V.]</p><p class="fala">“Marceneiro de Araruama, tá com a parafusadeira falhando no meio da montagem? Então olha essas ofertas aqui da MR!”</p></div>
+    <div class="cena"><p class="cena-tit mono">CENA 02 · BODY: OFERTAS <span>6–29s</span></p>
+      <p class="acao">[Mostrar cada máquina enquanto o apresentador fala.]</p><p class="fala">“Pra começar, a parafusadeira 12 volts da Sigma, com maleta e acessórios, por <span class="preco">R$ 196,90</span> à vista!”</p><p class="fala">“Se precisa furar também, tem a furadeira e parafusadeira de impacto 21 volts, de bateria, por <span class="preco">R$ 498,00</span> à vista!”</p><p class="fala">“E pra quem trabalha com pino, o pinador pneumático Sigma F50, que usa pino de 10 a 50 milímetros, por <span class="preco">R$ 377,50</span> à vista!”</p></div>
+    <div class="cena"><p class="cena-tit mono">CENA 03 · CTA <span>29–40s</span></p>
+      <p class="fala">“São máquinas pra quem monta móvel todo dia!”</p><p class="fala">“Clique agora no WhatsApp da MR, confirme o modelo e a disponibilidade e venha buscar aqui em Outeiro, Araruama!”</p></div></div>
+    <aside>
+      <div class="meta"><div class="meta-row"><span class="mono">Duração</span><span>40 segundos</span></div><div class="meta-row"><span class="mono">Tipo</span><span>Ofertas · montagem</span></div><div class="meta-row"><span class="mono">Argumento</span><span>Parafusadeiras e pinador com preço</span></div><div class="meta-row"><span class="mono">Objetivo</span><span>Gerar orçamentos</span></div><div class="meta-row"><span class="mono">Formato</span><span>Reels 9:16</span></div></div>
+      <div class="box"><p class="box-tit mono">OFERTAS DO VÍDEO</p><div class="of"><span>Parafusadeira 12 V Sigma</span><b>R$ 196,90 à vista</b><small>R$ 218,72 em até 6x</small></div><div class="of"><span>Furadeira parafusadeira de impacto 21 V · SGT-7102</span><b>R$ 498,00 à vista</b><small>R$ 554,40 em até 6x</small></div><div class="of"><span>Pinador pneumático F50 · 10 a 50 mm</span><b>R$ 377,50 à vista</b><small>R$ 444,00 em até 6x</small></div></div>
+      <div class="box"><p class="box-tit mono">TOMADAS PARA GRAVAR</p><ul><li>Apresentador no setor de ferramentas com a parafusadeira</li><li>Cada máquina enquanto o preço é falado</li><li>Maleta aberta com os acessórios</li></ul></div>
+    </aside>
+  </div>
+  <footer class="foot"><span><b>Lone Mídia</b> × MR Distribuidora · Máquinas da MR · Dez/2026</span><span>03 / 06</span></footer>
+</section>
+<section class="page alt">
+  <header class="top"><img src="../../../../shared/identidade-lone/lone-midia-logo-azul-branco.png" alt="Lone Mídia"><span class="mono">ROTEIRO 02</span></header>
+  
+  <p class="eyebrow mono">ROTEIRO 02 · OFERTAS · ACABAMENTO E BANCADA</p>
+  <h2>Acabamento e bancada</h2>
+  <p class="lede">Do acabamento do móvel à bancada da oficina: quatro máquinas, cada uma com o seu preço.</p>
+  <div class="grid">
+    <div class="cenas">
+    <div class="cena"><p class="cena-tit mono">CENA 01 · HOOK <span>0–6s</span></p>
+      <p class="acao">[Apresentador ao lado da lixadeira orbital.]</p><p class="fala">“Você de Araruama, tá na hora de lixar, pintar ou afiar as ferramentas da oficina? Então olha os preços que separamos aqui na MR!”</p></div>
+    <div class="cena"><p class="cena-tit mono">CENA 02 · BODY: OFERTAS <span>6–29s</span></p>
+      <p class="acao">[Mostrar a lixadeira e a pistola primeiro.]</p><p class="fala">“Pra lixar a peça antes do acabamento, a lixadeira orbital Sigma de 200 watts, 110 volts, por <span class="preco">R$ 282,00</span> à vista!”</p><p class="fala">“Tem também a pistola de ar direto da Sigma por <span class="preco">R$ 52,50</span> à vista!”</p><p class="acao">[Transição para a bancada.]</p><p class="fala">“Vai afiar ferramenta? Tem o motoesmeril de bancada de 6 polegadas, 360 watts, por <span class="preco">R$ 340,00</span> à vista!”</p><p class="fala">“E tem a serra mármore Sigma de 1.300 watts por <span class="preco">R$ 293,50</span> à vista!”</p></div>
+    <div class="cena"><p class="cena-tit mono">CENA 03 · CTA <span>29–40s</span></p>
+      <p class="fala">“É máquina pra terminar o móvel e pra cuidar da oficina!”</p><p class="fala">“Clique agora no WhatsApp da MR, confirme o modelo, a voltagem e a disponibilidade e venha conhecer a loja em Outeiro, Araruama!”</p></div></div>
+    <aside>
+      <div class="meta"><div class="meta-row"><span class="mono">Duração</span><span>40 segundos</span></div><div class="meta-row"><span class="mono">Tipo</span><span>Ofertas · acabamento e bancada</span></div><div class="meta-row"><span class="mono">Argumento</span><span>Máquinas pra terminar o móvel e cuidar da oficina</span></div><div class="meta-row"><span class="mono">Objetivo</span><span>Gerar consultas</span></div><div class="meta-row"><span class="mono">Formato</span><span>Reels 9:16</span></div></div>
+      <div class="box"><p class="box-tit mono">OFERTAS DO VÍDEO</p><div class="of"><span>Lixadeira orbital 200 W · SGT-4321 · 110 V</span><b>R$ 282,00 à vista</b><small>R$ 313,60 em até 6x</small></div><div class="of"><span>Pistola de ar direto · SGT9925</span><b>R$ 52,50 à vista</b><small>R$ 61,80 no cartão</small></div><div class="of"><span>Motoesmeril de bancada 6" 360 W · SGT-4405</span><b>R$ 340,00 à vista</b><small>R$ 378,00 em até 6x</small></div><div class="of"><span>Serra mármore 1.300 W · SGT-5200</span><b>R$ 293,50 à vista</b><small>R$ 326,12 em até 6x</small></div></div>
+      <div class="box"><p class="box-tit mono">TOMADAS PARA GRAVAR</p><ul><li>Apresentador ao lado da lixadeira</li><li>Lixadeira e pistola, com o preço</li><li>Motoesmeril e serra mármore na bancada</li></ul></div>
+    </aside>
+  </div>
+  <footer class="foot"><span><b>Lone Mídia</b> × MR Distribuidora · Máquinas da MR · Dez/2026</span><span>04 / 06</span></footer>
+</section>
+<section class="page ">
+  <header class="top"><img src="../../../../shared/identidade-lone/lone-midia-logo-azul-branco.png" alt="Lone Mídia"><span class="mono">ROTEIRO 03</span></header>
+  
+  <p class="eyebrow mono">ROTEIRO 03 · OFERTA · CORTE</p>
+  <h2>Serra tico-tico Sigma</h2>
+  <p class="lede">Um produto só: fala com quem precisa fazer recorte e curva no MDF.</p>
+  <div class="grid">
+    <div class="cenas">
+    <div class="cena"><p class="cena-tit mono">CENA 01 · HOOK <span>0–7s</span></p>
+      <p class="acao">[Apresentador no setor de ferramentas, segurando a tico-tico.]</p><p class="fala">“Marceneiro de Araruama, vai fazer recorte e curva no MDF e tá precisando de uma tico-tico? Então olha essa oferta aqui da MR!”</p></div>
+    <div class="cena"><p class="cena-tit mono">CENA 02 · BODY: OFERTA <span>7–19s</span></p>
+      <p class="acao">[Mostrar a serra com o preço em destaque.]</p><p class="fala">“É a serra tico-tico Sigma de 500 watts, com capacidade de corte de 55 milímetros, por <span class="preco">R$ 206,40</span> à vista!”</p><p class="fala">“Ou <span class="preco">R$ 229,40</span> em até 6 vezes no cartão!”</p></div>
+    <div class="cena"><p class="cena-tit mono">CENA 03 · BODY: NECESSIDADE <span>19–29s</span></p>
+      <p class="acao">[Mostrar a lâmina e a base da serra.]</p><p class="fala">“Vai fazer recorte de tomada ou curva no painel? É com ela que você faz!”</p><p class="fala">“E ela é 110 volts, então confere a tomada da sua oficina antes de levar!”</p></div>
+    <div class="cena"><p class="cena-tit mono">CENA 04 · CTA <span>29–40s</span></p>
+      <p class="fala">“Clique agora no WhatsApp da MR, confirme o modelo, a voltagem e a disponibilidade e garanta a sua!”</p><p class="fala">“Ou venha buscar na Rodovia Amaral Peixoto, km 80, em Outeiro, Araruama!”</p></div></div>
+    <aside>
+      <div class="meta"><div class="meta-row"><span class="mono">Duração</span><span>40 segundos</span></div><div class="meta-row"><span class="mono">Tipo</span><span>Oferta · corte</span></div><div class="meta-row"><span class="mono">Argumento</span><span>Tico-tico por R$ 206,40 à vista</span></div><div class="meta-row"><span class="mono">Objetivo</span><span>Vender a tico-tico</span></div><div class="meta-row"><span class="mono">Formato</span><span>Reels 9:16</span></div></div>
+      <div class="box"><p class="box-tit mono">OFERTAS DO VÍDEO</p><div class="of"><span>Serra tico-tico 500 W · SGT-5221-PRO · 110 V</span><b>R$ 206,40 à vista</b><small>R$ 229,40 em até 6x</small></div></div>
+      <div class="box"><p class="box-tit mono">TOMADAS PARA GRAVAR</p><ul><li>Apresentador no setor de ferramentas com a tico-tico</li><li>A serra com o preço em destaque</li><li>Lâmina e base da serra</li></ul></div>
+    </aside>
+  </div>
+  <footer class="foot"><span><b>Lone Mídia</b> × MR Distribuidora · Máquinas da MR · Dez/2026</span><span>05 / 06</span></footer>
+</section>
+<section class="page alt">
+  <header class="top"><img src="../../../../shared/identidade-lone/lone-midia-logo-azul-branco.png" alt="Lone Mídia"><span class="mono">ROTEIRO 04</span></header>
+  
+  <p class="eyebrow mono">ROTEIRO 04 · CAMPANHA · MÁQUINAS DA LOJA</p>
+  <h2>Tem máquina na MR</h2>
+  <p class="lede">Mostra que, além de MDF e ferragem, a loja vende máquina pra oficina, sem preço.</p>
+  <div class="grid">
+    <div class="cenas">
+    <div class="cena"><p class="cena-tit mono">CENA 01 · HOOK <span>0–7s</span></p>
+      <p class="acao">[Apresentador na entrada da MR.]</p><p class="fala">“Você de Araruama, tá montando ou renovando a oficina e ainda não sabe onde comprar máquina pra marcenaria?”</p></div>
+    <div class="cena"><p class="cena-tit mono">CENA 02 · BODY: CAMPANHA <span>7–19s</span></p>
+      <p class="acao">[Mostrar o setor de máquinas.]</p><p class="fala">“Então presta atenção! Aqui na MR, além do MDF e da ferragem, você encontra as máquinas da Sigma pra sua oficina!”</p><p class="fala">“Assim você compra a chapa e a ferramenta no mesmo lugar e não precisa rodar loja atrás de máquina!”</p></div>
+    <div class="cena"><p class="cena-tit mono">CENA 03 · BODY: VARIEDADE <span>19–30s</span></p>
+      <p class="acao">[Mostrar as máquinas em cortes rápidos.]</p><p class="fala">“Tem parafusadeira, furadeira, serra tico-tico, lixadeira, pinador, pistola, esmeril e serra mármore!”</p><p class="fala">“É só escolher a que falta no seu serviço!”</p></div>
+    <div class="cena"><p class="cena-tit mono">CENA 04 · CTA <span>30–40s</span></p>
+      <p class="fala">“Clique agora no WhatsApp da MR, pergunte pela máquina que você precisa e confirme o modelo e a disponibilidade!”</p><p class="fala">“Ou venha conhecer a MR, na Rodovia Amaral Peixoto, km 80, em Outeiro, Araruama!”</p></div></div>
+    <aside>
+      <div class="meta"><div class="meta-row"><span class="mono">Duração</span><span>40 segundos</span></div><div class="meta-row"><span class="mono">Tipo</span><span>Campanha · máquinas da loja</span></div><div class="meta-row"><span class="mono">Argumento</span><span>Chapa, ferragem e máquina no mesmo lugar</span></div><div class="meta-row"><span class="mono">Objetivo</span><span>Atrair novos compradores</span></div><div class="meta-row"><span class="mono">Formato</span><span>Reels 9:16</span></div></div>
+      
+      <div class="box"><p class="box-tit mono">TOMADAS PARA GRAVAR</p><ul><li>Entrada da MR</li><li>Setor de máquinas</li><li>Máquinas em cortes rápidos: parafusadeira, furadeira, tico-tico, lixadeira, pinador, pistola, esmeril, serra mármore</li></ul></div>
+    </aside>
+  </div>
+  <footer class="foot"><span><b>Lone Mídia</b> × MR Distribuidora · Máquinas da MR · Dez/2026</span><span>06 / 06</span></footer>
+</section>
+</body></html>

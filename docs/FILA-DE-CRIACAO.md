@@ -147,6 +147,7 @@
 | Mestre da Obra | **Fim de semana: retira sexta, devolve segunda, paga 1 diária** (sem preço) | ✍️ [04/12 e 18/12](../clients/mestre-da-obra-araruama/conteudo/posts/2026-12-02-lote-dezembro-12-pecas.md), protótipo pronto |
 | CRB | Brita 1, m³ a 179,99 à vista | 🎨 arte de 23/11 na Downloads |
 | MR | Tico-tico Sigma 500 W, 206,40 à vista · 229,42 em até 6x | 🎨 arte de 23/11 na Downloads |
+| MR | **8 máquinas Sigma em vídeo** (encartes de jul/ago): 4 roteiros de 40 s, [PDF no modelo da Dijana](../clients/mr-distribuidora-mdf/conteudo/roteiros/2026-12-11-maquinas-da-mr.md) | ✍️ 11/12 · 🔒 preço vigente + furadeira 21 V com 2 preços (PAUTA #3) |
 | CRB | Bloco da parede de 10 m², a partir de 393,75 | ✍️ 🔒 preço até qua 25 |
 | Bazar | Ventilador 339,90 · encarte do calor | ✍️ 🔒 Junior confirma |
 | Contele | Indique e Ganhe, comissão em dinheiro | 🎨 arte do PH · ✍️ roteiro 02/12 |

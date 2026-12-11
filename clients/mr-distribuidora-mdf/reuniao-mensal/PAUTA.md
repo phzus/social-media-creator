@@ -48,7 +48,7 @@
 |---|---|---|
 | 1 | **Até que dia pegam pedido em dezembro? Como fica o horário de fim de ano e quando voltam?** | 18/12, 21/12, aviso de recesso e fixado de horário |
 | 2 | **Qual WhatsApp a gente divulga, 97405-9854 ou 99909-1993? Quem responde?** | CTA de toda peça |
-| 3 | **O que vocês querem vender mais em dezembro e janeiro? Tem preço ou condição** (chapa, ferragem, ferramenta; à vista e no cartão)? **O tico-tico Sigma ainda sai por aquele preço? Orçamento feito em dezembro vale em janeiro?** | Sextas de venda (18/12 e 29/01) |
+| 3 | **O que vocês querem vender mais em dezembro e janeiro? Tem preço ou condição** (chapa, ferragem, ferramenta; à vista e no cartão)? **O tico-tico Sigma ainda sai por aquele preço? Orçamento feito em dezembro vale em janeiro?** **E as 8 máquinas dos roteiros de vídeo (preços de jul/ago; furadeira 21 V tem dois preços nas artes)?** | Sextas de venda (18/12 e 29/01) |
 
 **Bloco B — trava janeiro**
 
