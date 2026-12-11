@@ -59,7 +59,9 @@ Cada campanha tem intenção e público únicos: captação de profissional, cat
 - **Segunda (educativo):** fundo papel claro, amostra real de MDF e etiqueta técnica branca.
 - **Quarta (vídeo):** foto ou vídeo da loja em tela cheia, título branco/ocre embaixo, acima da faixa.
 - **Sexta (venda):** textura de MDF em tela cheia + cartão branco com a oferta (caixa alta, "!").
-- **Fontes:** Schibsted Grotesk (títulos) + IBM Plex Mono (etiquetas). Azul só no logo e no rodapé, nunca de fundo cheio (colide com a Mestre da Obra, mesma agência e cidade). Sem tarja ocre atrás de texto.
+- **Mais azul (PH, 11/12, "tá faltando azul"):** 1ª linha do título, série, botão, etiqueta (filete + bolinha), numeração e CTA em azul; ocre só na 2ª linha do título. No vídeo, o degradê de baixo é azul e emenda na faixa.
+- **Datas (ex.: 14/12, 25/12):** fundo azul inteiro, com rodapé azul-escuro e destaque dourado. É o ritmo de cor da grade (2 em cada 9).
+- **Fontes:** Schibsted Grotesk (títulos) + IBM Plex Mono (etiquetas). Fundo azul cheio só nas datas: virar regra no feed todo colide com a Mestre da Obra (mesma agência e cidade). Sem tarja ocre atrás de texto.
 
 ## 8. Prova social depende de autorização
 
@@ -79,6 +81,7 @@ Projeto de cliente, depoimento ou imagem de marceneiro parceiro só entra com au
 
 ## Histórico
 
+- **2026-12-11** — §7: mais azul na opção A (texto, botão, etiqueta; datas com fundo azul).
 - **2026-12-11** — §7: sistema visual do feed (opção A com faixa azul no rodapé de todos os posts), decisão de PH.
 - **2026-10-20** — §5: linha "Educativo (sem produto)", CTA de salvar (peça da corrediça, 23/10).
 - **2026-10-20** — §5: CTA de ferramenta pneumática sai sem "voltagem" (peça do pinador, 23/10).

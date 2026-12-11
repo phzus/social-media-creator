@@ -4,6 +4,11 @@ Log datado do trabalho feito pra MR Distribuidora. Topo = mais recente. Entrada 
 
 ---
 
+## 2026-12-11 (7) — 360: mais azul na opção A
+
+- PH achou que faltava azul. A 1ª linha do título, a série, o botão, as etiquetas e o CTA foram pro azul (o ocre ficou só na 2ª linha); o degradê do vídeo virou azul e emenda na faixa; as datas (14/12 e 25/12) ganharam fundo azul inteiro, como ritmo na grade.
+- Prévia republicada; regra em [PADROES §7](PADROES.md).
+
 ## 2026-12-11 (6) — 360: estética fechada (opção A + rodapé azul)
 
 - PH escolheu a **opção A "feita de chapa"** e pediu **faixa azul no rodapé de todos os posts**, como já aparecia na venda. A faixa tem a mesma altura em tudo: na venda leva endereço + WhatsApp, nos outros dias nome, bairro e @.
