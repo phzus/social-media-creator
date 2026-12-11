@@ -4,6 +4,12 @@ Log datado do trabalho feito pra Dijana. Topo = mais recente. Entrada por bloco 
 
 ---
 
+## 2026-12-11 — Roteiros "Ofertas de Natal": troca por falta de estoque
+
+PH: a Dijana está **sem tanque Fortlev 5.000 L e sem coluna 5/16**. Ajuste só no chat (o PDF dos 6 roteiros foi feito fora do repo):
+- **Roteiro 02 (telhas e colunas):** sai a coluna 5/16 e fica só a coluna 1/4 (R$ 49,90). O vídeo fica com 3 ofertas.
+- **Roteiro 04:** o tanque é trocado pelo **caminhão de pedra (R$ 1.350,00)**, o único dos 12 produtos das artes de Natal que ainda não estava em nenhum roteiro. O título passa a "Carrinho de mão e pedra". A fala não menciona entrega (PADROES §7).
+
 ## 2026-12-08 — Motion de encarte "Ofertas de Natal Dijana" (criador de videos)
 
 PH mandou 4 artes de Natal da cliente (12 produtos, à vista e no cartão) e pediu um motion no estilo do vídeo "Operação Fecha Mês na Reformar", com ofertas individuais e conjuntas. Feito no repo criador de videos (`DijanaNatalOfertas`, 46,2s, sem música): telhas e colunas em dupla, 8 individuais, vitrine com os 12, fecho com WhatsApp e endereço. Preços iguais às artes.
