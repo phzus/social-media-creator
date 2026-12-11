@@ -4,6 +4,11 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-11 (3) — MR: copy e roteiros do 360 (portão 2)
+
+- [Lote v1.1](../clients/mr-distribuidora-mdf/conteudo/posts/2026-12-14-360-dez-jan-lote.md): 13 peças, fixados e bio. [4 roteiros pra MR gravar](../clients/mr-distribuidora-mdf/conteudo/roteiros/2027-01-roteiros-gravacao-quartas.md). [Briefing do plugin](../clients/mr-distribuidora-mdf/estrategia/2026-12-360-contexto-para-copy.md).
+- O validador pegou o catálogo de padrões como premissa. O CTA de MDF ficou provisório até a MR confirmar.
+
 ## 2026-12-11 (2) — MR: 360 v2 e pauta da reunião
 
 - **Decisões de PH:** dez+jan, 2 carrosséis, Natal no feed, roteiros pra MR gravar, reunião com pauta e calendário antes. A estética ficou em aberto, porque PH respondeu "n".

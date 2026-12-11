@@ -4,6 +4,28 @@ Log datado do trabalho feito pra MR Distribuidora. Topo = mais recente. Entrada 
 
 ---
 
+## 2026-12-11 (3) — 360: copy e roteiros (portão 2)
+
+PH: "pode fazer o planejamento". A estética segue sem resposta, e a copy não depende dela.
+
+- **[Lote do feed v1.1](conteudo/posts/2026-12-14-360-dez-jan-lote.md):**
+  - 13 peças (11 estáticos e 2 carrosséis), 3 fixados e a bio (146 caracteres);
+  - plano A/B em tudo que depende da MR.
+- **[Roteiros pra MR gravar v1.1](conteudo/roteiros/2027-01-roteiros-gravacao-quartas.md):**
+  - 4 quartas (06, 13, 20 e 27/01), falados, com gancho pela dor;
+  - gravação até ~30/12.
+- **[Briefing do plugin](estrategia/2026-12-360-contexto-para-copy.md)** pra PH passar a copy.
+- **Repetições evitadas:**
+  - 16/11 (padrão indisponível): mudaram o 21/12 (agora retalho da oficina) e o 15/01 (moodboard com o que tem na prateleira);
+  - 04/05 (casa úmida): o carrossel de 25/01 virou "o que combinar com o marceneiro".
+- **Validador:** 5 bloqueantes e 13 importantes na v1, todos aplicados.
+  - O catálogo de padrões tinha virado premissa: o CTA de MDF agora é o provisório "pergunte quais padrões tem em estoque".
+  - O carrossel da pia ficou travado slide a slide.
+  - Saiu "pronta pra montar".
+  - Saiu "fita aplicada na máquina".
+- **PAUTA #3:** entrou a pergunta "orçamento de dezembro vale em janeiro?".
+- **Próximo:** PH revisa (portão 2) e responde a estética; documento PDF (portão 3) depois da reunião.
+
 ## 2026-12-11 (2) — 360 v2: decisões de PH, resposta do plugin e pauta da reunião
 
 PH decidiu o portão 1:
