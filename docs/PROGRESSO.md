@@ -4,6 +4,15 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-11 (4) — MR: 360: versão de PH (copy final) conferida
+
+- PH passou a copy no plugin e mandou a versão final. Ela foi guardada como veio, em [referencias/2026-12-11-copies-360-versao-ph.md](../clients/mr-distribuidora-mdf/referencias/2026-12-11-copies-360-versao-ph.md).
+- Os arquivos da v1.1 (lote e roteiros) ficam como histórico. A [conferência](../clients/mr-distribuidora-mdf/conteudo/posts/2026-12-14-360-dez-jan-lote.md) está no fim do lote:
+  - **por script:** nada fora (headlines ≤ 31 caracteres, bios com 127 e 105 caracteres);
+  - **repetição:** o plano B do 06 e o vídeo 07 repetem o mecanismo do post de 19/10 (amostra × chapa na luz);
+  - **eco do 16/11:** frase na legenda do 11;
+  - **melhor que a v1.1:** o 16 virou "a borda com fita", e o 17 ganhou o plano C.
+
 ## 2026-12-11 (3) — MR: copy e roteiros do 360 (portão 2)
 
 - [Lote v1.1](../clients/mr-distribuidora-mdf/conteudo/posts/2026-12-14-360-dez-jan-lote.md): 13 peças, fixados e bio. [4 roteiros pra MR gravar](../clients/mr-distribuidora-mdf/conteudo/roteiros/2027-01-roteiros-gravacao-quartas.md). [Briefing do plugin](../clients/mr-distribuidora-mdf/estrategia/2026-12-360-contexto-para-copy.md).

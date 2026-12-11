@@ -4,6 +4,15 @@ Log datado do trabalho feito pra MR Distribuidora. Topo = mais recente. Entrada 
 
 ---
 
+## 2026-12-11 (4) — 360: versão de PH (copy final) conferida
+
+- PH passou a copy no plugin e mandou a versão final. Ela foi guardada como veio, em [referencias/2026-12-11-copies-360-versao-ph.md](referencias/2026-12-11-copies-360-versao-ph.md).
+- Os arquivos da v1.1 (lote e roteiros) ficam como histórico. A [conferência](conteudo/posts/2026-12-14-360-dez-jan-lote.md) está no fim do lote:
+  - **por script:** nada fora (headlines ≤ 31 caracteres, bios com 127 e 105 caracteres);
+  - **repetição:** o plano B do 06 e o vídeo 07 repetem o mecanismo do post de 19/10 (amostra × chapa na luz);
+  - **eco do 16/11:** frase na legenda do 11;
+  - **melhor que a v1.1:** o 16 virou "a borda com fita", e o 17 ganhou o plano C.
+
 ## 2026-12-11 (3) — 360: copy e roteiros (portão 2)
 
 PH: "pode fazer o planejamento". A estética segue sem resposta, e a copy não depende dela.

@@ -1,6 +1,6 @@
 # Roteiros pra MR gravar · quartas de janeiro (06, 13, 20 e 27/01/2027)
 
-**Cliente:** mr-distribuidora-mdf · **Status:** v1.1 de 11/12/2026, portão 2 (validador aplicado) · **Pedido de PH (11/12):** "vamos montar roteiros para eles gravarem também" · **Lote do feed:** [posts/2026-12-14-360-dez-jan-lote.md](../posts/2026-12-14-360-dez-jan-lote.md) (peças 07, 10, 13 e 16)
+**Cliente:** mr-distribuidora-mdf · **Status:** ⚠️ substituída pelos roteiros da [versão de PH](../../referencias/2026-12-11-copies-360-versao-ph.md) (11/12/2026), peças 07, 10, 13 e 16. Este arquivo é a v1.1 da Lone · **Pedido de PH (11/12):** "vamos montar roteiros para eles gravarem também" · **Lote do feed:** [posts/2026-12-14-360-dez-jan-lote.md](../posts/2026-12-14-360-dez-jan-lote.md) (peças 07, 10, 13 e 16)
 
 **Como funciona:**
 - **Quem fala:** uma pessoa da MR (PAUTA #7), indicada como **[ATENDENTE]**.
