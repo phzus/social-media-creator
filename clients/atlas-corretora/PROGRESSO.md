@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-14 — Planejamento de dezembro aprovado + limpeza de documentos
+
+PH aprovou o [planejamento de 14/12](apresentacoes/2026-12-14-planejamento-dezembro.pdf). A pedido dele, foram apagados os documentos antigos da pasta `apresentacoes/`: o calendário trimestral (27/08) e os roteiros "cobre ou não cobre" (15/09) e "BYD oficina parceira" (17/09), em HTML e PDF. Ficaram o planejamento e os roteiros de 16/12 e 23/12. Os arquivos apagados seguem no histórico do git.
+
 ## 2026-12-14 — Vídeo do "10" vai pra quarta 16, carro quebrou pra sexta 18 + planejamento novo
 
 PH trocou a ordem pra manter vídeo na quarta. O 16/12 é o "Ele é um 10, mas…" em vídeo gravado pela Atlas, com [roteiro](conteudo/roteiros/2026-12-16-ele-e-um-10-mas.md) e PDF (`apresentacoes/2026-12-16-roteiro-ele-e-um-10.pdf`). O material vem até ter 15, 17h, e a arte da nota fica de plano B, com o CTA encurtado pra "Cote pelo link da bio" (o ícone de vídeo quebrava o botão). O 18/12 é o "carro quebrou" em arte única, com o CTA "Fale com a Atlas pelo direct" (sexta = chamar). O planejamento foi gerado de novo (`apresentacoes/2026-12-14-planejamento-dezembro.pdf`, 8 peças: 3 artes, 3 carrosséis e 2 vídeos), e os PDFs/HTMLs de 09/12 e 10/12 foram apagados a pedido de PH.

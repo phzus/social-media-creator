@@ -1,5 +1,7 @@
 # Planejamento trimestral · Atlas Corretora · Setembro → Novembro 2026
 
+> 🗑️ O PDF/HTML do calendário (`apresentacoes/2026-08-27-…`) foi apagado em 14/12/2026 a pedido de PH. Está no histórico do git.
+
 **Janela:** 02/09/2026 (qua) → 30/11/2026 (seg). **39 peças em 14 semanas.**
 **Origem:** pedido do cliente, repassado por PH em 2026-08-27 — ele quer enxergar o trimestre inteiro, com campanhas do mês e datas sazonais no mesmo documento.
 **Fonte de verdade:** [BRIEFING.md](../BRIEFING.md) · [context.md](../context.md) · [PADROES.md](../PADROES.md) · [estratégia de agosto](2026-08.md).
