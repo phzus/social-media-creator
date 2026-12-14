@@ -4,6 +4,9 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-14 — Maicom: imagem de referência do "Dia do Pedreiro" (seg 14/12)
+Copy de PH registrada (v1.2) e protótipo 4:5 gerado com o mascote recortado da arte de horário da loja + placa Avelã. Mascote e selo do logo agora ficam em `clients/maicom-minerais-unamar/identidade/`. [Detalhes](../clients/maicom-minerais-unamar/PROGRESSO.md).
+
 ## 2026-12-14 — CIIL: seg 14/12 "Dá pra aproveitar o verão com lúpus"
 
 [Peça](../clients/ciil/conteudo/posts/2026-12-14-lupus-no-verao-o-cuidado-e-com-o-sol.md) de rodada 2, fora da série, que continua parada na PAUTA #4. Fatos tirados do PCDT do Lúpus e da cartilha da UFMG. v1.1 depois do validador (0 bloqueantes, 3 ajustes). O RT confere.

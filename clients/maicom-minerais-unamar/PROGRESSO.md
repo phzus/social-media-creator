@@ -4,6 +4,11 @@ Log datado do trabalho feito pra Maicom. Topo = mais recente. Entrada por bloco 
 
 ---
 
+## 2026-12-14 — Seg 14/12 "Dia do Pedreiro": copy de PH (v1.2) + imagem de referência
+PH mandou a copy dele (headline "DOMINGO, 13 DE DEZEMBRO, FOI DIA DO PEDREIRO!", chamada sobre casas prontas pro Natal, legenda nova) e pediu a imagem de referência. Copy registrada no [post](conteudo/posts/2026-12-14-dia-do-pedreiro.md); endereço e WhatsApp conferidos com o context.md.
+Protótipo em [apresentacoes/2026-12-14-dia-do-pedreiro/referencia.jpg](apresentacoes/2026-12-14-dia-do-pedreiro/referencia.jpg) (HTML + Playwright): mascote grande à direita segurando placa Avelã 60×1,20, faixa vermelha com a data em destaque, rodapé com endereço e WhatsApp.
+**Assets novos em [identidade/](identidade/):** a loja não tem mascote em arquivo separado (nem na Downloads, nem no Drive, que só tem vídeo). Ele foi recortado por cor da arte de horário de funcionamento (`mascote-recorte.png`), e o selo do logo saiu da arte de localização (`logo-selo.png`). Servem pra protótipo; a arte fina ainda pede o vetor da loja (OQ #7).
+
 ## 2026-12-10 — Sexta 11/12: sai o substituto S2 "Assim ó" (v1.1)
 
 - O preço do piso de área externa não chegou até qua 09, 15h. [A churrasqueira](conteudo/posts/2026-12-11-piso-pra-area-da-churrasqueira.md) volta pro banco e sai o [S2](conteudo/posts/2026-12-11-assim-o-de-passar-o-natal-com-piso-quebrado.md).
