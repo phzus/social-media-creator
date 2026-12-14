@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-14 — Bruno das Tintas: seg 14/12 "portão enferrujado"
+
+[Post](../clients/bruno-das-tintas/conteudo/posts/2026-12-14-portao-enferrujado-a-visita-ve-primeiro.md) do planejamento de dezembro (dor da semana da frente da casa). v1.1 depois do validador (0 bloqueantes, 4 ajustes). O CTA virou "PEDE NO WHATSAPP" porque a Araruama Tintas posta hoje "CHAMA NO WHATSAPP".
+
 ## 2026-12-14 — Atlas: Planejamento de dezembro aprovado + limpeza de documentos
 
 PH aprovou o [planejamento de 14/12](../clients/atlas-corretora/apresentacoes/2026-12-14-planejamento-dezembro.pdf). A pedido dele, foram apagados os documentos antigos da pasta `apresentacoes/`: o calendário trimestral (27/08) e os roteiros "cobre ou não cobre" (15/09) e "BYD oficina parceira" (17/09), em HTML e PDF. Ficaram o planejamento e os roteiros de 16/12 e 23/12. Os arquivos apagados seguem no histórico do git.

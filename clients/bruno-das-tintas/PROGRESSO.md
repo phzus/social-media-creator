@@ -1,5 +1,14 @@
 # Progresso — Bruno das Tintas
 
+## 2026-12-14 — Seg 14/12: dor da semana da frente da casa, "portão enferrujado"
+
+[Post](conteudo/posts/2026-12-14-portao-enferrujado-a-visita-ve-primeiro.md) do planejamento (semana 3, par dor → solução com o Maza Direto na Ferrugem da quarta 16). É a dor dita direto, sem produto e sem preço, com o selo das condições de sempre e "a gente entrega" só na legenda. v1.1 depois do validador:
+- o apoio perdeu "dá tempo… antes do dia 24", porque o prazo é o argumento da sexta 18;
+- "tinta descascando", porque ferrugem não descasca;
+- o CTA virou "PEDE NO WHATSAPP", porque a Araruama Tintas posta hoje "CHAMA NO WHATSAPP…";
+- o fecho da legenda saiu do molde de 07 e 11.
+Brief com guirlanda no portão (Natal na cena, sem trocadilho de cor). A peça é do dia, então o designer precisa ser avisado.
+
 ## 2026-12-07 — Seg 07/12: dor 1 "a parede atrás da árvore"
 
 [Post](conteudo/posts/2026-12-07-a-parede-atras-da-arvore.md) do planejamento (semana da sala, par dor → solução com o Fosco Completo da quarta 09). Ajustado à reunião de 04/12: sem preço nem promoção, selo com as condições de sempre (12x com o mesmo peso), entrega só na legenda e sem prazo. Isolamento com a Araruama Tintas: sem "encardida" nem "lavável" (usados na roleta deles de 02/12). Pendências: WhatsApp (OQ #1), @ depois da unificação.
