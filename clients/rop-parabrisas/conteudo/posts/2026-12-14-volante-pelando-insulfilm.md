@@ -41,4 +41,4 @@
 ## Travas
 - 🔴 **Foto real de insulfilm:** sem ela, a peça espera ("sem foto real, a peça espera", PADROES §1). **Plano B de hoje:** subir o [fixado 1 (venda)](2026-11-16-fixado-1-venda.md), se ainda não subiu.
 - 🔴 **Telefones:** WhatsApp de Campos (OQ #2) e confirmação de Rio das Ostras e Macaé, como no post de 30/11.
-- 🟡 Confirmar que as três lojas aplicam insulfilm. Se só uma ou duas aplicarem, a legenda fica só com essas.
+- 🔴 **A ROP aplica insulfilm? (OQ #20)** A única fonte é a lista de serviços do site antigo, que tem dado desatualizado. Sem confirmação do cliente, a peça não sai. Se só uma ou duas lojas aplicarem, a legenda fica só com essas.
