@@ -14,6 +14,7 @@
 | S5 | Sem selador, a parede bebe a tinta | qualquer dia | — |
 | S6 | Sabe a loja ao lado do Armazém do Ferro? | qualquer dia | — |
 | S7 | Lata de tinta como enfeite da árvore (ideia de PH, 10/12) | 18/12 (última sexta de venda) | — |
+| S8 | Parede de fora no sol: espera a sombra (14/12) | todo o verão (melhor: seg 21/12, se o horário não chegar) | — |
 
 ---
 
@@ -140,4 +141,32 @@
 - O enfeite é uma **lata de tinta pequena (tipo galão de 900 ml, com alça)** pendurada pelo cordão, com glitter/"açúcar" na superfície. **Rótulo da própria Araruama Tintas** (catavento + nome), não Coral, Qualyvinil nem Suvinil: a loja vende as marcas lado a lado e não elege uma (PADROES §7).
 - Composição a partir de foto real (árvore e lata de stock), com o rótulo aplicado. Nada de imagem gerada por IA (as de 09/12 foram reprovadas).
 - Headline em caixa alta no terço de cima, sem cobrir a lata; pill do WhatsApp embaixo. Logo pequena no canto.
+
+---
+
+## S8 · Parede de fora no sol: espera a sombra
+**Criado:** 14/12, pedido avulso de PH ("uma ideia de post"). v1, aguarda validador e PH.
+**Por quê:** é orientação antes de oferta, a tese da loja, e fecha a linha "área externa no sol" sem fachada, muro nem portão (o ângulo da Bruno). Não tem preço nem prazo, então serve pro verão inteiro.
+**Onde encaixa:** a melhor data é **seg 21/12**, porque o verão começa nesse dia (solstício, 21/12/2026). Mas só vale se o horário de festas não chegar até sex 18, 15h: aí essa peça entra no lugar do S6, e o horário vai pro story. Se o horário chegar, a peça vai pra primeira segunda de janeiro.
+**Fonte técnica:** com sol direto, a parede esquenta, a tinta seca rápido na superfície e aumenta o risco de emenda e marca de rolo; o certo é pintar a face que está na sombra ([cursa.app](https://cursa.app/pt/pagina/condicoes-climaticas-ventilacao-e-tempo-de-secagem-versus-tempo-de-cura)). O boletim do Coral Renova Tetos fala em evitar aplicação acima de 40 °C ([AkzoNobel](https://msp.images.akzonobel.com/prd/dh/lbrcor/documents/bt__renova_tetos_v2_1.pdf)). **Sem horário na arte** ("antes das 10h"): nenhuma fonte dá o horário, e ele muda conforme a face da casa.
+
+**Arte:**
+> Kicker: VAI PINTAR A PAREDE DE FORA NESSE SOL?
+> **ESPERA A SOMBRA CHEGAR NELA!**
+
+**Apoio:** Com a parede quente, a tinta seca antes de você emendar a próxima passada, e a marca do rolo fica.
+**CTA:** CHAMA NO WHATSAPP: (22) 99245-8813! + barra de endereço da loja
+
+**Legenda:**
+> Parede que pega sol da tarde fica quente, e a tinta seca na hora em que encosta. Quando o rolo volta pra emendar, a passada anterior já secou, e a emenda aparece na parede toda. Pinta a face da casa que está na sombra e deixa a do sol pra quando ela esfriar.
+>
+> Antes de começar, chama no WhatsApp (22) 99245-8813 e conta se a parede pega sol. A gente te diz a tinta de área externa e quanto levar.
+>
+> 📍 Rod. Araruama–Rio Bonito, 1.815, km 3, Rio do Limão (ao lado do Armazém do Ferro)
+
+**Brief:**
+- Molde da conta (fundo azul, catavento nos cantos, tarjas de título, barra de endereço + WhatsApp recortada da arte do Lava Fácil), igual às artes de 18/12 e do S7.
+- Elemento visual: parede de fora dividida ao meio, metade com sol forte e metade na sombra, com o rolo parado na linha da sombra. Pode ser foto real de stock ou desenho no gerador. **Nada de IA fotorrealista** (as de 09/12 foram reprovadas).
+- Sem lata de marca: a peça é orientação, e a loja não elege marca (PADROES §7).
+- **Isolamento:** sem portão, muro, fachada e férias (Bruno: portão 14–18/12, férias 28/12) e sem "faltou tinta" (Bruno 21/12).
 

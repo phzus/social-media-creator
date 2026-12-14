@@ -4,6 +4,14 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-14 — Atlas: Carrossel de hoje, "Dezembro com D" (6 slides prontos)
+
+PH pediu o post de hoje seguindo o planejamento. A copy do 14/12 é a do plugin, aprovada pela Bharbara em 10/12, e só a capa existia. Os 6 slides foram gerados no sistema "papel" ([peça](../clients/atlas-corretora/conteudo/posts/2026-12-14-dezembro-com-d.md), arte em `apresentacoes/2026-12-planejamento/artes/1412/`, gerador `carrossel-1412.mjs`). A foto do porta-malas é nova (Wikimedia, CC BY 2.0, com crédito em `identidade/CREDITOS.md`). A foto desce abaixo do texto nos slides de dentro, pra não cobrir a frase. Data do dia: Combate à Pobreza, descartado.
+
+## 2026-12-14 — Araruama Tintas: S8 no banco: parede de fora no sol, espera a sombra
+
+Pedido avulso de PH ("uma ideia de post"). Dezembro já estava coberto, então a ideia entrou como S8 no [banco](../clients/araruama-tintas/conteudo/posts/2026-12-banco-substitutos.md). É orientação sem preço: com a parede quente, a tinta seca antes da emenda e a marca do rolo aparece, por isso a dica é pintar a face que está na sombra (fonte técnica na peça, sem horário na arte). Melhor data: seg 21/12, que é quando o verão começa, no lugar do S6, se o horário de festas não chegar até sex 18. Se o horário chegar, a peça vai pra janeiro. Datas da semana pesquisadas: 14/12 é o Dia Nacional de Combate à Pobreza (descartado) e 15/12 o Dia do Arquiteto (já descartado no plano). Isolamento da Bruno conferido pelo calendário dela (portão, férias e "faltou tinta" ficaram de fora). v1, aguarda validador.
+
 ## 2026-12-11 (9) — MR: Roteiros de vídeo: máquinas da MR (4 × 40 s)
 
 PH pediu roteiro das máquinas da MR no modelo do PDF da Dijana (Ofertas de Natal). [Roteiros](../clients/mr-distribuidora-mdf/conteudo/roteiros/2026-12-11-maquinas-da-mr.md) · [PDF](../clients/mr-distribuidora-mdf/apresentacoes/2026-12-11-roteiros-maquinas/) gerado por `gerar.py` (6 páginas: capa, resumo, 4 roteiros).

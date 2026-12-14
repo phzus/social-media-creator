@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-14 — Carrossel de hoje, "Dezembro com D" (6 slides prontos)
+
+PH pediu o post de hoje seguindo o planejamento. A copy do 14/12 é a do plugin, aprovada pela Bharbara em 10/12, e só a capa existia. Os 6 slides foram gerados no sistema "papel" ([peça](conteudo/posts/2026-12-14-dezembro-com-d.md), arte em `apresentacoes/2026-12-planejamento/artes/1412/`, gerador `carrossel-1412.mjs`). A foto do porta-malas é nova (Wikimedia, CC BY 2.0, com crédito em `identidade/CREDITOS.md`). A foto desce abaixo do texto nos slides de dentro, pra não cobrir a frase. Data do dia: Combate à Pobreza, descartado.
+
 ## 2026-12-10 — Planejamento de dezembro v2 (readaptado pós-reunião)
 
 PH: *"acho que você não adaptou o planejamento da Atlas"*. Antes tinha ficado só uma tabela de proposta. Agora as três peças estão no [PDF v2](apresentacoes/2026-12-10-planejamento-dezembro-v2.pdf), pro Carlos reenviar à Bharbara:

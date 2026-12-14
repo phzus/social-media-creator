@@ -20,3 +20,4 @@ Logo: `logo-selo.png`, feito do `(Atlas logo)images.jpeg` da Downloads (225 px, 
 | motor.jpg | "Car engine close photo" — rawpixel, via Openverse | CC0 |
 | rodovia.jpg | "Highway Traffic jam highway" — rawpixel, via Openverse | CC0 |
 | retrato-equipe.jpg | "Retrato corporativo na Atlas Seguros" (Downloads de PH) — foto da própria Atlas, a mesma do fixado de 22/10/2025 | da cliente |
+| malas.jpg | "Packing Suitcase in Car Boot for a Holiday" — Familydestinationsguide.com Images, via Wikimedia Commons (baixada em 14/12/2026) | CC BY 2.0 (atribuição) |
