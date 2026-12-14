@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-14 — WT: layout da arte do jardim vira padrão da conta
+
+- Todas as peças da WT saem no molde da arte de 14/12 (PADROES §9). Peças de 16 a 30/12 re-prototipadas em `clients/wt-shopping/apresentacoes/2026-12-planejamento/artes/`, gerador `layout-aprovado.mjs`.
+
 ## 2026-12-14 — Mestre da Obra: carrossel da extratora (14/12) gerado
 
 - 5 slides + tira em `clients/mestre-da-obra-araruama/apresentacoes/2026-12-planejamento/artes/06-carrossel/`. Foto real com licença CC no slide 3. validador-copy aplicado.

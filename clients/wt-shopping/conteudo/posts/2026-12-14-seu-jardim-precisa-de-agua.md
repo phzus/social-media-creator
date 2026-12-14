@@ -3,7 +3,7 @@
 **Cliente:** wt-shopping · **Data:** segunda 14/12/2026 · **Plataforma:** Instagram, feed 4:5 · **Formato:** estático · **Funil:** MOFU → BOFU · **Categoria:** jardim ([PADROES §2](../../PADROES.md))
 **Objetivo:** venda por necessidade sazonal (rega no calor)
 **Fonte da copy:** peça 05 do [planejamento de dezembro v3](../../estrategia/2026-12.md) (aprovado por PH em 02/12), em [pecas.mjs](../../apresentacoes/2026-12-planejamento/pecas.mjs). Sai a versão **mangueira** (o protótipo do plano).
-**Status:** v1.1 (validador-copy, 14/12) · 🔒 a WT confirma que tem mangueira (OQ 7)
+**Status:** ✅ arte final aprovada por PH em 14/12 ([print](../../referencias/2026-12-14-layout-aprovado-jardim.png)), e o layout virou o padrão da conta (PADROES §9) · v1.1 (validador-copy) · 🔒 a WT confirma que tem mangueira (OQ 7)
 
 ## O que mudou em relação ao plano
 - **"Confira as mangueiras e acessórios disponíveis na WT" saiu.** "Confira o disponível" é copy defensiva ([[feedback-copy-defensiva-nao-vende]]). O produto fica na faixa e o pedido vira ação.
@@ -13,7 +13,7 @@
 
 ## Copy da arte (fundo creme = jardim)
 - **Headline:** SEU JARDIM PRECISA DE ÁGUA. **NÃO DE MAIS TRABALHO.**
-- **Faixa:** Mangueiras e acessórios na WT
+- **Faixa:** Mangueiras e acessórios na WT → na arte final, o designer escreveu **"MANGUEIRAS E ACESSÓRIOS PARA JARDIM É NA WT!"** (aprovado por PH)
 - **CTA:** Chama no WhatsApp
 - **Rodapé:** WhatsApp (22) 99789-8072 · logo · Estrada do Morro Grande, s/n, Itatiquara · Araruama
 

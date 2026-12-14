@@ -84,24 +84,31 @@ Sazonal aqui é o que muda o que o cliente vai comprar: calor chegando (piscina)
 
 ---
 
-## 9. Layout no modelo Benestar (PH, 2026-11-19)
+## 9. Layout padrão: a arte do jardim de 14/12 (PH, 2026-12-14)
 
-> 🟡 **Proposta de 02/12, aguardando PH:** em dezembro, trocar por outra [referência de PH](referencias/2026-12-02-referencia-visual-pet-shop.md): headline em Lilita One, faixa azul e barra de contato. A cor muda por frente: clínica em azul, pet em laranja, jardim e agro em creme. Ver [direção](estrategia/2026-12.md) §6.
+PH aprovou a arte que foi ao ar em 14/12 (*"olha como ficou muito bom o layout otimizado. Quero as peças dessa forma, todas"*). Referência: [referencias/2026-12-14-layout-aprovado-jardim.png](referencias/2026-12-14-layout-aprovado-jardim.png). Gerador dos protótipos: [layout-aprovado.mjs](apresentacoes/2026-12-planejamento/layout-aprovado.mjs). **Toda peça da WT sai nesse molde**, em qualquer frente (pet, clínica, jardim, agro, piscina e data). Ele substitui o modelo Benestar de 19/11 e a proposta de cor por frente de 02/12, que ficam no histórico abaixo.
 
-PH trouxe [@benestar.pet](https://www.instagram.com/benestar.pet/) como referência visual pra WT e, principalmente, pra Veterinária Regional, *"colocando as cores deles"*. Análise completa em [VR referencias/2026-11-19](../veterinaria-regional/referencias/2026-11-19-referencia-visual-benestar.md).
+- **Fundo:** sempre creme (#FDF0E4), com dois círculos pêssego grandes nos cantos e patinhas claras nas laterais. A cor não muda mais por frente.
+- **Logo:** completo (pata + SHOPPING), centralizado no topo, médio.
+- **Headline:** Poppins ExtraBold em **caixa normal**, branca, cada linha numa faixa laranja (#FF5A0F). Centralizada, de 2 a 3 linhas.
+- **Faixa azul** (#1C44E6) logo abaixo: Poppins SemiBold em **caixa alta**, branca, de 1 a 2 linhas. É aqui que vai o produto e a chamada (ex.: "MANGUEIRAS E ACESSÓRIOS PARA JARDIM É NA WT!").
+- **Foto:** grande, centralizada, com **cantos arredondados e margem**. Nesta conta, isso substitui a regra da foto sangrada e sem moldura de 02/12. Foto real; produto de marca, clínica e equipe nunca por IA.
+- **Rodapé fixo em pílula:** à esquerda, laranja, com pin amarelo e o endereço completo (Estrada do Morro Grande, s/n, R. Salomão, s/n – Fundos, Itatiquara, Araruama – RJ); à direita, azul, com telefone amarelo, "Nosso Atendimento: 22 99789-8072" e o botão amarelo de curtir, enviar, comentar e salvar.
+- **Ressalva** (clínica, §1) em linha pequena entre a foto e o rodapé. Ela nunca sai.
+- **Vídeo:** a capa sai no mesmo molde, com selo de play na foto. **Carrossel:** a capa tem foto; os slides internos trocam a foto por um número grande num círculo azul acima da headline.
+- Poppins está na lista de fontes genéricas do protocolo anti-IA do MSE, mas é a fonte do designer da WT e foi aprovada por PH, então vale nesta conta.
+- Na arte de 14/12 saiu "Estrada **de** Morro Grande". O registrado é "Estrada **do** Morro Grande" ([BRIEFING](BRIEFING.md)); corrigir nas próximas.
 
-- **Fundo:** azul royal da WT **liso** (quase o mesmo azul da Benestar) ou creme, este pra clínica. Saem a textura de chevron e o degradê.
-- **Acento:** laranja WT no marca-texto do apoio, num único blob e na palavra de destaque.
-- **Tipografia:** serif display arredondada (branca no azul, azul no creme) + sans leve, em **caixa normal**. Sai a faixa laranja atrás da headline em caixa alta.
-- **Produto ou pet recortado**, com sombra suave e centralizado. Em combo, o preço vai numa etiqueta pequena junto de cada produto.
-- **Selo Black WT e logo pequenos.** Rodapé em linha fina (endereço · WhatsApp), sem a barra de 3 blocos.
-- **Orçamento de texto: ~30 palavras na arte**, fora preços, ressalva e rodapé. O que não couber vai pra legenda. A ressalva da clínica (§1) nunca sai.
-- **Série Black WT:** a arte de 13/11 foi ao ar em **azul**, não no fundo preto que o brief de 03/11 pedia. A série segue em azul liso.
+### Histórico do layout (substituído em 14/12)
+
+- **02/12:** proposta de Lilita One, com faixa azul, barra de contato e fundo com a cor de cada frente.
+- **19/11, modelo Benestar:** fundo liso azul ou creme, serif em caixa normal, marca-texto, cerca de 30 palavras na arte e rodapé em linha fina.
 
 ---
 
 ## Histórico
 
+- **2026-12-14** — §9 reescrita: o layout da arte do jardim (14/12) passa a ser o padrão de todas as peças (PH). Benestar e a proposta de 02/12 viram histórico.
 - **2026-11-19 (2)** — §7: piscina passa a ter um combo por arte, com headlines diferentes (PH).
 - **2026-11-19** — §9 nova: layout no modelo Benestar (PH), com caixa normal, fundo liso, marca-texto e ~30 palavras na arte.
 - **2026-11-10** — §8 nova: sem sexta-feira 13 nem superstição (cliente cristão, PH).

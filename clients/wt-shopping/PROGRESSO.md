@@ -4,6 +4,13 @@ Log datado do trabalho feito pra WT Shopping. Topo = mais recente. Entrada por b
 
 ---
 
+## 2026-12-14 — Layout da arte do jardim vira padrão; peças de 16 a 30/12 re-prototipadas
+
+- PH aprovou a arte final de 14/12 e pediu todas as peças nesse molde. A arte está em `referencias/2026-12-14-layout-aprovado-jardim.png` e a regra em PADROES §9 (reescrita). Benestar e a proposta de 02/12 viraram histórico.
+- Novo gerador: `apresentacoes/2026-12-planejamento/layout-aprovado.mjs`, com a Poppins baixada do Google Fonts para `identidade/fontes/`. A copy é a de `pecas.mjs` v3; só muda a caixa (headline normal, faixa em caixa alta).
+- Re-renderizei em `artes/`: 05 (calibração contra a arte aprovada), 06 a 12 e os 6 slides internos do carrossel de 28/12 (`11-s2` a `11-s7`). Os protótipos antigos de 05 a 12 foram sobrescritos.
+- Na arte de 14/12 saiu "Estrada **de** Morro Grande". O certo é "**do**" e o template já usa "do".
+
 ## 2026-12-14 — Seg 14/12: jardim "Seu jardim precisa de água. Não de mais trabalho."
 [Post](conteudo/posts/2026-12-14-seu-jardim-precisa-de-agua.md) v1.1, peça 05 do plano aprovado, na versão mangueira. Saiu a copy defensiva ("confira o disponível"), e o CTA passou a ser "Chama no WhatsApp" (o PADROES §2 pede esse pra jardim, e o veto de PH é ao "manda a foto"). A legenda fecha com a headline ("menos trabalho"). 🔒 A WT confirma a mangueira; se não tiver, saem as versões substrato ou ferramenta.
 
