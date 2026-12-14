@@ -4,6 +4,14 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-14 — Posts de seg 14/12: Max, Veterinária Regional, WT, ROP (+ MR já pronta)
+- **Max:** venda + localização "Tem empresa em Cabo Frio e não sabe como fica a guia em 2027? A Max fica no São Cristóvão" (v1.1).
+- **VR:** Mito x Verdade "Focinho quente e seco é sinal de febre" (v1.1).
+- **WT:** jardim "Seu jardim precisa de água", peça 05 do plano aprovado (v1.1, 🔒 mangueira).
+- **ROP:** insulfilm "Volante pelando no sol?" (v1.1, 🔴 foto real e telefones).
+- **MR:** o brief do Dia do Arquiteto, de 11/12, já estava pronto.
+validador-copy rodado e aplicado nas quatro peças novas.
+
 ## 2026-12-14 — Maicom: imagem de referência do "Dia do Pedreiro" (seg 14/12)
 Copy de PH registrada (v1.2) e protótipo 4:5 gerado com o mascote recortado da arte de horário da loja + placa Avelã. Mascote e selo do logo agora ficam em `clients/maicom-minerais-unamar/identidade/`. [Detalhes](../clients/maicom-minerais-unamar/PROGRESSO.md).
 

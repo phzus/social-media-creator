@@ -4,6 +4,9 @@ Log datado do trabalho feito pra Max Contabilidade. Topo = mais recente. Entrada
 
 ---
 
+## 2026-12-14 — Seg 14/12: venda + localização "Tem empresa em Cabo Frio e não sabe como fica a guia em 2027?"
+[Post](conteudo/posts/2026-12-14-empresa-em-cabo-frio-como-fica-a-guia-em-2027.md) v1.1, peça do "onde" na linha da semana 14 a 18/12. O validador apontou que a 1ª versão repetia a premissa e as frases de 04, 07 e 11/12 (CBS no lugar de PIS/Cofins, "efeito na guia muda por regime", "antes da primeira nota de 2027"). Por isso o gancho passou a ser o local (molde hiperlocal), a CBS ficou só no apoio e o CTA passou a dizer o que o dono ganha ("a gente mostra como fica a sua guia"). O prazo de 20/12 entra só na legenda. 🔒 OK do escritório (OQ AQ/V) e WhatsApp (OQ AS).
+
 ## 2026-12-10 — Sexta 11/12: carrossel com OK ou troca com 14/12
 
 - A versão B (arte única) já saiu em 07/12, então não se repete na sexta. Com o OK do escritório (OQ AQ/AY) hoje, sai o carrossel. Sem o OK, a arte de 14/12 (venda + localização) sobe pra 11 e o carrossel vai pra seg 14 ou janeiro. Detalhe no [lote](conteudo/2026-12-planejamento-dezembro-lote.md).

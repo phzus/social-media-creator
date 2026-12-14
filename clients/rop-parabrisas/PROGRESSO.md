@@ -4,6 +4,9 @@ Log datado, mais recente no topo.
 
 ---
 
+## 2026-12-14 — Seg 14/12: insulfilm "Volante pelando no sol? Coloca insulfilm na ROP!"
+[Post](conteudo/posts/2026-12-14-volante-pelando-insulfilm.md) v1.1. Serviço real novo no perfil (insulfilm, da lista do site), com o calor como dor. Sem desempenho, Contran, preço, prazo nem móvel (§2). O validador tirou o apoio ("menos sol entrando" seria desempenho), a promessa de explicar película por vidro e o fecho copiado do 30/11. 🔴 Foto real de insulfilm (sem ela, plano B é subir o fixado 1), telefones (OQ #2) e quais lojas aplicam.
+
 ## 2026-11-30 — Post de segunda: troque o para-brisa antes da viagem
 
 PH pediu as peças de 30/11. [Estático](conteudo/posts/2026-11-30-troque-o-para-brisa-antes-da-viagem.md) v1.1 (validada), B2C, com foto real de troca: "TROQUE O PARA-BRISA ANTES DA VIAGEM". Viagem é data com ponte (§9), e a peça não afirma nada de segurança nem de prazo. 🔴 Pela ordem do onboarding, o fixado 1 vai antes (falta o WhatsApp de Campos, OQ #2, e confirmar os de Rio das Ostras e Macaé). PH decide se os dois sobem juntos.

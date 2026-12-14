@@ -4,6 +4,9 @@ Log datado do trabalho feito pra WT Shopping. Topo = mais recente. Entrada por b
 
 ---
 
+## 2026-12-14 — Seg 14/12: jardim "Seu jardim precisa de água. Não de mais trabalho."
+[Post](conteudo/posts/2026-12-14-seu-jardim-precisa-de-agua.md) v1.1, peça 05 do plano aprovado, na versão mangueira. Saiu a copy defensiva ("confira o disponível"), e o CTA passou a ser "Chama no WhatsApp" (o PADROES §2 pede esse pra jardim, e o veto de PH é ao "manda a foto"). A legenda fecha com a headline ("menos trabalho"). 🔒 A WT confirma a mangueira; se não tiver, saem as versões substrato ou ferramenta.
+
 ## 2026-12-10 — Post de sexta 11/12: a ração que seu pet já conhece
 
 [Post](conteudo/posts/2026-12-11-a-racao-que-seu-pet-ja-conhece.md) com a arte final, formalizado a partir da peça 04 do plano v3. A etiqueta com espaços vazios virou "Zuppy · Lótus · Silver Dog e outras marcas", marcas tiradas de artes já publicadas pela WT, sem os preços antigos. A faixa "Consulte pelo WhatsApp" virou "Manda a foto da embalagem no WhatsApp". A foto foi recortada sem o aviso de oferta da arte de junho. A legenda ganhou o motivo: nas festas, a ração acaba sem ninguém ver.

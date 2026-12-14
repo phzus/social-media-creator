@@ -4,6 +4,9 @@ Log datado do trabalho feito pra Veterinária Regional. Topo = mais recente. Ent
 
 ---
 
+## 2026-12-14 — Seg 14/12: Mito x Verdade "Focinho quente e seco é sinal de febre"
+[Post](conteudo/posts/2026-12-14-mito-focinho-quente-e-febre.md) v1.1, modelo Benestar. Âncora "Focinho não é termômetro", com o calor como ponte (o focinho seca no dia quente). Fontes: MSD (37,5 a 39,2 °C) via Petz, Bem Paraná e BNews. Pelo validador, a Verdade foi encurtada (orçamento de ~30 palavras) e o CTA e o fecho saíram do molde de 30/11. 🔴 Equipe aprova.
+
 ## 2026-12-07 — Seg 07/12: venda direta de Oncologia (pedido de PH)
 
 [Post](conteudo/posts/2026-12-07-oncologia-casquinha-na-ponta-da-orelha.md) no modelo Benestar: "Aquela casquinha na ponta da orelha que sai e volta" → "Merece uma avaliação da Oncologia", apoio com o sol como fator de risco (fonte na peça). Escolhida por ser uma das 5 especialidades ainda sem peça própria e a única com gancho de verão. 🟡 Clínica confirma se lesão de pele começa pela Oncologia ou pela Dermato.
