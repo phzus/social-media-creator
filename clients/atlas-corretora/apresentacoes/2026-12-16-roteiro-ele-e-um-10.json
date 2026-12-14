@@ -1,0 +1,27 @@
+{
+  "cliente": "ATLAS CORRETORA DE SEGUROS",
+  "rodape": "ATLAS · ELE É UM 10, MAS…",
+  "capa": {"linha1": "Ele é um 10,", "linha2": "mas…", "lede": "A trend que vocês sugeriram, adaptada pro seguro auto. Uma pessoa da Atlas andando e falando, e a gente coloca a nota caindo na tela. Publicação na quarta, 16/12. O vídeo precisa chegar até terça, 15/12, às 17h."},
+  "como_gravar": [
+    "<b>Uma pessoa da Atlas, andando enquanto fala.</b> Quem grava vai andando de costas na frente, e ela olha pra lente, não pra tela.",
+    "<b>Celular ou câmera na vertical,</b> com luz natural sempre que der.",
+    "<b>Cada fala 3 vezes,</b> com 2 segundos parada antes e depois. Na edição, a gente escolhe a melhor e corta as pausas.",
+    "<b>Tom de quem conta uma história de um amigo:</b> leve, sem atuar. O “ele” é um personagem, ninguém precisa fazer o papel dele.",
+    "<b>Não precisa de carro batido nem de cenário:</b> o 10, o risco e o 2 a gente coloca na tela."
+  ],
+  "roteiros": [
+    {
+      "eyebrow": "ROTEIRO 01 · SEGURO AUTO · TREND",
+      "titulo": "Ele é um 10, mas…",
+      "meta": [["Falas", "05"], ["Duração", "~20s"], ["Formato", "Reels"], ["CTA", "Link da bio"]],
+      "cenas": [
+        {"titulo": "GANCHO", "acao": "Andando e falando pra câmera. Na tela: um 10 grande.", "fala": "Ele é um 10."},
+        {"acao": "Continua andando.", "fala": "Bonito, simpático, pontual e com o carro sempre lavado."},
+        {"titulo": "DOR", "acao": "Para de andar por um segundo. Na tela: o 10 é riscado e aparece o 2.", "fala": "Mas bateu o carro e não tinha seguro pra acionar."},
+        {"acao": "Volta a andar.", "fala": "O conserto saiu todo do bolso dele."},
+        {"titulo": "SOLUÇÃO + CTA", "acao": "Andando e olhando pra lente. Na tela: “Cote seu seguro auto pelo link da bio”.", "fala": "Não deixa a sua nota cair nas férias: faz a cotação do seguro auto com a Atlas, online, de qualquer lugar do Brasil. Clique no link da bio."}
+      ],
+      "notas": [{"titulo": "Na edição (Lone)", "paragrafos": ["Texto na tela: o 10 grande, o risco azul e o 2, e no fim “Cote seu seguro auto pelo link da bio”, com o rodapé “Coberturas conforme a apólice.”", "Se o vídeo não chegar até terça, 15/12, às 17h, a quarta sai com a arte da nota, que já está pronta."]}]
+    }
+  ]
+}

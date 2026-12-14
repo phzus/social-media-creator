@@ -4,10 +4,14 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 ---
 
+## 2026-12-14 — Vídeo do "10" vai pra quarta 16, carro quebrou pra sexta 18 + planejamento novo
+
+PH trocou a ordem pra manter vídeo na quarta. O 16/12 é o "Ele é um 10, mas…" em vídeo gravado pela Atlas, com [roteiro](conteudo/roteiros/2026-12-16-ele-e-um-10-mas.md) e PDF (`apresentacoes/2026-12-16-roteiro-ele-e-um-10.pdf`). O material vem até ter 15, 17h, e a arte da nota fica de plano B, com o CTA encurtado pra "Cote pelo link da bio" (o ícone de vídeo quebrava o botão). O 18/12 é o "carro quebrou" em arte única, com o CTA "Fale com a Atlas pelo direct" (sexta = chamar). O planejamento foi gerado de novo (`apresentacoes/2026-12-14-planejamento-dezembro.pdf`, 8 peças: 3 artes, 3 carrosséis e 2 vídeos), e os PDFs/HTMLs de 09/12 e 10/12 foram apagados a pedido de PH.
+
 ## 2026-12-14 — Slide 6 aprovado + 16 vira arte única e 18 vira vídeo
 
 - **Carrossel de hoje fechado.** PH aprovou o slide 6 novo: "D de deixar com a Atlas o trabalho de procurar o seguro do seu carro", com a Atlas analisando o caso. O CTA virou "Mande uma mensagem e tire suas dúvidas", e o fecho da legenda foi junto. Arte `artes/1412/06.jpg` regerada, e `pecas.mjs` atualizado.
-- **Troca de formato (PH).** O 16/12 ("O carro quebrou na estrada") sai de motion e vira arte única, com a foto da estrada à noite pra não repetir a do carrossel. O 18/12 ("Ele é um 10, mas…") vira vídeo gravado pela Atlas ([roteiro](conteudo/roteiros/2026-12-18-ele-e-um-10-mas.md), material até qui 17, 12h), e a arte da nota fica de plano B. Os vídeos do mês passam a ser 18 e 23.
+- **Troca de formato (PH).** O 16/12 ("O carro quebrou na estrada") sai de motion e vira arte única, com a foto da estrada à noite pra não repetir a do carrossel. O 18/12 ("Ele é um 10, mas…") vira vídeo gravado pela Atlas ([roteiro](conteudo/roteiros/2026-12-16-ele-e-um-10-mas.md), material até qui 17, 12h), e a arte da nota fica de plano B. Os vídeos do mês passam a ser 18 e 23.
 - O PDF do planejamento v2 não foi regerado. Se o Carlos precisar reenviar, gerar de novo pelo `doc.mjs`.
 
 ## 2026-12-14 — Carrossel de hoje, "Dezembro com D" (6 slides prontos)
@@ -29,7 +33,7 @@ PH: *"acho que você não adaptou o planejamento da Atlas"*. Antes tinha ficado 
 Reunião mensal (Carlos e Bharbara, 17 min). [Resumo](reuniao-mensal/resumos/2026-12-10-resumo-reuniao.md). O plano de dezembro foi aprovado, e a cesta de Natal foi confirmada, mas sem regra. Ela pediu um perfil mais humano e orgânico, e a Atlas volta a gravar (as meninas e a Mayara, com câmera nova).
 - **11/12:** a arte e a legenda saem com a cesta no lugar de "condição especial". O texto ficou condicional ("conforme as condições da campanha"), porque a regra não foi dita. Arte `apresentacoes/2026-12-planejamento/artes/01.jpg` regerada.
 - **Peças novas (proposta, PH decide o encaixe):**
-  - sex 18: [Ele é um 10, mas…](conteudo/posts/2026-12-18-ele-e-um-10-mas.md);
+  - sex 18: [Ele é um 10, mas…](conteudo/posts/2026-12-16-ele-e-um-10-mas.md);
   - seg 21: [Conheça a nossa equipe](conteudo/posts/2026-12-21-conheca-a-nossa-equipe.md), dependendo das fotos até 16/12;
   - qua 23: [roteiro de gravação do atendimento do início ao fim](conteudo/roteiros/2026-12-23-do-primeiro-oi-a-apolice.md), dependendo do material até 18/12.
 - Cada peça tem um plano B no [plano do mês](estrategia/2026-12.md).
