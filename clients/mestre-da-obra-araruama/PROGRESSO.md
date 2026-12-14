@@ -1,5 +1,14 @@
 # Progresso — Mestre da Obra Araruama
 
+## 2026-12-14 — Roteiros de dezembro: betoneira, lavadora e obra no recesso + PDF com os 4
+
+PH pediu os roteiros do mês. Só o do andaime existia. Foram escritos os três que faltavam ([roteiros](conteudo/roteiros/2026-12-roteiros-betoneira-lavadora-recesso.md), v1.1) a partir das capas e legendas aprovadas no lote:
+- **betoneira:** 09/12 passou sem vídeo, então o roteiro fica de reserva, sem data;
+- **lavadora:** qua 16/12;
+- **cortadora e placa vibratória:** qua 23/12.
+
+O validador-copy não achou erro crítico. Ajustes aplicados: a cena 2 era igual nos quatro vídeos, o CTA da betoneira era o mesmo do andaime, algumas falas eram longas demais pra ~6 s e a reserva de máquina tinha promessa operacional. PDF com os 4 do mês: [apresentacoes/2026-12-14-roteiros-dezembro.pdf](apresentacoes/2026-12-14-roteiros-dezembro.pdf) (6 páginas). Datas: 16/12 (Reservista) e 23/12 (Vizinho) foram descartadas.
+
 ## 2026-12-08 — Andaime vira motion flyer de teste (narração em off)
 
 Sem gravação da Ingrid, o [roteiro do andaime](conteudo/roteiros/2026-12-02-andaime-fachada-pronta-pras-festas.md) virou motion flyer no criador de vídeos: mesma fala, palavra por palavra, em off; só fotos reais da loja (estoque de andaimes, fachada, recorte do catálogo). 28s, mudo, narração e trilha entram por cima. Arquivo e guia de narração em `criador de videos/clients/mestre-da-obra-araruama/PROGRESSO.md`. Dos 38 vídeos de 16/11 no Drive, só 4 baixaram (limite de 10 MB do conector) e nenhum tem andaime. Falta decidir se o motion conta como o vídeo da quarta (§9).

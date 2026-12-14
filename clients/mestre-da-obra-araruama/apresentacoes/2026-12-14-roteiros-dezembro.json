@@ -1,0 +1,215 @@
+{
+ "cliente": "MESTRE DA OBRA",
+ "rodape": "MESTRE DA OBRA · VÍDEOS DE DEZEMBRO",
+ "capa": {
+  "linha1": "Vídeos de",
+  "linha2": "dezembro",
+  "lede": "Os 4 roteiros de Reels com a Ingrid: andaime, betoneira, lavadora e obra no recesso."
+ },
+ "como_gravar": [
+  "Gravem na frente da loja, com a máquina do vídeo atrás da Ingrid. Se der, com a máquina ligada.",
+  "Celular na vertical e firme. A Ingrid olha pra lente e encosta a mão na máquina que citar.",
+  "Façam 3 tomadas de cada cena, com 1 ou 2 segundos de silêncio antes e depois da fala.",
+  "Gravem também uns segundos da máquina sem fala: de perto, funcionando e inteira com a loja ao fundo.",
+  "Prefiram manhã ou fim de tarde, longe do barulho da rodovia. Mandem o vídeo bruto, sem edição.",
+  "O da betoneira não saiu em 09/12. Fica pronto pra quando vocês gravarem."
+ ],
+ "roteiros": [
+  {
+   "eyebrow": "ROTEIRO 01 · QUA 02/12 · ANDAIME",
+   "titulo": "Fachada pra pintar antes das festas",
+   "meta": [
+    [
+     "Cenas",
+     "05"
+    ],
+    [
+     "Duração",
+     "~30s"
+    ],
+    [
+     "Formato",
+     "Reels"
+    ],
+    [
+     "CTA",
+     "Orçamento no WhatsApp"
+    ]
+   ],
+   "cenas": [
+    {
+     "titulo": "GANCHO",
+     "acao": "Ingrid ao lado do andaime, olhando pra câmera. Texto na tela: FACHADA PRA PINTAR ANTES DAS FESTAS.",
+     "fala": "Fachada pra pintar antes das festas pede andaime."
+    },
+    {
+     "titulo": "SOLUÇÃO",
+     "acao": "Ela anda ao lado do andaime e encosta nas peças que cita.",
+     "fala": "Aqui na Mestre da Obra você aluga o andaime com painel, piso, escada e guarda-corpo."
+    },
+    {
+     "titulo": "BENEFÍCIOS",
+     "acao": "Cortes do piso, da escada e do guarda-corpo.",
+     "fala": "Com ele, a equipe tem espaço pra trabalhar, deixa o material por perto e alcança a parte mais alta da parede."
+    },
+    {
+     "titulo": "VANTAGEM",
+     "acao": "Andaime inteiro com a loja ao fundo.",
+     "fala": "Você aluga, usa o tempo da obra e não precisa comprar a estrutura."
+    },
+    {
+     "titulo": "CHAMADA",
+     "acao": "Ingrid de frente. Na tela: WhatsApp (22) 99768-8956 · Rod. Amaral Peixoto, 156, perto da Fiat.",
+     "fala": "Mande no WhatsApp o que você vai pintar e peça o orçamento do andaime."
+    }
+   ]
+  },
+  {
+   "eyebrow": "ROTEIRO 02 · RESERVA (ERA 09/12) · BETONEIRA 400 L",
+   "titulo": "Chega de massa na enxada",
+   "meta": [
+    [
+     "Cenas",
+     "05"
+    ],
+    [
+     "Duração",
+     "~30s"
+    ],
+    [
+     "Formato",
+     "Reels"
+    ],
+    [
+     "CTA",
+     "Orçamento no WhatsApp"
+    ]
+   ],
+   "cenas": [
+    {
+     "titulo": "GANCHO",
+     "acao": "Ingrid ao lado da betoneira ligada, olhando pra câmera. Na tela: CHEGA DE MASSA NA ENXADA.",
+     "fala": "Massa na enxada cansa a equipe antes de a parede subir."
+    },
+    {
+     "titulo": "SOLUÇÃO",
+     "acao": "Ela encosta a mão na betoneira. Na tela: BETONEIRA 400 L.",
+     "fala": "A Mestre da Obra aluga a betoneira de 400 litros."
+    },
+    {
+     "titulo": "BENEFÍCIO",
+     "acao": "A betoneira girando, de perto.",
+     "fala": "Ela mistura massa e concreto, e a equipe pode cuidar do resto da obra."
+    },
+    {
+     "titulo": "VANTAGEM",
+     "acao": "Betoneira inteira com a loja ao fundo.",
+     "fala": "Terminou a concretagem, você devolve a máquina."
+    },
+    {
+     "titulo": "CHAMADA",
+     "acao": "Ingrid de frente. Na tela: WhatsApp (22) 99768-8956 · Rod. Amaral Peixoto, 156, perto da Fiat.",
+     "fala": "Chama no WhatsApp com o tamanho da obra que a gente passa o orçamento da betoneira."
+    }
+   ]
+  },
+  {
+   "eyebrow": "ROTEIRO 03 · QUA 16/12 · LAVADORA DE ALTA PRESSÃO",
+   "titulo": "Limo sai com alta pressão",
+   "meta": [
+    [
+     "Cenas",
+     "05"
+    ],
+    [
+     "Duração",
+     "~30s"
+    ],
+    [
+     "Formato",
+     "Reels"
+    ],
+    [
+     "CTA",
+     "Orçamento no WhatsApp"
+    ]
+   ],
+   "cenas": [
+    {
+     "titulo": "GANCHO",
+     "acao": "A lavadora ligada limpando o piso ou a calçada da loja. Na tela: LIMO SAI COM ALTA PRESSÃO.",
+     "fala": "Limo no quintal, no muro e na calçada sai com alta pressão."
+    },
+    {
+     "titulo": "SOLUÇÃO",
+     "acao": "Ingrid com a lavadora. Na tela: LAVADORA DE ALTA PRESSÃO.",
+     "fala": "A lavadora de alta pressão você aluga aqui na Mestre da Obra."
+    },
+    {
+     "titulo": "BENEFÍCIO",
+     "acao": "O jato limpando, com a faixa limpa ao lado da suja.",
+     "fala": "O jato de água tira a sujeira que o tempo foi juntando."
+    },
+    {
+     "titulo": "VANTAGEM",
+     "acao": "Ingrid de frente, a área já lavada atrás.",
+     "fala": "Você mesmo lava, sem pagar mão de obra, e a casa fica pronta pras festas."
+    },
+    {
+     "titulo": "CHAMADA",
+     "acao": "Ingrid de frente. Na tela: WhatsApp (22) 99768-8956 · Rod. Amaral Peixoto, 156, perto da Fiat.",
+     "fala": "Mande no WhatsApp o que você quer lavar e peça o orçamento da lavadora."
+    }
+   ]
+  },
+  {
+   "eyebrow": "ROTEIRO 04 · QUA 23/12 · CORTADORA E PLACA VIBRATÓRIA",
+   "titulo": "Obra no recesso",
+   "meta": [
+    [
+     "Cenas",
+     "05"
+    ],
+    [
+     "Duração",
+     "~30s"
+    ],
+    [
+     "Formato",
+     "Reels"
+    ],
+    [
+     "CTA",
+     "Reserva no WhatsApp"
+    ]
+   ],
+   "cenas": [
+    {
+     "titulo": "GANCHO",
+     "acao": "Ingrid entre a cortadora e a placa vibratória. Na tela: OBRA NO RECESSO.",
+     "fala": "Quem vai tocar obra no recesso reserva a máquina antes do Natal."
+    },
+    {
+     "titulo": "SOLUÇÃO 1",
+     "acao": "Ela vai até a cortadora. Na tela: CORTADORA DE PISO.",
+     "fala": "Aqui na Mestre da Obra tem cortadora de piso pra fazer os cortes do revestimento."
+    },
+    {
+     "titulo": "SOLUÇÃO 2",
+     "acao": "Ela passa pra placa vibratória. Na tela: PLACA VIBRATÓRIA.",
+     "fala": "E tem placa vibratória pra compactar o solo e preparar a base do piso."
+    },
+    {
+     "titulo": "VANTAGEM",
+     "acao": "As duas máquinas com a loja ao fundo.",
+     "fala": "Reservando antes, você organiza a obra sem correr atrás de máquina no feriado."
+    },
+    {
+     "titulo": "CHAMADA",
+     "acao": "Ingrid de frente. Na tela: WhatsApp (22) 99768-8956 · Rod. Amaral Peixoto, 156, perto da Fiat · Consulte o horário de fim de ano.",
+     "fala": "Mande no WhatsApp o dia da sua obra e reserve a máquina."
+    }
+   ]
+  }
+ ]
+}

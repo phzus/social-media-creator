@@ -4,6 +4,9 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-14 — Mestre da Obra: roteiros de dezembro (4 em PDF)
+Betoneira (reserva), lavadora (16/12) e obra no recesso (23/12), escritos e validados. Andaime (02/12) entrou junto no PDF. [Detalhes](../clients/mestre-da-obra-araruama/PROGRESSO.md).
+
 ## 2026-12-14 — Posts de seg 14/12: Max, Veterinária Regional, WT, ROP (+ MR já pronta)
 - **Max:** venda + localização "Tem empresa em Cabo Frio e não sabe como fica a guia em 2027? A Max fica no São Cristóvão" (v1.1).
 - **VR:** Mito x Verdade "Focinho quente e seco é sinal de febre" (v1.1).
