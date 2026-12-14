@@ -3,6 +3,7 @@
 // Rodada 2 (PH 09/12): CTAs "Chame a Atlas no direct" / "Fale com a Atlas pelo direct" / "Clique no link da bio"; 21/12 com "Leia a legenda"; 23/12 volta como animação de venda direta do residencial (copy minha, PH revisa).
 // Reunião de 10/12 (Bharbara): cesta de Natal confirmada → 11/12 sai com ela no lugar de "condição especial".
 // Readaptação pós-reunião (10/12): 18 = trend "ele é um 10", 21 = equipe, 23 = vídeo gravado do atendimento. Saíram "Carro revisado" e o registro de água (banco de janeiro).
+// 14/12 (PH): 16 vira arte única e 18 vira vídeo gravado pela Atlas (a arte da nota fica de plano B). Slide 6 do 14 fecha com oferta + CTA de contato.
 // tema: papel (segunda) · foto (quarta) · marinho (sexta) ; h = linhas retas da headline ; a = trecho final em itálico
 export const SEM={2:['07 a 11/12','Abertura'],3:['14 a 18/12','Estrada'],4:['21 a 25/12','Equipe e Natal'],5:['28 a 31/12','Fecho do ano']};
 export const PECAS=[
@@ -14,19 +15,19 @@ export const PECAS=[
  {n:'02',d:'14/12',dia:'seg',sem:3,tipo:'carrossel',tema:'papel',foto:'conversivel',pos:'center 60%',
   h:['Dezembro com'],a:'D',big:true,
   ap:'de dirigir por horas para reencontrar quem você não vê há meses.',
-  eq:'Dezembro com D de…',obj:'Carrossel leve de quem vai pegar a estrada nas férias. Cada D é um desejo da viagem, e o penúltimo lembra o seguro em dia.',
-  slides:['D de dirigir por horas para reencontrar quem você não vê há meses.','D de descobrir lugares que passaram o ano inteiro na sua lista de desejos.','D de dar uma pausa na rotina e pegar a estrada sem pressa de voltar.','D de demorar no almoço porque, finalmente, você não tem horário para cumprir.','D de deixar o seguro do carro em dia antes de colocar as malas no porta-malas.','D de dedicar seu tempo ao que você planejou o ano inteiro. Antes da viagem, a Atlas confere seu seguro com você. Salva e manda pra quem vai pegar a estrada.'],
-  leg:`Tem viagem que a gente passa o ano inteiro esperando.\n\nO destino já está escolhido, as reservas estão feitas e a vontade de pegar a estrada só aumenta.\n\nAntes de sair, vale conferir também a validade do seu seguro e entender o que você contratou. É para isso que estamos aqui.\n\nQue dezembro seja de bons destinos, bons encontros e boas lembranças.\n\nSalva e manda pra quem vai pegar a estrada.\n\n#AtlasCorretora #DezembroSemSusto #SeguroAuto`},
- {n:'03',d:'16/12',dia:'qua',sem:3,tipo:'video',tema:'foto',foto:'estrada-mato',pos:'center 50%',
+  eq:'Dezembro com D de…',obj:'Carrossel leve de quem vai pegar a estrada nas férias. Cada D é um desejo da viagem, e os dois últimos fecham no seguro em dia, com a Atlas analisando o caso.',
+  slides:['D de dirigir por horas para reencontrar quem você não vê há meses.','D de descobrir lugares que passaram o ano inteiro na sua lista de desejos.','D de dar uma pausa na rotina e pegar a estrada sem pressa de voltar.','D de demorar no almoço porque, finalmente, você não tem horário para cumprir.','D de deixar o seguro do carro em dia antes de colocar as malas no porta-malas.','D de deixar com a Atlas o trabalho de procurar o seguro do seu carro. A gente analisa o seu caso, busca a opção que combina com ele e explica o que está na apólice antes de você pegar a estrada. Mande uma mensagem e tire suas dúvidas.'],
+  leg:`Tem viagem que a gente passa o ano inteiro esperando.\n\nO destino já está escolhido, as reservas estão feitas e a vontade de pegar a estrada só aumenta.\n\nAntes de sair, vale conferir também a validade do seu seguro e entender o que você contratou. É para isso que estamos aqui.\n\nQue dezembro seja de bons destinos, bons encontros e boas lembranças.\n\nMande uma mensagem no direct e tire suas dúvidas sobre o seu seguro antes de viajar.\n\n#AtlasCorretora #DezembroSemSusto #SeguroAuto`},
+ {n:'03',d:'16/12',dia:'qua',sem:3,tipo:'arte',tema:'foto',foto:'estrada',pos:'center 60%',
   h:['O carro quebrou','na estrada.'],a:'E agora?',
   ap:'Seu seguro tem guincho? A assistência depende da sua apólice.',cta:'Entenda mais na legenda',
-  eq:'O carro quebrou na estrada. E agora? (animação)',obj:'Animação de texto, sem gravação: a dúvida de quem vai viajar e a Atlas como quem confere a apólice antes.',
-  video:'Animação de 20 a 25 segundos, com texto na tela e trilha, sem locução. Telas: “O carro quebrou na estrada. E agora?” · “Seu seguro tem guincho?” · “A assistência depende da sua apólice.” · “A Atlas confere sua apólice com você.” · “Entenda mais na legenda.”',
+  eq:'O carro quebrou na estrada. E agora?',obj:'Arte única com a dúvida de quem vai viajar: o seguro tem guincho? A Atlas confere a apólice antes da estrada.',
   leg:`Você sabe se o seu seguro tem guincho? E sabe como solicitar a assistência?\n\nSão perguntas simples que vale a pena responder antes de colocar as malas no carro.\n\nAs assistências disponíveis dependem do que você contratou. E nosso trabalho também é ajudar você a entender isso.\n\nAntes de sair, fale com a Atlas pelo direct que a gente confere a sua apólice.\n\n#AtlasCorretora #DezembroSemSusto #SeguroAuto #ViagemDeCarro`},
- {n:'04',d:'18/12',dia:'sex',sem:3,tipo:'arte',tema:'marinho',nota:true,
+ {n:'04',d:'18/12',dia:'sex',sem:3,tipo:'video',tema:'marinho',nota:true,ft:'Vídeo gravado por vocês',vlabel:'Roteiro',
   h:['Ele é um 10, mas bateu','o carro e'],a:'não tinha seguro.',sz:80,
   ap:'Na nota final, ficou 2.',cta:'Cote seu seguro auto: clique no link da bio',
-  eq:'Ele é um 10, mas… (trend)',obj:'A trend “ele é um 10, mas…” que vocês sugeriram, adaptada pro seguro auto. A nota cai, e a dor vem dita direto: bateu e não tinha seguro pra acionar. Segue sendo a venda de sexta.',
+  eq:'Ele é um 10, mas… (trend)',obj:'A trend “ele é um 10, mas…” que vocês sugeriram, agora em vídeo gravado por vocês: uma pessoa da Atlas andando e falando, com a nota caindo na tela. Segue sendo a venda de sexta. O material precisa chegar até quinta, 17/12, 12h. Se não der, sai esta arte.',
+  video:'Cerca de 20 segundos, uma pessoa da Atlas andando e falando pra câmera: “Ele é um 10.” · “Bonito, simpático, pontual e com o carro sempre lavado.” · “Mas bateu o carro e não tinha seguro pra acionar.” · “O conserto saiu todo do bolso dele.” · “Não deixa a sua nota cair nas férias: faz a cotação do seguro auto com a Atlas, online, de qualquer lugar do Brasil. Clique no link da bio.” Na tela, a Lone coloca o 10 riscado e o 2.',
   leg:`Bonito, simpático, pontual, carro sempre lavado. Um 10.\n\nAté a primeira batida, quando descobriu que o conserto ia sair do bolso dele, porque não tinha seguro pra acionar.\n\nNão deixa a sua nota cair nas férias. A cotação do seguro auto é online, de qualquer lugar do Brasil, e a gente te explica o que cada cobertura prevê na apólice.\n\nClique no link da bio e faça sua cotação.\n\n#AtlasCorretora #DezembroSemSusto #SeguroAuto`},
  {n:'05',d:'21/12',dia:'seg',sem:4,tipo:'carrossel',tema:'papel',foto:'equipe-fotos',pos:'center 30%',ft:'Carrossel, 1 slide por pessoa',
   h:['Conheça quem atende você'],a:'na Atlas.',sz:76,

@@ -4,6 +4,12 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-14 — Atlas: Slide 6 aprovado + 16 vira arte única e 18 vira vídeo
+
+- **Carrossel de hoje fechado.** PH aprovou o slide 6 novo: "D de deixar com a Atlas o trabalho de procurar o seguro do seu carro", com a Atlas analisando o caso. O CTA virou "Mande uma mensagem e tire suas dúvidas", e o fecho da legenda foi junto. Arte `artes/1412/06.jpg` regerada, e `pecas.mjs` atualizado.
+- **Troca de formato (PH).** O 16/12 ("O carro quebrou na estrada") sai de motion e vira arte única, com a foto da estrada à noite pra não repetir a do carrossel. O 18/12 ("Ele é um 10, mas…") vira vídeo gravado pela Atlas ([roteiro](../clients/atlas-corretora/conteudo/roteiros/2026-12-18-ele-e-um-10-mas.md), material até qui 17, 12h), e a arte da nota fica de plano B. Os vídeos do mês passam a ser 18 e 23.
+- O PDF do planejamento v2 não foi regerado. Se o Carlos precisar reenviar, gerar de novo pelo `doc.mjs`.
+
 ## 2026-12-14 — Atlas: Carrossel de hoje, "Dezembro com D" (6 slides prontos)
 
 PH pediu o post de hoje seguindo o planejamento. A copy do 14/12 é a do plugin, aprovada pela Bharbara em 10/12, e só a capa existia. Os 6 slides foram gerados no sistema "papel" ([peça](../clients/atlas-corretora/conteudo/posts/2026-12-14-dezembro-com-d.md), arte em `apresentacoes/2026-12-planejamento/artes/1412/`, gerador `carrossel-1412.mjs`). A foto do porta-malas é nova (Wikimedia, CC BY 2.0, com crédito em `identidade/CREDITOS.md`). A foto desce abaixo do texto nos slides de dentro, pra não cobrir a frase. Data do dia: Combate à Pobreza, descartado.
