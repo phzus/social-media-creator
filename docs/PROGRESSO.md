@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-14 — CIIL: seg 14/12 "Dá pra aproveitar o verão com lúpus"
+
+[Peça](../clients/ciil/conteudo/posts/2026-12-14-lupus-no-verao-o-cuidado-e-com-o-sol.md) de rodada 2, fora da série, que continua parada na PAUTA #4. Fatos tirados do PCDT do Lúpus e da cartilha da UFMG. v1.1 depois do validador (0 bloqueantes, 3 ajustes). O RT confere.
+
 ## 2026-12-14 — Bruno das Tintas: seg 14/12 "portão enferrujado"
 
 [Post](../clients/bruno-das-tintas/conteudo/posts/2026-12-14-portao-enferrujado-a-visita-ve-primeiro.md) do planejamento de dezembro (dor da semana da frente da casa). v1.1 depois do validador (0 bloqueantes, 4 ajustes). O CTA virou "PEDE NO WHATSAPP" porque a Araruama Tintas posta hoje "CHAMA NO WHATSAPP".

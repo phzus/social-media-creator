@@ -4,6 +4,10 @@ Log datado do trabalho feito pra CIIL. Topo = mais recente. Entrada por bloco de
 
 ---
 
+## 2026-12-14 — Seg 14/12: "Dá pra aproveitar o verão com lúpus" (rodada 2, a doença no dia a dia)
+
+Pedido de PH ("preciso que faça um post para a Ciil"). Ainda não tem estratégia de dezembro, e a série segue parada na 08 (PAUTA #4). Entrou uma doença das 10 com ângulo novo: o verão e o sol no lúpus. O episódio 04 abriu no cansaço, e o sol era só um dos sintomas. [Peça](conteudo/posts/2026-12-14-lupus-no-verao-o-cuidado-e-com-o-sol.md) v1.1, com os fatos de saúde tirados do PCDT do Lúpus (Conitec) e da cartilha da Reumatologia da UFMG. O validador não achou bloqueante e trouxe 3 ajustes aplicados: o fechamento repetia o "quem define é o médico" de 07/12, "crises/em excesso" ia além da fonte, e a abertura da legenda foi ajustada. 🟡 O RT confere 3 perguntas. Datas de 14 a 20/12 sem ponte com a CIIL.
+
 ## 2026-12-07 — Seg 07/12: "Nem todo imunobiológico é na veia" (rodada 2, como é o tratamento)
 
 PH pediu a segunda "seguindo o planejamento". Sem estratégia de dezembro, segui a [linha editorial](estrategia/linha-editorial-isso-tem-nome.md): a temporada parou na 08 (09 Crohn e 10 Asma presas na PAUTA #4), então entrou o ângulo que a linha marca como o mais forte da rodada 2, a via subcutânea × infusão (reunião de 26/08, nunca usada). Sem doença nomeada e sem selo da série. [Peça](conteudo/posts/2026-12-07-nem-todo-imunobiologico-e-na-veia.md) v1.0, 🔴 RT com 4 perguntas (a principal: a CIIL aplica o subcutâneo na clínica?). Datas de 07 a 13/12 pesquisadas e descartadas.
