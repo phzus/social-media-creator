@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-14 — Mestre da Obra: carrossel da extratora (14/12) gerado
+
+- 5 slides + tira em `clients/mestre-da-obra-araruama/apresentacoes/2026-12-planejamento/artes/06-carrossel/`. Foto real com licença CC no slide 3. validador-copy aplicado.
+
 ## 2026-12-14 — Mestre da Obra: roteiros de dezembro (4 em PDF)
 Betoneira (reserva), lavadora (16/12) e obra no recesso (23/12), escritos e validados. Andaime (02/12) entrou junto no PDF. [Detalhes](../clients/mestre-da-obra-araruama/PROGRESSO.md).
 

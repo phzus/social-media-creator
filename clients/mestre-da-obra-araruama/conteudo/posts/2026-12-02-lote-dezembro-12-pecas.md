@@ -142,7 +142,14 @@
 ## 14/12 (seg) · Extratora de estofado · Descoberta
 
 **Semana:** Casa limpa pro Natal · **Objetivo:** Quem tem mancha, xixi de cachorro ou visita chegando descobre que dá pra alugar a extratora e limpar em casa.
-**Formato:** carrossel, 5 slides · **Foto final:** Extratora da loja
+**Formato:** carrossel, 5 slides · **Foto final:** Extratora da loja · **Status:** ✅ artes geradas (14/12), slides escritos a partir das funções abaixo, validador-copy aplicado (a ideia "limpar em casa" saiu do slide 2, que fica só na dor; o slide 4 saiu do molde "ONDE USAR 01/02/03" do sapinho; a comparação com lavanderia saiu do slide 5, porque o cliente não confirmou) · **Artes:** [01](../../apresentacoes/2026-12-planejamento/artes/06-carrossel/01.jpg) · [02](../../apresentacoes/2026-12-planejamento/artes/06-carrossel/02.jpg) · [03](../../apresentacoes/2026-12-planejamento/artes/06-carrossel/03.jpg) · [04](../../apresentacoes/2026-12-planejamento/artes/06-carrossel/04.jpg) · [05](../../apresentacoes/2026-12-planejamento/artes/06-carrossel/05.jpg) · [tira](../../apresentacoes/2026-12-planejamento/artes/06-carrossel/tira.jpg) (gerador: `carrossel-06.mjs`)
+
+**Slides (14/12):**
+1. Capa (abaixo).
+2. **XIXI DO CACHORRO, SUCO DA CRIANÇA E MANCHA NO SOFÁ.** · **COM A FAMÍLIA EM CASA PRAS FESTAS, NÃO TEM COMO ESCONDER.**
+3. *(foto real do bocal de extratora no tecido, Wikimedia CC BY-SA 4.0, crédito na arte)* POUCA GENTE SABE QUE DÁ PRA ALUGAR **A EXTRATORA** · Ela aplica a solução de limpeza no tecido e aspira a água junto com a sujeira, tudo na mesma máquina.
+4. **O QUE A / EXTRATORA LIMPA** · Sofá · Poltrona · Tapete · Antes, confira se o tecido aceita lavagem com água.
+5. **VOCÊ ALUGA, LIMPA EM CASA / E DEVOLVE A MÁQUINA** · Sem pagar mão de obra pra deixar o sofá limpo. · Alugue a extratora na Mestre da Obra, em Araruama. · Peça seu orçamento pelo WhatsApp (22) 99768-8956 (sobre a foto da fachada)
 
 **Arte:**
 > **DÁ PRA LAVAR / O SOFÁ EM CASA / COM UMA EXTRATORA**

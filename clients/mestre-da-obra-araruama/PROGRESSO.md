@@ -1,5 +1,12 @@
 # Progresso — Mestre da Obra Araruama
 
+## 2026-12-14 — Carrossel da extratora (seg 14/12) gerado completo
+
+- 5 slides em `apresentacoes/2026-12-planejamento/artes/06-carrossel/` (01–05.jpg + tira.jpg), com gerador próprio `carrossel-06.mjs`. Capa = arte 06 já aprovada no planejamento.
+- Roteiro dos slides: dor (xixi, suco e mancha com a família em casa nas festas) → o que é a extratora (foto real do bocal no tecido) → o que ela limpa (sofá, poltrona, tapete, com aviso de conferir se o tecido aceita água) → aluga, limpa e devolve + CTA no WhatsApp (22) 99768-8956 sobre a fachada.
+- Foto do slide 3: Wikimedia Commons, Petr Jileček (Odicaf), CC BY-SA 4.0. O crédito está na arte e em `identidade/fotos-livres/CREDITOS.md`.
+- validador-copy: 0 críticos e 5 ajustes, todos aplicados. O "limpar em casa" saiu do slide 2, o slide 4 deixou o molde "ONDE USAR 01/02/03" do sapinho e a comparação com lavanderia (não confirmada) caiu.
+
 ## 2026-12-14 — Roteiros de dezembro: betoneira, lavadora e obra no recesso + PDF com os 4
 
 PH pediu os roteiros do mês. Só o do andaime existia. Foram escritos os três que faltavam ([roteiros](conteudo/roteiros/2026-12-roteiros-betoneira-lavadora-recesso.md), v1.1) a partir das capas e legendas aprovadas no lote:
