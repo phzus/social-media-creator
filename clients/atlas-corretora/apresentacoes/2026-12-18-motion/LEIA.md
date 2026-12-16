@@ -4,7 +4,17 @@
 **Arquivos:**
 - `2026-12-18-atlas-carro-quebrou-na-estrada-com-trilha.mp4`: 1080×1920, 30 fps, 19 s, com trilha original (PH, 16/12). É o que vai pro ar.
 - `2026-12-18-atlas-carro-quebrou-na-estrada.mp4`: o mesmo vídeo sem som, caso PH prefira pôr música da biblioteca do Instagram.
+- `2026-12-18-atlas-carro-quebrou-na-estrada-com-narracao.mp4` (PH, 16/12): narração + trilha. A música abaixa sozinha quando a voz entra. Voz provisória: Luciana, do macOS (sintética). Se gravarem a voz, é só trocar os 5 áudios e rodar `narracao.sh`.
 - Capa: `capa-reels.jpg`.
+
+**Narração (uma fala por tela, igual ao texto da tela):**
+1. "O carro quebrou na estrada. E agora?" (0,55 s)
+2. "Seu seguro tem guincho?" (4,55 s)
+3. "A assistência depende da sua apólice." (8,1 s)
+4. "A Atlas confere a sua apólice com você." (11,7 s)
+5. "Vai viajar? Chama a Atlas no direct." (15,55 s)
+
+Cada fala cabe em uns 3 s, em tom de conversa, sem pressa.
 
 **Trilha:** composta aqui por código (`trilha.py`), sem música de terceiros, então não tem risco de direitos autorais. Na parte das telas 1 a 3, a trilha fica em ré menor, tensa, com o clique do pisca-alerta no mesmo ritmo do âmbar da tela 1. Na tela 4 ("A Atlas confere a sua apólice com você") ela resolve em ré maior, com arpejo e bumbo leve, e termina com fade. O volume final é -14 LUFS.
 

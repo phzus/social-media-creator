@@ -12,6 +12,8 @@ PH pediu o vídeo feito aqui. É um motion de 19 s, 1080×1920, sem som, com as 
 
 **Trilha (PH, 16/12):** entrou uma trilha original composta por código (`trilha.py`, sem licença de terceiros). Nas telas 1 a 3 ela fica em ré menor e tensa, com o clique do pisca-alerta. Na tela 4 resolve em maior, quando a Atlas entra. O vídeo com som é o `…-com-trilha.mp4`, também copiado pra Downloads. A versão sem som ficou como alternativa, caso PH prefira música do Instagram.
 
+**Narração (PH, 16/12):** cada tela ganhou a fala do próprio texto da tela, e a música abaixa quando a voz entra (`…-com-narracao.mp4`, também na Downloads, montado por `narracao.sh`). A voz é provisória: Luciana, voz sintética do Mac, que pode soar robótica, o que vai contra o perfil humano que a Atlas pediu. Melhor: alguém da Atlas ou PH grava as 5 frases no celular e o áudio entra no lugar.
+
 ## 2026-12-14 — Planejamento de dezembro aprovado + limpeza de documentos
 
 PH aprovou o [planejamento de 14/12](apresentacoes/2026-12-14-planejamento-dezembro.pdf). A pedido dele, foram apagados os documentos antigos da pasta `apresentacoes/`: o calendário trimestral (27/08) e os roteiros "cobre ou não cobre" (15/09) e "BYD oficina parceira" (17/09), em HTML e PDF. Ficaram o planejamento e os roteiros de 16/12 e 23/12. Os arquivos apagados seguem no histórico do git.
