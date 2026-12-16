@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Araruama Tintas. Topo = mais recente. Entrada p
 
 ---
 
+## 2026-12-16 — Sex 18/12 vira o S7 (a "parede de fora" já tinha ido ao ar)
+
+PH avisou que a peça de 18/12 (parede de fora desbotando no sol) já foi publicada. No lugar dela sai o [S7](conteudo/posts/2026-12-banco-substitutos.md) "Seu maior presente é uma casa pintada!", com a arte de 10/12 e dentro da janela de compra. Pra não colidir, a Bruno trocou a headline do mesmo dia (tirou "casa pintada"). O Wanderson confere.
+
 ## 2026-12-14 — S8 no banco: parede de fora no sol, espera a sombra
 
 Pedido avulso de PH ("uma ideia de post"). Dezembro já estava coberto, então a ideia entrou como S8 no [banco](conteudo/posts/2026-12-banco-substitutos.md). É orientação sem preço: com a parede quente, a tinta seca antes da emenda e a marca do rolo aparece, por isso a dica é pintar a face que está na sombra (fonte técnica na peça, sem horário na arte). Melhor data: seg 21/12, que é quando o verão começa, no lugar do S6, se o horário de festas não chegar até sex 18. Se o horário chegar, a peça vai pra janeiro. Datas da semana pesquisadas: 14/12 é o Dia Nacional de Combate à Pobreza (descartado) e 15/12 o Dia do Arquiteto (já descartado no plano). Isolamento da Bruno conferido pelo calendário dela (portão, férias e "faltou tinta" ficaram de fora). v1, aguarda validador.

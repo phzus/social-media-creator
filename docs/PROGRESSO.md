@@ -4,6 +4,14 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-16 (3) — Sexta 18/12: retorno de PH (Araruama, Atlas em vídeo, BodySkin)
+
+- **Araruama Tintas:** a "parede de fora" já foi ao ar. No 18/12 sai o S7 do banco ("Seu maior presente é uma casa pintada!", lata-enfeite, ideia de PH), que já tinha arte.
+- **Bruno:** a headline trocou pra "Portão, porta e muro: dá tempo de pintar em 19 e 20/12", porque "casa pintada" seria frase-conceito em comum com o S7 da Araruama no mesmo dia (isolamento §0).
+- **Atlas:** PH pediu o 18/12 em vídeo, feito aqui. É um motion de 19 s (1080×1920) com o texto de tela aprovado em 09/12, no visual da arte 04, com estrada, volante e a foto real da equipe. Arquivos em `clients/atlas-corretora/apresentacoes/2026-12-18-motion/` (HTML + render com Playwright e ffmpeg-static, Chrome do sistema), com cópia na Downloads. O antigo "criador de videos" (Remotion) não existe mais no disco.
+- **BodySkin:** PH posta na sexta o teaser que já tinha pronto ("as promoções de Natal já estão pra chegar"), e as ofertas começam na semana que vem. ⚠️ A oferta da cliente vai até 24/12.
+- **Status:** Bruno, Mestre e Contele ok; MR vai pro designer; Max só falta arte; Dijana e Maicom: PH pede preço no grupo; Casa das Telhas e Celmapel: PH avalia (clientes que ele está assumindo); WT: PH pede as marcas da ração de cavalo.
+
 ## 2026-12-16 (2) — Sexta 18/12: mais 6 peças (Casa das Telhas, Celmapel, CIIL, ROP, Veneza, VR)
 
 PH confirmou que Veneza, VR e ROP postam na sexta (Bazar, CRB, Império e Lagos não), pediu o carrossel de suspense da CIIL pra 18/12 e deixou comigo a decisão sobre os encartes sem preço.

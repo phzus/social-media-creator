@@ -1,5 +1,9 @@
 # Progresso — Bruno das Tintas
 
+## 2026-12-16 — Sex 18/12: headline trocada por isolamento
+
+A headline de 18/12 virou "PORTÃO, PORTA E MURO: DÁ TEMPO DE PINTAR EM 19 E 20/12.", porque a Araruama Tintas posta no mesmo dia "Seu maior presente é uma casa pintada!" (PADROES §0).
+
 ## 2026-12-16 — Sex 18/12: "A frente da casa pintada pro Natal: dá tempo em 19 e 20/12"
 
 [Post](conteudo/posts/2026-12-18-a-frente-da-casa-pintada-pro-natal.md) que fecha a semana 3 e a janela de venda, com portão (Direto na Ferrugem 900 ml, R$ 58,50), porta (Esmalte Base Água 900 ml, R$ 44,91) e muro (Rende Muito 18 L, R$ 427,50), preços do site de 01/12. v1.1 depois do validador: saiu "depois disso, a semana do Natal já não dá tempo" (urgência sem fonte), a entrega ficou em frase própria, sem colar no prazo, e o uso externo do Rende Muito foi conferido no boletim da Coral. Isolamento conferido com a peça da Araruama Tintas do mesmo dia (parede de fora no sol).

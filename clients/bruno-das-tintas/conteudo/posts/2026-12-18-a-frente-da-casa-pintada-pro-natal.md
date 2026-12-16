@@ -1,14 +1,14 @@
-# Post de feed: a frente da casa pintada pro Natal (fecha a semana 3 e a janela de venda)
+# Post de feed: portão, porta e muro em 19 e 20/12 (fecha a semana 3 e a janela de venda)
 
 **Cliente:** bruno-das-tintas · **Data:** sexta 18/12/2026 · **Formato:** estático, feed 1080 × 1350 (4:5)
 **Objetivo:** venda · **Funil:** BOFU · **Papel no mês:** fecha a semana 3, "A frente da casa" ([direção de dezembro](../../estrategia/2026-12.md)): dor na seg 14 (portão enferrujado), e hoje o prazo real com preço. É a última sexta da janela de compra (02 a 18/12).
 **Pedido:** PH, 16/12: posts de sexta 18 adiantados (PH sem WhatsApp, sem retorno da loja)
-**Status:** v1.1, validada 16/12 · "COMPRA HOJE" só vale se subir na sexta 18; se atrasar, vira "COMPRA ATÉ SEXTA"
+**Status:** v1.2, validada 16/12 · "COMPRA HOJE" só vale se subir na sexta 18; se atrasar, vira "COMPRA ATÉ SEXTA"
 
 ## Por que essa peça
 
 - **É o slot planejado:** sex 18, "pra pintar antes do Natal, é neste fim de semana (19 e 20/12)", com portão, porta e muro com preço (§5 da direção).
-- **O prazo é real e tem data:** quem quer a casa pintada antes do dia 24 tem o sábado 19 e o domingo 20. Depois disso, a semana do Natal não dá tempo de pintar. A peça não diz que o preço acaba (a condição é a de sempre).
+- **O prazo é real e tem data:** quem quer a frente da casa pronta antes do dia 24 tem o sábado 19 e o domingo 20. A peça não diz que o preço acaba (a condição é a de sempre).
 - **Fecha o par da segunda:** a dor do portão (14/12) volta aqui com o produto e o preço. Porta e muro completam a frente da casa.
 - **Preço:** site da loja, retrato de 01/12 ([referência](../../referencias/2026-12-01-precos-do-site.md)), à vista (−10%): Direto na Ferrugem 900 ml **R$ 58,50** · Esmalte Base Água Premium Plus 900 ml **R$ 44,91** · Rende Muito 18 L **R$ 427,50**. No cartão: R$ 65,00 · R$ 49,90 · R$ 475,00, em até 12x sem juros. Leva "Valores sujeitos a confirmação na loja" (PADROES §11).
 - **Marcas:** a direção atribui o Direto na Ferrugem à Maza e o esmalte base água à Lukscolor. O site não traz a marca na linha do produto, então a arte usa o nome do produto como está no site, e a marca só entra se o designer tiver o recorte da lata certa.
@@ -27,8 +27,8 @@
 > NATAL DE CASA NOVA · 10% À VISTA OU 12X SEM JUROS
 
 **Headline (2 linhas, marinho):**
-> **A FRENTE DA CASA PINTADA PRO NATAL:**
-> **DÁ TEMPO EM 19 E 20/12.**
+> **PORTÃO, PORTA E MURO:**
+> **DÁ TEMPO DE PINTAR EM 19 E 20/12.**
 
 **Lista com preço (à vista):**
 > **Portão** · Direto na Ferrugem 900 ml ........ R$ 58,50
@@ -44,7 +44,7 @@
 
 ## Legenda
 
-> Quem quer a frente da casa pintada antes do Natal tem o sábado e o domingo, 19 e 20 de dezembro, pra pintar.
+> Quem quer a frente da casa pronta antes do Natal tem o sábado e o domingo, 19 e 20 de dezembro, pra pintar.
 >
 > Pra fechar a frente da casa no fim de semana:
 >
@@ -70,7 +70,7 @@
 - 🚫 Sol forte, parede desbotada ou descascando no sol (ângulo da peça da Araruama Tintas de hoje), fileira de baldes, paleta vermelho e verde, trocadilho de cor, contagem regressiva, ícone de pincel ou gota.
 - **Antecedência:** pedido de qua 16 pra sex 18 = 1 dia útil. Dá, mas avisar o designer hoje.
 
-**Texto alternativo:** Frente de casa com portão, porta e muro, e três latas de tinta com o preço de cada uma: "A frente da casa pintada pro Natal: dá tempo em 19 e 20/12", da Bruno das Tintas.
+**Texto alternativo:** Frente de casa com portão, porta e muro, e três latas de tinta com o preço de cada uma: "Portão, porta e muro: dá tempo de pintar em 19 e 20/12", da Bruno das Tintas.
 
 ## Pendências
 
@@ -81,3 +81,4 @@
 
 - **2026-12-16 v1:** escrita a pedido de PH, adiantando a sexta. Slot e produtos da direção de dezembro (§5).
 - **2026-12-16 v1.1:** validador-copy: saiu "depois disso, a semana do Natal já não dá tempo" (urgência sem fonte, e a direção tem reposição em 21/12); entrega em frase própria, sem colar no prazo; headline com ponto final (uma exclamação só na arte, no CTA); "antes da família chegar" trocado (molde já usado em 07/12); uso externo do Rende Muito conferido no boletim da Coral.
+- **2026-12-16 v1.2:** headline trocada pra "PORTÃO, PORTA E MURO: DÁ TEMPO DE PINTAR EM 19 E 20/12." porque a Araruama Tintas posta no mesmo dia o S7 "Seu maior presente é uma casa pintada!" (PADROES §0: sem frase-conceito em comum). A headline também perdeu o "Natal", que já estava na de 11/12.

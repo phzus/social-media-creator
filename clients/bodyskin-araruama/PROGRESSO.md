@@ -5,6 +5,10 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 ---
 
 
+## 2026-12-16 — Sex 18/12: PH posta o teaser das promoções de Natal; ofertas na semana que vem
+
+PH tem um post pronto ("as promoções de Natal já estão pra chegar na BodySkin") e posta na sexta. As peças de oferta começam na semana de 21/12, e a peça 07 (R$ 89,90 por sessão) vai pra lá. ⚠️ A oferta escrita pela cliente vale até 24/12 (PADROES §13), então a janela de venda é curta.
+
 ## 2026-12-16 — Sex 18/12 é a peça 07 do planejamento (preço por sessão); prova social vira reserva
 
 PH pediu a sexta adiantada. O slot de 18/12 na tabela v2 de 02/12 é "Quanto sai cada sessão de laser" (R$ 89,90, arte `apresentacoes/2026-12-planejamento/artes/07.jpg`). A prova social com avaliações, que estava no slot da direção v1, foi escrita e virou [reserva](conteudo/posts/2026-12-reserva-o-que-falaram-da-bodyskin-natal.md), porque precisa do ok por escrito da Cintia pro uso das avaliações (PADROES §2).
