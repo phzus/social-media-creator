@@ -4,6 +4,10 @@ Log datado do trabalho feito pro Bazar Ribeiro. Topo = mais recente. Entrada por
 
 ---
 
+## 2026-12-16 — Sex 18/12: encarte de extensão pro pisca-pisca
+
+PH pediu um post de sexta, por exceção (de manhã, a Bazar estava fora da sexta). [Encarte "Tomada longe da árvore?"](conteudo/posts/2026-12-18-tomada-longe-da-arvore.md): extensões de 3 saídas de 3 m (R$ 18,90), 5 m (R$ 27,90) e 10 m (R$ 55,90), e o filtro de linha PW de 4 tomadas (R$ 29,90), da curva ABC e nunca postados. Sem promessa de segurança e sem uso externo. 🟡 Junior confirma preço e estoque por loja (tabela de outubro).
+
 ## 2026-12-07 — Seg 07/12: torneira com filtro no calor (WD-40)
 
 Post de segunda do planejamento (linha do calor + 1 WD-40 por semana, §8). [Torneira de cozinha giratória com filtro Maruja, R$ 49,90](conteudo/posts/2026-12-07-nesse-calor-a-agua-sai-da-pia-o-dia-todo.md): 14º da curva ABC, 14 unidades todas a R$ 49,90. Sem claim sobre o que o filtro retém. 🟡 Junior confirma preço e estoque por loja.
