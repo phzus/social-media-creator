@@ -100,7 +100,9 @@ Prazo de preço da Dijana e da Maicom era qua 16, 15h. Sem WhatsApp, PH não sab
 | Veterinária Regional | [Pintinhas roxas ou sangue pelo nariz: exame de sangue e Hematologia](../clients/veterinaria-regional/conteudo/posts/2026-12-18-hematologia-pintinhas-roxas-plaqueta.md) | ✍️ v1.1 | 🔴 equipe aprova (rota Hematologia × clínico) |
 | WT | Cria cavalos em Araruama e região? (peça 07, `artes/07.jpg`) | 🎨 protótipo | 🔒 marcas de ração de cavalo e foto (OQ #2), PH pediu ao cliente em 16/12 |
 
-Sem post na sexta (PH, 16/12): Bazar, Casas Rio Bahia, Império, Lagos Padrão. Veneza, VR e ROP postam na sexta.
+Bazar (pedido de PH à tarde, exceção): [Tomada longe da árvore?](../clients/bazar-ribeiro/conteudo/posts/2026-12-18-tomada-longe-da-arvore.md), encarte de extensão e filtro de linha · ✍️ v1.1 validada · Junior confirma preço/estoque por loja.
+
+Sem post na sexta (PH, 16/12): Casas Rio Bahia, Império, Lagos Padrão. Veneza, VR e ROP postam na sexta.
 
 ### Segunda 07/12 · lote do planejamento (validado 07/12)
 

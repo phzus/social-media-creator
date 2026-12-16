@@ -4,6 +4,11 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-16 (6) — Atlas com trilha e narração · Bazar na sexta
+
+- **Atlas 18/12:** trilha original composta por código (`trilha.py`, sem direito autoral) e uma versão com narração (voz provisória do Mac, a música abaixa sob a voz). Melhor seria a voz gravada por alguém da Atlas ou PH.
+- **Bazar 18/12** (exceção pedida por PH): [encarte de extensão e filtro de linha pro pisca-pisca](clients/bazar-ribeiro/conteudo/posts/2026-12-18-tomada-longe-da-arvore.md), validado.
+
 ## 2026-12-16 (5) — Maicom: encarte dos pisos 60x120 pra hoje
 
 O cliente mandou 5 pisos 60x120 em promoção, e o [encarte](clients/maicom-minerais-unamar/conteudo/posts/2026-12-16-encarte-pisos-60x120-promocao.md) sai hoje no lugar do vídeo de quarta. Tem versão com e sem preço. Validado: a legenda não promete atendimento que a loja não confirmou. Falta o preço por m², a condição de pagamento e a foto das placas.
