@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-16 (5) — Maicom: encarte dos pisos 60x120 pra hoje
+
+O cliente mandou 5 pisos 60x120 em promoção, e o [encarte](clients/maicom-minerais-unamar/conteudo/posts/2026-12-16-encarte-pisos-60x120-promocao.md) sai hoje no lugar do vídeo de quarta. Tem versão com e sem preço. Validado: a legenda não promete atendimento que a loja não confirmou. Falta o preço por m², a condição de pagamento e a foto das placas.
+
 ## 2026-12-16 (4) — Bruno das Tintas: WhatsApp cancelado, post de aviso
 
 A loja pediu um aviso no Instagram: o WhatsApp foi cancelado e o atendimento passou pra dois números pessoais, (22) 99233-3308 e (21) 98632-7885. Saiu um [post de aviso](clients/bruno-das-tintas/conteudo/posts/2026-12-16-aviso-whatsapp-fora-do-ar.md) para o feed e o story, publicado na hora e fixado. A legenda de sex 18/12 passou a usar os números provisórios, e PADROES §8, OQ e referência foram atualizados. Ficam com PH: bio, botão do site (o pedido cai no WhatsApp) e o destino dos anúncios.

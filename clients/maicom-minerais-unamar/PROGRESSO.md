@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Maicom. Topo = mais recente. Entrada por bloco 
 
 ---
 
+## 2026-12-16 — Qua 16/12: encarte dos 5 pisos 60x120 em promoção
+
+O cliente pediu em 15/12 uma arte com 5 pisos 60x120 em promoção, estoque que ele quer girar ([registro](referencias/2026-12-15-pisos-60x120-promocao.md)). PH quis postar hoje, então o [encarte](conteudo/posts/2026-12-16-encarte-pisos-60x120-promocao.md) entrou no lugar do vídeo "Você de Unamar que vai receber a família", que fica pra próxima quarta ou reserva. A peça sai com e sem preço (o preço por m² ainda não veio), com "enquanto durar o estoque" e CTA de metragem no WhatsApp, diferente da sexta 18. v1.1 depois do validador: saíram as promessas de calcular caixas e de passar o preço pelo WhatsApp.
+
 ## 2026-12-14 — Seg 14/12 "Dia do Pedreiro": copy de PH (v1.2) + imagem de referência
 PH mandou a copy dele (headline "DOMINGO, 13 DE DEZEMBRO, FOI DIA DO PEDREIRO!", chamada sobre casas prontas pro Natal, legenda nova) e pediu a imagem de referência. Copy registrada no [post](conteudo/posts/2026-12-14-dia-do-pedreiro.md); endereço e WhatsApp conferidos com o context.md.
 Protótipo em [apresentacoes/2026-12-14-dia-do-pedreiro/referencia.jpg](apresentacoes/2026-12-14-dia-do-pedreiro/referencia.jpg) (HTML + Playwright): mascote grande à direita segurando placa Avelã 60×1,20, faixa vermelha com a data em destaque, rodapé com endereço e WhatsApp.
