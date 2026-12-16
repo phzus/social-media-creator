@@ -106,6 +106,7 @@ Nunca escrever horário, endereço, preço ou condição "que soa plausível". O
 | Variedade | +1.000 modelos de piso | Bio |
 | Nome | **Maicom** Minerais (com **M**) — nunca "Maicon" | Razão social + @ · confirmado PH 2026-07-23 |
 | Preço de piso (setembro/2026) | **a partir de R$ 19,99/m²** · 70x70 e 72,5x72,5 = **R$ 27/m²** · 88x88 polido = **R$ 39,99/m²** — os dois últimos **no dinheiro ou Pix** | PH, 2026-09-01 |
+| Preço piso 60x120 (5 modelos em promoção, dez/2026) | **R$ 30,00/m² no dinheiro ou Pix · R$ 35,00/m² no cartão**, enquanto durar o estoque | Cliente via PH, 16/12/2026 ([registro](referencias/2026-12-15-pisos-60x120-promocao.md)) |
 | ~~Preço de piso (agosto/2026)~~ | ~~a partir de R$ 22,99/m²~~ — substituído | Roteiros PH, 2026-07-23 |
 | Brinde (4 m² = AC-1 + rejunte) | **Encerrado em 31/08/2026.** Continuidade não confirmada — **não citar em peça de setembro** | PH, 2026-07-23 · encerramento 2026-08-31 |
 | Aniversário da loja | 23/08 (a loja; o CNPJ é de 08/07/2025 — vale a data do cliente) | PH, 2026-07-23 |
