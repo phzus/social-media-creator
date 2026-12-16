@@ -1,7 +1,7 @@
 # Post — Encarte "Tomada longe da árvore?"
 
 **Cliente:** bazar-ribeiro · **Data:** sexta 18/12/2026 · **Plataforma:** Instagram, Maricá e Saquarema, rodapé por loja · **Formato:** estático 4:5, encarte tradicional · **Funil:** BOFU
-**Pedido de PH (16/12):** "o que você tem pra eu postar na sexta pra Bazar Ribeiro?" (exceção: de manhã a Bazar estava fora da sexta)
+**Pedido de PH (16/12):** "o que você tem pra eu postar na sexta pra Bazar Ribeiro?" (a Bazar posta na sexta; o "sem sexta" da manhã foi dedução minha, não fala de PH)
 **Status:** v1.1, validada 16/12 (headline sem o "nunca" que invertia a pergunta; sem varanda/portão, porque a extensão não indica uso externo; CTA com "extensão")
 
 ## Por que essa peça
@@ -55,6 +55,36 @@
 - Toque de Natal: um fio de pisca-pisca aceso passando por trás dos produtos, ligando um no outro até a tomada. Sem Noel, sem árvore grande cobrindo os produtos.
 - As extensões da tabela são de 2 pinos (as de 3 m, 5 m e 10 m). Usar o recorte da extensão branca ou preta de 3 saídas.
 - 🚫 "De/por", "% off", selo "POR TEMPO LIMITADO", qualquer promessa de "proteção" no filtro de linha.
+
+## Mensagem pronta pro designer
+
+> Oi! Arte pra **sexta (18/12)** da **Bazar Ribeiro**, nos dois perfis (Maricá e Saquarema): encarte de extensão pro pisca-pisca de Natal.
+>
+> **Formato:** feed 1080×1350, encarte da casa (azul-royal, raios amarelos, mascote).
+>
+> **Texto:**
+> PRO PISCA-PISCA DO NATAL (pequeno, em cima)
+> TOMADA LONGE DA ÁRVORE?
+> NO BAZAR RIBEIRO TEM EXTENSÃO A PARTIR DE R$ 18,90!
+>
+> 4 produtos, cada um com o preço:
+> Extensão 3 saídas, 3 m · R$ 18,90
+> Extensão 3 saídas, 5 m · R$ 27,90
+> Filtro de linha PW, 4 tomadas · R$ 29,90
+> Extensão 3 saídas, 10 m · R$ 55,90
+>
+> PASSA NA LOJA E LEVA A SUA EXTENSÃO!
+> Letra miúda: Consulte condições e disponibilidade na loja.
+> Rodapé: Maricá: Rua Pereira Neves, 310, Centro · (21) 2637-2498 / Saquarema: Rua Professor Francisco Fonseca, 401, Bacaxá · (22) 98831-6090
+>
+> **Como montar:**
+> • Produtos em recorte real (extensão branca ou preta de 3 saídas, 2 pinos; filtro de linha PW slim preto), e o preço é o maior elemento de cada um
+> • Toque de Natal: um fio de pisca-pisca aceso passando por trás dos produtos, ligando um no outro até uma tomada
+> • Sem Noel e sem árvore grande cobrindo os produtos
+>
+> **Não usar:** selo "POR TEMPO LIMITADO" (é preço normal, não promoção), "de/por", "% off", nem "proteção" no filtro de linha.
+>
+> Os preços ainda vão ser confirmados com a loja. Se algum mudar, eu te aviso antes de fechar.
 
 ## Pendências
 
