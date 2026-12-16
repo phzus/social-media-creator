@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Celmapel. Topo = mais recente. Entrada por bloc
 
 ---
 
+## 2026-12-16 (2) — "O 2027 chegou mais cedo na Celmapel" (velas de número)
+
+[Post](conteudo/posts/2026-12-18-o-2027-chegou-mais-cedo-velas.md) a pedido de PH: velas de número 2, 0, 2 e 7 nas versões dourada e prateada, sem preço. Sugestão: sai na sexta 18/12 e o post dos balões vai pra seg 21/12 (o encarte de confeitaria depende de preço do Max); PH decide. Fato novo registrado na OQ #45. 🟡 foto real das velas.
+
 ## 2026-12-16 — Sex 18/12: "A festa da virada começa pelos balões da Celmapel" (sem preço)
 
 [Post](conteudo/posts/2026-12-18-a-festa-da-virada-comeca-na-celmapel.md) no lugar do encarte "Quanto custa a decoração da virada", porque os preços do Max não chegaram. Só produtos confirmados (balões, artigos de festa, descartáveis, velas). v1.2 depois do validador.

@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-16 (8) — Celmapel: post das velas 2027
+
+[Post](clients/celmapel-festas/conteudo/posts/2026-12-18-o-2027-chegou-mais-cedo-velas.md) das velas de número 2027 (dourada e prateada), sem preço, com mensagem pronta pro designer. Sugerido pra sexta 18/12, com o post dos balões indo pra seg 21/12.
+
 ## 2026-12-16 (7) — Kit da sexta 18/12 pra 9 clientes
 
 [Kit](docs/2026-12-18-kit-sexta.md) com a mensagem pronta pro designer e a legenda de BodySkin, Contele, Max, Mestre, MR, ROP, Veneza, VR e WT. Mudou no caminho:

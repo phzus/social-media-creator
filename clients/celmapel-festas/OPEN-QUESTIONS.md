@@ -100,7 +100,7 @@ Log completo. O que vale ocupar a reunião está curado em [reuniao-mensal/PAUTA
 44. 🔴 **Black Friday:** vai ter, e qual o período? **Até 30/10**, porque o anúncio sai na terça 03/11 (v3.1; Finados sem post). Produtos, preço cheio e preço de BF **até 10/11** ([PADROES §1](PADROES.md)).
 44a. 🟡 **Lista VIP da BF no WhatsApp:** o Max topa? A Lone escreve a mensagem.
 44b. 🟡 **"Quanto custa":** lista de produtos + preço de cada, uma semana antes de cada sexta (06/11, 13/11, 04/12, 18/12).
-45. 🔴 **O que a loja tem de Natal e Réveillon:** decoração, mesa, embalagem de panetone (caixa, cartucho, lata), balão número 2027, itens de "Natal praiano". Trava as sextas de venda e os tours.
+45. 🔴 **O que a loja tem de Natal e Réveillon:** decoração, mesa, embalagem de panetone (caixa, cartucho, lata), balão número 2027, itens de "Natal praiano". Trava as sextas de venda e os tours. *16/12 (PH): ✅ a loja tem **velas de número 2, 0, 2 e 7 em dourado e prateado** ([post](conteudo/posts/2026-12-18-o-2027-chegou-mais-cedo-velas.md)). Balão número 2027 segue sem confirmação.*
 46. 🟡 **Horário de feriado:** 02/11, 20/11, 24 e 25/12, 31/12 e 01/01 (estende o #35).
 47. 🟡 **Personalização faz painel ou balão de Natal e Réveillon?** (estende o #30). *Motivação interna em [referencias/](referencias/2026-10-26-concorrencia-e-tendencias-nov-dez.md). Não citar a origem com o cliente ([PADROES §13](PADROES.md)).*
 48. 🟢 **Festival de Fatias de Natal** em dezembro (estende o #31).
