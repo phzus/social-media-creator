@@ -1,6 +1,6 @@
 # Post de feed: avaliações de clientes + Natal Body dos Sonhos (prova social + oferta)
 
-> ✅ **PEÇA DE SEXTA 18/12 (PH, 16/12: "vai ser melhor do que eu havia pensado").** Substitui o teaser. Só sobe com o **ok por escrito da Cintia** pro uso das avaliações (PADROES §2). **Plano B, se o ok não vier até sexta:** o teaser do [kit da sexta](../../../../docs/2026-12-18-kit-sexta.md).
+> ✅ **PEÇA DE SEXTA 18/12 (PH, 16/12: "vai ser melhor do que eu havia pensado").** Substitui o teaser. Só sobe com o **ok por escrito da Cintia** pro uso das avaliações (PADROES §2). **Plano B, se o ok não vier até sexta:** a peça 07, "Quanto sai cada sessão" (R$ 89,90, `apresentacoes/2026-12-planejamento/artes/07.jpg`). O teaser foi descartado: a promoção vale desde 02/12, não começa em 21/12.
 
 **Cliente:** bodyskin-araruama · **Data:** sexta 18/12/2026 · **Plataforma:** Instagram, feed 4:5 · **Formato:** estático único, grade 2×2 de avaliações · **Pilar:** prova social · **Funil:** MOFU → BOFU
 **Pedido:** PH, 16/12: posts de sexta 18 adiantados. Escrita pro slot "18 · Prova social" da direção v1, mas a tabela v2 de 02/12 pôs o preço por sessão no 18 (vale a tabela).
