@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Araruama Tintas. Topo = mais recente. Entrada p
 
 ---
 
+## 2026-12-16 (2) — Brief de design do S7 com mais elementos de Natal
+
+PH achou que a arte gerada do S7 tinha pouco Natal e vai mandar pro designer. [Brief](conteudo/posts/2026-12-18-brief-design-lata-enfeite-natal.md) com a mesma composição e o mesmo texto, mais: galho real e cheio, bolas de árvore e pisca-pisca nas cores do catavento, laço rosa e etiqueta "Para: sua casa" na alça da lata e brilho leve. Sem Noel (Maicom e Casa das Telhas), sem guirlanda ou sala com árvore (Bruno), sem IA e sem marca de fabricante. Tem mensagem pronta pro designer.
+
 ## 2026-12-16 — Sex 18/12 vira o S7 (a "parede de fora" já tinha ido ao ar)
 
 PH avisou que a peça de 18/12 (parede de fora desbotando no sol) já foi publicada. No lugar dela sai o [S7](conteudo/posts/2026-12-banco-substitutos.md) "Seu maior presente é uma casa pintada!", com a arte de 10/12 e dentro da janela de compra. Pra não colidir, a Bruno trocou a headline do mesmo dia (tirou "casa pintada"). O Wanderson confere.

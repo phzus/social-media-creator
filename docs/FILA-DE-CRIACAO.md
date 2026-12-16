@@ -80,7 +80,7 @@ Prazo de preço da Dijana e da Maicom era qua 16, 15h. Sem WhatsApp, PH não sab
 
 | Cliente | Peça | Status | Falta |
 |---|---|---|---|
-| Araruama Tintas | ~~Parede de fora desbotando no sol~~ (já foi ao ar, PH 16/12) → **S7 "Seu maior presente é uma casa pintada!"** ([banco](../clients/araruama-tintas/conteudo/posts/2026-12-banco-substitutos.md), arte em `conteudo/artes/S7-lata-enfeite-de-natal/`) | 🎨 | Wanderson confere |
+| Araruama Tintas | ~~Parede de fora desbotando no sol~~ (já foi ao ar, PH 16/12) → **S7 "Seu maior presente é uma casa pintada!"** ([banco](../clients/araruama-tintas/conteudo/posts/2026-12-banco-substitutos.md), [brief pro designer](../clients/araruama-tintas/conteudo/posts/2026-12-18-brief-design-lata-enfeite-natal.md) com mais Natal) | ✍️ designer até 17/12 | Wanderson confere |
 | Atlas | O carro quebrou na estrada. E agora? → **motion de 19 s** feito aqui (PH 16/12): [`apresentacoes/2026-12-18-motion/`](../clients/atlas-corretora/apresentacoes/2026-12-18-motion/LEIA.md), cópia na Downloads | 🎨 | Trilha no Instagram · arte 04 fica de reserva |
 | BodySkin | **Post pronto de PH: "as promoções de Natal já estão pra chegar na BodySkin"** (PH 16/12). As ofertas começam na semana de 21/12. A peça 07 (R$ 89,90 por sessão) fica pra lá | ✅ PH | ⚠️ A oferta da cliente vai até 24/12 |
 | Bruno das Tintas | [Portão, porta e muro: dá tempo de pintar em 19 e 20/12](../clients/bruno-das-tintas/conteudo/posts/2026-12-18-a-frente-da-casa-pintada-pro-natal.md) (headline trocada por causa do S7 da Araruama) | ✍️ v1.2 | Arte (designer hoje, 1 dia útil) |
