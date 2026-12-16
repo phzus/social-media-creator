@@ -1,7 +1,16 @@
 # Atlas · sex 18/12/2026 · "O carro quebrou na estrada. E agora?" (motion)
 
 **Pedido:** PH, 16/12: a peça de 18/12 sai em vídeo, feito aqui. A arte única (`../2026-12-planejamento/artes/04.jpg`) fica de reserva.
-**Arquivo:** `2026-12-18-atlas-carro-quebrou-na-estrada.mp4`, 1080×1920, 30 fps, 19 s, sem som (a trilha entra no Instagram). Capa: `capa-reels.jpg`.
+**Arquivos:**
+- `2026-12-18-atlas-carro-quebrou-na-estrada-com-trilha.mp4`: 1080×1920, 30 fps, 19 s, com trilha original (PH, 16/12). É o que vai pro ar.
+- `2026-12-18-atlas-carro-quebrou-na-estrada.mp4`: o mesmo vídeo sem som, caso PH prefira pôr música da biblioteca do Instagram.
+- Capa: `capa-reels.jpg`.
+
+**Trilha:** composta aqui por código (`trilha.py`), sem música de terceiros, então não tem risco de direitos autorais. Na parte das telas 1 a 3, a trilha fica em ré menor, tensa, com o clique do pisca-alerta no mesmo ritmo do âmbar da tela 1. Na tela 4 ("A Atlas confere a sua apólice com você") ela resolve em ré maior, com arpejo e bumbo leve, e termina com fade. O volume final é -14 LUFS.
+
+Pra gerar de novo: `uv run --offline --no-project --with numpy python trilha.py` (sai `trilha.wav`), e depois o ffmpeg junta com o vídeo: `-filter_complex "[1:a]loudnorm=I=-15:TP=-1.5:LRA=7[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -shortest`.
+
+Se for usar música do Instagram em vez desta, suba a versão sem som. Conta comercial só tem acesso a música com licença comercial, e música em alta da biblioteca comum pode ser silenciada.
 
 ## Telas (texto aprovado por PH em 09/12)
 1. 0–4 s · O carro quebrou / na estrada. / *E agora?* (estrada à noite, 3 pulsos âmbar de pisca-alerta)
