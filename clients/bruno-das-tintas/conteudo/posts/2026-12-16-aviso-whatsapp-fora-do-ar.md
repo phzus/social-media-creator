@@ -58,6 +58,32 @@ Mesma arte, recomposta em 9:16, com os números longe das bordas de cima e de ba
 - Ícone do WhatsApp ao lado de cada número pode entrar (é o ícone oficial, não decoração). Nada de emoji.
 - **Proibido:** número antigo riscado, QR code, foto de celular, mockup.
 
+## Mensagem pronta pro designer
+
+> Oi! Arte urgente pra hoje (16/12) da Bruno das Tintas: o WhatsApp da loja saiu do ar e a gente precisa avisar os clientes dos números novos.
+>
+> **Formatos:** feed 1080×1350 e story 1080×1920 (mesma arte, recomposta).
+>
+> **Texto da arte (exatamente assim):**
+> AVISO
+> NOSSO WHATSAPP SAIU DO AR.
+> Pra fazer pedido, orçamento ou tirar dúvida, chama num destes números:
+> (22) 99233-3308
+> (21) 98632-7885
+> SALVA OS NÚMEROS E CHAMA A GENTE!
+>
+> **Como montar:**
+> • Fundo azul-marinho da marca, liso, sem foto
+> • Os dois números são o MAIOR elemento da arte, maiores que o título, em branco, bold condensada, legíveis no celular sem zoom
+> • "AVISO" pequeno, em amarelo, em cima do título
+> • Pode usar o ícone oficial do WhatsApp do lado de cada número
+> • Rodapé de sempre: logo + Araruama · Iguaba Grande + @, sem número de WhatsApp no rodapé
+> • No story, deixa os números longe do topo e do pé da tela (vou colocar sticker de link por cima)
+>
+> **Não usar:** número antigo riscado, QR code, foto ou mockup de celular, emoji.
+>
+> Confere os números dígito por dígito antes de mandar, por favor!
+
 ## Junto com o post (não é arte, mas resolve o problema)
 
 1. **Bio do Instagram:** escrever os dois números na bio. O botão/link de WhatsApp só leva um: PH ou a loja escolhe qual (a loja não disse qual número é de qual loja).
