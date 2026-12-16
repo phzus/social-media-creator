@@ -1,8 +1,8 @@
 # Post de feed: avaliações de clientes + Natal Body dos Sonhos (prova social + oferta)
 
-> 🔒 **RESERVA, NÃO É A PEÇA DE 18/12.** O 18/12 é a peça 07 do [planejamento v2](../../apresentacoes/2026-12-planejamento/pecas.mjs), "Quanto sai cada sessão de laser" (R$ 89,90), já com arte (`artes/07.jpg`). Esta só sobe com o **ok por escrito da Cintia** pro uso das avaliações (PADROES §2), em data que PH escolher até 24/12.
+> ✅ **PEÇA DE SEXTA 18/12 (PH, 16/12: "vai ser melhor do que eu havia pensado").** Substitui o teaser. Só sobe com o **ok por escrito da Cintia** pro uso das avaliações (PADROES §2). **Plano B, se o ok não vier até sexta:** o teaser do [kit da sexta](../../../../docs/2026-12-18-kit-sexta.md).
 
-**Cliente:** bodyskin-araruama · **Data:** reserva (até 24/12/2026) · **Plataforma:** Instagram, feed 4:5 · **Formato:** estático único, grade 2×2 de avaliações · **Pilar:** prova social · **Funil:** MOFU → BOFU
+**Cliente:** bodyskin-araruama · **Data:** sexta 18/12/2026 · **Plataforma:** Instagram, feed 4:5 · **Formato:** estático único, grade 2×2 de avaliações · **Pilar:** prova social · **Funil:** MOFU → BOFU
 **Pedido:** PH, 16/12: posts de sexta 18 adiantados. Escrita pro slot "18 · Prova social" da direção v1, mas a tabela v2 de 02/12 pôs o preço por sessão no 18 (vale a tabela).
 **Base:** a peça de avaliações de [23/11](2026-11-23-avaliacoes-de-clientes.md), que **não foi ao ar** (ficou sem arte). A copy volta com a faixa da oferta trocada pelo Natal Body dos Sonhos. Mesmas regras de escolha das avaliações.
 **Status:** v1.1 (validador 16/12)
@@ -80,6 +80,34 @@ Valem as regras da [peça de 23/11](2026-11-23-avaliacoes-de-clientes.md#como-es
 - Hierarquia: headline > nota do Google > avaliações > faixa da oferta > CTA. **Estrelas desenhadas**, não o emoji ⭐.
 
 **Texto alternativo:** Nota 4,8 no Google e dois trechos de avaliações de clientes da depilação a laser da BodySkin Araruama, com a faixa "Natal Body dos Sonhos: R$ 899 por área, 10 sessões, mais 2 áreas pequenas de presente, até 24/12".
+
+## Mensagem pronta pro designer
+
+> Oi! Arte pra **sexta (18/12)** da **BodySkin**: prova social com as avaliações do Google + a oferta de Natal.
+>
+> **Formato:** feed 1080×1350.
+>
+> **Texto:**
+> Antes de marcar laser, você procura o que os outros falaram.
+> Tá aqui o que falaram da BodySkin.
+> Trechos do que clientes de depilação a laser escreveram sobre a BodySkin Araruama.
+>
+> Bloco grande: ★★★★★ 4,8 no Google · 259 avaliações
+>
+> Card 1: ★★★★★ "Atendimento excelente, as meninas, tanto a atendendo quanto quem aplica o laser são super simpáticas, a clínica está sempre bem limpinha e organizada. Indico muito!" — Jheniffer C.
+> Card 2: ★★★★★ "As meninas são incríveis!! (...) faço o corpo todo e super recomendo!" — Letícia C.
+>
+> Faixa da oferta: NATAL BODY DOS SONHOS · R$ 899 por área, 10 sessões · + 2 áreas pequenas de presente · ATÉ 24/12
+> CTA: A avaliação da sua pele é gratuita. Marca pelo link do perfil.
+> Rodapé pequeno: Valor por área. Consulte as áreas pequenas participantes. Sujeito a avaliação profissional. · Avaliações publicadas no Google.
+>
+> **Como montar:**
+> • Identidade padrão da BodySkin (preto, turquesa e laranja) na arte toda; a fita dourada "Natal Body dos Sonhos" só na faixa da oferta, com o "ATÉ 24/12" em vermelho #B3202E
+> • A nota 4,8 é o maior elemento depois da headline; estrelas desenhadas, não emoji
+> • Os 2 cards lado a lado, citação grande e nome pequeno embaixo, sem foto de perfil
+> • Antes de fechar, confere no Google se a nota e o total de avaliações mudaram
+>
+> **Não usar:** parcela, "de/por", % OFF, "últimos dias", neon, dourado 3D, brilho.
 
 ## Travas
 

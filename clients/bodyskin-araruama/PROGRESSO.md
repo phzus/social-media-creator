@@ -5,9 +5,13 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 ---
 
 
+## 2026-12-16 — Sex 18/12: o post das avaliações vira a peça do dia
+
+PH escolheu a [prova social com as avaliações do Google + Natal Body dos Sonhos](conteudo/posts/2026-12-18-o-que-falaram-da-bodyskin-natal.md) pra sexta, no lugar do teaser. Trava: ok por escrito da Cintia. Plano B: o teaser.
+
 ## 2026-12-16 — Avaliações do Google pro post de prova social (reserva)
 
-PH não achou os prints de 18/11. Puxei as avaliações públicas do Google ([coleta](referencias/2026-12-16-avaliacoes-google.md)): nota 4,8 com 259 avaliações, mas sem login só aparecem 5, e só 2 falam de laser. A [peça de reserva](conteudo/posts/2026-12-reserva-o-que-falaram-da-bodyskin-natal.md) trocou a grade 2×2 por nota do Google em destaque + 2 avaliações recortadas (sem resultado, preço nem nome de profissional). Segue travada no ok por escrito da Cintia.
+PH não achou os prints de 18/11. Puxei as avaliações públicas do Google ([coleta](referencias/2026-12-16-avaliacoes-google.md)): nota 4,8 com 259 avaliações, mas sem login só aparecem 5, e só 2 falam de laser. A [peça de reserva](conteudo/posts/2026-12-18-o-que-falaram-da-bodyskin-natal.md) trocou a grade 2×2 por nota do Google em destaque + 2 avaliações recortadas (sem resultado, preço nem nome de profissional). Segue travada no ok por escrito da Cintia.
 
 ## 2026-12-16 — Sex 18/12: PH posta o teaser das promoções de Natal; ofertas na semana que vem
 
@@ -15,7 +19,7 @@ PH tem um post pronto ("as promoções de Natal já estão pra chegar na BodySki
 
 ## 2026-12-16 — Sex 18/12 é a peça 07 do planejamento (preço por sessão); prova social vira reserva
 
-PH pediu a sexta adiantada. O slot de 18/12 na tabela v2 de 02/12 é "Quanto sai cada sessão de laser" (R$ 89,90, arte `apresentacoes/2026-12-planejamento/artes/07.jpg`). A prova social com avaliações, que estava no slot da direção v1, foi escrita e virou [reserva](conteudo/posts/2026-12-reserva-o-que-falaram-da-bodyskin-natal.md), porque precisa do ok por escrito da Cintia pro uso das avaliações (PADROES §2).
+PH pediu a sexta adiantada. O slot de 18/12 na tabela v2 de 02/12 é "Quanto sai cada sessão de laser" (R$ 89,90, arte `apresentacoes/2026-12-planejamento/artes/07.jpg`). A prova social com avaliações, que estava no slot da direção v1, foi escrita e virou [reserva](conteudo/posts/2026-12-18-o-que-falaram-da-bodyskin-natal.md), porque precisa do ok por escrito da Cintia pro uso das avaliações (PADROES §2).
 
 ## 2026-12-07 — Segunda 07/12: revelação do Natal Body dos Sonhos (laser)
 
