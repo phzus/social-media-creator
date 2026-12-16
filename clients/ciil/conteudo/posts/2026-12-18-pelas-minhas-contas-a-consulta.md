@@ -78,7 +78,7 @@ Linha pequena no canto: *arrasta →*
 
 ## Pendências
 
-- 🟡 **RT confere** e responde se a peça de consulta leva nome + CRM do diretor técnico.
+- 🟡 **RT confere** e responde se a peça de consulta leva nome + CRM do diretor técnico. Pedido no grupo por PH em 16/12. A arte já reserva a linha "Diretor técnico: Dr(a). [nome] · CRM-RJ [número]" no rodapé do slide 3.
 - 🟡 Horário de fim de ano das unidades (a legenda não promete atendimento entre 24/12 e 01/01).
 
 ## Histórico

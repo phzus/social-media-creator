@@ -65,7 +65,7 @@ Fonte: [pedido da equipe de SG](referencias/2026-10-26-pedido-divulgacao-consult
 - 🟡 **Quais especialidades atendem em cada unidade?** O Doctoralia não separa.
 - 🟡 **Nutrologia e clínico geral estão atendendo?** Aparecem no Doctoralia, não estão na lista da dona (26/08). Se sim, entram na arte.
 - 🟡 **Pode pôr o link do Doctoralia na bio dos dois perfis?** Resolve o CTA do feed.
-- 🟡 **RT: peça de consulta precisa do nome + CRM do diretor técnico?** É publicidade de estabelecimento médico. Vale pras peças anteriores também.
+- 🟡 **RT: peça de consulta precisa do nome + CRM do diretor técnico?** É publicidade de estabelecimento médico. Vale pras peças anteriores também. **16/12:** PH pediu no grupo o nome completo e o CRM do diretor técnico, pro rodapé do slide 3 do carrossel de 18/12 (regra do CFM, res. 2.336/2023). Enquanto não chega, a arte leva a linha com texto provisório.
 
 ## 🔴 Nova (2026-10-15) — análise do Instagram: copy trocada no ar e fila do RT desatualizada
 
