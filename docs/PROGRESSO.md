@@ -4,6 +4,16 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-16 (2) — Sexta 18/12: mais 6 peças (Casa das Telhas, Celmapel, CIIL, ROP, Veneza, VR)
+
+PH confirmou que Veneza, VR e ROP postam na sexta (Bazar, CRB, Império e Lagos não), pediu o carrossel de suspense da CIIL pra 18/12 e deixou comigo a decisão sobre os encartes sem preço.
+- **Casa das Telhas** "Telha e ripa pro telhado do fim de ano" e **Celmapel** "A festa da virada começa pelos balões": versões sem preço no lugar dos encartes. Se o preço chegar até sexta, volta o encarte.
+- **CIIL:** carrossel "Pelas minhas contas…": a revelação é a consulta (Dermatologia, Reumatologia, Pediatria) escrita na agenda de dezembro.
+- **ROP:** "Caminhão parado não fatura. A ROP troca.", B2B. 🔴 Espera foto real de caminhão.
+- **Veneza:** sofá baú a partir de R$ 1.800 (reunião 04/12), sem Natal nem prazo, porque o baú entrega em janeiro.
+- **VR:** Hematologia (pintinhas roxas ou sangue pelo nariz), com linha de urgência. 🔴 A equipe aprova.
+- validador-copy no lote: 5 bloqueantes, todos corrigidos (prazo implícito na Casa das Telhas, placeholders na ROP, urgência na VR, convênio sem ressalva na CIIL). Além disso, 6 das 13 headlines abriam em pergunta, e Casa das Telhas e Celmapel saíram do molde.
+
 ## 2026-12-16 — Sexta 18/12: levantamento da carteira + Bruno escrita (PH sem WhatsApp)
 
 PH está sem WhatsApp e pediu a sexta 18/12 adiantada, com a lista de clientes em ordem alfabética. O levantamento saiu dos planejamentos de dezembro; o quadro completo está na [fila](FILA-DE-CRIACAO.md#sexta-1812--levantamento-de-1612-ph-sem-whatsapp).

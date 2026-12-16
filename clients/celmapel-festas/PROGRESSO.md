@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Celmapel. Topo = mais recente. Entrada por bloc
 
 ---
 
+## 2026-12-16 — Sex 18/12: "A festa da virada começa pelos balões da Celmapel" (sem preço)
+
+[Post](conteudo/posts/2026-12-18-a-festa-da-virada-comeca-na-celmapel.md) no lugar do encarte "Quanto custa a decoração da virada", porque os preços do Max não chegaram. Só produtos confirmados (balões, artigos de festa, descartáveis, velas). v1.2 depois do validador.
+
 ## 2026-12-07 — Seg 07/12: Você que é confeiteira, a lista das encomendas de Natal tá aqui! (v1)
 
 [Post](conteudo/posts/2026-12-07-confeiteira-a-lista-das-encomendas-de-natal.md) do plano bimestral (semana "Natal de quem vende", ⓔ). É estático, fora da série ENCARTE, porque na v3.2 o 07/12 voltou a ser estático e o encarte da semana é o de sex 11/12. Duas listas sem preço, "No doce" e "Na entrega", com CTA de visita e legenda no molde do §17. 🔴 OQ #45 (embalagem de panetone) · 🟡 endereço sem confirmação do Max, hashtags oficiais (OQ #62), foto da gôndola (Joyce). Validador pendente.

@@ -4,6 +4,10 @@ Log datado do trabalho feito pra CIIL. Topo = mais recente. Entrada por bloco de
 
 ---
 
+## 2026-12-16 — Sex 18/12: carrossel de suspense "Pelas minhas contas…"
+
+[Carrossel](conteudo/posts/2026-12-18-pelas-minhas-contas-a-consulta.md) pedido por PH em 30/11 e confirmado em 16/12. 3 slides, com a revelação da consulta (Dermatologia, Reumatologia, Pediatria) na agenda de dezembro. v1.1 depois do validador: capa sem "notícia", sem linha de convênios. RT confere.
+
 ## 2026-12-14 — Seg 14/12: "Dá pra aproveitar o verão com lúpus" (rodada 2, a doença no dia a dia)
 
 Pedido de PH ("preciso que faça um post para a Ciil"). Ainda não tem estratégia de dezembro, e a série segue parada na 08 (PAUTA #4). Entrou uma doença das 10 com ângulo novo: o verão e o sol no lúpus. O episódio 04 abriu no cansaço, e o sol era só um dos sintomas. [Peça](conteudo/posts/2026-12-14-lupus-no-verao-o-cuidado-e-com-o-sol.md) v1.1, com os fatos de saúde tirados do PCDT do Lúpus (Conitec) e da cartilha da Reumatologia da UFMG. O validador não achou bloqueante e trouxe 3 ajustes aplicados: o fechamento repetia o "quem define é o médico" de 07/12, "crises/em excesso" ia além da fonte, e a abertura da legenda foi ajustada. 🟡 O RT confere 3 perguntas. Datas de 14 a 20/12 sem ponte com a CIIL.

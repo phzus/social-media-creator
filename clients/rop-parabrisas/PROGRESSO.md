@@ -4,6 +4,10 @@ Log datado, mais recente no topo.
 
 ---
 
+## 2026-12-16 — Sex 18/12: "Caminhão parado não fatura. A ROP troca."
+
+[Post](conteudo/posts/2026-12-18-caminhao-parado-nao-fatura.md) B2B, que é a primeira peça de frota no feed. v1.1 depois do validador: headline com 7 palavras, sem placeholder de telefone (Campos pelo direct). 🔴 Espera foto real de caminhão; o escopo de pesado é OQ #6.
+
 ## 2026-12-14 — Seg 14/12: insulfilm "Volante pelando no sol? Coloca insulfilm na ROP!"
 [Post](conteudo/posts/2026-12-14-volante-pelando-insulfilm.md) v1.1. Serviço real novo no perfil (insulfilm, da lista do site), com o calor como dor. Sem desempenho, Contran, preço, prazo nem móvel (§2). O validador tirou o apoio ("menos sol entrando" seria desempenho), a promessa de explicar película por vidro e o fecho copiado do 30/11. 🔴 Foto real de insulfilm (sem ela, plano B é subir o fixado 1), telefones (OQ #2) e quais lojas aplicam.
 

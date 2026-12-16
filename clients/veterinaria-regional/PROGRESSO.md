@@ -4,6 +4,10 @@ Log datado do trabalho feito pra Veterinária Regional. Topo = mais recente. Ent
 
 ---
 
+## 2026-12-16 — Sex 18/12: Hematologia, "pintinhas roxas ou sangue pelo nariz"
+
+[Post](conteudo/posts/2026-12-18-hematologia-pintinhas-roxas-plaqueta.md) de venda da Hematologia, uma das especialidades sem peça. v1.1 depois do validador: linha de urgência pro sangramento e sem diagnóstico implícito. 🔴 A equipe aprova.
+
 ## 2026-12-14 — Seg 14/12: Mito x Verdade "Focinho quente e seco é sinal de febre"
 [Post](conteudo/posts/2026-12-14-mito-focinho-quente-e-febre.md) v1.1, modelo Benestar. Âncora "Focinho não é termômetro", com o calor como ponte (o focinho seca no dia quente). Fontes: MSD (37,5 a 39,2 °C) via Petz, Bem Paraná e BNews. Pelo validador, a Verdade foi encurtada (orçamento de ~30 palavras) e o CTA e o fecho saíram do molde de 30/11. 🔴 Equipe aprova.
 

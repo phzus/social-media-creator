@@ -5,6 +5,10 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 ---
 
 
+## 2026-12-16 — Sex 18/12: sofá baú "O guarda-roupa não cabe mais nada? Guarda no sofá!"
+
+[Post](conteudo/posts/2026-12-18-sofa-bau-guarda-no-sofa.md) com o sofá baú a partir de R$ 1.800 (reunião 04/12), em 2 m e 3 m, sem Natal nem prazo, porque o baú entrega em janeiro. 🔴 WhatsApp de NI e de Araruama (OQ #23/#44/#58).
+
 ## 2026-12-07 — Artes "chega até o Natal" v2: molde padrão + parcelado do Master
 
 PH: Master R$ 899,99 ou 12x de R$ 85,70 (fecha OQ #75), e as artes seguem o molde normal dos produtos, com o Natal só no selo do prazo. [Artes v2](conteudo/posts/2026-12-05-artes-unitarias-chega-ate-o-natal.md): saíram as headlines de cena (visita, ceia), cada arte é nome + medida/ficha + preço. Master, Athenas e colchões prontos pro designer; Ipanema segue 🔒 preço (OQ #74). Regra no PADROES §19.

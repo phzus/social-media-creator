@@ -1,5 +1,9 @@
 # Progresso — Casa das Telhas Campos
 
+## 2026-12-16 — Sex 18/12: "Telha e ripa pro telhado do fim de ano" (sem preço)
+
+[Post](conteudo/posts/2026-12-18-a-lista-de-natal-da-obra.md) no lugar do encarte "A lista do Noel", porque os preços de dezembro não chegaram (PH sem WhatsApp). Se o preço chegar até sexta, volta o encarte. v1.2 depois do validador: saiu o prazo implícito "antes do dia 24" (PAUTA #3 sem resposta) e a headline virou afirmação.
+
 ## 2026-12-07 — Post de segunda: telha quebrada antes do Natal
 
 [Peça](conteudo/posts/2026-12-07-telha-quebrada-antes-do-natal.md), slot do planejamento, telha portuguesa vermelha. Conceito A ("Papai Noel não pousa em telhado com telha quebrada!") e B ("Goteira em cima da mesa da ceia, não!"), cada um com e sem preço (R$ 1,87 à vista / R$ 2,20 em 21x). Sem reunião, sai B sem preço. Datas de 07/12 descartadas (fora do segmento).

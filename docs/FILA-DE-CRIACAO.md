@@ -84,18 +84,21 @@ Prazo de preço da Dijana e da Maicom era qua 16, 15h. Sem WhatsApp, PH não sab
 | Atlas | O carro quebrou na estrada. E agora? (peça 04, `apresentacoes/2026-12-planejamento/artes/04.jpg`) | 🎨 | — |
 | BodySkin | Quanto sai cada sessão de laser, R$ 89,90 (peça 07, `artes/07.jpg`) | 🎨 | Reserva: [prova social](../clients/bodyskin-araruama/conteudo/posts/2026-12-reserva-o-que-falaram-da-bodyskin-natal.md) 🔒 ok da Cintia |
 | Bruno das Tintas | [A frente da casa pintada pro Natal](../clients/bruno-das-tintas/conteudo/posts/2026-12-18-a-frente-da-casa-pintada-pro-natal.md) | ✍️ v1.1 | Arte (designer hoje, 1 dia útil) |
-| Casa das Telhas | Encarte "A lista do Noel" | ⬜ 🔒 preços de dezembro | PH decide |
-| Celmapel | Encarte "Quanto custa a decoração da virada" | ⬜ 🔒 preços (Max) | PH decide |
-| CIIL | Carrossel de suspense (agendado "18/12 ou mais perto do Natal") | ⬜ | PH decide a data |
+| Casa das Telhas | [Telha e ripa pro telhado do fim de ano](../clients/casa-das-telhas-campos/conteudo/posts/2026-12-18-a-lista-de-natal-da-obra.md) (sem preço; com preço, volta o encarte) | ✍️ v1.2 | Estoque de marfim e pinhão · Rebeca confirma o 99858-4910 |
+| Celmapel | [A festa da virada começa pelos balões da Celmapel](../clients/celmapel-festas/conteudo/posts/2026-12-18-a-festa-da-virada-comeca-na-celmapel.md) (sem preço; com preço, volta o encarte) | ✍️ v1.2 | Telefone (OQ #3) · foto da parede de balões (Joyce) |
+| CIIL | [Carrossel "Pelas minhas contas…"](../clients/ciil/conteudo/posts/2026-12-18-pelas-minhas-contas-a-consulta.md) (PH confirmou 16/12) | ✍️ v1.1 | RT confere · "13 dias" só se subir no 18 |
 | Contele | Orçamento parado e verão (lote, peça 08) | 🎨 protótipo | Confirmar se a conta segue ativa |
 | Dijana | [Oferta da semana: banheiro das visitas](../clients/dijana-materiais-construcao/conteudo/posts/2026-12-18-oferta-da-semana-banheiro-das-visitas.md) | ✍️ versão B | — |
 | Maicom | [O 13º caiu, sábado 19/12 é dia de escolher o piso](../clients/maicom-minerais-unamar/conteudo/posts/2026-12-18-o-13-caiu-o-piso-e-esse-fim-de-semana.md) | ✍️ versão sem preço | Horário de sábado |
 | Max | Simples: dá pra desistir até domingo, 20/12 ([lote](../clients/max-contabilidade/conteudo/2026-12-planejamento-dezembro-lote.md)) | ✍️ | Arte · escritório confere · Max atende sábado? |
 | Mestre da Obra | Faxina pro Natal no fim de semana por uma diária (peça 08, `artes/08.jpg`) | 🎨 | — |
 | MR | O projeto é pra janeiro? A lista de material você manda agora ([lote 360](../clients/mr-distribuidora-mdf/conteudo/posts/2026-12-14-360-dez-jan-lote.md)) | ✍️ | Arte · validade do orçamento (PAUTA #3) |
-| WT | Cria cavalos em Araruama e região? (peça 07, `artes/07.jpg`) | 🎨 protótipo | 🔒 marcas de ração de cavalo e foto (OQ #2) |
+| ROP | [Caminhão parado não fatura. A ROP troca.](../clients/rop-parabrisas/conteudo/posts/2026-12-18-caminhao-parado-nao-fatura.md) | ✍️ v1.1 | 🔴 foto real de caminhão · telefone de Campos (OQ #2) · escopo de pesado (OQ #6) |
+| Veneza | [O guarda-roupa não cabe mais nada? Guarda no sofá!](../clients/veneza-estofados/conteudo/posts/2026-12-18-sofa-bau-guarda-no-sofa.md) (sofá baú a partir de R$ 1.800) | ✍️ v1.1 | 🔴 WhatsApp de NI (OQ #23/#44) e de Araruama (OQ #58) |
+| Veterinária Regional | [Pintinhas roxas ou sangue pelo nariz: exame de sangue e Hematologia](../clients/veterinaria-regional/conteudo/posts/2026-12-18-hematologia-pintinhas-roxas-plaqueta.md) | ✍️ v1.1 | 🔴 equipe aprova (rota Hematologia × clínico) |
+| WT | Cria cavalos em Araruama e região? (peça 07, `artes/07.jpg`) | 🎨 protótipo | 🔒 marcas de ração de cavalo e foto (OQ #2), PH pediu ao cliente em 16/12 |
 
-Sem sexta no plano: Bazar, Casas Rio Bahia, Império, Lagos Padrão, ROP, Veneza, Veterinária Regional.
+Sem post na sexta (PH, 16/12): Bazar, Casas Rio Bahia, Império, Lagos Padrão. Veneza, VR e ROP postam na sexta.
 
 ### Segunda 07/12 · lote do planejamento (validado 07/12)
 
