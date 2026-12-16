@@ -69,6 +69,7 @@ Pergunta junto: a loja faz **tintometria** (item já aberto nesta lista) e vende
 
 ## 🔴 Bloqueantes
 
+0. 🆕 **(16/12) WhatsApp cancelado, a loja atende em números pessoais** ((22) 99233-3308 e (21) 98632-7885, [registro](referencias/2026-12-16-whatsapp-cancelado-numeros-provisorios.md)). Em aberto: qual número é de qual loja; se caíram os dois números do site ou só um; previsão de volta. O botão do site e algum anúncio que leve pro WhatsApp precisam apontar pro número novo enquanto isso.
 1. **Qual é o WhatsApp oficial?** Hoje circulam 4 números: (22) 99822-4630 (maioria das artes) · (22) 99227-2479 (algumas artes) · (22) 2651-1354 (Receita) · (22) 2031-7003 (diretórios). Nenhuma arte fecha com número sem essa confirmação — ver [PADROES §1](PADROES.md).
 2. **A unidade de Iguaba opera sob qual CNPJ?** Não existe filial registrada sob o CNPJ da matriz (21.744.703), nem cadastro próprio localizado sob "Bruno das Tintas Iguaba". Afeta Google Meu Negócio da 2ª unidade e qualquer anúncio geolocalizado.
 3. **A loja faz tintometria?** Quantas cores, de quais marcas, cobra pelo serviço — muda metade do calendário proposto (pilar "Cor resolvida" e a linha "Tintometria — a máquina como espetáculo" dependem disso).

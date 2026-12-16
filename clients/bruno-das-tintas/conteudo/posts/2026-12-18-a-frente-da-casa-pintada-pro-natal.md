@@ -3,7 +3,7 @@
 **Cliente:** bruno-das-tintas · **Data:** sexta 18/12/2026 · **Formato:** estático, feed 1080 × 1350 (4:5)
 **Objetivo:** venda · **Funil:** BOFU · **Papel no mês:** fecha a semana 3, "A frente da casa" ([direção de dezembro](../../estrategia/2026-12.md)): dor na seg 14 (portão enferrujado), e hoje o prazo real com preço. É a última sexta da janela de compra (02 a 18/12).
 **Pedido:** PH, 16/12: posts de sexta 18 adiantados (PH sem WhatsApp, sem retorno da loja)
-**Status:** v1.2, validada 16/12 · "COMPRA HOJE" só vale se subir na sexta 18; se atrasar, vira "COMPRA ATÉ SEXTA"
+**Status:** v1.3 (16/12: números provisórios de WhatsApp na legenda, porque o da loja foi cancelado) · v1.2 validada 16/12 · "COMPRA HOJE" só vale se subir na sexta 18; se atrasar, vira "COMPRA ATÉ SEXTA"
 
 ## Por que essa peça
 
@@ -54,8 +54,8 @@
 >
 > Passa numa das lojas ou faz o pedido pelo WhatsApp. A gente também entrega.
 >
-> Araruama (Amaral Peixoto, Vila Capri): (22) 99822-4630
-> Iguaba Grande (Estação): (22) 99227-2479
+> WhatsApp: (22) 99233-3308 ou (21) 98632-7885
+> Lojas em Araruama (Amaral Peixoto, Vila Capri) e Iguaba Grande (Estação)
 >
 > Preços à vista da base. Cor sai por orçamento. Valores sujeitos a confirmação na loja.
 >
@@ -75,6 +75,7 @@
 ## Pendências
 
 - 🟡 Preços do site (01/12). Se a loja mandar outro valor, troca o número.
+- 🔴 **WhatsApp (16/12):** o da loja foi cancelado, e a legenda usa os números provisórios que a loja passou ([registro](../../referencias/2026-12-16-whatsapp-cancelado-numeros-provisorios.md)). Se o WhatsApp voltar antes de sexta, devolver os números do site.
 - 🟡 Recorte da lata certa de cada produto (marca conforme o site).
 
 ## Histórico

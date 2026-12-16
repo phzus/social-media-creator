@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-16 (4) — Bruno das Tintas: WhatsApp cancelado, post de aviso
+
+A loja pediu um aviso no Instagram: o WhatsApp foi cancelado e o atendimento passou pra dois números pessoais, (22) 99233-3308 e (21) 98632-7885. Saiu um [post de aviso](clients/bruno-das-tintas/conteudo/posts/2026-12-16-aviso-whatsapp-fora-do-ar.md) para o feed e o story, publicado na hora e fixado. A legenda de sex 18/12 passou a usar os números provisórios, e PADROES §8, OQ e referência foram atualizados. Ficam com PH: bio, botão do site (o pedido cai no WhatsApp) e o destino dos anúncios.
+
 ## 2026-12-16 (3) — Sexta 18/12: retorno de PH (Araruama, Atlas em vídeo, BodySkin)
 
 - **Araruama Tintas:** a "parede de fora" já foi ao ar. No 18/12 sai o S7 do banco ("Seu maior presente é uma casa pintada!", lata-enfeite, ideia de PH), que já tinha arte.

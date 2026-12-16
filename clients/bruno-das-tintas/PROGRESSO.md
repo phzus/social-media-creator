@@ -1,5 +1,9 @@
 # Progresso — Bruno das Tintas
 
+## 2026-12-16 — Aviso: WhatsApp cancelado, atendimento em números pessoais
+
+A loja pediu um aviso no Instagram: o WhatsApp foi cancelado ("novamente") e o atendimento passou pra dois números pessoais, (22) 99233-3308 e (21) 98632-7885 ([registro](referencias/2026-12-16-whatsapp-cancelado-numeros-provisorios.md)). [Post de aviso](conteudo/posts/2026-12-16-aviso-whatsapp-fora-do-ar.md) para o feed e o story, publicado na hora e fixado. Os números não estão atribuídos a nenhuma loja, a arte não traz os números antigos e o site não entra no CTA, porque o pedido dele cai no WhatsApp. A legenda de sex 18/12 trocou os números do site pelos provisórios. PADROES §8 e §11 e OQ #0 foram atualizados. Ficam com PH: bio, botão do site e o destino dos anúncios.
+
 ## 2026-12-16 — Sex 18/12: headline trocada por isolamento
 
 A headline de 18/12 virou "PORTÃO, PORTA E MURO: DÁ TEMPO DE PINTAR EM 19 E 20/12.", porque a Araruama Tintas posta no mesmo dia "Seu maior presente é uma casa pintada!" (PADROES §0).
