@@ -4,6 +4,16 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-16 (7) — Kit da sexta 18/12 pra 9 clientes
+
+[Kit](docs/2026-12-18-kit-sexta.md) com a mensagem pronta pro designer e a legenda de BodySkin, Contele, Max, Mestre, MR, ROP, Veneza, VR e WT. Mudou no caminho:
+- **BodySkin:** teaser novo, sem preço por decisão de PH.
+- **Contele:** CTA da arte trocado de "Veja como na legenda" pra "Manda sua conta de luz no WhatsApp".
+- **Max:** headline com "termina", pra não repetir a arte de quarta.
+- **WT:** plano B estático sem marca e sem afirmar estoque de ração de cavalo (OQ #2).
+
+Validado.
+
 ## 2026-12-16 (6) — Atlas com trilha e narração · Bazar na sexta
 
 - **Atlas 18/12:** trilha original composta por código (`trilha.py`, sem direito autoral) e uma versão com narração (voz provisória do Mac, a música abaixa sob a voz). Melhor seria a voz gravada por alguém da Atlas ou PH.

@@ -76,6 +76,8 @@
 
 ### Sexta 18/12 · levantamento de 16/12 (PH sem WhatsApp)
 
+**Kit com mensagem pro designer + legenda de 9 clientes (BodySkin, Contele, Max, Mestre, MR, ROP, Veneza, VR, WT):** [docs/2026-12-18-kit-sexta.md](2026-12-18-kit-sexta.md).
+
 Prazo de preço da Dijana e da Maicom era qua 16, 15h. Sem WhatsApp, PH não sabe se chegou, então sai a versão sem preço.
 
 | Cliente | Peça | Status | Falta |
