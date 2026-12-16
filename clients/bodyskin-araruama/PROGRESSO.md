@@ -5,6 +5,10 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 ---
 
 
+## 2026-12-16 — Sex 18/12 é a peça 07 do planejamento (preço por sessão); prova social vira reserva
+
+PH pediu a sexta adiantada. O slot de 18/12 na tabela v2 de 02/12 é "Quanto sai cada sessão de laser" (R$ 89,90, arte `apresentacoes/2026-12-planejamento/artes/07.jpg`). A prova social com avaliações, que estava no slot da direção v1, foi escrita e virou [reserva](conteudo/posts/2026-12-reserva-o-que-falaram-da-bodyskin-natal.md), porque precisa do ok por escrito da Cintia pro uso das avaliações (PADROES §2).
+
 ## 2026-12-07 — Segunda 07/12: revelação do Natal Body dos Sonhos (laser)
 
 PH: segunda segue o planejamento. [Post](conteudo/posts/2026-12-07-voce-escolhe-uma-area-e-leva-mais-duas.md) com a copy aprovada no documento (peça 02): "Você escolhe uma área. E leva mais 2 áreas pequenas.", R$ 899 por área com 10 sessões, até 24/12, avaliação gratuita pelo link do perfil. Foto do protótipo (ombro/axila, fora das 9 áreas) precisa ser trocada.

@@ -4,6 +4,15 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-16 — Sexta 18/12: levantamento da carteira + Bruno escrita (PH sem WhatsApp)
+
+PH está sem WhatsApp e pediu a sexta 18/12 adiantada, com a lista de clientes em ordem alfabética. O levantamento saiu dos planejamentos de dezembro; o quadro completo está na [fila](FILA-DE-CRIACAO.md#sexta-1812--levantamento-de-1612-ph-sem-whatsapp).
+- **Já prontas no planejamento:** Araruama Tintas, Atlas, BodySkin (peça 07, preço por sessão), Contele, Dijana (versão B, sem preço), Maicom (versão sem preço), Max, Mestre da Obra e MR.
+- **Escrita hoje:** [Bruno, "A frente da casa pintada pro Natal: dá tempo em 19 e 20/12"](../clients/bruno-das-tintas/conteudo/posts/2026-12-18-a-frente-da-casa-pintada-pro-natal.md), v1.1 depois do validador (1 bloqueante: urgência sem fonte).
+- **BodySkin:** a prova social com avaliações foi escrita, mas virou [reserva](../clients/bodyskin-araruama/conteudo/posts/2026-12-reserva-o-que-falaram-da-bodyskin-natal.md). A tabela v2 de 02/12 põe o preço por sessão no 18, e o uso das avaliações precisa do ok por escrito da Cintia.
+- **Dúvidas pro PH:** Casa das Telhas e Celmapel (encarte depende de preço), WT (ração de cavalo sem marca e sem foto), CIIL (carrossel de suspense agendado), e os clientes sem sexta no plano.
+- Datas de 18/12: Dia do Museólogo e Dia Internacional dos Migrantes, descartados. A 2ª parcela do 13º cai até 18/12 e já está nos planejamentos.
+
 ## 2026-12-14 — WT: layout da arte do jardim vira padrão da conta
 
 - Todas as peças da WT saem no molde da arte de 14/12 (PADROES §9). Peças de 16 a 30/12 re-prototipadas em `clients/wt-shopping/apresentacoes/2026-12-planejamento/artes/`, gerador `layout-aprovado.mjs`.

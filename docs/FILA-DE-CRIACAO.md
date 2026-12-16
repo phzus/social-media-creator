@@ -74,6 +74,29 @@
 
 ---
 
+### Sexta 18/12 · levantamento de 16/12 (PH sem WhatsApp)
+
+Prazo de preço da Dijana e da Maicom era qua 16, 15h. Sem WhatsApp, PH não sabe se chegou, então sai a versão sem preço.
+
+| Cliente | Peça | Status | Falta |
+|---|---|---|---|
+| Araruama Tintas | [Parede de fora desbotando no sol](../clients/araruama-tintas/conteudo/posts/2026-12-18-fachada-que-descasca-no-sol.md) | 🎨 arte gerada | Wanderson confere · preço do site |
+| Atlas | O carro quebrou na estrada. E agora? (peça 04, `apresentacoes/2026-12-planejamento/artes/04.jpg`) | 🎨 | — |
+| BodySkin | Quanto sai cada sessão de laser, R$ 89,90 (peça 07, `artes/07.jpg`) | 🎨 | Reserva: [prova social](../clients/bodyskin-araruama/conteudo/posts/2026-12-reserva-o-que-falaram-da-bodyskin-natal.md) 🔒 ok da Cintia |
+| Bruno das Tintas | [A frente da casa pintada pro Natal](../clients/bruno-das-tintas/conteudo/posts/2026-12-18-a-frente-da-casa-pintada-pro-natal.md) | ✍️ v1.1 | Arte (designer hoje, 1 dia útil) |
+| Casa das Telhas | Encarte "A lista do Noel" | ⬜ 🔒 preços de dezembro | PH decide |
+| Celmapel | Encarte "Quanto custa a decoração da virada" | ⬜ 🔒 preços (Max) | PH decide |
+| CIIL | Carrossel de suspense (agendado "18/12 ou mais perto do Natal") | ⬜ | PH decide a data |
+| Contele | Orçamento parado e verão (lote, peça 08) | 🎨 protótipo | Confirmar se a conta segue ativa |
+| Dijana | [Oferta da semana: banheiro das visitas](../clients/dijana-materiais-construcao/conteudo/posts/2026-12-18-oferta-da-semana-banheiro-das-visitas.md) | ✍️ versão B | — |
+| Maicom | [O 13º caiu, sábado 19/12 é dia de escolher o piso](../clients/maicom-minerais-unamar/conteudo/posts/2026-12-18-o-13-caiu-o-piso-e-esse-fim-de-semana.md) | ✍️ versão sem preço | Horário de sábado |
+| Max | Simples: dá pra desistir até domingo, 20/12 ([lote](../clients/max-contabilidade/conteudo/2026-12-planejamento-dezembro-lote.md)) | ✍️ | Arte · escritório confere · Max atende sábado? |
+| Mestre da Obra | Faxina pro Natal no fim de semana por uma diária (peça 08, `artes/08.jpg`) | 🎨 | — |
+| MR | O projeto é pra janeiro? A lista de material você manda agora ([lote 360](../clients/mr-distribuidora-mdf/conteudo/posts/2026-12-14-360-dez-jan-lote.md)) | ✍️ | Arte · validade do orçamento (PAUTA #3) |
+| WT | Cria cavalos em Araruama e região? (peça 07, `artes/07.jpg`) | 🎨 protótipo | 🔒 marcas de ração de cavalo e foto (OQ #2) |
+
+Sem sexta no plano: Bazar, Casas Rio Bahia, Império, Lagos Padrão, ROP, Veneza, Veterinária Regional.
+
 ### Segunda 07/12 · lote do planejamento (validado 07/12)
 
 | Cliente | Peça | Status | Falta |
