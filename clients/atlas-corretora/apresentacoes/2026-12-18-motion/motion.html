@@ -71,7 +71,9 @@ window.render=function(f){
   const est=document.getElementById('f-estrada'), vol=document.getElementById('f-volante'), eq=document.getElementById('f-equipe');
   const oVol=inOut(prog(f,224,16))*(1-inOut(prog(f,332,16)));
   const oEq=inOut(prog(f,332,16))*(1-inOut(prog(f,448,16)));
-  est.style.opacity=1; // fica por baixo e volta no fim
+  // a estrada some enquanto o volante cobre a tela (a partir do frame 228) e só volta depois que a equipe sumiu (frame 462): na tela 4 a foto da equipe fica sobre o marinho liso
+  const oEst=clamp(1-inOut(prog(f,228,12))+inOut(prog(f,462,14)));
+  est.style.opacity=oEst.toFixed(3);
   est.style.transform=`scale(${(1.04+0.10*f/TOTAL).toFixed(4)})`;
   vol.style.opacity=oVol.toFixed(3); vol.style.transform=`scale(${(1.02+0.06*prog(f,224,124)).toFixed(4)})`;
   eq.style.opacity=oEq.toFixed(3);  eq.style.transform=`scale(${(1.00+0.05*prog(f,332,130)).toFixed(4)})`;

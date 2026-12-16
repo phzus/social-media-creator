@@ -8,6 +8,8 @@ Log datado do trabalho feito pra Atlas. Topo = mais recente. Entrada por bloco d
 
 PH pediu o vídeo feito aqui. É um motion de 19 s, 1080×1920, sem som, com as 5 telas aprovadas em 09/12, no visual da arte 04 (Bodoni + Didot itálico azul-claro) e com estrada, volante e a foto real da equipe. Fecha com "Fale com a Atlas pelo direct" e a ressalva da cobertura. Arquivos e legenda em [apresentacoes/2026-12-18-motion/](apresentacoes/2026-12-18-motion/LEIA.md), com cópia na Downloads de PH. A arte 04 fica de reserva.
 
+**Correção (PH, 16/12):** entre 11 e 15 s a estrada aparecia por cima do funcionário sentado (a foto da equipe tem máscara em degradê e deixava a estrada de baixo vazar). A estrada agora some quando entra o volante e só volta depois que a equipe saiu de cena. Vídeo renderizado de novo e a cópia da Downloads foi trocada.
+
 ## 2026-12-14 — Planejamento de dezembro aprovado + limpeza de documentos
 
 PH aprovou o [planejamento de 14/12](apresentacoes/2026-12-14-planejamento-dezembro.pdf). A pedido dele, foram apagados os documentos antigos da pasta `apresentacoes/`: o calendário trimestral (27/08) e os roteiros "cobre ou não cobre" (15/09) e "BYD oficina parceira" (17/09), em HTML e PDF. Ficaram o planejamento e os roteiros de 16/12 e 23/12. Os arquivos apagados seguem no histórico do git.
