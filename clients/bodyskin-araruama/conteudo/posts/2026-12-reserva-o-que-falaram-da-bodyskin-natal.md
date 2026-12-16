@@ -24,11 +24,17 @@
 **Subheadline:**
 > Trechos do que clientes de depilação a laser escreveram sobre a BodySkin Araruama.
 
-**Grade 2×2, uma avaliação por quadrante:**
-> [estrelas desenhadas, na quantidade que a pessoa deu] [TRECHO DA AVALIAÇÃO 1, recortado do print]
-> — [Primeiro nome + inicial do sobrenome]
->
-> *(o mesmo pros quadrantes 2, 3 e 4)*
+**Nota do Google (bloco grande, logo abaixo da headline):**
+> ★★★★★ **4,8 no Google** · 259 avaliações
+
+**Duas avaliações (cards lado a lado), recortadas do Google ([coleta de 16/12](../../referencias/2026-12-16-avaliacoes-google.md)):**
+> ★★★★★ "Atendimento excelente, as meninas, tanto a atendendo quanto quem aplica o laser são super simpáticas, a clínica está sempre bem limpinha e organizada. Indico muito!"
+> — Jheniffer C.
+
+> ★★★★★ "As meninas são incríveis!! (...) faço o corpo todo e super recomendo!"
+> — Letícia C.
+
+*Por que 2 e não 4:* sem login, o Google mostra só 5 avaliações, e só 2 falam de laser (regra 1). A nota 4,8 com 259 avaliações entra no lugar das outras duas e é a prova mais forte da peça. O "atendendo" é erro de digitação da cliente e fica como está (regra 4). Se os prints de 18/11 aparecerem, dá pra voltar à grade 2×2.
 
 **Faixa da oferta (abaixo da grade, menor que a headline):**
 > NATAL BODY DOS SONHOS · **R$ 899** por área, 10 sessões · + 2 áreas pequenas de presente · **ATÉ 24/12**
@@ -37,7 +43,7 @@
 > A avaliação da sua pele é gratuita. Marca pelo link do perfil.
 
 **Nota (rodapé, pequena):** Valor por área. Consulte as áreas pequenas participantes. Sujeito a avaliação profissional.
-**Selo de origem (rodapé, pequeno):** Avaliações publicadas no [Google / Instagram, conforme o print]
+**Selo de origem (rodapé, pequeno):** Avaliações publicadas no Google. Nota e total em 16/12/2026.
 
 🚫 Sem parcela, sem "de/por", sem % OFF, sem preço de novembro, sem "últimos dias".
 
@@ -53,7 +59,7 @@ Valem as regras da [peça de 23/11](2026-11-23-avaliacoes-de-clientes.md#como-es
 
 > Antes de marcar um procedimento, vale ver o que outras pessoas falaram.
 >
-> Juntamos aqui trechos de avaliações de quem já faz depilação a laser na BodySkin Araruama.
+> A BodySkin Araruama tem nota 4,8 no Google, com 259 avaliações. Juntamos aqui trechos de quem já faz depilação a laser com a gente.
 >
 > São 4 tecnologias de laser, pra todos os fototipos (do tom de pele mais claro ao mais escuro), e todo mundo passa por uma avaliação gratuita da pele antes de começar.
 >
@@ -67,16 +73,17 @@ Valem as regras da [peça de 23/11](2026-11-23-avaliacoes-de-clientes.md#como-es
 
 ## Brief de design
 
-- **Grade 2×2**, como a da CIIL: headline e subheadline no topo, fora da grade; em cada quadrante a citação é o elemento principal e o nome vai pequeno embaixo.
-- **Print recortado** em vez de redigitar, se der: card limpo, nome abreviado, sem foto de perfil da cliente. Se os prints tiverem tamanhos muito diferentes, redigitar no card da conta.
+- **Nota do Google em destaque** (4,8 grande, estrelas desenhadas, "259 avaliações" menor) e **2 cards de avaliação** lado a lado abaixo dela. A citação é o elemento principal de cada card, e o nome vai pequeno embaixo.
+- Cards redigitados no estilo da conta (não é print), sem foto de perfil. Antes de fechar, confere no Google se a nota e o total mudaram.
 - **Identidade padrão da BodySkin** na arte toda (prova social não pode parecer encarte). A fita dourada "Natal Body dos Sonhos" só na faixa da oferta, como no 07/12 ([decisão de 02/12](../../PROGRESSO.md): natalino só na oferta direta).
 - Tag **ATÉ 24/12** em vermelho `#B3202E` na faixa da oferta (PADROES §13). Se PH preferir a arte inteira no verde e dourado da oferta direta (§13), vale o §13.
-- Hierarquia: headline > avaliações > faixa da oferta > CTA. **Estrelas desenhadas**, não o emoji ⭐.
+- Hierarquia: headline > nota do Google > avaliações > faixa da oferta > CTA. **Estrelas desenhadas**, não o emoji ⭐.
 
-**Texto alternativo:** Quatro trechos de avaliações de clientes da depilação a laser da BodySkin Araruama, com a faixa "Natal Body dos Sonhos: R$ 899 por área, 10 sessões, mais 2 áreas pequenas de presente, até 24/12".
+**Texto alternativo:** Nota 4,8 no Google e dois trechos de avaliações de clientes da depilação a laser da BodySkin Araruama, com a faixa "Natal Body dos Sonhos: R$ 899 por área, 10 sessões, mais 2 áreas pequenas de presente, até 24/12".
 
 ## Travas
 
+- ✅ **Avaliações:** puxadas do Google em 16/12 (os prints de 18/11 não foram achados).
 - 🔴 **Ok por escrito da Cintia pro uso das avaliações** (PADROES §2: depoimento precisa de consentimento por escrito; iniciais não resolvem). Sem o ok, a peça não sobe.
 - Prefira avaliações do último ano e corte a resposta da clínica no card do Google (regras completas na peça de 23/11). Print de WhatsApp ou direct não entra.
 - 🟡 Destino do link da bio (mesma pendência de 07/12).

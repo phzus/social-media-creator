@@ -5,6 +5,10 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 ---
 
 
+## 2026-12-16 — Avaliações do Google pro post de prova social (reserva)
+
+PH não achou os prints de 18/11. Puxei as avaliações públicas do Google ([coleta](referencias/2026-12-16-avaliacoes-google.md)): nota 4,8 com 259 avaliações, mas sem login só aparecem 5, e só 2 falam de laser. A [peça de reserva](conteudo/posts/2026-12-reserva-o-que-falaram-da-bodyskin-natal.md) trocou a grade 2×2 por nota do Google em destaque + 2 avaliações recortadas (sem resultado, preço nem nome de profissional). Segue travada no ok por escrito da Cintia.
+
 ## 2026-12-16 — Sex 18/12: PH posta o teaser das promoções de Natal; ofertas na semana que vem
 
 PH tem um post pronto ("as promoções de Natal já estão pra chegar na BodySkin") e posta na sexta. As peças de oferta começam na semana de 21/12, e a peça 07 (R$ 89,90 por sessão) vai pra lá. ⚠️ A oferta escrita pela cliente vale até 24/12 (PADROES §13), então a janela de venda é curta.
