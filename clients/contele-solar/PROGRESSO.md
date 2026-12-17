@@ -5,6 +5,10 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 ---
 
 
+## 2026-12-17 (3) — Seg 21/12: teste B de copy na arte (PH)
+
+PH quer testar outro texto na mesma arte: apoio "Ficar sem internet, alimentos estragando e sua rotina interrompida são consequências de quedas de energia." e CTA "Sua casa está preparada para isso?". Headline igual. [artes-v2/09-teste-b.jpg](apresentacoes/2026-12-planejamento/artes-v2/09-teste-b.jpg), cópia na Downloads. Gerador de variantes novo: `artes-v2-variantes.mjs` (a peça original não muda). Pontos pro PH decidir: o apoio não diz mais que a solução é uma estação (só a tag do topo e as caixas das marcas), e o CTA em pergunta não chama pra conversa (PADROES §5 pede ação de compra ou WhatsApp).
+
 ## 2026-12-17 (2) — Seg 21/12: arte final com a cena nova
 
 PH gerou a cena do prompt v2 (rua apagada, vizinho de lanterna, roteador e abajur ligados numa estação genérica). Entrou inteira na faixa do layout T, sem recorte: [artes-v2/09.jpg](apresentacoes/2026-12-planejamento/artes-v2/09.jpg), cópia na Downloads (`2026-12-21-contele-estacao-de-energia.jpg`). Original em `referencias/2026-11-26-artes-ia-dezembro/21-12-estacao-de-energia-v2-ph-17-12.png`; a v1 recortada ficou em `ia/09-v1-sem-estacao.jpg`. O visor da estação tem um número embaralhado ("99.3K"), legível só de perto.

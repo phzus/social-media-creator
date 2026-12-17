@@ -66,7 +66,7 @@ const seta=`<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="
 const setaBaixo=`<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 13l7 7 7-7"/></svg>`;
 const SIMBOLO='data:image/png;base64,'+fs.readFileSync(path.join(AQUI,'../../identidade/logo-simbolo.png')).toString('base64');
 const logo=`<div class="logo"><img src="${SIMBOLO}" alt=""><div><b>CONTELE</b><small>SOLAR ENERGY</small></div></div>`;
-function html(p){
+export function html(p){
  const pe=(cta)=>`<div class="pe">${cta?`<div class="cta"><i>${/legenda/i.test(cta)?setaBaixo:seta}</i>${cta}</div>`:'<span class="h">@contelesolarenergy</span>'}<span class="h">${cta?'(22) 98806-0342':''}</span></div>`;
  const sz=Math.round((p.sz||84)*.78);
  const extras=`${p.ap?`<div class="ap" data-ap>${p.ap}</div>`:''}${p.marcas?`<div class="marcas" data-marcas><div>EcoFlow</div><div>BLUETTI</div></div>`:''}`;
@@ -90,7 +90,7 @@ function html(p){
  return `<!doctype html><meta charset="utf-8"><style>${CSS}</style><body>${logo}<div class="k">${p.k.split(' · ')[0]}</div>${corpo}</body>`;
 }
 // posiciona cada layout a partir do rodapé e devolve aviso se algo apertar
-function montar(){
+export function montar(){
  const q=s=>document.querySelector(s), qa=s=>[...document.querySelectorAll(s)], r=e=>e.getBoundingClientRect();
  const h=q('[data-h]'), ap=q('[data-ap]'), m=q('[data-marcas]'), peTop=r(q('.pe')).top;
  const abaixo=(y)=>{if(ap){ap.style.top=y+'px';y=r(ap).bottom+40}if(m){m.style.top=y+'px';y=r(m).bottom}return y};
