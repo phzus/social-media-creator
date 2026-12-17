@@ -5,6 +5,34 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 ---
 
 
+## 2026-12-17 (7) — Híbrido intercalado: 21/12 e 23/12 (PH)
+
+PH: "dá pra intercalar, passa um post pra segunda 21 e um vídeo pra quarta 23". [Lote](conteudo/posts/2026-12-17-sistema-hibrido-lote.md) v1.4:
+- **Calendário novo:**
+  - seg 21/12: T1 (híbrido, estático);
+  - qua 23/12: T2 (vídeo do híbrido);
+  - sex 25/12: Natal;
+  - seg 28/12: estação (a arte 09 já pronta, sem data impressa);
+  - qua 30/12: vídeo da estação, num slot que estava sem post.
+- A retrospectiva de obras de 28/12 sai do feed. Dependia de fotos e já era "talvez, em janeiro".
+- **Datas checadas:**
+  - 21/12: Dia do Atleta e solstício, descartado antes.
+  - 22/12: Consciência Ecológica, fonte fraca.
+  - 23/12: Dia do Vizinho.
+  - Nenhuma tem ponte direta com a Contele, então ficaram de fora.
+- **Prazos:**
+  - arte da T1 até sex 18/12, com o plano B por IA, porque as fotos do híbrido não chegam a tempo. O prompt (rua apagada e uma janela acesa numa casa com placa, vista de fora) está no lote; é PH quem gera.
+  - motion do híbrido pedido já, com entrega ter 22/12;
+  - gravação do híbrido até seg 21/12 12h, mas o mais provável é sair o motion;
+  - estação até qui 24/12 12h.
+- **PDF pro cliente:** [roteiros de fim de ano](apresentacoes/2026-12-roteiros-videos-fim-de-ano.pdf), com o híbrido de 23/12 e a estação de 30/12. Está na Downloads. O PDF de dezembro foi refeito com a estação em 30/12.
+- Atualizados:
+  - lote de 02/12: 21, 23 e 28/12 marcados;
+  - roteiros md;
+  - direção 2026-12;
+  - OQ #2 e #6 (fechada);
+  - FILA.
+
 ## 2026-12-17 (6) — Híbrido: lote rebalanceado pro topo de funil (PH)
 
 PH: "tá focando muito em quem já comprou ou já usa energia solar, vamos pegar o topo de funil também". O [lote](conteudo/posts/2026-12-17-sistema-hibrido-lote.md) (v1.3) foi organizado por funil:

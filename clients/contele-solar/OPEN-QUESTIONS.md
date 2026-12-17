@@ -8,13 +8,13 @@ Pendências a resolver com PH / com o cliente. Diferente dos outros onboardings,
 
 **Pro cliente:**
 1. 🔴 As 2 instalações híbridas da semana de 07/12 aconteceram? Têm foto ou vídeo do inversor e da bateria? Sem isso, a peça 1 sai com imagem de plano B e o vídeo vira motion.
-2. 🔴 O Vinicius grava o Reels de 30/12 numa casa com híbrido até seg 28/12?
+2. 🔴 O Vinicius grava o Reels do híbrido (agora **qua 23/12**) numa casa com híbrido até **seg 21/12 12h**? Senão, motion (já pedido, entrega ter 22/12).
 3. 🔴 Na queda de luz, o sistema passa pra bateria sozinho? (sustenta "sem ligar nada na mão")
 4. 🟡 Dá pra pôr bateria em sistema já instalado (retrofit) ou precisa trocar o inversor? Se der, vira peça pra base de +700.
 5. 🟡 Tem casa com híbrido citável (só cidade)?
 
 **Pra PH:**
-6. 🟡 28/12 vira híbrido (T1, topo de funil) e a retrospectiva de obras sai (ou vira stories em 31/12)?
+6. ✅ **(PH, 17/12)** Intercalado: T1 híbrido seg 21/12, T2 qua 23/12; estação vai pra 28/12 (arte 09) e 30/12 (vídeo). Retrospectiva sai do feed (stories 31/12 ou janeiro, se vierem fotos).
 7. ✅ B1 e B2 (base) ficam pra anúncio segmentado e plano de janeiro (PH pediu topo de funil, 17/12).
 
 ## 🔴 2026-11-30 — Depois da reunião ([resumo](reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md))

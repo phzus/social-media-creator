@@ -2,22 +2,22 @@
 
 **Pedido de PH (17/12):** falar do sistema híbrido (painel + bateria, mantém a casa acesa quando a rede cai), em SPIN ou informativo, com a diferença comercial, ainda em dezembro. Base: [mercado + benchmark da Ollem](../../referencias/2026-12-17-benchmark-hibrido-e-mercado-solar.md).
 
-**Status:** v1.3 · PH (17/12): "tá focando muito em quem já comprou ou já usa energia solar, vamos pegar o topo de funil também". O feed de dezembro passou a ser topo de funil, e as peças de quem já tem solar viraram base (anúncio + janeiro). Validador-copy rodou na v1.1 e de novo nas peças novas (registro no fim).
+**Status:** v1.4 · PH (17/12, 2º pedido): "intercalar, passa um post pra segunda 21 e um vídeo pra quarta 23". O híbrido entra antes das estações: semana 21–25 = híbrido (+ Natal), semana 28–30 = estações. v1.3 · PH (17/12): "tá focando muito em quem já comprou ou já usa energia solar, vamos pegar o topo de funil também". O feed de dezembro passou a ser topo de funil, e as peças de quem já tem solar viraram base (anúncio + janeiro). Validador-copy rodou na v1.1 e de novo nas peças novas (registro no fim).
 
 ## Onde entra
 
 | Funil | Peça | Público | Data | Formato |
 |---|---|---|---|---|
-| **Topo** | T1 · "Ficou sem luz no temporal de novembro?" | Qualquer morador da região, com ou sem solar | **feed seg 28/12** + anúncio | Estático (layout R) |
-| **Topo** | T2 · Vídeo "Vou cortar a energia da rua" | Qualquer morador | **feed qua 30/12** + anúncio | Reels falado (Vinicius) · plano B em motion |
+| **Topo** | T1 · "Ficou sem luz no temporal de novembro?" | Qualquer morador da região, com ou sem solar | **feed seg 21/12** + anúncio | Estático (layout R) |
+| **Topo** | T2 · Vídeo "Vou cortar a energia da rua" | Qualquer morador | **feed qua 23/12** + anúncio | Reels falado (Vinicius) · plano B em motion |
 | **Topo** | T3 · "Energia solar com bateria" | Quem nunca pensou em solar, ou acha que só serve pra conta | anúncio a partir de 28/12 | Estático (layout T) |
 | **Meio** | M1 · "Placa solar comum ou sistema híbrido?" | Quem já está pedindo orçamento | anúncio a partir de 28/12 · **feed seg 04/01** | Estático (layout T) |
 | **Base** | B1 · "Tem energia solar e ficou no escuro?" | Quem já tem placa (a base de +700 e o público de outras empresas) | anúncio pra lista de clientes e quem engajou · feed no plano de janeiro | Estático (layout R) |
 | **Base** | B2 · "Instalou solar depois de 2023? Em 2027 sobe a taxa de uso da rede" | Quem instalou depois de 2023 | anúncio pra base · feed no plano de janeiro | Estático (layout R) |
 
-No feed de dezembro entram só as duas de topo, porque o perfil é visto por gente que ainda não tem solar. A retrospectiva de obras de 28/12 sai do feed (pode virar stories em 31/12), e PH decide isso. B1 e B2 ficam escritas, mas **não vão pro designer agora**: dependem da resposta sobre retrofit (B1) e da data de janeiro (B2).
+No feed de dezembro entram só as duas de topo, porque o perfil é visto por gente que ainda não tem solar. B1 e B2 ficam escritas, mas **não vão pro designer agora**: dependem da resposta sobre retrofit (B1) e da data de janeiro (B2).
 
-O lote de 02/12 fica como está até 25/12. A semana de 21 a 25/12 fala das estações ("quando a luz cai"), e a de 28 a 30/12 fala do híbrido. Pela regra de coerência ([PADROES §5.1](../../PADROES.md)), as duas são respostas pro mesmo medo em momentos diferentes. **O híbrido** é decidido no projeto e fica embutido no sistema. **A estação** chega pronta, não depende de obra e vai junto pra fora de casa. Nenhuma peça abaixo trata uma como remendo da outra.
+**Calendário (v1.4, intercalado):** seg 21/12 T1 (híbrido, estático) · qua 23/12 T2 (híbrido, vídeo) · sex 25/12 Natal (igual) · seg 28/12 estação EcoFlow e BLUETTI (a arte 09, que já está pronta e não tem data impressa) · qua 30/12 vídeo da estação (antes era qua sem post). A retrospectiva de obras de 28/12 sai do feed: já dependia de fotos que não chegaram e estava marcada como "talvez, em janeiro" na direção. Pode virar stories em 31/12 se as fotos vierem. Primeiro o híbrido abre a conversa sobre a queda de luz para quem vai instalar, depois a estação responde a quem não vai fazer obra. Pela regra de coerência ([PADROES §5.1](../../PADROES.md)), as duas são respostas pro mesmo medo em momentos diferentes. **O híbrido** é decidido no projeto e fica embutido no sistema. **A estação** chega pronta, não depende de obra e vai junto pra fora de casa. Nenhuma peça abaixo trata uma como remendo da outra.
 
 ## Travas (valem pra todas as peças)
 
@@ -32,7 +32,7 @@ O lote de 02/12 fica como está até 25/12. A semana de 21 a 25/12 fala das esta
 
 ---
 
-## T1 · seg 28/12 · Estático (layout R) · Topo de funil · SPIN
+## T1 · seg 21/12 · Estático (layout R) · Topo de funil · SPIN
 
 **Objetivo:** pegar quem passou pelo apagão de novembro e nunca pensou em solar, e mostrar que existe um sistema que gera a energia da casa e guarda uma parte pra queda de luz.
 **Etiqueta do topo:** Sistema híbrido
@@ -42,7 +42,12 @@ O lote de 02/12 fica como está até 25/12. A semana de 21 a 25/12 fala das esta
 > Com energia solar híbrida, as placas geram a energia da casa de dia e a bateria guarda uma parte pra quando a rede cai.
 > → Chame no WhatsApp
 
-**Imagem:** 🔒 foto real de uma casa com sistema híbrido da Contele. **Plano B por IA:** rua de casas térreas da região à noite, toda apagada. Numa das casas, com placas no telhado (vistas da rua, de longe, nunca em close), só a janela da sala tem uma luz acesa, e o resto da casa está escuro. A casa inteira acesa prometeria "casa inteira ligada". Sem vizinho de lanterna, que já está na arte de 21/12.
+**Imagem:** 🔒 foto real de uma casa com sistema híbrido da Contele. **Plano B por IA:** rua de casas térreas da região à noite, toda apagada. Numa das casas, com placas no telhado (vistas da rua, de longe, nunca em close), só a janela da sala tem uma luz acesa, e o resto da casa está escuro. A casa inteira acesa prometeria "casa inteira ligada". Sem vizinho de lanterna, que já está na arte da estação (28/12). A cena é **por fora** da casa, e a da estação é **por dentro** (sala com abajur): uma semana uma da outra, sem parecer a mesma imagem. Como as fotos do híbrido não chegam até sex 18/12, a T1 sai com o plano B (prompt abaixo).
+
+**Prompt da imagem (PH gera · 4:3, pro quadro do layout R):**
+> Photorealistic photo, horizontal 4:3. A quiet residential street in a small coastal town in Rio de Janeiro state, Brazil, at night during a neighborhood power outage. Single-story and two-story simple Brazilian houses with low walls and gates, all completely dark: no streetlights, black windows, only the silhouettes of a power pole, sagging wires and a few trees against a deep blue night sky with faint clouds. In the middle of the frame, seen from the street at a distance of about 20 meters, one single-story house with dark blue solar panels on its tiled roof (panels small in the frame, seen from below, not in close-up). In that house, only one front window is lit with a warm yellow light from inside, like a living room lamp; every other window and the rest of the house remain dark. Wet asphalt reflecting a little of that warm window light. No people. Realistic, natural, smartphone night photo look, slight grain, everything readable. Empty dark sky in the upper part of the frame.
+
+**Negativo:** logos, brand names, text, watermark, fully lit house, multiple lit windows, Christmas lights, streetlights on, neon, sci-fi glow, close-up of solar panels, inverter, battery, people, flashlight, orange-teal cinematic grading, American suburban houses, snow.
 
 **Legenda:**
 > No temporal de 7 de novembro, quase 8 mil casas e comércios ficaram sem energia só em Araruama, segundo a Enel. Foi noite de geladeira desligada e calor sem ventilador.
@@ -63,7 +68,7 @@ O lote de 02/12 fica como está até 25/12. A semana de 21 a 25/12 fala das esta
 
 ---
 
-## T3 · anúncio a partir de 28/12 · Estático (layout T) · Topo de funil · Informativo
+## T3 · anúncio a partir de 28/12 (pode antecipar pra 23/12 se a arte sair antes) · Estático (layout T) · Topo de funil · Informativo
 
 **Objetivo:** apresentar o híbrido pra quem acha que energia solar só serve pra conta. É a peça de "o mercado mudou", contada pra quem não tem solar.
 **Etiqueta do topo:** Sistema híbrido
@@ -88,7 +93,7 @@ O lote de 02/12 fica como está até 25/12. A semana de 21 a 25/12 fala das esta
 
 ---
 
-## T2 · qua 30/12 · Reels falado · Topo de funil · SPIN
+## T2 · qua 23/12 · Reels falado · Topo de funil · SPIN
 
 **Quem fala:** Vinicius (na reunião de 30/11, ele queria fazer "uma mídia bem em cima disso"). **Onde:** numa das casas com sistema híbrido instalado. **Duração:** ~40s · 6 cenas · Formato: Reels + Meta Ads · CTA: WhatsApp.
 
@@ -103,7 +108,7 @@ O lote de 02/12 fica como está até 25/12. A semana de 21 a 25/12 fala das esta
 
 *Na edição:* texto na tela na cena 1: "Vou cortar a energia da rua". No fecho: WhatsApp (22) 98806-0342. O dado do apagão de 07/11 fica só na peça 1, pra não repetir.
 
-**Como gravar (vai pro PDF do cliente):** celular na vertical, uma fala por vez. A cena 2 precisa de corte seco: a mão no quadro e a sala continuando acesa. 🔴 **Só gravar a cena 1 e a 2 depois que o Vinicius confirmar como simular a queda com segurança** (qual chave desligar). Gravar também 10s sem fala da bateria e do inversor híbrido, de perto, com a luz de status acesa. Prazo pro bruto: **qui 24/12 até 12h** (a regra do PADROES §6 é a sexta anterior, que cai no Natal). Se não chegar, o designer monta o plano B, que já vai pedido junto.
+**Como gravar (vai pro PDF do cliente):** celular na vertical, uma fala por vez. A cena 2 precisa de corte seco: a mão no quadro e a sala continuando acesa. 🔴 **Só gravar a cena 1 e a 2 depois que o Vinicius confirmar como simular a queda com segurança** (qual chave desligar). Gravar também 10s sem fala da bateria e do inversor híbrido, de perto, com a luz de status acesa. Prazo pro bruto: **seg 21/12 até 12h** (a regra do PADROES §6 é a sexta anterior, 18/12, que é amanhã: não dá). Se não chegar, o designer monta o plano B, que já vai pedido agora com entrega ter 22/12. **Na prática, o mais provável é o motion:** a gravação depende de 3 coisas que ainda não temos (casa com híbrido disponível, confirmação da comutação e da chave segura, Vinicius livre na semana do Natal). Se o vídeo real chegar depois, ele vira anúncio e post de janeiro.
 
 **Plano B (motion, sem gravação):** foto real de uma instalação da Contele + texto animado no sistema v2, um bloco por vez:
 1. Placa no telhado não garante luz quando a rua apaga
@@ -170,7 +175,7 @@ Na arte, a coluna do híbrido fica em destaque (fundo branco, texto índigo, lin
 > Não é defeito: o sistema solar comum desliga quando a luz cai. O híbrido guarda energia na bateria e segura o que você escolher no projeto.
 > → Chame no WhatsApp
 
-**Imagem:** 🔒 foto real da instalação híbrida da Contele (inversor e bateria na parede da casa). **Plano B por IA:** rua de casas térreas da região à noite, toda apagada, e uma única casa com as janelas acesas e placas no telhado (vistas da rua, de longe, nunca em close). Sem vizinho de lanterna, que já está na arte de 21/12.
+**Imagem:** 🔒 foto real da instalação híbrida da Contele (inversor e bateria na parede da casa). **Plano B por IA:** rua de casas térreas da região à noite, toda apagada, e uma única casa com as janelas acesas e placas no telhado (vistas da rua, de longe, nunca em close). Sem vizinho de lanterna, que já está na arte da estação (28/12). Se a T1 de 21/12 já tiver usado essa rua, B1 precisa de outra cena (ou da foto real).
 
 **Legenda:**
 > No temporal de 7 de novembro, quase 8 mil casas e comércios ficaram sem energia só em Araruama, segundo a Enel. Quem tinha placa solar no telhado também ficou no escuro.
@@ -227,14 +232,14 @@ Na arte, a coluna do híbrido fica em destaque (fundo branco, texto índigo, lin
 
 ## Pedido ao designer (copiar)
 
-> Oi! Vou te mandar 3 artes e 1 motion da **Contele** no sistema azul v2 (Plus Jakarta Sans 800, sem caixa alta, logo branco em cima à esquerda, etiqueta em cima à direita, CTA com círculo laranja e seta embaixo à esquerda, WhatsApp pequeno embaixo à direita).
+> Oi! Vou te mandar 3 artes e 1 motion da **Contele**, a 1 e o motion com prazo apertado no sistema azul v2 (Plus Jakarta Sans 800, sem caixa alta, logo branco em cima à esquerda, etiqueta em cima à direita, CTA com círculo laranja e seta embaixo à esquerda, WhatsApp pequeno embaixo à direita).
 >
-> **1 · seg 28/12 · layout R** (manchete no topo com o fim sublinhado por pincel laranja, foto em quadro que sangra pra direita)
+> **1 · seg 21/12 · layout R** (manchete no topo com o fim sublinhado por pincel laranja, foto em quadro que sangra pra direita)
 > Etiqueta: Sistema híbrido
 > Manchete: Ficou sem luz no temporal de novembro?
 > Apoio: Com energia solar híbrida, as placas geram a energia da casa de dia e a bateria guarda uma parte pra quando a rede cai.
 > CTA: Chame no WhatsApp
-> Foto: uma casa com o sistema híbrido da Contele (vou te mandar). Se não chegar até quarta (23/12), gerar por IA: rua de casas térreas à noite, toda apagada. Numa casa com placas no telhado, vistas de longe, só a janela da sala tem uma luz acesa e o resto da casa fica escuro (nada de casa toda iluminada).
+> Foto: a imagem por IA que eu te mando ainda hoje: rua de casas térreas à noite, toda apagada. Numa casa com placas no telhado, vistas de longe, só a janela da sala tem uma luz acesa e o resto da casa fica escuro (nada de casa toda iluminada).
 >
 > **2 · anúncio, a partir de 28/12 · layout T** (foto em faixa embaixo do logo, manchete em marca-texto)
 > Etiqueta: Sistema híbrido
@@ -252,17 +257,17 @@ Na arte, a coluna do híbrido fica em destaque (fundo branco, texto índigo, lin
 > CTA: Peça seu orçamento no WhatsApp
 > A coluna do comum não pode parecer "errada": nada de X vermelho nem de risco. Foto: outra foto real de telhado, diferente da arte 2.
 >
-> **4 · qua 30/12 · motion (plano B do Reels)**, só se o vídeo do Vinicius não chegar até quinta (24/12) ao meio-dia. Foto real de uma instalação da Contele + texto animado no azul v2, um bloco por vez:
+> **4 · qua 23/12 · motion (plano B do Reels)**: pode começar já, porque o vídeo do Vinicius dificilmente chega até segunda (21/12) ao meio-dia. Se chegar, o motion fica pra anúncio. Foto real de uma instalação da Contele + texto animado no azul v2, um bloco por vez:
 > Placa no telhado não garante luz quando a rua apaga / O sistema comum desliga junto com a rede / O híbrido tem bateria: o sol carrega durante o dia / Quando a rede cai, ela segura o que foi escolhido no projeto / Contele · projeto, homologação e instalação na Região dos Lagos → Chame no WhatsApp
 >
 > **Não usar:** inversor ou bateria gerados por IA (o equipamento tem de ser o real), painel em close, logo da Enel ou da ANEEL, emoji.
-> Preciso da 1 até quarta (23/12) e da 2 e da 3 até quinta (24/12) ao meio-dia, que os anúncios começam na segunda (28/12). Confere a acentuação antes de mandar, por favor!
+> Preciso da 1 até sexta (18/12) no fim do dia, porque ela vai pro feed na segunda (21/12). O motion até terça (22/12) à tarde, e a 2 e a 3 até quinta (24/12) ao meio-dia, que esses anúncios começam na segunda (28/12). Confere a acentuação antes de mandar, por favor!
 
 ## Perguntas pra Contele (copiar no WhatsApp)
 
 > Pessoal, pra eu fazer os posts do sistema híbrido de fim de ano:
 > • As 2 instalações com bateria da semana do dia 7 aconteceram? Se sim, vocês têm foto ou vídeo do inversor e da bateria instalados?
-> • O Vinicius consegue gravar um vídeo curto numa dessas casas até quinta (24/12) ao meio-dia? O roteiro vai junto.
+> • O Vinicius consegue gravar um vídeo curto numa dessas casas até segunda (21/12) ao meio-dia? O roteiro vai junto. Se não der, a gente faz em animação e o vídeo gravado fica pra janeiro.
 > • Quando a luz cai, o sistema de vocês passa pra bateria sozinho, sem ninguém ligar nada? E pra gravar o vídeo, qual chave dá pra desligar com segurança pra mostrar a casa sem a energia da rua?
 > • No projeto de vocês, o que a bateria costuma segurar na queda de luz (luz, geladeira, internet, mais alguma coisa)?
 > • Quem já tem energia solar com vocês consegue colocar bateria no sistema que já tem, ou precisa trocar o inversor?

@@ -1,0 +1,139 @@
+{
+ "cliente": "CONTELE SOLAR",
+ "rodape": "CONTELE SOLAR · VÍDEOS DE FIM DE ANO",
+ "capa": {
+  "linha1": "Vídeos de",
+  "linha2": "fim de ano",
+  "lede": "Dois vídeos sobre a falta de luz: o sistema híbrido na quarta 23/12 e as estações de energia na quarta 30/12. A Contele grava e manda o bruto, e a Lone edita e manda pra aprovação."
+ },
+ "como_gravar": [
+  "Celular na vertical, câmera de trás, com o microfone preso na roupa de quem fala.",
+  "Uma fala por vez. Errou, respira e repete só aquela frase: na edição a gente corta.",
+  "Gravem também 5 a 10 segundos de imagem sem fala em cada lugar (bateria, inversor, estação, a sala acesa).",
+  "Prazos: híbrido até seg 21/12 ao meio-dia e estações até qui 24/12 ao meio-dia. Se não der, avisem que a gente monta em animação com as fotos que temos.",
+  "Mandem o vídeo bruto no WhatsApp da Lone, sem filtro e sem música."
+ ],
+ "roteiros": [
+  {
+   "eyebrow": "ROTEIRO 01 · QUA 23/12 · SISTEMA HÍBRIDO · VINICIUS",
+   "titulo": "Vou cortar a energia da rua",
+   "meta": [
+    [
+     "Cenas",
+     "06"
+    ],
+    [
+     "Duração",
+     "~40s"
+    ],
+    [
+     "Formato",
+     "Reels"
+    ],
+    [
+     "CTA",
+     "WhatsApp"
+    ]
+   ],
+   "cenas": [
+    {
+     "titulo": "GANCHO",
+     "acao": "Vinicius dentro de uma casa com sistema híbrido, com a mão no quadro de luz.",
+     "fala": "Essa casa aqui na região tem energia solar. Agora eu vou cortar a energia que vem da rua."
+    },
+    {
+     "titulo": "DEMONSTRAÇÃO",
+     "acao": "Ele desliga a chave. A luz da sala e o roteador continuam acesos.",
+     "fala": "Olha só: a luz e a internet continuam ligadas!"
+    },
+    {
+     "titulo": "O PROBLEMA",
+     "acao": "Vinicius na cozinha, com a mão na porta da geladeira.",
+     "fala": "Quando a luz cai, a comida da geladeira começa a estragar e a casa fica sem internet."
+    },
+    {
+     "titulo": "POR QUÊ",
+     "acao": "Vinicius ao lado de uma janela.",
+     "fala": "E até quem tem placa solar fica no escuro, porque o sistema comum desliga junto com a rede, por segurança."
+    },
+    {
+     "titulo": "A SOLUÇÃO",
+     "acao": "Vinicius ao lado da bateria e do inversor híbrido.",
+     "fala": "Essa casa tem sistema híbrido. Durante o dia, o sol gera a energia da casa e carrega a bateria. Quando a rede cai, a bateria segura o que foi escolhido no projeto."
+    },
+    {
+     "titulo": "CTA",
+     "acao": "Vinicius olhando pra câmera.",
+     "fala": "Aqui na Região dos Lagos, o projeto, a homologação e a instalação ficam com a nossa equipe. Chama a Contele no WhatsApp e pede uma simulação do sistema híbrido pra sua casa!"
+    }
+   ],
+   "notas": [
+    {
+     "titulo": "Antes de gravar",
+     "paragrafos": [
+      "Só gravem as cenas 1 e 2 depois que o Vinicius confirmar qual chave dá pra desligar com segurança e que o sistema passa pra bateria sozinho. Se precisar ligar alguma coisa na mão, a fala da cena 2 muda: avisem a gente.",
+      "Gravem também 10 segundos sem fala da bateria e do inversor, de perto, com a luz de status acesa.",
+      "Na edição, a Lone coloca na tela “Vou cortar a energia da rua” e o WhatsApp no final."
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "ROTEIRO 02 · QUA 30/12 · ESTAÇÕES DE ENERGIA · VINICIUS",
+   "titulo": "O que acontece com a sua casa quando falta luz?",
+   "meta": [
+    [
+     "Cenas",
+     "05"
+    ],
+    [
+     "Duração",
+     "até 30s"
+    ],
+    [
+     "Formato",
+     "Reels"
+    ],
+    [
+     "CTA",
+     "WhatsApp"
+    ]
+   ],
+   "cenas": [
+    {
+     "titulo": "GANCHO",
+     "acao": "Vinicius numa sala com luz acesa, roteador e câmera ligados, as estações EcoFlow e BLUETTI ao lado.",
+     "fala": "O que acontece com a sua casa quando falta luz?"
+    },
+    {
+     "titulo": "A LUZ CAI",
+     "acao": "Vinicius desliga o disjuntor. A luz apaga e o roteador desliga.",
+     "fala": "A internet cai. As luzes apagam. Equipamentos deixam de funcionar."
+    },
+    {
+     "titulo": "AS ESTAÇÕES",
+     "acao": "Vinicius liga a estação e conecta o roteador, a câmera e uma luz.",
+     "fala": "Mas você pode se preparar para esse momento."
+    },
+    {
+     "titulo": "O QUE FICA LIGADO",
+     "acao": "Roteador, câmera e luz funcionando pela estação.",
+     "fala": "Com uma estação de energia adequada, você pode manter equipamentos essenciais funcionando mesmo durante uma queda de energia."
+    },
+    {
+     "titulo": "CTA",
+     "acao": "Vinicius olhando pra câmera, ao lado das duas estações.",
+     "fala": "Você não precisa esperar a próxima falta de luz para pensar nisso. Fale com a Contele e descubra qual estação atende às suas necessidades."
+    }
+   ],
+   "notas": [
+    {
+     "titulo": "Na edição",
+     "paragrafos": [
+      "Na tela, na cena 4: “Chuveiro elétrico e ar-condicionado ficam de fora.” EcoFlow e BLUETTI aparecem juntas, no mesmo peso. Se não der pra gravar, usamos o vídeo que o Vinicius já fez."
+     ]
+    }
+   ]
+  }
+ ]
+}

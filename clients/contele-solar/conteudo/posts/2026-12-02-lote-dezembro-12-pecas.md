@@ -282,7 +282,9 @@ Sem rodapé de fonte nos slides de caso (PH, 02/12).
 
 ---
 
-## 21/12 (seg) · Estações de energia · Descoberta
+## ~~21/12~~ → 28/12 (seg) · Estações de energia · Descoberta
+
+> 🔁 **PH, 17/12: muda pra seg 28/12.** O híbrido entra em 21/12 ([lote do híbrido](2026-12-17-sistema-hibrido-lote.md), T1). A arte 09 não tem data impressa, então segue igual. O "21/12" do protótipo abaixo é só rótulo.
 
 **Semana:** Quando a luz cai · **Objetivo:** Quem tem câmera e internet em casa descobre as estações EcoFlow e BLUETTI.
 **Formato:** arte única · **Foto final:** ~~Cena por IA (designer): sala à noite, rua apagada, roteador e câmera ligados. As duas estações com a foto oficial de cada marca, no mesmo tamanho~~ **PH, 17/12:** a imagem não batia com a copy. Nova cena por IA, gerada pelo PH: pessoa ligando o cabo do roteador na tomada da estação, com a estação ao lado do roteador e tudo visível. A estação da cena é **genérica, sem logo** (PADROES §1: produto de marca parceira não se gera), e as marcas EcoFlow e BLUETTI entram na arte pelo logo oficial, no mesmo peso. Prompt na [PROGRESSO de 17/12](../../PROGRESSO.md).
@@ -312,7 +314,9 @@ Sem rodapé de fonte nos slides de caso (PH, 02/12).
 
 ---
 
-## 23/12 (qua) · Estações de energia funcionando · Demonstração
+## ~~23/12~~ → 30/12 (qua) · Estações de energia funcionando · Demonstração
+
+> 🔁 **PH, 17/12: muda pra qua 30/12.** O vídeo do híbrido entra em 23/12 (T2). A quarta 30/12, que estava sem post, recebe este vídeo. Gravação da estação até qui 24/12 ao meio-dia; se não vier, sai o plano B.
 
 **Semana:** Quando a luz cai · **Objetivo:** Ver as duas estações segurando o essencial quando a luz da casa cai.
 **Formato:** vídeo (Reels) · **Foto final:** Gravação da demonstração (ou motion com as duas estações)
@@ -368,7 +372,9 @@ Sem rodapé de fonte nos slides de caso (PH, 02/12).
 
 ---
 
-## 28/12 (seg) · Retrospectiva de obras · Prova
+## ~~28/12 (seg) · Retrospectiva de obras · Prova~~ · fora do feed de dezembro
+
+> 🔁 **PH, 17/12:** 28/12 passa a ser a estação. A retrospectiva dependia das fotos das obras de 2026, que não chegaram, e já estava como "talvez, em janeiro" na direção. Se as fotos vierem, vira stories em 31/12 ou abre janeiro.
 
 **Semana:** 2026 em telhados · **Objetivo:** Obras de 2026 na região, pra quem planeja instalar em 2027.
 **Formato:** carrossel · **Foto final:** Fotos das obras de 2026, com cidade

@@ -8,7 +8,7 @@
 - Celular na vertical, câmera de trás, com o microfone que vocês vão comprar preso na roupa de quem fala.
 - Uma fala por vez. Errou, respira e repete só aquela frase: na edição a gente corta.
 - Grave também 5 a 10 segundos de imagem sem fala em cada lugar (placas, telhado, equipe, estação). É isso que cobre a narração.
-- Prazos pra manter o calendário: bastidores até sex 04/12, verão até seg 14/12 e estações até sex 18/12. Se não der, avisem 2 dias antes que a gente monta com as fotos que temos.
+- Prazos pra manter o calendário: bastidores até sex 04/12, verão até seg 14/12 e estações até qui 24/12 ao meio-dia. Se não der, avisem 2 dias antes que a gente monta com as fotos que temos.
 - Mandem o vídeo bruto no WhatsApp da Lone, sem filtro e sem música.
 
 ## Roteiro 01 · Qua 09/12 · Bastidores · Vinicius Narrando
@@ -38,7 +38,9 @@
 
 *Na edição:* Texto na tela no começo: “Quanto vai custar o seu verão com o ar ligado?”. No fim: WhatsApp (22) 98806-0342.
 
-## Roteiro 03 · Qua 23/12 · Estações De Energia · Vinicius
+## Roteiro 03 · Qua 30/12 · Estações De Energia · Vinicius
+
+> 🔁 PH, 17/12: saiu de 23/12 pra 30/12. Em 23/12 entra o vídeo do híbrido ([lote](../posts/2026-12-17-sistema-hibrido-lote.md), T2). PDF novo com os dois: `apresentacoes/2026-12-roteiros-videos-fim-de-ano.pdf`.
 **O que acontece com a sua casa quando falta luz?** · Cenas: 05 · Duração: até 30s · Formato: Reels · CTA: WhatsApp
 
 | Cena | Imagem | Fala |

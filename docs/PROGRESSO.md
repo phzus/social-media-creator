@@ -4,6 +4,11 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+
+## 2026-12-17 — Contele: híbrido intercalado (21/12 post, 23/12 vídeo)
+
+PH pediu pra intercalar. O híbrido foi pra seg 21/12 e qua 23/12, e a estação pra 28/12 e 30/12. A retrospectiva saiu do feed. Saiu o PDF de roteiros de fim de ano pro cliente. Prazo apertado: a arte da T1 sai até sex 18/12 com imagem por IA que PH gera. Detalhe em [clients/contele-solar/PROGRESSO.md](clients/contele-solar/PROGRESSO.md).
+
 ## 2026-12-17 — Contele: sistema híbrido (mercado, benchmark da Ollem e 4 peças)
 
 [Mercado + benchmark](clients/contele-solar/referencias/2026-12-17-benchmark-hibrido-e-mercado-solar.md) e [lote](clients/contele-solar/conteudo/posts/2026-12-17-sistema-hibrido-lote.md): 3 estáticos e 1 Reels com plano B, em 28/12, 30/12, 04/01 e 06/01. PH confirmou que a bateria é híbrido. O ângulo é "tem energia solar e ficou no escuro?", com o apagão de 07/11 em Araruama. O validador-copy barrou 4 pontos e todos foram corrigidos.
@@ -1963,7 +1968,7 @@ Cliente pediu (via PH) um vídeo no formato "pode não pode / cobre e não cobre
 
 ## 2026-09-15 (2) — Contele Solar: nova parceria BLUETTI, post de anúncio + estudo de mercado registrado
 
-PH avisou que a Contele fechou parceria com a BLUETTI (segunda marca de estação de energia, ao lado da EcoFlow) e mandou um estudo de mercado/posicionamento. Estudo salvo em [referencias](../clients/contele-solar/referencias/2026-09-15-parceria-bluetti-estudo-mercado-e-posicionamento.md), fatos novos em [PADROES §8](../clients/contele-solar/PADROES.md). [Post de anúncio](../clients/contele-solar/conteudo/posts/2026-09-15-parceria-bluetti.md) segue o mesmo molde do anúncio EcoFlow de 31/08 (abre pelo problema, não pela parceria) e a recomendação central do próprio estudo: nunca tratar as duas marcas como equivalentes. Zero modelo/preço/estoque — nada confirmado ainda pela Contele. Corrigido "gerador" (termo que PH usou) pra "estação de energia" (tecnicamente não é combustão). Detalhe em [clients/contele-solar/PROGRESSO.md](../clients/contele-solar/PROGRESSO.md).
+PH avisou que a Contele fechou parceria com a BLUETTI (segunda marca de estação de energia, ao lado da EcoFlow) e mandou um estudo de mercado/posicionamento. Estudo salvo em [referencias](../clients/contele-solar/referencias/2026-09-15-parceria-bluetti-estudo-mercado-e-posicionamento.md), fatos novos em [PADROES §8](../clients/contele-solar/PADROES.md). [Post de anúncio](../clients/contele-solar/conteudo/posts/2026-09-15-parceria-bluetti.md) segue o mesmo molde do anúncio EcoFlow de 31/08 (abre pelo problema, não pela parceria) e a recomendação central do próprio estudo: nunca tratar as duas marcas como equivalentes. Zero modelo/preço/estoque — nada confirmado ainda pela Contele. Corrigido "gerador" (termo que PH usou) pra "estação de energia" (tecnicamente não é combustão). Detalhe em [clients/contele-solar/PROGRESSO.md](clients/contele-solar/PROGRESSO.md).
 
 ---
 
@@ -2035,7 +2040,7 @@ PH pediu post de hoje pra todos os clientes. A pasta `clients/engetec/` não exi
 
 ## 2026-09-14 — Contele Solar: post de segunda, mito "dia nublado = zero geração"
 
-Post estratégico simples de segunda (regra do playbook: leve/educativo, nunca venda pesada nesse slot). [Nublado não é sinônimo de zero geração](../clients/contele-solar/conteudo/posts/2026-09-14-mito-dia-nublado-nao-para-geracao.md) — estático, Pilar 1 (Educativo), variante enxuta do template. Volta ao core do sistema fotovoltaico depois de cinco peças seguidas de EcoFlow (31/08–11/09). Zero número inventado — o mito é desfeito no conceito ("gera menos, não zera"), sem percentual, já que não há dado de queda de geração confirmado pela Contele. CTA "salva pra depois", sem WhatsApp/direct forçado por ser peça puramente educativa. Pilares 2 e 3 seguem travados, sem mudança. Detalhe em [clients/contele-solar/PROGRESSO.md](../clients/contele-solar/PROGRESSO.md).
+Post estratégico simples de segunda (regra do playbook: leve/educativo, nunca venda pesada nesse slot). [Nublado não é sinônimo de zero geração](../clients/contele-solar/conteudo/posts/2026-09-14-mito-dia-nublado-nao-para-geracao.md) — estático, Pilar 1 (Educativo), variante enxuta do template. Volta ao core do sistema fotovoltaico depois de cinco peças seguidas de EcoFlow (31/08–11/09). Zero número inventado — o mito é desfeito no conceito ("gera menos, não zera"), sem percentual, já que não há dado de queda de geração confirmado pela Contele. CTA "salva pra depois", sem WhatsApp/direct forçado por ser peça puramente educativa. Pilares 2 e 3 seguem travados, sem mudança. Detalhe em [clients/contele-solar/PROGRESSO.md](clients/contele-solar/PROGRESSO.md).
 
 ---
 
@@ -2089,7 +2094,7 @@ PH pediu os posts de sexta (11/09) pra quatro clientes. CIIL e BodySkin já esta
 
 ## 2026-09-08 (5) — Contele: reunião mensal confirma causa raiz da falta de autenticidade, EcoFlow e CRM atualizados
 
-Reunião Lone×Contele (Carlos+equipe · Natal Tuão sócio, Vinicius Melo comercial) confirmou que a "cara mecânica" do feed vem de falta de material próprio (inclusive uma placa/painel errada já corrigida) — cliente vai passar a mandar fotos/vídeos reais. Faixa de preço EcoFlow corrigida (R$2.800–54.000, A CONFIRMAR) + regra dura nova: backup não cobre chuveiro elétrico/ar-condicionado. Coleta de depoimentos iniciada (pode destravar Pilar 2). Lone vai liberar CRM próprio em ~7 dias. Detalhe em [clients/contele-solar/PROGRESSO.md](../clients/contele-solar/PROGRESSO.md), [OPEN-QUESTIONS](../clients/contele-solar/OPEN-QUESTIONS.md) e [PADROES](../clients/contele-solar/PADROES.md) atualizados.
+Reunião Lone×Contele (Carlos+equipe · Natal Tuão sócio, Vinicius Melo comercial) confirmou que a "cara mecânica" do feed vem de falta de material próprio (inclusive uma placa/painel errada já corrigida) — cliente vai passar a mandar fotos/vídeos reais. Faixa de preço EcoFlow corrigida (R$2.800–54.000, A CONFIRMAR) + regra dura nova: backup não cobre chuveiro elétrico/ar-condicionado. Coleta de depoimentos iniciada (pode destravar Pilar 2). Lone vai liberar CRM próprio em ~7 dias. Detalhe em [clients/contele-solar/PROGRESSO.md](clients/contele-solar/PROGRESSO.md), [OPEN-QUESTIONS](../clients/contele-solar/OPEN-QUESTIONS.md) e [PADROES](../clients/contele-solar/PADROES.md) atualizados.
 
 ## 2026-09-08 (4) — Atlas: reunião mensal com o cliente, gargalo de gravação com pista nova
 
@@ -2508,7 +2513,7 @@ PH pediu que Atlas também tivesse peça de venda pra sexta 21/08, igual aos out
 
 ## 2026-08-20 (2) — 🔴 Contele Solar: correção de fato central (kit vem de fornecedor parceiro)
 
-PH corrigiu: o kit (painel/inversor) agora vem de fornecedor parceiro, não mais "sem revenda de kit" — mas confirmou que projeto, homologação Enel e instalação continuam com equipe própria. Claim antigo (versão plena) tinha saído em 5 peças (4 publicadas + 1 rascunho). Docs vivos corrigidos (context.md, PADROES.md), post de 21/08 reescrito com a versão restrita e destravado; PH optou por não agir sobre os 4 já publicados. Detalhe em [clients/contele-solar/PROGRESSO.md](../clients/contele-solar/PROGRESSO.md).
+PH corrigiu: o kit (painel/inversor) agora vem de fornecedor parceiro, não mais "sem revenda de kit" — mas confirmou que projeto, homologação Enel e instalação continuam com equipe própria. Claim antigo (versão plena) tinha saído em 5 peças (4 publicadas + 1 rascunho). Docs vivos corrigidos (context.md, PADROES.md), post de 21/08 reescrito com a versão restrita e destravado; PH optou por não agir sobre os 4 já publicados. Detalhe em [clients/contele-solar/PROGRESSO.md](clients/contele-solar/PROGRESSO.md).
 
 ---
 
@@ -2520,7 +2525,7 @@ PH pediu peça de venda focada na dor do lead pra rodar como anúncio no Meta Ad
 
 ## 2026-08-19 (2) — Contele Solar: peça de venda que faltava pra sexta 21/08
 
-PH sinalizou que Contele tinha ficado de fora da rodada de peças de venda pra sexta 21/08. Pilares 2 e 3 seguem bloqueados (sem caso real/nome confirmado), então usei a estrutura do Pilar 1 (único desbloqueado) com conteúdo de oferta em vez de dica — mesmo recurso da Veterinária Regional. Detalhe em [clients/contele-solar/PROGRESSO.md](../clients/contele-solar/PROGRESSO.md).
+PH sinalizou que Contele tinha ficado de fora da rodada de peças de venda pra sexta 21/08. Pilares 2 e 3 seguem bloqueados (sem caso real/nome confirmado), então usei a estrutura do Pilar 1 (único desbloqueado) com conteúdo de oferta em vez de dica — mesmo recurso da Veterinária Regional. Detalhe em [clients/contele-solar/PROGRESSO.md](clients/contele-solar/PROGRESSO.md).
 
 ---
 
@@ -2574,13 +2579,13 @@ PH trouxe um briefing estratégico e plano de ação completo pra Bruno das Tint
 
 ## 2026-08-13 — Contele: regra nova proíbe "queima combustível"/"sem fumaça" no copy de energia solar
 
-PH corrigiu o post de sexta 14/08 ("Painel solar não queima nada"): mesmo sem citar a rede elétrica diretamente, dizer que o painel "não queima combustível" implica contraste com algo que queima — e a matriz elétrica brasileira é majoritariamente hidrelétrica (água de rio, não combustão), então a comparação é imprecisa. Direção nova, permanente: falar só que a energia solar é uma fonte sustentável, sem entrar nessa comparação. Post de 14/08 reescrito e regra registrada em [clients/contele-solar/PADROES.md](../clients/contele-solar/PADROES.md). Detalhe em [clients/contele-solar/PROGRESSO.md](../clients/contele-solar/PROGRESSO.md).
+PH corrigiu o post de sexta 14/08 ("Painel solar não queima nada"): mesmo sem citar a rede elétrica diretamente, dizer que o painel "não queima combustível" implica contraste com algo que queima — e a matriz elétrica brasileira é majoritariamente hidrelétrica (água de rio, não combustão), então a comparação é imprecisa. Direção nova, permanente: falar só que a energia solar é uma fonte sustentável, sem entrar nessa comparação. Post de 14/08 reescrito e regra registrada em [clients/contele-solar/PADROES.md](../clients/contele-solar/PADROES.md). Detalhe em [clients/contele-solar/PROGRESSO.md](clients/contele-solar/PROGRESSO.md).
 
 ---
 
 ## 2026-08-12 (2) — Posts de sexta 14/08: Contele (Dia de Combate à Poluição) + VR (Dia do Cardiologista)
 
-PH pediu os posts de sexta 14/08 pra dois clientes, ancorados em datas comemorativas verificadas por busca antes de escrever. **Contele:** post único "Painel solar não queima nada", ligando energia solar ao Dia Nacional de Combate à Poluição — saiu primeiro como carrossel de 5 slides, mas PH pediu pra simplificar pra uma peça só; cuidado tomado pra não sugerir que a rede elétrica brasileira polui (matriz é majoritariamente hidrelétrica). **Veterinária Regional:** cardiologia já tinha sido tema de terça 11/08, então o Dia do Cardiologista (data de medicina humana) criava repetição de especialidade na mesma semana — perguntei a PH, que optou por manter cardiologia com ângulo comemorativo/institucional em vez dos sinais de alerta já usados. Detalhe em [clients/contele-solar/PROGRESSO.md](../clients/contele-solar/PROGRESSO.md) e [clients/veterinaria-regional/PROGRESSO.md](../clients/veterinaria-regional/PROGRESSO.md).
+PH pediu os posts de sexta 14/08 pra dois clientes, ancorados em datas comemorativas verificadas por busca antes de escrever. **Contele:** post único "Painel solar não queima nada", ligando energia solar ao Dia Nacional de Combate à Poluição — saiu primeiro como carrossel de 5 slides, mas PH pediu pra simplificar pra uma peça só; cuidado tomado pra não sugerir que a rede elétrica brasileira polui (matriz é majoritariamente hidrelétrica). **Veterinária Regional:** cardiologia já tinha sido tema de terça 11/08, então o Dia do Cardiologista (data de medicina humana) criava repetição de especialidade na mesma semana — perguntei a PH, que optou por manter cardiologia com ângulo comemorativo/institucional em vez dos sinais de alerta já usados. Detalhe em [clients/contele-solar/PROGRESSO.md](clients/contele-solar/PROGRESSO.md) e [clients/veterinaria-regional/PROGRESSO.md](../clients/veterinaria-regional/PROGRESSO.md).
 
 ---
 
@@ -2657,7 +2662,7 @@ PH pediu a peça de sexta-feira (07/08) pra BodySkin Araruama. O calendário de 
 
 ## 2026-08-06 (7) — Contele Solar: post de sexta 07/08, carrossel "Como funciona a instalação"
 
-PH pediu o post de sexta 07/08 pra Contele Solar — slot de "carrossel ou conteúdo focado em venda" da estrutura oficial. Pilar 2 (Prova social) e Pilar 3 (Institucional/local) seguem bloqueados (falta caso real e falta nome real de equipe/cliente pra citação — este segundo motivo descoberto agora, registrado em [OPEN-QUESTIONS](../clients/contele-solar/OPEN-QUESTIONS.md)). Resolvido com variação de carrossel do Pilar 1 (Educativo): 6 slides do processo real de instalação (visita técnica → projeto → homologação Enel → instalação), fechando com o número confirmado +700 e CTA de DM — sem inventar prazo de nenhuma etapa. Detalhe em [clients/contele-solar/PROGRESSO.md](../clients/contele-solar/PROGRESSO.md).
+PH pediu o post de sexta 07/08 pra Contele Solar — slot de "carrossel ou conteúdo focado em venda" da estrutura oficial. Pilar 2 (Prova social) e Pilar 3 (Institucional/local) seguem bloqueados (falta caso real e falta nome real de equipe/cliente pra citação — este segundo motivo descoberto agora, registrado em [OPEN-QUESTIONS](../clients/contele-solar/OPEN-QUESTIONS.md)). Resolvido com variação de carrossel do Pilar 1 (Educativo): 6 slides do processo real de instalação (visita técnica → projeto → homologação Enel → instalação), fechando com o número confirmado +700 e CTA de DM — sem inventar prazo de nenhuma etapa. Detalhe em [clients/contele-solar/PROGRESSO.md](clients/contele-solar/PROGRESSO.md).
 
 ---
 
@@ -2737,7 +2742,7 @@ PH pediu mais uma peça pra hoje além da 1b já existente. Escolhemos juntos o 
 
 PH pediu os posts de segunda (03/08) de todos os clientes, evitando Reels. Além dos 4 já prontos no lote anterior (Atlas, BodySkin, CIIL, Maicom), faltavam **Contele Solar** e **Veterinária Regional** — os dois sem post datado ainda pra hoje. Produzi o 1º post de cada, escolhendo em ambos o pilar/formato que não depende de nenhuma pendência bloqueante do onboarding:
 
-- **Contele Solar** — 1º post do cliente, Pilar 1 (Educativo), usando o único dado confirmado no briefing (+700 sistemas instalados) em vez de qualquer percentual de economia não confirmado. Detalhe em [clients/contele-solar/PROGRESSO.md](../clients/contele-solar/PROGRESSO.md).
+- **Contele Solar** — 1º post do cliente, Pilar 1 (Educativo), usando o único dado confirmado no briefing (+700 sistemas instalados) em vez de qualquer percentual de economia não confirmado. Detalhe em [clients/contele-solar/PROGRESSO.md](clients/contele-solar/PROGRESSO.md).
 - **Veterinária Regional** — 2º post do cliente, estreia do formato-âncora "Mito x Verdade" (slot fixo de segunda no mix proposto), mito sazonal de inverno sem estatística inventada. Detalhe em [clients/veterinaria-regional/PROGRESSO.md](../clients/veterinaria-regional/PROGRESSO.md).
 
 Império Material de Construção e Bazar Ribeiro seguem sem post pra hoje — nenhum tem cadência de segunda confirmada/desbloqueada ainda.
@@ -2799,7 +2804,7 @@ Estrutura completa em [clients/veterinaria-regional/](../clients/veterinaria-reg
 
 Cliente novo, o **11º da carteira**: **Contele Solar** (@contelesolarenergy), energia solar residencial na Região dos Lagos/RJ (sede Araruama). PH repassou um documento de handoff de social media da própria Lone — **diferente de todos os onboardings anteriores, aqui a direção de marca já vem aprovada**: paleta em hex, tipografia nomeada, estrutura fixa de 3 pilares e guia de voz com exemplos. Não é diagnóstico a validar, é manual pra executar.
 
-Estrutura completa em [clients/contele-solar/](../clients/contele-solar/), incluindo [PADROES.md](../clients/contele-solar/PADROES.md) com as regras rígidas transcritas na íntegra do documento recebido. Dois pontos sinalizados antes de qualquer produção: (1) os exemplos de prova social do guia ("família Marques", "Rafaela") parecem ilustrativos — preciso de caso real confirmado antes de produzir o Pilar 2; (2) o CTA do documento é só DM do Instagram, sem WhatsApp — diferente de todos os outros clientes, a confirmar se é intencional. Detalhe em [clients/contele-solar/PROGRESSO.md](../clients/contele-solar/PROGRESSO.md).
+Estrutura completa em [clients/contele-solar/](../clients/contele-solar/), incluindo [PADROES.md](../clients/contele-solar/PADROES.md) com as regras rígidas transcritas na íntegra do documento recebido. Dois pontos sinalizados antes de qualquer produção: (1) os exemplos de prova social do guia ("família Marques", "Rafaela") parecem ilustrativos — preciso de caso real confirmado antes de produzir o Pilar 2; (2) o CTA do documento é só DM do Instagram, sem WhatsApp — diferente de todos os outros clientes, a confirmar se é intencional. Detalhe em [clients/contele-solar/PROGRESSO.md](clients/contele-solar/PROGRESSO.md).
 
 ---
 
