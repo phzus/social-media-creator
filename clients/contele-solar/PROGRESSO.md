@@ -5,6 +5,15 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 ---
 
 
+## 2026-12-17 — Seg 21/12 (estações): cena nova por IA, prompt pro PH
+
+PH: a imagem da arte de EcoFlow e BLUETTI não batia com a copy ("o que não pode parar na sua casa?"). Cena nova, que PH gera: pessoa ligando o cabo do roteador na tomada **da estação**, com a estação ao lado do roteador. Na queda de luz o roteador vai na estação, não a estação na parede (isso seria carregar). A estação sai **genérica e sem logo** (PADROES §1: produto de marca parceira não se gera), e as marcas entram pelo logo oficial na arte.
+
+**Prompt (4:5):**
+> Photorealistic photo, vertical 4:5. A simple Brazilian living room at night during a power outage. Medium shot, three-quarter side view at furniture height. On a wooden sideboard against a plain light wall: a white Wi-Fi router with two antennas and green status lights on, and right next to it a portable power station (a rectangular dark gray box about the size of a small toolbox, carry handle on top, small lit display showing a battery percentage, AC outlets on the front panel). An adult's hand and forearm, seen from the side with the face out of frame, is plugging the router's black power cord into one of the AC outlets on the front of the power station, using a Brazilian 3-pin round plug (NBR 14136). The cord runs visibly from the router to the station. A small table lamp on the sideboard is also plugged into the station and lights the scene with a warm glow. Through a window in the background, the street is dark and the neighboring houses have no lights. Router, cord, plug, outlet and station are all sharp and clearly visible. Natural, realistic light, smartphone photo look. Empty wall space in the upper third of the frame for text. No logos, no brand names, no text on any device.
+
+**Negativo:** logos, brand names, text, watermark, US plug, flat two-pin plug, extra fingers, deformed hands, floating cables, neon, glow effects, sci-fi, solar panels, person looking at camera, stock photo look, orange-teal cinematic grading.
+
 ## 2026-12-02 — Seg 07/12: carrossel de casos (PH)
 
 PH pediu Casa do Dragão (com vídeo rodando no carrossel), Bendita Pizzaria e Top Fitness. Busquei os números nos vídeos e na pasta (sem texto na tela nem fala útil), no Drive (vídeos brutos da Top Fitness) e nas publicações da própria Contele:

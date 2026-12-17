@@ -285,7 +285,7 @@ Sem rodapé de fonte nos slides de caso (PH, 02/12).
 ## 21/12 (seg) · Estações de energia · Descoberta
 
 **Semana:** Quando a luz cai · **Objetivo:** Quem tem câmera e internet em casa descobre as estações EcoFlow e BLUETTI.
-**Formato:** arte única · **Foto final:** Cena por IA (designer): sala à noite, rua apagada, roteador e câmera ligados. As duas estações com a foto oficial de cada marca, no mesmo tamanho
+**Formato:** arte única · **Foto final:** ~~Cena por IA (designer): sala à noite, rua apagada, roteador e câmera ligados. As duas estações com a foto oficial de cada marca, no mesmo tamanho~~ **PH, 17/12:** a imagem não batia com a copy. Nova cena por IA, gerada pelo PH: pessoa ligando o cabo do roteador na tomada da estação, com a estação ao lado do roteador e tudo visível. A estação da cena é **genérica, sem logo** (PADROES §1: produto de marca parceira não se gera), e as marcas EcoFlow e BLUETTI entram na arte pelo logo oficial, no mesmo peso. Prompt na [PROGRESSO de 17/12](../../PROGRESSO.md).
 
 **Arte (protótipo):**
 > Estação de energia · quando a luz cai · 21/12
