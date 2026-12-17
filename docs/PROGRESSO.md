@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-17 — Contele: sistema híbrido (mercado, benchmark da Ollem e 4 peças)
+
+[Mercado + benchmark](clients/contele-solar/referencias/2026-12-17-benchmark-hibrido-e-mercado-solar.md) e [lote](clients/contele-solar/conteudo/posts/2026-12-17-sistema-hibrido-lote.md): 3 estáticos e 1 Reels com plano B, em 28/12, 30/12, 04/01 e 06/01. PH confirmou que a bateria é híbrido. O ângulo é "tem energia solar e ficou no escuro?", com o apagão de 07/11 em Araruama. O validador-copy barrou 4 pontos e todos foram corrigidos.
+
 ## 2026-12-17 — BodySkin: post de aviso do horário novo
 
 [Post](clients/bodyskin-araruama/conteudo/posts/2026-12-21-novo-horario-ate-as-20h.md) com o horário novo da clínica (seg e sáb 8h–17h, ter a sex 8h–20h), pra fixar no perfil. Sugestão: seg 21/12. Fecha a pergunta do sábado, aberta desde 24/09.

@@ -5,6 +5,33 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 ---
 
 
+## 2026-12-17 (5) — Sistema híbrido: mercado, benchmark e lote de dezembro (PH)
+
+PH: o planejamento foi aprovado, mas o mercado mudou. Ele pediu peças do **híbrido** ainda em dezembro e confirmou que o sistema com bateria **é híbrido**, o que fecha a OQ 30/11 #2.
+- **Pesquisa e benchmark:** [referencias/2026-12-17-benchmark-hibrido-e-mercado-solar.md](referencias/2026-12-17-benchmark-hibrido-e-mercado-solar.md). Fatos com fonte:
+  - Fio B sobe de 60% pra 75% em 2027 (Lei 14.300, art. 27);
+  - REN 1.191/2026 mantém a bateria como backup;
+  - temporal de 07/11 deixou 7.985 unidades sem luz em Araruama (Portal Viu);
+  - Absolar projeta o solar caindo ~30% e o armazenamento subindo ~70% em 2027;
+  - causas da alta dos kits.
+  Coleta pública da Ollem em `referencias/2026-12-17-benchmark-hibrido/`. A Ollem fez 3 Reels de híbrido entre 26/11 e 03/12 (17 a 26 curtidas). A dor fica escondida na legenda, a capa é um card de logo e o post de 03/12 fala de tarifa horária pra quem já tem bateria.
+- **Lote:** [conteudo/posts/2026-12-17-sistema-hibrido-lote.md](conteudo/posts/2026-12-17-sistema-hibrido-lote.md), v1.1 depois do validador-copy:
+  - seg 28/12, estático "Tem energia solar e ficou no escuro na última queda de luz?";
+  - qua 30/12, Reels do Vinicius cortando a energia da rua, com plano B em motion;
+  - anúncio já, feed 04/01: "Placa solar comum ou sistema híbrido";
+  - feed 06/01 ou anúncio: Fio B 2027.
+  Inclui o pedido ao designer e as perguntas pra Contele.
+- **Travas novas** (PADROES §8 atualizado):
+  - o que fica ligado é "o que você escolheu no projeto";
+  - sem "só a Contele";
+  - sem retrofit prometido;
+  - "comum" × "híbrido";
+  - Fio B sem urgência de prazo.
+- **Pendências:**
+  - 🔴 fotos e vídeos das 2 instalações híbridas de 07/12;
+  - 🔴 comutação automática e o jeito seguro de simular a queda;
+  - 🟡 PH decide se 28/12 substitui a retrospectiva.
+
 ## 2026-12-17 (4) — Seg 21/12: teste C, sem as marcas na arte (PH)
 
 PH pediu o teste B sem as caixas EcoFlow e BLUETTI e com os textos ocupando o espaço. [artes-v2/09-teste-c.jpg](apresentacoes/2026-12-planejamento/artes-v2/09-teste-c.jpg), cópia na Downloads: headline maior, apoio em 38 px na largura toda e a foto mais alta. As duas marcas saem juntas, então a regra de coexistência (§8) segue cumprida. Elas continuam na legenda.
