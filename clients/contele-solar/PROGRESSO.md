@@ -5,6 +5,10 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 ---
 
 
+## 2026-12-17 (4) — Seg 21/12: teste C, sem as marcas na arte (PH)
+
+PH pediu o teste B sem as caixas EcoFlow e BLUETTI e com os textos ocupando o espaço. [artes-v2/09-teste-c.jpg](apresentacoes/2026-12-planejamento/artes-v2/09-teste-c.jpg), cópia na Downloads: headline maior, apoio em 38 px na largura toda e a foto mais alta. As duas marcas saem juntas, então a regra de coexistência (§8) segue cumprida. Elas continuam na legenda.
+
 ## 2026-12-17 (3) — Seg 21/12: teste B de copy na arte (PH)
 
 PH quer testar outro texto na mesma arte: apoio "Ficar sem internet, alimentos estragando e sua rotina interrompida são consequências de quedas de energia." e CTA "Sua casa está preparada para isso?". Headline igual. [artes-v2/09-teste-b.jpg](apresentacoes/2026-12-planejamento/artes-v2/09-teste-b.jpg), cópia na Downloads. Gerador de variantes novo: `artes-v2-variantes.mjs` (a peça original não muda). Pontos pro PH decidir: o apoio não diz mais que a solução é uma estação (só a tag do topo e as caixas das marcas), e o CTA em pergunta não chama pra conversa (PADROES §5 pede ação de compra ou WhatsApp).
