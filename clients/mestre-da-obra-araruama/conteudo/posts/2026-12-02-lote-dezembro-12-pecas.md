@@ -301,12 +301,12 @@
 ## 25/12 (sex) · Mensagem de Natal · Marca
 
 **Semana:** Reforma das férias · **Objetivo:** Presença da marca, sem venda, com emoção (PH, 17/12: "algo mais emocionante, uma família reunida celebrando o Natal ao invés de betoneiras").
-**Formato:** arte única · **Foto final:** família reunida na ceia, gerada por PH com IA (os bancos de imagem livre bloquearam o acesso e a loja não tem foto do tipo). Salvar em `identidade/natal/familia.jpg` e rodar `node artes.mjs 11`. Leva "Imagem ilustrativa" no canto, como o sapinho de 07/12.
+**Formato:** arte única · **Status:** ✅ arte final gerada (17/12), [artes/11.jpg](../../apresentacoes/2026-12-planejamento/artes/11.jpg), cópia na Downloads · **Foto final:** família reunida na ceia, gerada por IA no Figma (gemini-3.1-flash-image, 2ª tentativa; a 1ª saiu com cara de ilustração e com morro tipo Pão de Açúcar), em `identidade/natal/familia.jpg`. Os bancos de imagem livre bloquearam o acesso, e a loja não tem foto do tipo. Leva "Imagem ilustrativa" no canto, como o sapinho de 07/12.
 
 **Arte:**
 > Selo: Feliz Natal
 > **A OBRA MAIS BONITA / É A CASA CHEIA.**
-> Da equipe Mestre da Obra pra sua família.
+> Feliz Natal, da equipe da Mestre da Obra para sua família! *(PH, 17/12)*
 
 *Antes:* "HOJE A OBRA PARA / E A CASA ENCHE." com o pátio de betoneiras e o selo "25 de dezembro". A frase antiga foi pra legenda.
 

@@ -1,5 +1,19 @@
 # Progresso — Mestre da Obra Araruama
 
+## 2026-12-17 (4) — Natal: foto gerada e arte final
+
+- PH: "tem que ter a imagem, tu consegue gerar". A foto saiu por IA no Figma (arquivo "Mestre da Obra - Natal 2026 (foto)", créditos de IA do Figma).
+- Foram 2 tentativas:
+  - v1 (gpt-image): saiu com cara de ilustração e com morro tipo Pão de Açúcar ao fundo. Foi descartada.
+  - v2 (gemini): família de 3 gerações na varanda, com ceia, pisca-pisca e árvore.
+  - As duas estão em `identidade/natal/`.
+- Rodapé de PH: "Feliz Natal, da equipe da Mestre da Obra para sua família!", em 2 linhas. O hexágono saiu da foto, porque cortava o adolescente.
+- [artes/11.jpg](apresentacoes/2026-12-planejamento/artes/11.jpg), com cópia na Downloads: `(Mestre da obra) 2026-12-25 natal.jpg`.
+- Pontos de atenção:
+  - a garrafa de refrigerante tem um rótulo de marca inventada parecido com guaraná;
+  - a parede tem fiação aparente;
+  - o selo e o rodapé repetem "Feliz Natal".
+
 ## 2026-12-17 (3) — Natal (sex 25/12): família no lugar das betoneiras (PH)
 
 - PH pediu a peça mais emocionante, com uma família reunida no lugar das betoneiras e o selo "Feliz Natal" no lugar de "25 de dezembro".
