@@ -4,6 +4,10 @@ Log datado do trabalho feito pra MR Distribuidora. Topo = mais recente. Entrada 
 
 ---
 
+## 2026-12-17 (2) — Sex 18/12 entra no lote
+
+PH: "quero o do dia 18 pra MR". A peça [02] ("O móvel é para janeiro. O orçamento pode ser agora!") entrou no [lote](conteudo/posts/2026-12-21-lote-fim-de-dezembro.md), com a copy de PH, a variante de venda, o protótipo `prototipo-1812.png` (também na Downloads) e as travas do WhatsApp (PAUTA #2) e da validade do orçamento (PAUTA #3). O kit de sexta pedia 1080×1350 e foi corrigido pra 3:4 (1080×1440), que é o formato do sistema novo.
+
 ## 2026-12-17 — Lote do fim de dezembro (21, 25 e 28/12)
 
 PH: "MR está sem lote". [Lote](conteudo/posts/2026-12-21-lote-fim-de-dezembro.md) com as peças [03] retalho, [04] Natal e [05] antes de chamar o marceneiro, na versão de PH sem alteração (headline A nas três). Brief no formato do 14/12, legenda, texto alternativo e mensagem pro designer.
