@@ -6,6 +6,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 
 
+## 2026-12-17 — Veneza: "não dá mole na virada" + MR 18/12
+
+O post de prazo pro Ano Novo da Veneza saiu, só pra Araruama e travado na lista de pronta entrega do Matheus ([post](clients/veneza-estofados/conteudo/posts/2026-12-28-nao-da-mole-na-virada.md)). A peça de sex 18/12 da MR entrou no lote, com protótipo.
+
 ## 2026-12-17 — WT e MR: lotes do fim de dezembro
 
 PH: "MR, WT estão sem lote". WT: [lote 21 a 30/12](clients/wt-shopping/conteudo/posts/2026-12-21-lote-fim-de-dezembro.md), com a copy v3 e artes no layout aprovado. A foto de Natal é um quadro do vídeo postado, a ração está sem a tarja antiga e há versão sem horário. MR: [lote 21, 25 e 28/12](clients/mr-distribuidora-mdf/conteudo/posts/2026-12-21-lote-fim-de-dezembro.md), com a copy de PH e os protótipos exportados da prévia do feed. Detalhe nos PROGRESSO dos clientes.

@@ -5,6 +5,13 @@ Log datado do trabalho feito pra Veneza Estofados. Topo = mais recente. Entrada 
 ---
 
 
+## 2026-12-17 — "Não dá mole na virada": prazo pro Ano Novo (Araruama)
+
+PH quer uma peça do tipo "não dá mais pro Natal, mas dá pra receber até o fim do ano; não dá mole como no Natal". O [post](conteudo/posts/2026-12-28-nao-da-mole-na-virada.md) está sugerido pra seg 28/12, com anúncio a partir de 26/12 e stories em 29 e 30/12, só no perfil de Araruama (§19).
+- **Conta do prazo:** encomenda leva 10 dias úteis, então quem compra em 17/12 recebe por volta de 04/01. Pro Ano Novo, só estoque e mostruário (entrega no mesmo dia). Como o estoque também ainda chegaria antes do Natal, o "não dá mais pro Natal" só vale depois de 25/12.
+- A headline cobra quem deixou pra depois ("Deixou o sofá novo pra depois? Não dá mole na virada!") e não fala de "não chegou pro Natal", pra não puxar atraso. O selo segue o formato do Natal: "RECEBA ATÉ 31/12*".
+- 🔴 Trava: o Matheus confirma os produtos a pronta entrega, a data-limite e o horário de 26 e 31/12. As perguntas estão no post.
+
 ## 2026-12-16 — Sex 18/12: sofá baú "O guarda-roupa não cabe mais nada? Guarda no sofá!"
 
 [Post](conteudo/posts/2026-12-18-sofa-bau-guarda-no-sofa.md) com o sofá baú a partir de R$ 1.800 (reunião 04/12), em 2 m e 3 m, sem Natal nem prazo, porque o baú entrega em janeiro. 🔴 WhatsApp de NI e de Araruama (OQ #23/#44/#58).
