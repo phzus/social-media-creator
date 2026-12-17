@@ -4,16 +4,29 @@ Pendências a resolver com PH / com o cliente. Diferente dos outros onboardings,
 
 > ⚠️ **Escalado em 2026-08-10, confirmado em 2026-08-12:** contando o post de sexta 14/08 (produzido), são 4 peças seguidas (03/08, 07/08, 12/08, 14/08) rodando fora do Pilar 2 e do Pilar 3 pelos itens 1 e 1b abaixo. O grid não tem variação de fundo Ink (Pilar 2) nem foto real (Pilar 3) ainda. Vale priorizar a resposta desses dois itens com o cliente antes do feed ficar repetitivo.
 
+## 🔴 2026-12-17 — Sistema híbrido ([lote](conteudo/posts/2026-12-17-sistema-hibrido-lote.md))
+
+**Pro cliente:**
+1. 🔴 As 2 instalações híbridas da semana de 07/12 aconteceram? Têm foto ou vídeo do inversor e da bateria? Sem isso, a peça 1 sai com imagem de plano B e o vídeo vira motion.
+2. 🔴 O Vinicius grava o Reels de 30/12 numa casa com híbrido até seg 28/12?
+3. 🔴 Na queda de luz, o sistema passa pra bateria sozinho? (sustenta "sem ligar nada na mão")
+4. 🟡 Dá pra pôr bateria em sistema já instalado (retrofit) ou precisa trocar o inversor? Se der, vira peça pra base de +700.
+5. 🟡 Tem casa com híbrido citável (só cidade)?
+
+**Pra PH:**
+6. 🟡 28/12 vira híbrido e a retrospectiva de obras sai (ou vira stories em 31/12)?
+7. 🟡 Peça 4 (Fio B 2027): feed 06/01 ou anúncio já a partir de 28/12?
+
 ## 🔴 2026-11-30 — Depois da reunião ([resumo](reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md))
 
 ✅ Respondidas: prazo até gerar (~40 dias) · ampliação (fazem) · preço e escopo da limpeza · pergunta nº 1 do WhatsApp · tempo de orçamento.
 
 1. 🔴 Comissão do Indique e Ganhe: valor, quando paga, quem atende (peça de 02/12).
-2. 🔴 "Off-grid" é híbrido (ligado à rede, com bateria) ou isolado?
+2. ✅ ~~"Off-grid" é híbrido ou isolado?~~ **Híbrido** (PH, 17/12).
 3. 🟡 Pisão: autorização, drone, painéis e economia. Nome do depósito da Praça da Bandeira. Autorização da cliente do vídeo da estação.
 4. 🟡 Sistemas instalados em 2026 por cidade (confere com o "+700").
 5. 🟡 Limpeza atende quem não é cliente?
-6. 🟡 Pra PH: entra peça de bateria em dezembro? Limpeza volta ou fica em janeiro?
+6. ✅ Bateria entra em dezembro (PH, 17/12: [lote do híbrido](conteudo/posts/2026-12-17-sistema-hibrido-lote.md)). 🟡 Limpeza volta ou fica em janeiro?
 7. 🟡 Bio "Simule grátis em 2min" × orçamento em até 24 h: ajustar a bio.
 
 ## 🔴 2026-11-26 — Dezembro com mais venda: verão com o ar ligado (pedido de PH)

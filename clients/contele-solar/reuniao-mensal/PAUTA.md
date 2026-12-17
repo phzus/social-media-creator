@@ -22,7 +22,7 @@
 ## 1. 🔴 Perguntas pra fazer pro cliente (atualizado depois de 30/11)
 
 **1. "Quanto é a comissão do Indique e Ganhe, quando vocês pagam e quem atende a indicação?"** *Aviso:* é a peça de 02/12.
-**2. "Esse sistema com bateria continua ligado na rede da Enel ou funciona totalmente separado?"** *Aviso:* define se a peça fala "híbrido" ou "off-grid".
+**2. ✅ ~~"Esse sistema com bateria continua ligado na rede?"~~** É híbrido (PH, 17/12). **Nova:** "Quem já tem solar com vocês consegue pôr bateria no sistema que tem? E na queda de luz ele passa pra bateria sozinho?" *Aviso:* sem isso, as peças do híbrido não falam com a base de +700 clientes.
 **3. "Consegue mandar as fotos, os vídeos e o número de instalações de 2026 por cidade?"** *Aviso:* retrospectiva de 28/12.
 **4. "O Pisão autoriza aparecer? Qual o nome do depósito da Praça da Bandeira? A cliente do vídeo da estação autoriza?"**
 **5. "A limpeza atende quem não é cliente de vocês?"**

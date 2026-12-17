@@ -23,6 +23,8 @@ status: 🟢 Direção de marca **aprovada** pelo cliente/PH (documento de hando
 
 ---
 
+> 🆕 **17/12/2026 (PH):** o sistema com bateria é **híbrido** e virou pauta de dezembro ([lote](conteudo/posts/2026-12-17-sistema-hibrido-lote.md) · [mercado + benchmark](referencias/2026-12-17-benchmark-hibrido-e-mercado-solar.md)). Concorrente direta no tema: **Ollem** (@ollemsolucoes), que instala híbrido. Ângulo da Contele: quem tem placa e ficou no escuro.
+
 > 🆕 **Reunião de 30/11/2026:** a cliente quer abrir frente em **sistema com bateria** ("off-grid", a confirmar se é híbrido): "só energia solar não tá dando". A dúvida nº 1 no WhatsApp é ficar sem luz quando a rede cai. Comércio entra como público das estações (cartão e wi-fi param sem luz).
 
 ---

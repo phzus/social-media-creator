@@ -1,0 +1,230 @@
+# Sistema híbrido — lote de dezembro/2026 · Contele Solar · 3 estáticos + 1 vídeo
+
+**Pedido de PH (17/12):** falar do sistema híbrido (painel + bateria, mantém a casa acesa quando a rede cai), em SPIN ou informativo, com a diferença comercial, ainda em dezembro. Base: [mercado + benchmark da Ollem](../../referencias/2026-12-17-benchmark-hibrido-e-mercado-solar.md).
+
+**Status:** v1.1 · validador-copy rodou (4 bloqueantes corrigidos, registro no fim) · PH revisa.
+
+## Onde entra
+
+| Peça | Data sugerida | Formato | Papel | O que sai |
+|---|---|---|---|---|
+| 1 · "Tem energia solar e ficou no escuro?" | **seg 28/12** | Estático (layout R) + anúncio | SPIN: situação, problema e implicação | A retrospectiva de obras (carrossel), que pode virar stories em 31/12 ou sair. PH decide |
+| 2 · Vídeo "Vou cortar a energia da rua" | **qua 30/12** | Reels falado (Vinicius) + anúncio. Plano B em motion | SPIN completo, com a solução mostrada | Nada, o slot está livre |
+| 3 · "Placa comum ou híbrido: o que muda quando a luz cai?" | anúncio já em dezembro · feed **seg 04/01** | Estático (layout T) | Informativo: diferença técnica e comercial | — |
+| 4 · "Instalou solar depois de 2023? Em 2027 sobe a taxa de uso da rede" | feed **qua 06/01** ou anúncio a partir de 28/12 | Estático (layout R, "Entenda na legenda") | Informativo: mudança de mercado (Fio B) | — |
+
+O lote de 02/12 fica como está até 25/12. A semana de 21 a 25/12 fala das estações ("quando a luz cai"), e a de 28 a 30/12 fala do híbrido. Pela regra de coerência ([PADROES §5.1](../../PADROES.md)), as duas são respostas pro mesmo medo em momentos diferentes. **O híbrido** é decidido no projeto e fica embutido no sistema. **A estação** chega pronta, não depende de obra e vai junto pra fora de casa. Nenhuma peça abaixo trata uma como remendo da outra.
+
+## Travas (valem pras 4 peças)
+
+- ⛔ Nada de "casa inteira", "nunca mais fica sem luz" ou "a casa continua funcionando" sem o qualificador. O que fica ligado é **o que foi escolhido no projeto**, porque depende do tamanho da bateria.
+- ⛔ Sem preço, sem prazo de instalação, sem economia prometida, sem payback. O valor de ~R$ 30 mil contra ~R$ 15 mil citado na reunião de 30/11 é interno.
+- ⛔ Sem "só a Contele" ou "diferente das outras da região": a Ollem instala híbrido.
+- ⛔ Sem foto de inversor ou bateria gerada por IA. O equipamento tem de ser o real da Contele (PADROES §8, placa que não batia). 🔒 **Pedir à Contele as fotos e vídeos das 2 instalações híbridas da semana de 07/12.**
+- ⛔ Não prometer que dá pra colocar bateria em sistema já instalado (o "retrofit"), até a Contele confirmar. O CTA pra quem já tem placa é "conte como é o seu sistema", não "peça o orçamento do seu".
+- ⛔ "Sistema comum" é o oposto de "híbrido", nunca "ligado à rede": o híbrido também é ligado à rede.
+- 🔴 "A bateria assume sozinha" e a cena da demonstração dependem do Vinicius confirmar a comutação automática e o jeito seguro de simular a queda.
+- ⛔ A Enel aparece só como "rede da Enel" ou "concessionária", sem crítica. A Contele depende dela pra homologar.
+
+---
+
+## Peça 1 · seg 28/12 · Estático (layout R) · SPIN
+
+**Objetivo:** fisgar quem tem placa e ficou no escuro (a base de +700 da Contele e o público das outras empresas), além de quem vai instalar e tem medo de ficar sem luz.
+**Etiqueta do topo:** Sistema híbrido
+
+**Arte:**
+> **Tem energia solar e ficou no escuro na última queda de luz?**
+> Não é defeito: o sistema solar comum desliga quando a luz cai. O híbrido guarda energia na bateria e segura o que você escolher no projeto.
+> → Chame no WhatsApp
+
+**Imagem:** 🔒 foto real da instalação híbrida da Contele (inversor e bateria na parede da casa). **Plano B por IA:** rua de casas térreas da região à noite, toda apagada, e uma única casa com as janelas acesas e placas no telhado (vistas da rua, de longe, nunca em close). Sem vizinho de lanterna, que já está na arte de 21/12.
+
+**Legenda:**
+> No temporal de 7 de novembro, quase 8 mil casas e comércios ficaram sem energia só em Araruama, segundo a Enel. Quem tinha placa solar no telhado também ficou no escuro.
+>
+> Não é defeito. O sistema solar comum desliga quando a luz cai, por segurança: ele não pode mandar energia pra rede da Enel enquanto a equipe da concessionária trabalha nela.
+>
+> O sistema híbrido tem bateria. De dia, o sol gera a energia da casa e carrega a bateria. Quando a rede cai, ela assume o que foi escolhido no projeto, como:
+> • as luzes da casa
+> • a geladeira
+> • o roteador da internet
+> • o notebook de quem trabalha em casa
+>
+> A Contele faz o projeto, a homologação na Enel e a instalação do sistema híbrido em Araruama, Cabo Frio, Búzios e região.
+>
+> Chame no WhatsApp (22) 98806-0342, com ou sem placa no telhado, que a equipe mostra o que serve pra sua casa.
+>
+> #ConteleSolar #SistemaHíbrido #EnergiaSolar #Araruama #RegiãoDosLagos
+
+**Fonte do número:** Portal Viu, 09/11/2026: 7.985 unidades consumidoras em Araruama, dado da Enel até as 22h de 08/11. "Casas e comércios" é a tradução de "unidades consumidoras". Os itens da lista são exemplos de carga leve. Se o Vinicius mandar a lista do que o projeto dele costuma cobrir, ela entra no lugar.
+
+---
+
+## Peça 2 · qua 30/12 · Reels falado · SPIN
+
+**Quem fala:** Vinicius (na reunião de 30/11, ele queria fazer "uma mídia bem em cima disso"). **Onde:** numa das casas com sistema híbrido instalado. **Duração:** ~40s · 7 cenas · Formato: Reels + Meta Ads · CTA: WhatsApp.
+
+| # | Movimento | CENA | FALA |
+|---|---|---|---|
+| 1 | Gancho | Vinicius dentro da casa, com a mão no quadro de luz | Essa casa aqui na região tem energia solar. Agora eu vou cortar a energia que vem da rua. |
+| 2 | Demonstração | Ele desliga, e a luz da sala e o roteador continuam acesos | Olha só: a luz e a internet continuam ligadas! |
+| 3 | Problema | Vinicius ao lado de uma janela | Na maioria das casas com placa, isso não acontece. O sistema comum desliga junto com a rede, por segurança, e a casa fica no escuro igual à do vizinho. |
+| 4 | Implicação | Vinicius na cozinha, a mão na porta da geladeira | É geladeira desligada, internet fora e o ventilador parado no calor da noite. |
+| 5 | Solução | Vinicius ao lado da bateria e do inversor híbrido | Essa casa tem sistema híbrido. Durante o dia, o sol gera a energia da casa e carrega a bateria. Quando a rede cai, a bateria segura o que foi escolhido no projeto. |
+| 6 | CTA | Vinicius olhando pra câmera | Projeto, homologação e instalação com a nossa equipe, aqui da Região dos Lagos. Chama a Contele no WhatsApp e pede o orçamento do seu sistema híbrido! |
+
+*Na edição:* texto na tela na cena 1: "Vou cortar a energia da rua". No fecho: WhatsApp (22) 98806-0342. O dado do apagão de 07/11 fica só na peça 1, pra não repetir.
+
+**Como gravar (vai pro PDF do cliente):** celular na vertical, uma fala por vez. A cena 2 precisa de corte seco: a mão no quadro e a sala continuando acesa. 🔴 **Só gravar a cena 1 e a 2 depois que o Vinicius confirmar como simular a queda com segurança** (qual chave desligar). Gravar também 10s sem fala da bateria e do inversor híbrido, de perto, com a luz de status acesa. Prazo pro bruto: **qui 24/12 até 12h** (a regra do PADROES §6 é a sexta anterior, que cai no Natal). Se não chegar, o designer monta o plano B, que já vai pedido junto.
+
+**Plano B (motion, sem gravação):** foto real de uma instalação da Contele + texto animado no sistema v2, um bloco por vez:
+1. Placa no telhado não garante luz quando a rua apaga
+2. O sistema comum desliga junto com a rede
+3. O híbrido tem bateria: o sol carrega durante o dia
+4. Quando a rede cai, ela segura o que foi escolhido no projeto
+5. Contele · projeto, homologação e instalação na Região dos Lagos → Chame no WhatsApp
+
+**Legenda:**
+> Cortamos a energia da rua, e a luz e a internet dessa casa continuaram ligadas.
+>
+> O sistema solar comum desliga junto com a rede. O híbrido tem bateria: o sol carrega durante o dia, e na queda de energia ela mantém ligado o que você escolheu no projeto, sem precisar ligar nada na mão.
+>
+> Na Contele, a visita técnica, o projeto, a homologação na Enel e a instalação ficam com a nossa equipe, aqui da Região dos Lagos.
+>
+> Chame no WhatsApp (22) 98806-0342 e peça o orçamento do seu sistema híbrido.
+>
+> #ConteleSolar #SistemaHíbrido #EnergiaSolar #Araruama #RegiãoDosLagos
+
+⚠️ A primeira linha só vale se o vídeo gravado mostrar isso (no plano B em motion, ela vira "Placa no telhado não garante luz quando a rua apaga."). "Sem precisar ligar nada na mão" pressupõe que o inversor híbrido da Contele comuta sozinho (o normal no mercado). Confirmar com o Vinicius. Se não comutar, a frase sai.
+
+---
+
+## Peça 3 · anúncio em dezembro, feed seg 04/01 · Estático (layout T) · Informativo
+
+**Objetivo:** a diferença técnica e comercial lado a lado, pra quem está decidindo o orçamento.
+**Etiqueta do topo:** Comum × híbrido
+
+**Arte:**
+> **Placa solar comum ou sistema híbrido: o que muda quando a luz cai?**
+>
+> | Solar comum | Solar híbrido (com bateria) |
+> |---|---|
+> | Gera de dia e abate na conta | Gera de dia e abate na conta |
+> | Desliga quando a rede cai | Guarda energia na bateria |
+> | | Segura o que você escolheu quando a rede cai |
+>
+> → Peça seu orçamento no WhatsApp
+
+Na arte, a coluna do híbrido fica em destaque (fundo branco, texto índigo, linha laranja). A coluna do comum fica no azul do fundo, sem cara de "errado": nada de X vermelho nem de risco.
+
+**Imagem:** 🔒 foto da instalação híbrida real (a mesma sessão da peça 1, outro ângulo). Plano B: foto real de telhado com placas do banco da Contele.
+
+**Legenda:**
+> As duas opções geram energia de dia e abatem a sua conta de luz. A diferença aparece na hora em que a rede cai.
+>
+> O sistema comum desliga junto com a rede, e a casa fica sem luz até a energia voltar. O híbrido guarda parte da energia do sol numa bateria, que segura as luzes e a geladeira, por exemplo, até a rede voltar.
+>
+> No orçamento, o que muda é o equipamento: entram a bateria e o inversor híbrido. A visita técnica, o projeto, a homologação na Enel e a instalação continuam com a mesma equipe da Contele.
+>
+> Vai instalar energia solar em Araruama ou na Região dos Lagos? Peça no WhatsApp (22) 98806-0342 o orçamento das duas opções e compare lado a lado.
+>
+> #ConteleSolar #SistemaHíbrido #EnergiaSolar #Araruama #RegiãoDosLagos
+
+---
+
+## Peça 4 · feed qua 06/01 ou anúncio a partir de 28/12 · Estático (layout R) · Mudança de mercado
+
+**Objetivo:** dar a notícia antes da concorrência e explicar por que usar a própria energia em casa passa a contar mais. Fala com quem instalou depois de 2023, sem assustar quem instalou antes.
+**Etiqueta do topo:** O que muda em 2027
+
+**Arte:**
+> **Instalou energia solar depois de 2023? Em 2027, sobe a taxa de uso da rede**
+> O Fio B cobrado sobre a energia que vai e volta da rede passa de 60% pra 75% a partir de janeiro de 2027.
+> ↓ Entenda na legenda
+
+**Imagem:** foto real de telhado com placas, do banco da Contele, com o céu limpo. Sem conta de luz em close e sem logo da Enel ou da ANEEL.
+
+**Legenda:**
+> Se você pediu a ligação do seu sistema solar depois de 7 de janeiro de 2023, paga uma parte da tarifa pelo uso da rede da Enel, o chamado Fio B. Ela é cobrada sobre a energia que o sistema manda pra rede durante o dia e que você usa de volta depois. A Lei 14.300 prevê que o percentual do Fio B cobrado suba ano a ano:
+> • 2026: 60%
+> • 2027: 75%
+> • 2028: 90%
+>
+> Quem pediu a ligação antes dessa data fica fora dessa cobrança até 2045.
+>
+> A energia solar continua abatendo a sua conta, e a cobrança vale só pra energia que vai e volta da rede. A que você usa na hora em que é gerada, ou guarda numa bateria pra usar à noite, não entra nela. Quanto isso pesa depende de como a sua casa consome de dia e de noite.
+>
+> Tem energia solar em Araruama ou na Região dos Lagos e quer saber o que muda no seu caso? Chame no WhatsApp (22) 98806-0342.
+>
+> #ConteleSolar #EnergiaSolar #Lei14300 #Araruama #RegiãoDosLagos
+
+⛔ **Sem urgência de prazo:** o percentual é por ano e vale pra todo mundo que entrou depois de 07/01/2023, então instalar em dezembro não garante os 60%. Nada de "instale antes de janeiro".
+⛔ **Fica fora** o encargo novo da ANEEL pra 2027 (ECR): o percentual ainda estava em votação em 16/12.
+"Instalou depois de 2023" na arte é a forma simples de "pediu a ligação depois de 07/01/2023", que a legenda traz exata.
+
+---
+
+## Pedido ao designer (copiar)
+
+> Oi! Vou te mandar 3 artes da **Contele** no sistema azul v2 (Plus Jakarta Sans 800, sem caixa alta, logo branco em cima à esquerda, etiqueta em cima à direita, CTA com círculo laranja e seta embaixo à esquerda, WhatsApp pequeno embaixo à direita).
+>
+> **1 · seg 28/12 · layout R** (manchete no topo com o fim sublinhado por pincel laranja, foto em quadro que sangra pra direita)
+> Etiqueta: Sistema híbrido
+> Manchete: Tem energia solar e ficou no escuro na última queda de luz?
+> Apoio: Não é defeito: o sistema solar comum desliga quando a luz cai. O híbrido guarda energia na bateria e segura o que você escolher no projeto.
+> CTA: Chame no WhatsApp
+> Foto: a instalação híbrida da Contele (vou te mandar). Se não chegar até quarta (23/12), gerar por IA: rua de casas térreas à noite, toda apagada, e só uma casa com as janelas acesas e placas no telhado, vistas de longe.
+>
+> **2 · seg 04/01 · layout T** (foto em faixa embaixo do logo, manchete em marca-texto)
+> Etiqueta: Comum × híbrido
+> Manchete: Placa solar comum ou sistema híbrido: o que muda quando a luz cai?
+> Duas colunas:
+> Solar comum: Gera de dia e abate na conta / Desliga quando a rede cai
+> Solar híbrido (com bateria), em destaque com fundo branco: Gera de dia e abate na conta / Guarda energia na bateria / Segura o que você escolheu quando a rede cai
+> CTA: Peça seu orçamento no WhatsApp
+> A coluna do comum não pode parecer "errada": nada de X vermelho nem de risco.
+>
+> **3 · qua 06/01 · layout R**
+> Etiqueta: O que muda em 2027
+> Manchete: Instalou energia solar depois de 2023? Em 2027, sobe a taxa de uso da rede
+> Apoio: O Fio B cobrado sobre a energia que vai e volta da rede passa de 60% pra 75% a partir de janeiro de 2027.
+> CTA: seta pra baixo, "Entenda na legenda"
+> Foto: telhado com placas do banco da Contele, céu limpo.
+>
+> **4 · qua 30/12 · motion (plano B do Reels)**, só se o vídeo do Vinicius não chegar até quinta (24/12) ao meio-dia. Foto real de uma instalação da Contele + texto animado no azul v2, um bloco por vez:
+> Placa no telhado não garante luz quando a rua apaga / O sistema comum desliga junto com a rede / O híbrido tem bateria: o sol carrega durante o dia / Quando a rede cai, ela segura o que foi escolhido no projeto / Contele · projeto, homologação e instalação na Região dos Lagos → Chame no WhatsApp
+>
+> **Não usar:** inversor ou bateria gerados por IA (o equipamento tem de ser o real), painel em close, logo da Enel ou da ANEEL, emoji.
+> Preciso da 1 até quarta (23/12). A 2 e a 3 podem ficar pra segunda (28/12). Confere a acentuação antes de mandar, por favor!
+
+## Perguntas pra Contele (copiar no WhatsApp)
+
+> Pessoal, pra eu fazer os posts do sistema híbrido de fim de ano:
+> • As 2 instalações com bateria da semana do dia 7 aconteceram? Se sim, vocês têm foto ou vídeo do inversor e da bateria instalados?
+> • O Vinicius consegue gravar um vídeo curto numa dessas casas até quinta (24/12) ao meio-dia? O roteiro vai junto.
+> • Quando a luz cai, o sistema de vocês passa pra bateria sozinho, sem ninguém ligar nada? E pra gravar o vídeo, qual chave dá pra desligar com segurança pra mostrar a casa sem a energia da rua?
+> • No projeto de vocês, o que a bateria costuma segurar na queda de luz (luz, geladeira, internet, mais alguma coisa)?
+> • Quem já tem energia solar com vocês consegue colocar bateria no sistema que já tem, ou precisa trocar o inversor?
+> • Tem alguma casa com o híbrido que a gente possa citar (só a cidade, sem nome)?
+
+---
+
+## Validador-copy (17/12) e o que mudou na v1.1
+
+**Bloqueantes corrigidos:**
+- **Peça 4:** a arte dizia "quem tem solar" no geral. Agora diz "instalou depois de 2023", e a legenda traz a data exata (07/01/2023), quem fica fora (até 2045), de que é o percentual e "quanto pesa depende do seu consumo". Saiu "o projeto passou a olhar duas coisas", que afirmava uma prática da Contele sem confirmação. Saiu também o "Em janeiro" relativo.
+- **Peça 1:** o CTA "peça o orçamento do seu" sugeria retrofit. Virou "com ou sem placa no telhado, a equipe mostra o que serve pra sua casa".
+- **Peça 3 e todas:** "ligado à rede" × "híbrido" virou "comum" × "híbrido (com bateria)".
+- **Peça 2:** comutação automática e a cena de corte de energia ficam presas à confirmação do Vinicius.
+
+**Recomendados aplicados:**
+- O vídeo abre pela demonstração e não repete a manchete nem o dado de 07/11 da peça 1.
+- Exclamações do vídeo foram pra 2.
+- "Unidades" virou "casas e comércios, segundo a Enel", e saiu "bairro mais de um dia" (a fonte é de confiança média).
+- Lista sem portão e freezer.
+- Área da peça 1 dentro do PADROES §8.
+- Bruto até qui 24/12 com o motion já pedido.
+- Âncora local nas peças 3 e 4.
+- Peça 4 em layout R, alternando com a 3 em T.
+- Menos hashtags.

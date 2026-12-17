@@ -44,7 +44,7 @@
 | Contele | Reels de qua 25 (estação, "a luz cai") | [plano](../clients/contele-solar/estrategia/2026-11-black-friday.md) | ⬜ | **Não tem roteiro.** 🔒 material do Vinicius, ou motion |
 | Contele | Planejamento de dezembro com prévia (PH, 25-26/11) | [documento](../clients/contele-solar/apresentacoes/2026-11-26-planejamento-dezembro.pdf) · [lote](../clients/contele-solar/conteudo/posts/2026-12-02-lote-dezembro-12-pecas.md) | ✍️ v1 com a copy de PH. 26/11: 04, 16 e 18/12 viraram venda do verão (18/12 com a copy do plugin corrigida, [registro](../clients/contele-solar/conteudo/posts/2026-11-26-prompt-plugin-copy-18-12-verao-ar-ligado.md)) | ✅ **Cliente aprovou em 30/11** ([resumo](../clients/contele-solar/reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md)). 🔴 Motion do Indique e Ganhe pro designer hoje (qua 02/12). Material de vídeo até 04/12 e 16/12. **01/12: [pedido ao designer](../clients/contele-solar/conteudo/posts/2026-12-01-pedido-designer-dezembro.md) com status por peça, direção do motion e 2 substitutos** |
 
-| Contele | Peça de sistema com bateria (gravação + anúncio), reunião 30/11 | ⬜ dezembro sem garantia, foco em janeiro | PH decide; confirmar híbrido × off-grid |
+| Contele | Sistema híbrido: 3 estáticos + 1 Reels (PH, 17/12) | [lote](../clients/contele-solar/conteudo/posts/2026-12-17-sistema-hibrido-lote.md) ✍️ v1 | 🔴 Fotos e vídeo das instalações híbridas de 07/12 · gravação do Vinicius até seg 28/12 (senão motion) · arte 1 pro designer até qua 23/12 · PH decide se 28/12 substitui a retrospectiva |
 
 ### Sem data dura
 
