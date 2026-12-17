@@ -14,8 +14,8 @@ Pendências a resolver com PH / com o cliente. Diferente dos outros onboardings,
 5. 🟡 Tem casa com híbrido citável (só cidade)?
 
 **Pra PH:**
-6. 🟡 28/12 vira híbrido e a retrospectiva de obras sai (ou vira stories em 31/12)?
-7. 🟡 Peça 4 (Fio B 2027): feed 06/01 ou anúncio já a partir de 28/12?
+6. 🟡 28/12 vira híbrido (T1, topo de funil) e a retrospectiva de obras sai (ou vira stories em 31/12)?
+7. ✅ B1 e B2 (base) ficam pra anúncio segmentado e plano de janeiro (PH pediu topo de funil, 17/12).
 
 ## 🔴 2026-11-30 — Depois da reunião ([resumo](reuniao-mensal/resumos/2026-11-30-resumo-reuniao.md))
 

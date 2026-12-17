@@ -5,6 +5,22 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 ---
 
 
+## 2026-12-17 (6) — Híbrido: lote rebalanceado pro topo de funil (PH)
+
+PH: "tá focando muito em quem já comprou ou já usa energia solar, vamos pegar o topo de funil também". O [lote](conteudo/posts/2026-12-17-sistema-hibrido-lote.md) (v1.3) foi organizado por funil:
+- **Topo** (feed de dezembro + anúncio):
+  - T1, seg 28/12: "Ficou sem luz no temporal de novembro?";
+  - T2, qua 30/12: vídeo do Vinicius cortando a energia da rua;
+  - T3, só anúncio: "Placa solar com bateria: abate a conta de dia e guarda uma reserva pra quando a luz cai".
+- **Meio:** M1, "comum × híbrido", anúncio + feed em 04/01.
+- **Base:** B1 ("tem solar e ficou no escuro") e B2 (Fio B) ficam pra anúncio segmentado e o plano de janeiro, fora do designer por enquanto.
+
+O validador rodou nas peças novas, com 2 bloqueantes corrigidos:
+- a imagem de reserva mostrava a casa toda acesa;
+- a arte de anúncio chegava no dia do anúncio.
+
+Pedido ao designer: arte 1 até qua 23/12; artes 2 e 3 e o motion até qui 24/12.
+
 ## 2026-12-17 (5) — Sistema híbrido: mercado, benchmark e lote de dezembro (PH)
 
 PH: o planejamento foi aprovado, mas o mercado mudou. Ele pediu peças do **híbrido** ainda em dezembro e confirmou que o sistema com bateria **é híbrido**, o que fecha a OQ 30/11 #2.
