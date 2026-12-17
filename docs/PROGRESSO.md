@@ -4,6 +4,10 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 
 ---
 
+## 2026-12-17 — BodySkin: post de aviso do horário novo
+
+[Post](clients/bodyskin-araruama/conteudo/posts/2026-12-21-novo-horario-ate-as-20h.md) com o horário novo da clínica (seg e sáb 8h–17h, ter a sex 8h–20h), pra fixar no perfil. Sugestão: seg 21/12. Fecha a pergunta do sábado, aberta desde 24/09.
+
 ## 2026-12-16 (8) — Celmapel: post das velas 2027
 
 [Post](clients/celmapel-festas/conteudo/posts/2026-12-18-o-2027-chegou-mais-cedo-velas.md) das velas de número 2027 (dourada e prateada), sem preço, com mensagem pronta pro designer. Sugerido pra sexta 18/12, com o post dos balões indo pra seg 21/12.

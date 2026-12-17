@@ -4,6 +4,15 @@ Legenda: 🔴 bloqueante · 🟡 importante (não trava tudo) · 🟢 calibraç�
 Atualizar assim que PH ou a cliente responderem. Resposta vira registro em [context.md](context.md), [BRIEFING.md](BRIEFING.md) ou [PADROES.md](PADROES.md).
 
 
+## 🟡 2026-12-17 — Horário novo da clínica
+
+PH passou o horário novo: **segunda e sábado 8h às 17h · terça a sexta 8h às 20h** ([context](context.md), [post de aviso](conteudo/posts/2026-12-21-novo-horario-ate-as-20h.md)). Fecha a pergunta do sábado, aberta desde 24/09. Não trava o post:
+
+1. 🟡 **A partir de quando vale?** Se ainda não começou, a arte leva "A partir de DD/MM".
+2. 🟡 **Domingo fecha?** Se sim, a arte pode ganhar a linha "Domingo · fechado".
+3. 🟡 **Horário de 24, 25, 31/12 e 01/01.** Se mudar, vai em story separado.
+4. 🟡 **Google Meu Negócio:** quem troca o horário lá (Lone ou clínica)?
+
 ## 🔴 2026-12-02 — Tabela do Natal Body dos Sonhos (laser e harmonização)
 
 [Registro](referencias/2026-12-02-natal-body-dos-sonhos-tabela-cliente.md) · [direção](estrategia/2026-12.md).
@@ -142,7 +151,7 @@ Fecha o item 1 da pendência de 02/10 e o item 2 da de 24/09. Não fecha do jeit
 
 **O que sobrou aberto desta pendência:**
 
-1. 🔴 **Horário da clínica no sábado.** Não morreu com a data — vale pra qualquer peça que convide a ir à clínica no fim de semana.
+1. ✅ **Horário da clínica no sábado** — respondido em 17/12 (PH): sábado 8h às 17h. Ver entrada de 17/12.
 2. 🔴 **Quais áreas entram em "áreas pequenas"** na oferta de R$ 89. A arte não lista. O [carrossel de 09/10](conteudo/posts/2026-10-09-comeca-por-uma-area-pequena.md) foi escrito sem nomear nenhuma e transfere a pergunta pro atendimento; com a lista, o fecho fica mais forte.
 3. 🔴 **R$ 89 é à vista, parcelado, ou os dois?** Nenhuma arte diz, e a peça não afirma forma de pagamento.
 4. 🔴 **Condição do 11.11, até 25/10** — junto com as promoções de novembro, pela regra 5 do §8.
@@ -155,7 +164,7 @@ Cintia mandou 3 artes da campanha **"Outubro OFF"** ([registro completo](referen
 
 **Não veio, e trava peça:**
 
-1. ✅ **A condição do 10.10** — respondida em 05/10 (entrada acima): **não tem, e a data foi cancelada.** O horário da clínica no sábado continua aberto.
+1. ✅ **A condição do 10.10** — respondida em 05/10 (entrada acima): **não tem, e a data foi cancelada.** O horário da clínica no sábado ~~continua aberto~~ ✅ respondido em 17/12: 8h às 17h.
 2. 🔴 **Preço cheio de qualquer oferta.** Sem ele, nenhum percentual de desconto — que é justamente o formato que ela pediu na reunião de 17/09.
 3. 🔴 **Oferta de limpeza de pele** (dezena 11-20) e **oferta masculina** (dezena 21-31). A arte 01 diz "para homens e mulheres", mas não nomeia condição masculina nenhuma.
 4. 🟡 **Termos da indicação e das três sessões grátis** — seguem abertos desde 24/09.
@@ -170,7 +179,7 @@ Cintia mandou 3 artes da campanha **"Outubro OFF"** ([registro completo](referen
 A [estratégia de outubro](estrategia/2026-10.md) está pronta e depende de:
 
 1. ⚠️ **Parcialmente resolvido em 02/10** (ver entrada acima): chegaram 3 artes com **uma** oferta de preço e nenhum preço cheio. **Promoções de outubro até segunda 28/09**, com preço cheio real (percentual só com base real). A Cintia combinou mandar "no início do mês", mas a aprovação com uma semana de antecedência exige antes. Proposta: daqui pra frente, até o dia 25 do mês anterior.
-2. ✅ **Condição do 10.10** — respondida em 05/10: não existe, data cancelada. ⚠️ **A clínica abre no sábado? Até que horas?** Essa parte segue aberta.
+2. ✅ **Condição do 10.10** — respondida em 05/10: não existe, data cancelada. ✅ **A clínica abre no sábado? Até que horas?** Respondida em 17/12: 8h às 17h.
 3. **Indicação:** qual a recompensa, e a amiga precisa só fazer a avaliação ou fechar pacote? A amiga também ganha? Se a recompensa for toxina, a peça trava na RT.
 4. **Três sessões grátis:** uma área por pessoa? Só pra quem nunca fez laser na BodySkin? Prazo de uso? Validade? E "se não gostar, não deve nada" é verdade (sem custo nem obrigação)?
 5. **Visita presencial:** aconteceu na semana de 22-26/09? Se não, marcar até 01/10 (Reels de 07/10 depende dela).

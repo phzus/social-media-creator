@@ -112,6 +112,7 @@ A partir de **setembro/2026** a clínica passa a rodar **datas duplas**: **9.9 �
 
 - **Compliance é bloqueante peça a peça.** Estética avançada com injetável na pauta: quem executa, sob qual conselho, e o que pode ser publicado (antes/depois, preço, promessa) depende da **responsável técnica**. Ver [BRIEFING §7](BRIEFING.md) e [PADROES §2](PADROES.md).
 - **Peeling de ATA em pele melanada** — risco de hiperpigmentação registrado no próprio diagnóstico. Sensível numa clínica que se posiciona por "todos os fototipos". Nenhuma promessa específica sem aval da RT.
+- **Horário de atendimento (PH, 17/12/2026):** segunda e sábado, 8h às 17h · terça a sexta, 8h às 20h. Domingo não foi informado (não afirmar). Data de início do horário novo não informada. [Post do aviso](conteudo/posts/2026-12-21-novo-horario-ate-as-20h.md).
 - **Escassez só se for real.** "Últimas vagas" inventado é mentira publicada.
 - **Quatro WhatsApps ativos** e nenhum confirmado. Toda peça manda pra um número — precisamos saber qual.
 - **Sem acesso ao Instagram Insights** até a cliente liberar: medimos por dado público, que é o mais fraco.
@@ -128,6 +129,7 @@ A partir de **setembro/2026** a clínica passa a rodar **datas duplas**: **9.9 �
 
 ## Histórico
 
+- **v1.5 (2026-12-17)** — horário novo da clínica (PH): seg e sáb 8h–17h, ter a sex 8h–20h. Fecha a pergunta do sábado, aberta desde 24/09.
 - **v1.4 (2026-09-17)** — Reunião com **Cintia Ferraz** (contato do cliente, papel exato a confirmar — [OPEN-QUESTIONS](OPEN-QUESTIONS.md)) trouxe recorte de público novo (50+, harmonização/full face, travado pelo gate da RT), paleta oficial reconfirmada (laranja/turquesa/branco/preto, [PADROES §9](PADROES.md)) e sinal de risco de cancelamento do contrato por ROI — ver [referencias/2026-09-17](reuniao-mensal/resumos/2026-09-17-resumo-reuniao.md).
 - **v1.3 (2026-09-04)** — chegou o pacote de **setembro** e, junto, a estratégia de **datas duplas** da cliente (9.9 · 10.10 · 11.11 · 12.12), que passa a moldar o calendário até dezembro. Registrada a seção nova sobre o calendário comercial dela, incluindo o conflito entre o modelo de e-commerce e o ciclo de decisão real do laser, e a âncora do Dia Internacional da Beleza em 09/09. Pacote de setembro perdeu a oferta do recorte masculino.
 - **v1.2 (2026-07-26)** — PH decidiu: "sua melhor versão" fica de fora; o encarte da cliente é conteúdo de **stories** (feed aceita oferta com tema próprio); "sem prender o limite do cartão" é verdade e virou argumento liberado.

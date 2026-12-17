@@ -5,6 +5,13 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 ---
 
 
+## 2026-12-17 — Post de aviso: horário novo da clínica
+
+PH passou o horário novo (seg e sáb 8h às 17h, ter a sex 8h às 20h) e pediu um post de feed. [Post](conteudo/posts/2026-12-21-novo-horario-ate-as-20h.md) com headline "De terça a sexta, até as 20h!", tabela por dia da semana e avaliação gratuita pelo link do perfil. Sugestão: seg 21/12, e fixar no perfil.
+- Oferta do Natal Body dos Sonhos só na legenda (apagar depois de 24/12), pra o fixado não ficar com preço vencido. Identidade de sempre, sem Natal.
+- Sem comparação com o horário antigo (não está registrado) e sem domingo (não informado).
+- Fecha a pergunta do sábado, aberta desde 24/09 (OQ, PAUTA 1d e context atualizados).
+
 ## 2026-12-16 — Sex 18/12: o post das avaliações vira a peça do dia
 
 PH escolheu a [prova social com as avaliações do Google + Natal Body dos Sonhos](conteudo/posts/2026-12-18-o-que-falaram-da-bodyskin-natal.md) pra sexta, no lugar do teaser. Trava: ok por escrito da Cintia. Plano B: o teaser.
