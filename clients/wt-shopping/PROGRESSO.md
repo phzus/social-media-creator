@@ -7,6 +7,7 @@ Log datado do trabalho feito pra WT Shopping. Topo = mais recente. Entrada por b
 ## 2026-12-17 — Sex 18/12: o carrossel de castração (peça 11) sobe antes
 
 PH vai postar na sexta 18/12 o carrossel "Vai castrar seu pet? 5 perguntas pra fazer à veterinária", que no plano era de 28/12. Copy igual à de `pecas.mjs` v3 e arte já renderizada (`artes/11.jpg` + `11-s2` a `11-s7`). Sai no lugar do plano B da ração de cavalo, que fica sem data. O slot de seg 28/12 fica livre. Datas de 18/12 (Museólogo, Migrantes): sem ponte.
+- **Capa com foto (PH, 17/12):** o espaço "Foto: cão ou gato real" virou a foto dos dois gatos (`identidade/fotos/gatos.jpg`, a mesma do planejamento pra castração), ampliada pra cortar o "LEIA A LEGENDA" da arte antiga. `layout-aprovado.mjs` passou a aceitar `fsz` (tamanho da foto). Os 6 cards internos seguem tipográficos. Os 7 em ordem na Downloads: `(WT) 2026-12-18 carrossel castração/`.
 
 ## 2026-12-14 — Layout da arte do jardim vira padrão; peças de 16 a 30/12 re-prototipadas
 
