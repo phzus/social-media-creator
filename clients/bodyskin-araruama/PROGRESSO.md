@@ -5,6 +5,10 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 ---
 
 
+## 2026-12-17 (2) — Sex 18/12: o post das avaliações foi arquivado; PH quer antes e depois
+
+PH: o post de sexta que ele tinha feito foi arquivado, e a sexta vai ser um **antes e depois de uma cliente**. Esbarra no gate do PADROES §2 (antes e depois só com OK por escrito da RT, consentimento assinado da cliente). PH confirmou (17/12) **termo de consentimento assinado e OK da Cintia/RT** pra este antes e depois. [Post](conteudo/posts/2026-12-18-antes-e-depois-repara-na-testa.md): "Mesma blusa, mesmo colar. Agora repara na testa!", fotos lado a lado sem retoque, sem nome do procedimento (não informado, provável injetável) e sem preço. Fotos copiadas pra `identidade/fotos/`.
+
 ## 2026-12-17 — Post de aviso: horário novo da clínica
 
 PH passou o horário novo (seg e sáb 8h às 17h, ter a sex 8h às 20h) e pediu um post de feed. [Post](conteudo/posts/2026-12-21-novo-horario-ate-as-20h.md) com headline "De terça a sexta, até as 20h!", tabela por dia da semana e avaliação gratuita pelo link do perfil. Sugestão: seg 21/12, e fixar no perfil.
