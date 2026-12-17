@@ -5,6 +5,11 @@ Log datado dos blocos de trabalho significativos. **Entradas mais recentes no to
 ---
 
 
+
+## 2026-12-17 — Mestre da Obra: carrossel dos marteletes (seg 21/12)
+
+Os 5 slides foram gerados (`carrossel-09.mjs`), e a cópia está na Downloads. O slide 4 traz o guia "leve pra parede, pesado pro chão", com base na Bosch e suavizado pelo validador-copy; a Ingrid confere na aprovação. Detalhe em [clients/mestre-da-obra-araruama/PROGRESSO.md](clients/mestre-da-obra-araruama/PROGRESSO.md).
+
 ## 2026-12-17 — Contele: híbrido intercalado (21/12 post, 23/12 vídeo)
 
 PH pediu pra intercalar. O híbrido foi pra seg 21/12 e qua 23/12, e a estação pra 28/12 e 30/12. A retrospectiva saiu do feed. Saiu o PDF de roteiros de fim de ano pro cliente. Prazo apertado: a arte da T1 sai até sex 18/12 com imagem por IA que PH gera. Detalhe em [clients/contele-solar/PROGRESSO.md](clients/contele-solar/PROGRESSO.md).

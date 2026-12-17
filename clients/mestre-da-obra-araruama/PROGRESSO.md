@@ -1,5 +1,24 @@
 # Progresso — Mestre da Obra Araruama
 
+## 2026-12-17 — Carrossel dos marteletes (seg 21/12) gerado completo
+
+- 5 slides em `apresentacoes/2026-12-planejamento/artes/09-carrossel/` (01–05 + tira), gerador `carrossel-09.mjs`. A capa é a arte 09 já aprovada. Cópia na Downloads: `(Mestre da obra) 2026-12-21 carrossel marteletes/`.
+- Roteiro dos slides:
+  - a reforma das férias começa pela quebradeira, golpe atrás de golpe na marreta;
+  - na marreta o golpe é seu, no martelete é da máquina;
+  - em geral, martelete leve pra parede e pesado pro chão, pelo guia da Bosch;
+  - CTA no WhatsApp sobre a fachada.
+- A legenda é a aprovada no lote, sem mudança.
+- Sem foto real de martelete: os slides usam os recortes do catálogo. O Wikimedia não tinha foto livre boa de alguém quebrando piso.
+- **validador-copy:**
+  - 1 bloqueante: o par kg × serviço do slide 4 não tem fonte. A Bosch diz só leve/parede e pesado/chão. O slide foi suavizado pra "em geral" e "os mais leves/pesados", e a Ingrid confere na aprovação.
+  - 4 recomendados, todos aplicados:
+    - o slide 3 não repete mais o mecanismo do sapinho;
+    - saiu o "só segura" (§3);
+    - "pancada" não se repete;
+    - o slide 5 parou de prender kg a serviço.
+- Datas de 21/12: Dia do Atleta e início do verão. Ficaram fora, porque as férias já fazem o papel do gancho sazonal.
+
 ## 2026-12-14 — Carrossel da extratora (seg 14/12) gerado completo
 
 - 5 slides em `apresentacoes/2026-12-planejamento/artes/06-carrossel/` (01–05.jpg + tira.jpg), com gerador próprio `carrossel-06.mjs`. Capa = arte 06 já aprovada no planejamento.

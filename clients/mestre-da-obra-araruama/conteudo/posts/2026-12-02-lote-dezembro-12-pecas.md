@@ -235,7 +235,16 @@
 ## 21/12 (seg) · Marteletes · Descoberta
 
 **Semana:** Reforma das férias · **Objetivo:** Quem vai reformar nas férias troca a marreta pelo martelete.
-**Formato:** carrossel, 5 slides · **Foto final:** Os 4 marteletes juntos na bancada
+**Formato:** carrossel, 5 slides · **Foto final:** recortes dos 4 marteletes do catálogo (não há foto real de martelete na loja, OQ #28) · **Status:** ✅ artes geradas (17/12), validador-copy aplicado · **Artes:** [01](../../apresentacoes/2026-12-planejamento/artes/09-carrossel/01.jpg) · [02](../../apresentacoes/2026-12-planejamento/artes/09-carrossel/02.jpg) · [03](../../apresentacoes/2026-12-planejamento/artes/09-carrossel/03.jpg) · [04](../../apresentacoes/2026-12-planejamento/artes/09-carrossel/04.jpg) · [05](../../apresentacoes/2026-12-planejamento/artes/09-carrossel/05.jpg) · [tira](../../apresentacoes/2026-12-planejamento/artes/09-carrossel/tira.jpg) (gerador: `carrossel-09.mjs`)
+
+**Slides (17/12):**
+1. Capa (abaixo).
+2. **A REFORMA DAS FÉRIAS COMEÇA PELA QUEBRADEIRA.** · Tirar piso velho, azulejo e contrapiso na marreta e na talhadeira é golpe atrás de golpe, e quem segura a marreta sente no ombro no fim do dia.
+3. **NA MARRETA, O GOLPE É SEU. / NO MARTELETE, É DA MÁQUINA.** · O martelete bate na ponteira ou na talhadeira, e você segura e direciona.
+4. EM GERAL · **PRA PAREDE, O LEVE. / PRO CHÃO, O PESADO.** · Parede, os mais leves (5,7 e 10 kg): azulejo, reboco e rasgo pra cano e conduíte. · Chão, os mais pesados (18,3 e 29,5 kg): piso, contrapiso e concreto. · Na dúvida sobre o tamanho, conte o serviço no WhatsApp.
+5. **ALUGUE O MARTELETE / NA MESTRE DA OBRA** · Quatro tamanhos de martelete, de 5,7 a 29,5 kg. · Rod. Amaral Peixoto, 156, perto da Fiat, Araruama. · Peça seu orçamento pelo WhatsApp (22) 99768-8956 (sobre a foto da fachada)
+
+*Fonte do slide 4:* [guia da Bosch](https://www.bosch-professional.com/br/pt/blog/como-escolher-o-martelete-certo-para-cada-tipo-de-demolicao/): "Modelos mais leves são indicados para perfurações e tarefas em paredes verticais, enquanto os mais pesados devem ser usados para rompimento em pisos ou superfícies horizontais." A Bosch não divide por kg, então a arte fala em "em geral" e "os mais leves/pesados" da loja. 🟡 A Ingrid confere os pares na aprovação. *Validador:* o slide 3 virou comparação marreta × martelete pra não repetir o mecanismo do sapinho ("impactos repetidos"), saiu o "só segura" (PADROES §3), "pancada" deixou de se repetir e o slide 5 parou de prender kg a serviço.
 
 **Arte:**
 > **NAS FÉRIAS, / TROQUE A MARRETA / PELO MARTELETE**
