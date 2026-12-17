@@ -1,5 +1,13 @@
 # Progresso — Mestre da Obra Araruama
 
+## 2026-12-17 (2) — Marteletes: copy de PH nos slides
+
+- Capa: "DÊ FÉRIAS AO SEU BRAÇO, TROQUE A MARRETA PELO MARTELETE" (era "Nas férias, troque…"). Em `artes.mjs` a capa foi pra 4 linhas, com a fonte em 110.
+- Slide 2: "…é um trabalho que demora e exige força bruta."
+- Slide 3: volta o "você só segura e direciona", por decisão de PH, contra o recomendado do validador.
+- Slide 4: "AQUI TEMOS · DO LEVE AO PESADO, PRA PAREDE E PRO CHÃO", no lugar do "em geral".
+- As artes foram regeradas e a cópia da Downloads atualizada.
+
 ## 2026-12-17 — Carrossel dos marteletes (seg 21/12) gerado completo
 
 - 5 slides em `apresentacoes/2026-12-planejamento/artes/09-carrossel/` (01–05 + tira), gerador `carrossel-09.mjs`. A capa é a arte 09 já aprovada. Cópia na Downloads: `(Mestre da obra) 2026-12-21 carrossel marteletes/`.
