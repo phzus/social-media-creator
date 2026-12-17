@@ -5,6 +5,10 @@ Log datado do trabalho feito pra Contele. Topo = mais recente. Entrada por bloco
 ---
 
 
+## 2026-12-17 (2) — Seg 21/12: arte final com a cena nova
+
+PH gerou a cena do prompt v2 (rua apagada, vizinho de lanterna, roteador e abajur ligados numa estação genérica). Entrou inteira na faixa do layout T, sem recorte: [artes-v2/09.jpg](apresentacoes/2026-12-planejamento/artes-v2/09.jpg), cópia na Downloads (`2026-12-21-contele-estacao-de-energia.jpg`). Original em `referencias/2026-11-26-artes-ia-dezembro/21-12-estacao-de-energia-v2-ph-17-12.png`; a v1 recortada ficou em `ia/09-v1-sem-estacao.jpg`. O visor da estação tem um número embaralhado ("99.3K"), legível só de perto.
+
 ## 2026-12-17 — Seg 21/12 (estações): cena nova por IA, prompt pro PH
 
 PH: a imagem da arte de EcoFlow e BLUETTI não batia com a copy ("o que não pode parar na sua casa?"). Cena nova, que PH gera: pessoa ligando o cabo do roteador na tomada **da estação**, com a estação ao lado do roteador. Na queda de luz o roteador vai na estação, não a estação na parede (isso seria carregar). A estação sai **genérica e sem logo** (PADROES §1: produto de marca parceira não se gera), e as marcas entram pelo logo oficial na arte.

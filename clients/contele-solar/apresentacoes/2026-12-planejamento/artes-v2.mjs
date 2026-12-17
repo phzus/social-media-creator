@@ -18,7 +18,7 @@ const W=1080,H=1440,M=72;
 export const IA={
  '05':'Mesa de trabalho com a planta elétrica de uma casa impressa, pasta de documentos, capacete branco e celular. Luz de janela. Sem logo da Enel e sem painel em close.',
  '08':'Casa térrea da Região dos Lagos no fim da tarde, telhado de cerâmica ainda sem painéis, sol baixo e luz acesa na varanda.',
- '09':'Sala à noite com a rua apagada lá fora: luminária, roteador com as luzes acesas e câmera na parede. As estações entram com a foto oficial de cada marca.',
+ '09':'Sala à noite com a rua apagada lá fora e um vizinho de lanterna: luminária, roteador e câmera ligados numa estação genérica, sem logo (PH, 17/12). As marcas entram pelo nome na arte.',
 };
 const IAFOTO=Object.fromEntries(Object.keys(IA).filter(n=>fs.existsSync(path.join(AQUI,'ia',n+'.jpg'))).map(n=>[n,'data:image/jpeg;base64,'+fs.readFileSync(path.join(AQUI,'ia',n+'.jpg')).toString('base64')]));
 export const LAYOUT={'01':'V','04':'V','07':'V','10':'V','03':'T','05':'T','09':'T','11':'T','02':'R','06':'R','08':'R','12':'R'};
