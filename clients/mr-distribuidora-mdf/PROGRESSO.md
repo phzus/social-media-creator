@@ -4,6 +4,14 @@ Log datado do trabalho feito pra MR Distribuidora. Topo = mais recente. Entrada 
 
 ---
 
+## 2026-12-17 — Lote do fim de dezembro (21, 25 e 28/12)
+
+PH: "MR está sem lote". [Lote](conteudo/posts/2026-12-21-lote-fim-de-dezembro.md) com as peças [03] retalho, [04] Natal e [05] antes de chamar o marceneiro, na versão de PH sem alteração (headline A nas três). Brief no formato do 14/12, legenda, texto alternativo e mensagem pro designer.
+- Protótipos exportados da prévia (`artes/prototipo-2112/2512/2812.png`). Cada exportação precisa de página nova, porque o `#arte-DDMM` só é lido no carregamento.
+- No Natal, a headline vai em 4 linhas pra não sobrar "cheia." sozinho. No retalho, a foto do protótipo (chapa nova) só marca o lugar e pede retalho de verdade.
+- Janeiro abre em 04/01 com a ficha do padrão: material da MR até qua 30/12.
+- Protótipos na Downloads: `(MR) 2026-12 fim de dezembro/`.
+
 ## 2026-12-11 (9) — Roteiros de vídeo: máquinas da MR (4 × 40 s)
 
 PH pediu roteiro das máquinas da MR no modelo do PDF da Dijana (Ofertas de Natal). [Roteiros](conteudo/roteiros/2026-12-11-maquinas-da-mr.md) · [PDF](apresentacoes/2026-12-11-roteiros-maquinas/) gerado por `gerar.py` (6 páginas: capa, resumo, 4 roteiros).

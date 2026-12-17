@@ -4,6 +4,16 @@ Log datado do trabalho feito pra WT Shopping. Topo = mais recente. Entrada por b
 
 ---
 
+## 2026-12-17 (2) — Lote do fim de dezembro (21 a 30/12)
+
+PH: "WT está sem lote". [Lote](conteudo/posts/2026-12-21-lote-fim-de-dezembro.md) com a copy v3 de `pecas.mjs` sem mudança de texto, artes do `layout-aprovado.mjs`, legendas, mensagem pro designer e perguntas pra loja.
+- **08 fogos (21/12):** foto da veterinária com os dois cães (`vet-com-dois-caes.jpg`), fundo azul. Era a opção B da capa do carrossel; o carrossel saiu com a consulta.
+- **10 Natal (25/12):** foto real de uma funcionária sorrindo na loja, quadro de 26s do vídeo postado "wt 1", recortado acima da legenda queimada (`identidade/fotos/equipe-loja-natal.jpg`). Precisa do OK dela.
+- **12 ração (30/12):** trocada a foto pela `racao-zuppy-limpa.jpg`, porque a antiga trazia a tarja "oferta por tempo limitado" de um anúncio. Nova versão `12b` sem a etiqueta de horário, pra usar se a loja não confirmar.
+- **28/12 livre:** opção A = cavalos (07) se as marcas chegarem até qua 23/12; opção B = sem feed, lembrete dos fogos nos stories.
+- **23/12 jardim:** sem gravação até seg 21/12, a quarta fica sem post.
+- Artes na Downloads: `(WT) 2026-12 fim de dezembro/`.
+
 ## 2026-12-17 — Sex 18/12: o carrossel de castração (peça 11) sobe antes
 
 PH vai postar na sexta 18/12 o carrossel "Vai castrar seu pet? 5 perguntas pra fazer à veterinária", que no plano era de 28/12. Copy igual à de `pecas.mjs` v3 e arte já renderizada (`artes/11.jpg` + `11-s2` a `11-s7`). Sai no lugar do plano B da ração de cavalo, que fica sem data. O slot de seg 28/12 fica livre. Datas de 18/12 (Museólogo, Migrantes): sem ponte.

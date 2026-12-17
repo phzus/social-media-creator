@@ -54,11 +54,12 @@ export const PECAS=[
  {n:'05',d:'14/12',h:'Seu jardim precisa|de água. Não de|mais trabalho.',fx:'Mangueiras e acessórios para jardim é na WT!',vazio:'a mangueira da loja num jardim de verdade'},
  {n:'06',d:'16/12',video:1,h:'Tem clínica|veterinária aqui|em Itatiquara',fx:'Vem conhecer a clínica da WT',vazio:'a fachada da clínica da WT'},
  {n:'07',d:'18/12',video:1,h:'Cria cavalos em|Araruama e região?',fx:'Conheça as rações da WT',vazio:'os sacos de ração de cavalo na loja'},
- {n:'08',d:'21/12',h:'A virada do ano não|precisa ser um susto|pro seu pet',fx:'Converse com a veterinária antes do dia 31',vazio:'cão ou gato tranquilo em casa',rs:'Não use medicamentos sem orientação médico-veterinária.'},
+ {n:'08',d:'21/12',h:'A virada do ano não|precisa ser um susto|pro seu pet',fx:'Converse com a veterinária antes do dia 31',vazio:'cão ou gato tranquilo em casa',foto:'vet-com-dois-caes.jpg',fpos:'center 24%',fw:600,az:1,rs:'Não use medicamentos sem orientação médico-veterinária.'},
  {n:'09',d:'23/12',video:1,h:'Vai receber a família|neste fim de ano?',fx:'Deixe o quintal em ordem com a WT',vazio:'a mão pegando um item de jardim na prateleira'},
- {n:'10',d:'25/12',h:'Feliz Natal!',fx:'A família WT deseja a todos um Feliz Natal',vazio:'equipe ou loja (real e autorizada)'},
+ {n:'10',d:'25/12',h:'Feliz Natal!',fx:'A família WT deseja a todos um Feliz Natal',vazio:'equipe ou loja (real e autorizada)',foto:'equipe-loja-natal.jpg',fpos:'center 30%',fw:600},
  {n:'11',d:'28/12',h:'Vai castrar|seu pet?',fx:'5 perguntas pra fazer à veterinária',vazio:'cão ou gato real, de preferência da clínica',foto:'consulta-pre-castracao-vet.jpg',fpos:'center 37%',fw:600,az:1},
- {n:'12',d:'30/12',h:'Tudo pronto pra virada?|E a ração do seu pet?',fx:'Garanta a reposição antes do feriado',foto:'racao-zuppy.jpg',fpos:'30% 20%',tag:'Horário de fim de ano: [a confirmar]'},
+ {n:'12',d:'30/12',h:'Tudo pronto pra virada?|E a ração do seu pet?',fx:'Garanta a reposição antes do feriado',foto:'racao-zuppy-limpa.jpg',fpos:'45% 78%',fsz:'125% auto',tag:'Horário de fim de ano: [a confirmar]'},
+ {n:'12b',d:'30/12',h:'Tudo pronto pra virada?|E a ração do seu pet?',fx:'Garanta a reposição antes do feriado',foto:'racao-zuppy-limpa.jpg',fpos:'45% 78%',fsz:'125% auto'}, // sem horário confirmado
 ];
 export const CARROSSEL_11=[
  ['01','Como vai ser|a avaliação?','Entenda o que precisa ser avaliado antes da cirurgia'],
