@@ -7,7 +7,7 @@ Log datado do trabalho feito pra BodySkin. Topo = mais recente. Entrada por bloc
 
 ## 2026-12-17 (2) — Sex 18/12: o post das avaliações foi arquivado; PH quer antes e depois
 
-PH: o post de sexta que ele tinha feito foi arquivado, e a sexta vai ser um **antes e depois de uma cliente**. Esbarra no gate do PADROES §2 (antes e depois só com OK por escrito da RT, consentimento assinado da cliente). PH confirmou (17/12) **termo de consentimento assinado e OK da Cintia/RT** pra este antes e depois. [Post](conteudo/posts/2026-12-18-antes-e-depois-repara-na-testa.md): "Mesma blusa, mesmo colar. Agora repara na testa!", fotos lado a lado sem retoque, sem nome do procedimento (não informado, provável injetável) e sem preço. Fotos copiadas pra `identidade/fotos/`.
+PH: o post de sexta que ele tinha feito foi arquivado, e a sexta vai ser um **antes e depois de uma cliente**. Esbarra no gate do PADROES §2 (antes e depois só com OK por escrito da RT, consentimento assinado da cliente). PH confirmou (17/12) **termo de consentimento assinado e OK da Cintia/RT** pra este antes e depois. [Post](conteudo/posts/2026-12-18-antes-e-depois-repara-na-testa.md): "Mesma parede, mesmo ângulo. Agora repara na testa!", fotos lado a lado sem retoque, sem nome do procedimento (não informado, provável injetável) e sem preço. Fotos copiadas pra `identidade/fotos/`.
 
 ## 2026-12-17 — Post de aviso: horário novo da clínica
 
