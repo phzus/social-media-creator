@@ -23,7 +23,7 @@
 > **1 · Capa**
 > Vai castrar seu pet?
 > Faixa: 5 PERGUNTAS PRA FAZER À VETERINÁRIA
-> Foto: os dois gatos (laranja e cinza), recortada sem o "LEIA A LEGENDA" da arte antiga, em quadro de cantos arredondados e sem moldura
+> Foto: a veterinária da WT na consulta antes da castração (print do vídeo da clínica, já vai no protótipo), em quadro de cantos arredondados e sem moldura
 >
 > **2 · 01**
 > Como vai ser a avaliação?

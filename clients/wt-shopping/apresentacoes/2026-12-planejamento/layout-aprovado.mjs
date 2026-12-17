@@ -43,7 +43,7 @@ const rodape=`<div class="bar"><div class="e">${PIN}<span>Estrada do Morro Grand
 const h1=t=>`<h1>${t.split('|').map(l=>`<span>${l}</span>`).join('<br>')}</h1>`;
 const PLAY=`<div class="play"><svg width="40" height="40" viewBox="0 0 24 24" fill="${COR.azul}"><path d="M7 4v16l13-8z"/></svg></div>`;
 export function html(p){
- const foto=p.foto?`<div class="ft" style="background-image:url(${b64('fotos/'+p.foto,'image/jpeg')});background-position:${p.fpos||'center'}${p.fsz?';background-size:'+p.fsz:''}">${p.tag?`<div class="tag">${p.tag}</div>`:''}${p.video?PLAY:''}</div>`
+ const foto=p.foto?`<div class="ft" style="background-image:url(${b64('fotos/'+p.foto,'image/jpeg')});background-position:${p.fpos||'center'}${p.fsz?';background-size:'+p.fsz:''}${p.fw?';width:'+p.fw+'px':''}">${p.tag?`<div class="tag">${p.tag}</div>`:''}${p.video?PLAY:''}</div>`
   :`<div class="ft vz"><span>Foto: ${p.vazio}</span>${p.video?PLAY:''}</div>`;
  const rs=p.rs?`<div class="rs">${p.rs}</div>`:'';
  if(p.interno) return `<!doctype html><meta charset="utf-8"><style>${CSS}</style><body class="${p.az?'az':''}">${fundo}<img class="logo" src="${LOGO}"><div class="mio">${p.num?`<div class="num">${p.num}</div>`:''}${h1(p.h)}<div class="fx">${p.fx}</div>${rs}</div>${rodape}</body>`;
@@ -57,7 +57,7 @@ export const PECAS=[
  {n:'08',d:'21/12',h:'A virada do ano não|precisa ser um susto|pro seu pet',fx:'Converse com a veterinária antes do dia 31',vazio:'cão ou gato tranquilo em casa',rs:'Não use medicamentos sem orientação médico-veterinária.'},
  {n:'09',d:'23/12',video:1,h:'Vai receber a família|neste fim de ano?',fx:'Deixe o quintal em ordem com a WT',vazio:'a mão pegando um item de jardim na prateleira'},
  {n:'10',d:'25/12',h:'Feliz Natal!',fx:'A família WT deseja a todos um Feliz Natal',vazio:'equipe ou loja (real e autorizada)'},
- {n:'11',d:'28/12',h:'Vai castrar|seu pet?',fx:'5 perguntas pra fazer à veterinária',vazio:'cão ou gato real, de preferência da clínica',foto:'gatos.jpg',fpos:'center 0%',fsz:'150% auto',az:1},
+ {n:'11',d:'28/12',h:'Vai castrar|seu pet?',fx:'5 perguntas pra fazer à veterinária',vazio:'cão ou gato real, de preferência da clínica',foto:'consulta-pre-castracao-vet.jpg',fpos:'center 37%',fw:600,az:1},
  {n:'12',d:'30/12',h:'Tudo pronto pra virada?|E a ração do seu pet?',fx:'Garanta a reposição antes do feriado',foto:'racao-zuppy.jpg',fpos:'30% 20%',tag:'Horário de fim de ano: [a confirmar]'},
 ];
 export const CARROSSEL_11=[
