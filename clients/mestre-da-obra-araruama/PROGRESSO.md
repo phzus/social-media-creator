@@ -1,5 +1,13 @@
 # Progresso — Mestre da Obra Araruama
 
+## 2026-12-17 (3) — Natal (sex 25/12): família no lugar das betoneiras (PH)
+
+- PH pediu a peça mais emocionante, com uma família reunida no lugar das betoneiras e o selo "Feliz Natal" no lugar de "25 de dezembro".
+- Headline nova: "A OBRA MAIS BONITA / É A CASA CHEIA." O rodapé virou "Da equipe Mestre da Obra pra sua família.", porque o "Feliz Natal" foi pro selo.
+- A frase antiga ("hoje a obra para e a casa enche") foi pra legenda, que também foi reescrita: o ano de obras dos clientes e, no fim, toda obra tem o motivo de reunir a família.
+- Foto: Unsplash e Pexels deram 403, e o Wikimedia só tem foto antiga e europeia. Por isso PH gera por IA, com o prompt no lote (família brasileira de 3 gerações na varanda, ceia de verão, sem neve e sem roupa de frio).
+- `artes.mjs` lê `identidade/natal/familia.jpg`. Sem esse arquivo, a arte sai com um quadro de espera. Com a foto, entra "Imagem ilustrativa" no canto, como no sapinho.
+
 ## 2026-12-17 (2) — Marteletes: copy de PH nos slides
 
 - Capa: "DÊ FÉRIAS AO SEU BRAÇO, TROQUE A MARRETA PELO MARTELETE" (era "Nas férias, troque…"). Em `artes.mjs` a capa foi pra 4 linhas, com a fonte em 110.

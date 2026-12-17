@@ -300,19 +300,27 @@
 
 ## 25/12 (sex) · Mensagem de Natal · Marca
 
-**Semana:** Reforma das férias · **Objetivo:** Presença da marca, sem venda.
-**Formato:** arte única · **Foto final:** Pátio da loja (do vídeo de 18/11)
+**Semana:** Reforma das férias · **Objetivo:** Presença da marca, sem venda, com emoção (PH, 17/12: "algo mais emocionante, uma família reunida celebrando o Natal ao invés de betoneiras").
+**Formato:** arte única · **Foto final:** família reunida na ceia, gerada por PH com IA (os bancos de imagem livre bloquearam o acesso e a loja não tem foto do tipo). Salvar em `identidade/natal/familia.jpg` e rodar `node artes.mjs 11`. Leva "Imagem ilustrativa" no canto, como o sapinho de 07/12.
 
 **Arte:**
-> **HOJE A OBRA PARA / E A CASA ENCHE.**
-> **Feliz Natal, da nossa equipe pra sua família!**
+> Selo: Feliz Natal
+> **A OBRA MAIS BONITA / É A CASA CHEIA.**
+> Da equipe Mestre da Obra pra sua família.
+
+*Antes:* "HOJE A OBRA PARA / E A CASA ENCHE." com o pátio de betoneiras e o selo "25 de dezembro". A frase antiga foi pra legenda.
+
+**Prompt da foto (PH gera · horizontal 3:2):**
+> Photorealistic photo, horizontal 3:2. A Brazilian family gathered around a Christmas Eve dinner table on the covered veranda of a simple, well-kept house in a small coastal town in Rio de Janeiro state, on a warm summer night. Three generations: grandparents, a couple in their thirties and forties, a teenager and two small children, with mixed Brazilian skin tones and natural, everyday summer clothes (light shirts, dresses, no sweaters). They are laughing and toasting with glasses, one child sitting on the grandfather's lap, everyone looking at each other, not at the camera. On the table: a roast chicken (chester), farofa, white rice, a salad, rabanadas, a panettone and soda and juice bottles. Warm string lights (pisca-pisca) along the veranda beam and a small decorated Christmas tree in the corner. The new tiled floor and freshly painted walls of the house are visible, a home that was recently renovated. Warm, natural, candid light, smartphone photo look, real people with natural skin, everything readable. Empty darker area in the top fifth of the frame.
+
+**Negativo:** snow, fireplace, winter clothes, sweaters, Santa hats on everyone, American suburban house, turkey with American styling, logos, brand names, text, watermark, deformed hands, extra fingers, plastic skin, people looking at camera, stock photo pose, orange-teal cinematic grading, construction equipment.
 
 **Legenda:**
-> Depois de um ano de muito trabalho, desejamos que este dia seja de descanso, alegria e bons momentos ao lado da família.
+> Neste ano, muita gente passou pela Mestre da Obra pra levantar parede, trocar o piso, reformar a cozinha ou terminar a casa nova. No fim, toda obra tem o mesmo motivo: um lugar pra reunir quem a gente ama.
 > 
-> Agradecemos a todos os clientes, amigos e profissionais da construção que estiveram com a gente ao longo deste ano.
+> Hoje a obra para e a casa enche. Que o seu Natal seja de mesa cheia, conversa boa e gente querida por perto.
 > 
-> Um Feliz Natal, da equipe Mestre da Obra Araruama!
+> Obrigado por estar com a gente em 2026. Feliz Natal, da equipe Mestre da Obra Araruama!
 >
 > #MestreDaObra #FelizNatal #Araruama
 
