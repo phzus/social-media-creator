@@ -6,6 +6,9 @@
 - Slide 2: "…é um trabalho que demora e exige força bruta."
 - Slide 3: volta o "você só segura e direciona", por decisão de PH, contra o recomendado do validador.
 - Slide 4: "AQUI TEMOS · DO LEVE AO PESADO, PRA PAREDE E PRO CHÃO", no lugar do "em geral".
+- Mais um ajuste de PH no mesmo dia:
+  - slide 2: "TODA REFORMA COMEÇA COM QUEBRADEIRA.", com a força bruta e o ombro juntos no texto;
+  - slide 4: "PRA PAREDE OU PRO CHÃO".
 - As artes foram regeradas e a cópia da Downloads atualizada.
 
 ## 2026-12-17 — Carrossel dos marteletes (seg 21/12) gerado completo

@@ -34,16 +34,16 @@ const maq=(src,l,t,w,sb=1)=>`<div class="m" style="left:${l}px;top:${t}px;width:
 const peso=(t,l,tp)=>`<div style="position:absolute;left:${l}px;top:${tp}px;z-index:7;background:${AZ};color:#fff;font:800 40px/1 'Barlow Condensed';padding:8px 14px 10px">${t}</div>`;
 export const SLIDES_09=[
  'Capa: Dê férias ao seu braço, troque a marreta pelo martelete. Alugue marteletes de 5,7 a 29,5 kg pra sua reforma.',
- 'A reforma das férias começa pela quebradeira. Tirar piso velho, azulejo e contrapiso na marreta e na talhadeira é um trabalho que demora e exige força bruta.',
+ 'Toda reforma começa com quebradeira. Tirar piso velho, azulejo e contrapiso na marreta e na talhadeira é um trabalho que demora e exige força bruta, e quem segura a marreta sente no ombro no fim do dia.',
  'Na marreta, o golpe é seu. No martelete, é da máquina. O martelete bate na ponteira ou na talhadeira, e você só segura e direciona.',
- 'Aqui temos do leve ao pesado, pra parede e pro chão. Parede (os mais leves: 5,7 e 10 kg): azulejo, reboco e rasgo pra cano e conduíte. Chão (os mais pesados: 18,3 e 29,5 kg): piso, contrapiso e concreto. Na dúvida sobre o tamanho, conte o serviço no WhatsApp.',
+ 'Aqui temos do leve ao pesado, pra parede ou pro chão. Parede (os mais leves: 5,7 e 10 kg): azulejo, reboco e rasgo pra cano e conduíte. Chão (os mais pesados: 18,3 e 29,5 kg): piso, contrapiso e concreto. Na dúvida sobre o tamanho, conte o serviço no WhatsApp.',
  'Alugue o martelete na Mestre da Obra. Quatro tamanhos de martelete, de 5,7 a 29,5 kg. Rod. Amaral Peixoto, 156, perto da Fiat, Araruama. Peça seu orçamento pelo WhatsApp (22) 99768-8956.',
 ];
 const PAG=[
  // 2 · a cena
- ['escuro',`${hex(880,1250,230,1)}${topo(2,1)}
-  <div class="t" style="top:250px"><div class="cond" style="font-size:118px">A REFORMA DAS FÉRIAS COMEÇA PELA <span style="color:${LJ}">QUEBRADEIRA.</span></div></div>
-  <div class="t" style="top:800px;right:170px"><p class="ap" style="font-size:46px;line-height:1.24">Tirar piso velho, azulejo e contrapiso na marreta e na talhadeira é um trabalho que <b style="color:${LJ}">demora e exige força bruta</b>.</p></div>${prox}`],
+ ['escuro',`${hex(900,1300,190,1)}${topo(2,1)}
+  <div class="t" style="top:250px"><div class="cond" style="font-size:118px">TODA REFORMA COMEÇA COM <span style="color:${LJ}">QUEBRADEIRA.</span></div></div>
+  <div class="t" style="top:720px;right:170px"><p class="ap" style="font-size:46px;line-height:1.24">Tirar piso velho, azulejo e contrapiso na marreta e na talhadeira é um trabalho que <b style="color:${LJ}">demora e exige força bruta</b>, e quem segura a marreta sente no ombro no fim do dia.</p></div>${prox}`],
  // 3 · a máquina
  ['claro',`${hex(700,1010,250,0)}${topo(3,0)}
   <div class="t" style="top:206px"><div class="cond" style="font-size:80px">NA MARRETA, O GOLPE É SEU.</div><div class="cond hl" style="font-size:80px;margin-top:6px;white-space:nowrap">NO MARTELETE, É DA MÁQUINA.</div>
@@ -51,7 +51,7 @@ const PAG=[
   ${maq(M18,500,660,340)}${prox}`],
  // 4 · tamanho por serviço
  ['claro',`${topo(4,0)}
-  <div class="t" style="top:200px"><div style="font:700 32px 'Barlow';letter-spacing:.14em;margin-bottom:12px">AQUI TEMOS</div><div class="cond" style="font-size:104px">DO LEVE AO PESADO,</div><div class="cond hl" style="font-size:104px;margin-top:6px">PRA PAREDE E PRO CHÃO</div></div>
+  <div class="t" style="top:200px"><div style="font:700 32px 'Barlow';letter-spacing:.14em;margin-bottom:12px">AQUI TEMOS</div><div class="cond" style="font-size:94px">DO LEVE AO PESADO,</div><div class="cond hl" style="font-size:94px;margin-top:6px;white-space:nowrap">PRA PAREDE OU PRO CHÃO</div></div>
   <div style="position:absolute;left:64px;right:64px;top:510px;height:390px;background:#fff;border-left:10px solid ${LJ};box-shadow:0 10px 30px rgba(22,36,92,.10)"></div>
   <div class="t" style="top:560px;left:112px;width:430px;right:auto"><div style="font:800 54px/1 'Barlow Condensed';letter-spacing:.02em">PAREDE</div><div style="font:700 31px/1.15 'Barlow';color:#c97c00;margin-top:10px">Os mais leves: 5,7 e 10 kg</div><p style="font:500 34px/1.28 'Barlow';margin-top:18px">Azulejo, reboco e rasgo pra cano e conduíte.</p></div>
   ${maq(M57,600,530,360,0)}${maq(M10,600,725,370,0)}
